@@ -1,0 +1,435 @@
+{
+  "_comment": "Baked by bake/bake_psdm_velocity.py from projects/forge/psdm_velocity.json and the file it pins, on volume-crossline.json's lattice. Do not edit.",
+  "type": "volume-slice",
+  "id": "psdm-velocity-crossline",
+  "name": "Seismic velocity: crossline slice, migration model",
+  "crs_note": "Positions computed at bake time in EPSG:26912 (NAD83 UTM Zone 12N) and shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -2663.222,
+      -2365.127,
+      -4887.27
+    ],
+    "max": [
+      2735.151,
+      1976.806,
+      117.73
+    ]
+  },
+  "volume": {
+    "asset": "psdm-velocity.u8",
+    "encoding": "uint8",
+    "width": 1001,
+    "height": 213,
+    "depth": 170,
+    "layout": "x = depth sample (fastest), y = crossline, z = inline",
+    "codes": "0 not drawn (no value at its depth, or above the ground); 1 to 255 linear over the ramp domain",
+    "corners": [
+      [
+        -2663.222,
+        -2272.44
+      ],
+      [
+        -2589.036,
+        1976.806
+      ],
+      [
+        2660.964,
+        -2365.127
+      ],
+      [
+        2735.151,
+        1884.12
+      ]
+    ],
+    "corners_order": "[first inline, first crossline], [last inline, first crossline], [first inline, last crossline], [last inline, last crossline], at texel edges",
+    "top_z": 117.73,
+    "bottom_z": -4887.27,
+    "prefetch": false
+  },
+  "slice": {
+    "axis": "crossline",
+    "label": "Slice position",
+    "steps": [
+      "Crossline 1",
+      "Crossline 2",
+      "Crossline 3",
+      "Crossline 4",
+      "Crossline 5",
+      "Crossline 6",
+      "Crossline 7",
+      "Crossline 8",
+      "Crossline 9",
+      "Crossline 10",
+      "Crossline 11",
+      "Crossline 12",
+      "Crossline 13",
+      "Crossline 14",
+      "Crossline 15",
+      "Crossline 16",
+      "Crossline 17",
+      "Crossline 18",
+      "Crossline 19",
+      "Crossline 20",
+      "Crossline 21",
+      "Crossline 22",
+      "Crossline 23",
+      "Crossline 24",
+      "Crossline 25",
+      "Crossline 26",
+      "Crossline 27",
+      "Crossline 28",
+      "Crossline 29",
+      "Crossline 30",
+      "Crossline 31",
+      "Crossline 32",
+      "Crossline 33",
+      "Crossline 34",
+      "Crossline 35",
+      "Crossline 36",
+      "Crossline 37",
+      "Crossline 38",
+      "Crossline 39",
+      "Crossline 40",
+      "Crossline 41",
+      "Crossline 42",
+      "Crossline 43",
+      "Crossline 44",
+      "Crossline 45",
+      "Crossline 46",
+      "Crossline 47",
+      "Crossline 48",
+      "Crossline 49",
+      "Crossline 50",
+      "Crossline 51",
+      "Crossline 52",
+      "Crossline 53",
+      "Crossline 54",
+      "Crossline 55",
+      "Crossline 56",
+      "Crossline 57",
+      "Crossline 58",
+      "Crossline 59",
+      "Crossline 60",
+      "Crossline 61",
+      "Crossline 62",
+      "Crossline 63",
+      "Crossline 64",
+      "Crossline 65",
+      "Crossline 66",
+      "Crossline 67",
+      "Crossline 68",
+      "Crossline 69",
+      "Crossline 70",
+      "Crossline 71",
+      "Crossline 72",
+      "Crossline 73",
+      "Crossline 74",
+      "Crossline 75",
+      "Crossline 76",
+      "Crossline 77",
+      "Crossline 78",
+      "Crossline 79",
+      "Crossline 80",
+      "Crossline 81",
+      "Crossline 82",
+      "Crossline 83",
+      "Crossline 84",
+      "Crossline 85",
+      "Crossline 86",
+      "Crossline 87",
+      "Crossline 88",
+      "Crossline 89",
+      "Crossline 90",
+      "Crossline 91",
+      "Crossline 92",
+      "Crossline 93",
+      "Crossline 94",
+      "Crossline 95",
+      "Crossline 96",
+      "Crossline 97",
+      "Crossline 98",
+      "Crossline 99",
+      "Crossline 100",
+      "Crossline 101",
+      "Crossline 102",
+      "Crossline 103",
+      "Crossline 104",
+      "Crossline 105",
+      "Crossline 106",
+      "Crossline 107",
+      "Crossline 108",
+      "Crossline 109",
+      "Crossline 110",
+      "Crossline 111",
+      "Crossline 112",
+      "Crossline 113",
+      "Crossline 114",
+      "Crossline 115",
+      "Crossline 116",
+      "Crossline 117",
+      "Crossline 118",
+      "Crossline 119",
+      "Crossline 120",
+      "Crossline 121",
+      "Crossline 122",
+      "Crossline 123",
+      "Crossline 124",
+      "Crossline 125",
+      "Crossline 126",
+      "Crossline 127",
+      "Crossline 128",
+      "Crossline 129",
+      "Crossline 130",
+      "Crossline 131",
+      "Crossline 132",
+      "Crossline 133",
+      "Crossline 134",
+      "Crossline 135",
+      "Crossline 136",
+      "Crossline 137",
+      "Crossline 138",
+      "Crossline 139",
+      "Crossline 140",
+      "Crossline 141",
+      "Crossline 142",
+      "Crossline 143",
+      "Crossline 144",
+      "Crossline 145",
+      "Crossline 146",
+      "Crossline 147",
+      "Crossline 148",
+      "Crossline 149",
+      "Crossline 150",
+      "Crossline 151",
+      "Crossline 152",
+      "Crossline 153",
+      "Crossline 154",
+      "Crossline 155",
+      "Crossline 156",
+      "Crossline 157",
+      "Crossline 158",
+      "Crossline 159",
+      "Crossline 160",
+      "Crossline 161",
+      "Crossline 162",
+      "Crossline 163",
+      "Crossline 164",
+      "Crossline 165",
+      "Crossline 166",
+      "Crossline 167",
+      "Crossline 168",
+      "Crossline 169",
+      "Crossline 170",
+      "Crossline 171",
+      "Crossline 172",
+      "Crossline 173",
+      "Crossline 174",
+      "Crossline 175",
+      "Crossline 176",
+      "Crossline 177",
+      "Crossline 178",
+      "Crossline 179",
+      "Crossline 180",
+      "Crossline 181",
+      "Crossline 182",
+      "Crossline 183",
+      "Crossline 184",
+      "Crossline 185",
+      "Crossline 186",
+      "Crossline 187",
+      "Crossline 188",
+      "Crossline 189",
+      "Crossline 190",
+      "Crossline 191",
+      "Crossline 192",
+      "Crossline 193",
+      "Crossline 194",
+      "Crossline 195",
+      "Crossline 196",
+      "Crossline 197",
+      "Crossline 198",
+      "Crossline 199",
+      "Crossline 200",
+      "Crossline 201",
+      "Crossline 202",
+      "Crossline 203",
+      "Crossline 204",
+      "Crossline 205",
+      "Crossline 206",
+      "Crossline 207",
+      "Crossline 208",
+      "Crossline 209",
+      "Crossline 210",
+      "Crossline 211",
+      "Crossline 212",
+      "Crossline 213"
+    ],
+    "initial": 106,
+    "position_template": "This slice is drawn at {step}."
+  },
+  "style": {
+    "ramp": {
+      "stops": [
+        {
+          "at": 0.0,
+          "colour": "#9e0142"
+        },
+        {
+          "at": 0.1,
+          "colour": "#d53e4f"
+        },
+        {
+          "at": 0.2,
+          "colour": "#f46d43"
+        },
+        {
+          "at": 0.3,
+          "colour": "#fdae61"
+        },
+        {
+          "at": 0.4,
+          "colour": "#fee08b"
+        },
+        {
+          "at": 0.5,
+          "colour": "#ffffbf"
+        },
+        {
+          "at": 0.6,
+          "colour": "#e6f598"
+        },
+        {
+          "at": 0.7,
+          "colour": "#abdda4"
+        },
+        {
+          "at": 0.8,
+          "colour": "#66c2a5"
+        },
+        {
+          "at": 0.9,
+          "colour": "#3288bd"
+        },
+        {
+          "at": 1.0,
+          "colour": "#5e4fa2"
+        }
+      ],
+      "nodataColour": "#8a8a8a",
+      "domain": [
+        2246.0,
+        5800.0
+      ]
+    }
+  },
+  "legend": {
+    "rampName": "ColorBrewer Spectral, red slowest to blue fastest",
+    "name": "Seismic velocity, migration model",
+    "units": "m/s",
+    "transform": "linear",
+    "data": {
+      "min": 2247.5,
+      "max": 5800.0
+    },
+    "notes": [],
+    "nodataStatement": "Cells above the ground are not drawn. The declared no-value colour never appears."
+  },
+  "display_notes": [
+    "It is a model built for imaging, not a measurement of the rock.",
+    "Data: Utah FORGE, 2018-19 Reflection Processing, GDR submission 1141, DOI 10.15121/1542059, licensed CC BY 4.0. Processed by Land Seismic Noise Specialists for Utah FORGE."
+  ],
+  "card_numbers": {
+    "nodes": [
+      35,
+      45,
+      1201
+    ],
+    "node_lines": [
+      1,
+      171,
+      1,
+      221
+    ],
+    "node_spacing_m": [
+      125.02,
+      125.02
+    ],
+    "node_spacing_range_m": [
+      124.02,
+      125.04
+    ],
+    "nodes_without_coordinates": 380,
+    "lattice_miss_max_m": 0.0,
+    "surface_m": [
+      1580.43,
+      1802.76
+    ],
+    "shift_m": [
+      -2.76,
+      219.57
+    ],
+    "grid": [
+      170,
+      213,
+      1001
+    ],
+    "samples_drawn": 35442357,
+    "samples_total": 36246210,
+    "samples_above_ground": 782742,
+    "samples_in_gap": 21111,
+    "traces_surface_above_ground": 4622,
+    "surface_above_ground_max_m": 39.01,
+    "gap_max_m": 39.33,
+    "gap_max_at": {
+      "inline": 67,
+      "crossline": 213
+    },
+    "traces_with_gap": 31588,
+    "drawn_min_m_s": 2247.5,
+    "drawn_max_m_s": 5800.0,
+    "file_min_m_s": 2246.3,
+    "file_max_m_s": 5800.0,
+    "window_m_s": [
+      2246.0,
+      5800.0
+    ],
+    "level_m_s": 13.99,
+    "source_sha256": "725c75e2ece4b1b881aecceca90f1e2586438f700cadc35e301fbc2b494ef824"
+  },
+  "provenance": [
+    {
+      "input": "3D PSDM interval velocity",
+      "provenance": "interpolated",
+      "source": {
+        "data": "GDR 1141, 2018-19 Reflection Processing (Utah FORGE), Forge3d_ANI_PSDM_INT_Velocity.segy; DOI 10.15121/1542059; CC BY 4.0",
+        "report": "Miller, J.J., 2019, 2018-2019 reprocessing of the 2D and 3D multichannel seismic surveys at the FORGE Utah EGS Laboratory (GDR 1141), p. 14"
+      },
+      "acquisition": {
+        "method": "3D survey recorded 2017, processed 2018 to 2019 by Land Seismic Noise Specialists through anisotropic prestack depth migration.",
+        "datum": "Depth runs down from a datum 1800 m above sea level, in samples 5 m apart, to 3200 m below sea level. No trace is drawn above the datum or above the ground. The source does not say which vertical datum its sea level is; the volume is placed as if it were this scene's."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 125,
+            "renderedM": 25.0
+          },
+          {
+            "axis": "vertical",
+            "sourceM": 5.0,
+            "renderedM": 5.0
+          }
+        ],
+        "note": "The model has one value every 125 m across the survey and every 5 m in depth; here it is interpolated onto the seismic image's grid and depth datum."
+      }
+    }
+  ]
+}

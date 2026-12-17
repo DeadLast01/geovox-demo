@@ -1,0 +1,411 @@
+{
+  "_comment": "Baked by bake/bake_initial_conditions.py from projects/forge/initial_conditions.json and the files it pins. Do not edit.",
+  "type": "volume-slice",
+  "id": "ic-temperature-along-25",
+  "name": "Initial temperature (GDR 1205): slice along 25°",
+  "crs_note": "Positions from the model's global node file, in EPSG:26912 (NAD83 UTM Zone 12N) as assumed, shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -2125.99,
+      -1290.587,
+      -3209.77
+    ],
+    "max": [
+      1262.771,
+      2098.175,
+      -409.77
+    ]
+  },
+  "volume": {
+    "asset": "ic_temperature.u8",
+    "encoding": "uint8",
+    "width": 56,
+    "height": 51,
+    "depth": 51,
+    "layout": "x = depth node from the top (fastest), y = the grid's Y node, z = its X node",
+    "codes": "0 not drawn (above the ground); 1 to 255 linear over the ramp domain",
+    "corners": [
+      [
+        -2125.99,
+        -212.91
+      ],
+      [
+        185.095,
+        -1290.587
+      ],
+      [
+        -1048.313,
+        2098.175
+      ],
+      [
+        1262.771,
+        1020.498
+      ]
+    ],
+    "corners_order": "[first X, first Y], [last X, first Y], [first X, last Y], [last X, last Y] of the model's grid, at texel edges",
+    "top_z": -409.77,
+    "bottom_z": -3209.77
+  },
+  "slice": {
+    "axis": "inline",
+    "label": "Slice position",
+    "steps": [
+      "X 0 m on the model's grid",
+      "X 50 m on the model's grid",
+      "X 100 m on the model's grid",
+      "X 150 m on the model's grid",
+      "X 200 m on the model's grid",
+      "X 250 m on the model's grid",
+      "X 300 m on the model's grid",
+      "X 350 m on the model's grid",
+      "X 400 m on the model's grid",
+      "X 450 m on the model's grid",
+      "X 500 m on the model's grid",
+      "X 550 m on the model's grid",
+      "X 600 m on the model's grid",
+      "X 650 m on the model's grid",
+      "X 700 m on the model's grid",
+      "X 750 m on the model's grid",
+      "X 800 m on the model's grid",
+      "X 850 m on the model's grid",
+      "X 900 m on the model's grid",
+      "X 950 m on the model's grid",
+      "X 1,000 m on the model's grid",
+      "X 1,050 m on the model's grid",
+      "X 1,100 m on the model's grid",
+      "X 1,150 m on the model's grid",
+      "X 1,200 m on the model's grid",
+      "X 1,250 m on the model's grid",
+      "X 1,300 m on the model's grid",
+      "X 1,350 m on the model's grid",
+      "X 1,400 m on the model's grid",
+      "X 1,450 m on the model's grid",
+      "X 1,500 m on the model's grid",
+      "X 1,550 m on the model's grid",
+      "X 1,600 m on the model's grid",
+      "X 1,650 m on the model's grid",
+      "X 1,700 m on the model's grid",
+      "X 1,750 m on the model's grid",
+      "X 1,800 m on the model's grid",
+      "X 1,850 m on the model's grid",
+      "X 1,900 m on the model's grid",
+      "X 1,950 m on the model's grid",
+      "X 2,000 m on the model's grid",
+      "X 2,050 m on the model's grid",
+      "X 2,100 m on the model's grid",
+      "X 2,150 m on the model's grid",
+      "X 2,200 m on the model's grid",
+      "X 2,250 m on the model's grid",
+      "X 2,300 m on the model's grid",
+      "X 2,350 m on the model's grid",
+      "X 2,400 m on the model's grid",
+      "X 2,450 m on the model's grid",
+      "X 2,500 m on the model's grid"
+    ],
+    "initial": 36,
+    "position_template": "This slice is drawn at {step}."
+  },
+  "style": {
+    "ramp": {
+      "stops": [
+        {
+          "at": 0.0,
+          "colour": "#4575b4"
+        },
+        {
+          "at": 0.0625,
+          "colour": "#5f95c4"
+        },
+        {
+          "at": 0.125,
+          "colour": "#7bb3d4"
+        },
+        {
+          "at": 0.1875,
+          "colour": "#9acbe2"
+        },
+        {
+          "at": 0.25,
+          "colour": "#b8e0ed"
+        },
+        {
+          "at": 0.3125,
+          "colour": "#d6eef5"
+        },
+        {
+          "at": 0.375,
+          "colour": "#ecf8e3"
+        },
+        {
+          "at": 0.4375,
+          "colour": "#fdfec3"
+        },
+        {
+          "at": 0.5,
+          "colour": "#fff0a8"
+        },
+        {
+          "at": 0.5625,
+          "colour": "#fedd8d"
+        },
+        {
+          "at": 0.625,
+          "colour": "#fdc173"
+        },
+        {
+          "at": 0.6875,
+          "colour": "#fba25b"
+        },
+        {
+          "at": 0.75,
+          "colour": "#f67d4b"
+        },
+        {
+          "at": 0.8125,
+          "colour": "#eb5a3a"
+        },
+        {
+          "at": 0.875,
+          "colour": "#db382b"
+        },
+        {
+          "at": 0.9375,
+          "colour": "#c11b27"
+        },
+        {
+          "at": 1.0,
+          "colour": "#a50026"
+        }
+      ],
+      "nodataColour": "#8a8a8a",
+      "domain": [
+        50,
+        450
+      ]
+    }
+  },
+  "legend": {
+    "rampName": "ColorBrewer RdYlBu, reversed, 0.1 to 1.0",
+    "units": "°F",
+    "transform": "linear",
+    "data": {
+      "min": 129.2,
+      "max": 504.9
+    },
+    "notes": [
+      "The wells' own Temperature ramp and domain, so a colour here is the same temperature as on a well. The top colour means 450°F or more (14,758 nodes are above it)."
+    ],
+    "nodataStatement": "Nodes above the scene's ground are not drawn; none is. The declared no-value colour never appears."
+  },
+  "display_notes": [
+    "This is a slice at one X of the model's grid, running 25° east of north.",
+    "Data: Utah FORGE: Data for 3-D Model Development - Lithology, Temperature, Pressure, and Stress, GDR 1205, DOI 10.15121/1605155, CC BY 4.0; Robert Podgorney (Idaho National Laboratory)."
+  ],
+  "card_numbers": {
+    "nodes": 145656,
+    "grid": [
+      51,
+      51,
+      56
+    ],
+    "node_spacing_m": 50.0,
+    "azimuth_deg": 25.0,
+    "drawn": 145656,
+    "above_ground": 0,
+    "temperature_k": [
+      327.148,
+      535.877
+    ],
+    "temperature_f": [
+      129.2,
+      504.9
+    ],
+    "domain_f": [
+      50,
+      450
+    ],
+    "level_f": 1.57,
+    "above_domain": 14758,
+    "below_domain": 0,
+    "frame": {
+      "grid_miss_m": 0.0007,
+      "turn75_corner_miss_m": 0.0002
+    },
+    "ground": {
+      "median_m": 0.3,
+      "min_m": -5.3,
+      "max_m": 6.9
+    },
+    "depth_m": [
+      357.34,
+      3237.68
+    ],
+    "pressure": {
+      "range_pa": [
+        2982206.59,
+        27881853.04
+      ],
+      "node_gradient_pa_per_m": [
+        7527,
+        10654
+      ],
+      "top_pair_gradient_pa_per_m": {
+        "median": 9789,
+        "min": 9559,
+        "max": 10262
+      },
+      "bottom_pair_gradient_pa_per_m": {
+        "median": 8123,
+        "min": 7922,
+        "max": 8434
+      },
+      "gradient_temperature_correlation": -0.974,
+      "node_pairs": 143055,
+      "zero_below_ground_m": {
+        "median": 76.1,
+        "min": 37.7,
+        "max": 126.9
+      }
+    },
+    "stress": {
+      "formulas": {
+        "disp_k_bc": "((1-0.12)*2500)*-9.8*depth",
+        "disp_j_bc": "-(17400*depth)",
+        "disp_i_bc": "-(14600*depth)",
+        "vertical": "disp_k_bc+pressure",
+        "h_max": "disp_j_bc+pressure",
+        "h_min": "disp_i_bc+pressure"
+      },
+      "formula_rows": {
+        "written_out": 1,
+        "shared": 145655
+      },
+      "formula_residual_pa": {
+        "disp_k_bc": 0.0,
+        "disp_j_bc": 0.0,
+        "disp_i_bc": 0.0,
+        "vertical": 0.0,
+        "h_max": 0.0,
+        "h_min": 0.0
+      },
+      "ranges_pa": {
+        "vertical": [
+          -42100746.95,
+          -4607876.58
+        ],
+        "h_max": [
+          -28631998.15,
+          -3117144.37
+        ],
+        "h_min": [
+          -19566494.15,
+          -2106624.37
+        ]
+      }
+    },
+    "order_nodes": 145656,
+    "well_tie": [
+      {
+        "well": "58-32",
+        "name": "Well 58-32",
+        "points": 1804,
+        "from_m": 435.0,
+        "to_m": 2236.0,
+        "median_f": 3.1,
+        "min_f": 1.1,
+        "max_f": 10.2
+      },
+      {
+        "well": "16A-78-32",
+        "name": "Well 16A(78)-32",
+        "points": 2843,
+        "from_m": 401.0,
+        "to_m": 3241.4,
+        "median_f": 11.1,
+        "min_f": 2.6,
+        "max_f": 15.5
+      },
+      {
+        "well": "56-32",
+        "name": "Well 56-32",
+        "points": 2308,
+        "from_m": 412.0,
+        "to_m": 2717.7,
+        "median_f": 14.5,
+        "min_f": 4.2,
+        "max_f": 18.8
+      },
+      {
+        "well": "78-32",
+        "name": "Well 78-32",
+        "points": 535,
+        "from_m": 453.0,
+        "to_m": 979.0,
+        "median_f": -0.3,
+        "min_f": -1.4,
+        "max_f": 2.7
+      },
+      {
+        "well": "78B-32",
+        "name": "Well 78B-32",
+        "points": 2119,
+        "from_m": 456.0,
+        "to_m": 2571.6,
+        "median_f": 4.9,
+        "min_f": -3.6,
+        "max_f": 19.5
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "input": "initial conditions (GDR 1205)",
+      "provenance": "interpreted",
+      "source": {
+        "title": "Utah FORGE: Data for 3-D Model Development - Lithology, Temperature, Pressure, and Stress",
+        "authors": "Robert Podgorney",
+        "organization": "Idaho National Laboratory",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1205",
+        "data date": "10 June 2019 (the model's date in its sheet's name); the archive file dated 17 March 2020",
+        "doi": "10.15121/1605155",
+        "license": "CC BY 4.0",
+        "file": "2019.06.10_IC_local_node_v2.xlsx, one row per node of the model's 50 m grid: its local X, Y, Z and its pressure, temperature, depth and stresses, in Initial Conditions.zip"
+      },
+      "acquisition": {
+        "what it is": "The initial temperature, pressure and stress of the 3-D model of the FORGE site, exported from Leapfrog Geothermal, one value of each at every node of a 50 m grid.",
+        "what this is": "A model's initial condition, not a measurement: the values its authors set at every node before the model is run.",
+        "readme": "The archive's README: “Boundary conditions for pressure, temperature, and stress are based off characterization results performed during Phase 2 of the Utah FORGE project, which relied on both new data collection and information obtained from the literature.”",
+        "grid": "145,656 nodes, 51 by 51 by 56, 50 m apart, on a grid turned 25° clockwise from grid north, as its header says; the rows run X fastest, then Y, then Z, each node once. Drawn one texel a node, centred on it, with nothing interpolated.",
+        "frame": "The sheet's Id, X, Y and Z are the same model's local node file's, row for row; its global node file places each node, within 0.0007 m of the 25° grid. The nodes are the corners of the GDR 1205 block model's 50 m blocks: node 0 lies 0.0002 m from that model's first corner. Its datum is assumed to be the scene's own, as the block model's is.",
+        "temperature": "No unit is stated. Read as kelvin, 327.148 to 535.877: 129.2 to 504.9°F. Tested against the wells' drawn logs at every log point inside the model, the model read between its nodes, model less log: Well 58-32 +3.1°F, +1.1 to +10.2, over 1,804 log points from 435 to 2,236 m along the hole; Well 16A(78)-32 +11.1°F, +2.6 to +15.5, over 2,843 log points from 401 to 3,241 m along the hole; Well 56-32 +14.5°F, +4.2 to +18.8, over 2,308 log points from 412 to 2,718 m along the hole; Well 78-32 -0.3°F, -1.4 to +2.7, over 535 log points from 453 to 979 m along the hole; Well 78B-32 +4.9°F, -3.6 to +19.5, over 2,119 log points from 456 to 2,572 m along the hole. Read as Celsius, it would sit hundreds of degrees above every log. 16B's fluid temperature is not tied: it is the drilling fluid's.",
+        "pressure": "No unit is stated. Read as pascals, 2.98 to 27.88 MPa. Between adjacent nodes down each column it grows 7,527 to 10,654 Pa per metre of depth: a median 9,789 (9,559 to 10,262) between the top two nodes and 8,123 (7,922 to 8,434) between the bottom two, falling where the model is hotter (correlation -0.974 with the pair's mean temperature, over 143,055 pairs). Carried up each column from its top two nodes, it reaches zero a median 76.1 m below the model's ground (37.7 to 126.9). The README does not say how it was set. Not drawn.",
+        "stress": "No unit is stated. The totals are the sheet's own formulas, written out on its first row and shared on the other 145,655: `disp_k_bc = ((1-0.12)*2500)*-9.8*depth`, `disp_j_bc = -(17400*depth)`, `disp_i_bc = -(14600*depth)`; and `vertical = disp_k_bc+pressure`, `h_max = disp_j_bc+pressure`, `h_min = disp_i_bc+pressure`. Read as pascals, compression negative (2,500 times 9.8 reads as a density in kg per cubic metre times gravity in metres per second squared, over metres of depth): vertical -42.1 to -4.6 MPa, h_max -28.6 to -3.1, h_min -19.6 to -2.1. Total plus pressure reads as an effective stress. At every node vertical is the most compressive and h_min the least. Every stored value equals its formula, evaluated, exactly. Not drawn.",
+        "ground": "Depth is metres below the model's own ground, one surface down every column, which lies -5.3 to +6.9 m (median +0.3) from the scene's ground. Its nodes lie 357 to 3,238 m below it; 0 lie above the scene's ground.",
+        "well tie": "Its temperature against each well's at the same points, as the temperature row above says.",
+        "levels": "Drawn on the wells' own Temperature ramp and domain, 50 to 450°F, in 255 levels (1.57°F a level), so a colour is the same temperature on a slice and on a well. 14,758 nodes are above 450°F and drawn in the top colour; 0 below 50°F."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 50.0,
+            "renderedM": 50.0
+          },
+          {
+            "axis": "vertical",
+            "sourceM": 50.0,
+            "renderedM": 50.0
+          }
+        ],
+        "note": "Nodes 50 m apart, each drawn as one texel 50 m across centred on it."
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_comment": "THE PROVENANCE OF A PAGE'S FIGURE (milestone 6 turn 166 IW6, ledger 393 IV6; JAMES 2026-11-13 23:21: \"include all three and ill take look\"). The block sits at the top level, not under a \"provenance\" key, as turn 163's photos' do (turn 161 NX3). Named in projects/forge/pages/mt.json, so the page refuses to load the figure without it; the runtime never fetches it. THE IMAGE is the PDF's own, extracted by this turn with pdfimages -all from the page below, compared pixel for pixel with chat's copy in bake/raw/_scratch/photos_166/ (identical for Figs. 12 and 13; for Fig. 14 see the turn's record, IX9: chat's copy named fig14 is the PDF's image 3, Fig. 15, and Fig. 14 is image 4). THE ONLY CHANGE is the thumbnail's resizing: the image is under 1,600 px wide and is served as the PDF holds it. Untagged RGB (the PDF's DeviceRGB), as are the copies. The PDF and the extraction are kept in the gitignored bake/raw/_scratch/photos_166/ and the turn's scratchpad; neither is committed or served.",
+  "id": "wannamaker2020-fig12-station-map",
+  "figure": "Figure 12",
+  "caption": "Figure 12: MT survey topographic map of the Utah-FORGE project area showing prior other (blue, OMT) and new station",
+  "paper": "Geophysical Activities over the Utah FORGE Site at the Outset of Project Phase 3",
+  "authors": "Wannamaker, P.E., Simmons, S.F., Miller, J.J., Hardwick, C.L., Erickson, B.A., Bowman, S.D., Kirby, S.M., Feigl, K.L., and Moore, J.N.",
+  "year": 2020,
+  "publication": "Proceedings, 45th Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 10-12, 2020, SGP-TR-216",
+  "submission": "GDR 1255, to which the paper is attached",
+  "doi": "10.15121/1776598",
+  "source_page": "https://doi.org/10.15121/1776598",
+  "licence": "Creative Commons Attribution 4.0, as the submission (ledger 393 IV6)",
+  "pdf": {
+    "file": "Wannamaker_2020_SGP-TR-216.pdf",
+    "sha256": "521ec8d69600ebf20e9370aa76d54f4cbc1f0e5e38e3719cc1b1aec1a96814b5",
+    "bytes": 4495886,
+    "page": 9,
+    "image_index": 0
+  },
+  "use": "JAMES 2026-11-13 23:21: \"include all three and ill take look\" (ledger 393 IV6)",
+  "changes": "none to the image; the thumbnail is resized",
+  "original": {
+    "width": 1125,
+    "height": 959,
+    "bytes": 430728,
+    "sha256": "53996dd3f19ae1387df0b2f6b774b66f0f82acc8a73203b66aa12ca3eef2577a",
+    "encoding": "the PDF's own embedded JPEG (DCT) stream, as pdfimages -all (poppler 26.04.0) writes it, byte for byte",
+    "colour": "RGB, untagged (the PDF's DeviceRGB)"
+  },
+  "derived": [
+    {
+      "file": "wannamaker2020-fig12-station-map-1125.jpg",
+      "width": 1125,
+      "height": 959,
+      "bytes": 430728,
+      "sha256": "53996dd3f19ae1387df0b2f6b774b66f0f82acc8a73203b66aa12ca3eef2577a",
+      "how": "the original, byte for byte"
+    },
+    {
+      "file": "wannamaker2020-fig12-station-map-320.jpg",
+      "width": 320,
+      "height": 272,
+      "bytes": 45979,
+      "sha256": "07cac4daff0739a49c636695c8ffdad9f4cb58819f01733c07b271779ed8b99a",
+      "how": "sips -Z 320 -s format jpeg -s formatOptions 85 (macOS sips-316)"
+    }
+  ]
+}

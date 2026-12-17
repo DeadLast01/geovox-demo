@@ -1,0 +1,23 @@
+{
+  "step1_video": {
+    "file": "step1_master_1920x1080_60fps.mp4",
+    "frames": 841, "fps": 60, "seconds": 14.017, "width": 1920, "height": 1080,
+    "real_footage_until_s": 6.8,
+    "dissolve_s": [5.6, 6.8],
+    "borders_fade_in_s": [10.52, 12.4],
+    "spotlight_dims_s": [11.39, 14.0],
+    "camera_still_from_s": 13.16,
+    "utah_label_anchor_px": [962.8, 548.4],
+    "utah_bbox_px_at_end": [825, 415, 1113, 662],
+    "baked_in": "state lines (Utah stronger), the Utah-shaped spotlight (outside Utah dimmed to 35 per cent). Not baked: any label."
+  },
+  "p11_image": {
+    "file": "p11_utah_bluemarble_1920x1080.jpg",
+    "width": 1920, "height": 1080,
+    "projection": "linear in latitude and longitude, north up",
+    "lat0": 39.5, "lon0": -111.55, "kx_px_per_deg_lon": 141.67027, "ky_px_per_deg_lat": 183.6,
+    "x": "960 + (lon - lon0) * kx",
+    "y": "540 + (lat0 - lat) * ky",
+    "baked_in": "nothing (no outline, no dimming, no label)"
+  }
+}

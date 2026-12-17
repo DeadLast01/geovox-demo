@@ -1,0 +1,470 @@
+{
+  "type": "imagery",
+  "id": "imagery-ring",
+  "name": "Imagery drape, regional ring: NAIP 2021",
+  "crs_note": "Scene-local metres, translated from the scene origin. Horizontal frame is EPSG 26912; the overviews are already EPSG 26912, so the bake is a shift into local metres, not a reprojection, but for 46 overview(s) in another zone, warped into EPSG 26912 for the outer drape, and 3679 for the band's drape. CRS below is display and audit only, never runtime maths.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "clip": {
+    "horizontal_frame": {
+      "source": "sources[dem_ring].clip.horizontal_frame",
+      "min_easting": 256450.99,
+      "max_easting": 422450.99,
+      "min_northing": 4211037.91,
+      "max_northing": 4327037.91
+    }
+  },
+  "texture": {
+    "format": "WEBP",
+    "width": 5533,
+    "height": 3867,
+    "tiles": [
+      [
+        {
+          "asset": "imagery_r0c0.webp"
+        }
+      ]
+    ]
+  },
+  "extent_local_m": {
+    "min": [
+      -79000.0,
+      -52000.0
+    ],
+    "max": [
+      87000.0,
+      64000.0
+    ]
+  },
+  "_outer_comment": "THE OUTER DRAPE (turn 120): read wherever the drape above does not reach, so beyond the box, to the disc's edge. Its pixels with no overview are the ground's plain colour, and the card says so.",
+  "outer": {
+    "texture": {
+      "format": "WEBP",
+      "width": 6180,
+      "height": 6180,
+      "tiles": [
+        [
+          {
+            "asset": "imagery_outer_r0c0.webp"
+          }
+        ]
+      ]
+    },
+    "extent_local_m": {
+      "min": [
+        -185400.0,
+        -185400.0
+      ],
+      "max": [
+        185400.0,
+        185400.0
+      ]
+    },
+    "no_imagery_fraction": 0.0,
+    "no_imagery_fill": "#9B8F7A",
+    "files_warped": 46,
+    "second_year": {
+      "tag": "imagery-ring-outer-second-year",
+      "year": 2022,
+      "fraction": 0.165148,
+      "files": 566,
+      "files_warped": 566,
+      "colour_match": {
+        "method": "per channel, in linear light, the 2022 pixels' mean and spread in a band west of the line where the years meet set to the 2021 pixels' in a band of equal width east of it, and the same gain and offset applied to every 2022 pixel",
+        "band_m": 20000.0,
+        "band_px": 333,
+        "strip_m": 2000.0,
+        "strip_px": 33,
+        "rows": 5125,
+        "pixels": {
+          "first_year": 1624468,
+          "second_year": 1624468
+        },
+        "channels": [
+          "red",
+          "green",
+          "blue"
+        ],
+        "units": "linear light, 0 to 1",
+        "gain": [
+          1.214614,
+          1.28037,
+          1.308632
+        ],
+        "offset": [
+          0.000443,
+          -0.015346,
+          -0.057261
+        ],
+        "first_year_band": {
+          "mean": [
+            0.289356,
+            0.27411,
+            0.226308
+          ],
+          "spread": [
+            0.139455,
+            0.12749,
+            0.111761
+          ]
+        },
+        "second_year_band_before": {
+          "mean": [
+            0.237864,
+            0.226071,
+            0.216691
+          ],
+          "spread": [
+            0.114815,
+            0.099573,
+            0.085403
+          ]
+        },
+        "second_year_band_after": {
+          "mean": [
+            0.289456,
+            0.274174,
+            0.226415
+          ],
+          "spread": [
+            0.139472,
+            0.127569,
+            0.111802
+          ]
+        },
+        "seam_de_before": 8.92,
+        "seam_de_after": 6.69,
+        "bands_de_before": 6.96,
+        "bands_de_after": 0.01
+      },
+      "edges": {
+        "edges_mean": 7.017,
+        "interior_means": [
+          6.96,
+          7.021,
+          6.96
+        ],
+        "interior_shifts": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "samples": {
+          "edges": 203094,
+          "interior": [
+            208418,
+            208478,
+            208418
+          ]
+        }
+      }
+    },
+    "within": {
+      "centre": [
+        -2.44,
+        138.751
+      ],
+      "radius_m": 185000.0
+    }
+  },
+  "_outer2_comment": "THE BAND'S DRAPE (turn 157 DT5): read beyond the outer drape's circle (outer.within), to the band's rim. Its pixels with no overview are the ground's plain colour, and the card says so.",
+  "outer2": {
+    "texture": {
+      "format": "WEBP",
+      "width": 3100,
+      "height": 3100,
+      "tiles": [
+        [
+          {
+            "asset": "imagery_outer2_r0c0.webp"
+          }
+        ]
+      ]
+    },
+    "extent_local_m": {
+      "min": [
+        -372000.0,
+        -372000.0
+      ],
+      "max": [
+        372000.0,
+        372000.0
+      ]
+    },
+    "no_imagery_fraction": 0.042324,
+    "no_imagery_fill": "#9B8F7A",
+    "files_warped": 3679,
+    "files": {
+      "first": 8030,
+      "second": 3546
+    },
+    "shares": {
+      "first:az": 0.229915,
+      "first:co": 0.024882,
+      "first:ut": 0.375081,
+      "second:nv": 0.31935,
+      "second:wy": 0.007662
+    },
+    "colour_matches": {
+      "first:co": {
+        "side": "east",
+        "band_px": 83,
+        "strip_px": 8,
+        "rows": 1341,
+        "pixels": {
+          "first_year": 95385,
+          "second_year": 95385
+        },
+        "channels": [
+          "red",
+          "green",
+          "blue"
+        ],
+        "units": "linear light, 0 to 1",
+        "gain": [
+          1.234088,
+          1.207684,
+          1.221757
+        ],
+        "offset": [
+          -0.018397,
+          -0.026323,
+          -0.01678
+        ],
+        "first_year_band": {
+          "mean": [
+            0.248687,
+            0.208839,
+            0.14898
+          ],
+          "spread": [
+            0.136547,
+            0.108282,
+            0.082096
+          ]
+        },
+        "second_year_band_before": {
+          "mean": [
+            0.216422,
+            0.194722,
+            0.135674
+          ],
+          "spread": [
+            0.110646,
+            0.089661,
+            0.067195
+          ]
+        },
+        "second_year_band_after": {
+          "mean": [
+            0.248673,
+            0.208847,
+            0.14898
+          ],
+          "spread": [
+            0.136555,
+            0.108303,
+            0.082105
+          ]
+        },
+        "seam_de_before": 6.22,
+        "seam_de_after": 7.11,
+        "bands_de_before": 2.76,
+        "bands_de_after": 0.0
+      },
+      "second:nv": {
+        "from": "the disc's second year",
+        "gain": [
+          1.214614,
+          1.28037,
+          1.308632
+        ],
+        "offset": [
+          0.000443,
+          -0.015346,
+          -0.057261
+        ]
+      },
+      "second:wy": {
+        "side": "east",
+        "band_px": 83,
+        "strip_px": 8,
+        "rows": 231,
+        "pixels": {
+          "first_year": 17387,
+          "second_year": 17387
+        },
+        "channels": [
+          "red",
+          "green",
+          "blue"
+        ],
+        "units": "linear light, 0 to 1",
+        "gain": [
+          1.03939,
+          1.076407,
+          1.073081
+        ],
+        "offset": [
+          -0.006346,
+          -0.029658,
+          0.014874
+        ],
+        "first_year_band": {
+          "mean": [
+            0.240341,
+            0.217628,
+            0.17332
+          ],
+          "spread": [
+            0.100579,
+            0.079373,
+            0.063168
+          ]
+        },
+        "second_year_band_before": {
+          "mean": [
+            0.237337,
+            0.229732,
+            0.147655
+          ],
+          "spread": [
+            0.096767,
+            0.073739,
+            0.058866
+          ]
+        },
+        "second_year_band_after": {
+          "mean": [
+            0.240329,
+            0.217667,
+            0.173031
+          ],
+          "spread": [
+            0.100606,
+            0.07939,
+            0.062967
+          ]
+        },
+        "seam_de_before": 11.45,
+        "seam_de_after": 8.59,
+        "bands_de_before": 6.77,
+        "bands_de_after": 0.06
+      }
+    },
+    "band_m": 20000.0,
+    "strip_m": 2000.0
+  },
+  "crs_epsg": 26912,
+  "provenance": [
+    {
+      "input": "imagery-ring",
+      "provenance": "source-derived",
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": 0.6,
+            "renderedM": 30.001807
+          }
+        ],
+        "note": "NAIP 2021, averaged to 30 m out to the edge of the 166 by 116 km box, from the publisher's 19.2 m overviews. Inside the survey frame the imagery is drawn at 5.9 m."
+      },
+      "source": {
+        "title": "USDA NAIP 2021",
+        "access_path": "Microsoft Planetary Computer, 1/32 overviews",
+        "license": "public domain",
+        "files": "576 of 8030 fetched"
+      },
+      "year": 2021
+    },
+    {
+      "input": "imagery-ring-outer",
+      "provenance": "source-derived",
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": 0.6,
+            "renderedM": 60.0
+          }
+        ],
+        "note": "NAIP 2021, averaged to 60 m beyond the 166 by 116 km box, to 185 km from the disc's centre, from the same overviews, wherever the publisher's catalogue holds NAIP 2021: Utah and Arizona."
+      },
+      "source": {
+        "title": "USDA NAIP 2021",
+        "access_path": "Microsoft Planetary Computer, 1/32 overviews",
+        "license": "public domain",
+        "files": "2504 of 8030 fetched"
+      },
+      "year": 2021
+    },
+    {
+      "input": "imagery-ring-outer-second-year",
+      "provenance": "source-derived",
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": 0.6,
+            "renderedM": 60.0
+          }
+        ],
+        "note": "NAIP 2022, averaged to 60 m the same way, where the catalogue holds no NAIP 2021: the part within 185 km beyond Utah and Arizona, 16.5 per cent of it, in its west. 2022 is the most recent year the catalogue holds there. Its colour is matched to NAIP 2021 at the line where the two years meet, the edge of the 2021 overviews at the state line: in each of red, green and blue, in linear light, the mean and spread of the 2022 pixels within 20 km west of the line are set to those of the 2021 pixels within 20 km east of it, and that gain and offset applied to every 2022 pixel. Gains 1.215, 1.280, 1.309; offsets +0.0004, -0.0153, -0.0573, on a scale of 0 to 1; red, green and blue in that order."
+      },
+      "source": {
+        "title": "USDA NAIP 2022",
+        "access_path": "Microsoft Planetary Computer, 1/32 overviews",
+        "license": "public domain",
+        "files": "566 of 3546 fetched"
+      },
+      "year": 2022
+    },
+    {
+      "input": "imagery-ring-outer2",
+      "provenance": "source-derived",
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": 0.6,
+            "renderedM": 240.0
+          }
+        ],
+        "note": "NAIP 2021, averaged to 240 m beyond 185 km from the disc's centre, to its edge, from the same 19.2 m overviews, wherever the catalogue holds NAIP 2021: Utah, 37.5 per cent of this part of the disc, Arizona, 23.0 per cent, and Colorado, 2.5 per cent. Colorado's colour is matched to Utah's 2021 at the line where the two meet, the state line, by the rule the 2022 imagery is matched by, mirrored: in each of red, green and blue, in linear light, the mean and spread of the Colorado pixels within 20 km east of the line are set to those of the Utah pixels within 20 km west of it, and that gain and offset applied to every Colorado pixel. Gains 1.234, 1.208, 1.222; offsets -0.0184, -0.0263, -0.0168, on a scale of 0 to 1; red, green and blue in that order."
+      },
+      "source": {
+        "title": "USDA NAIP 2021",
+        "access_path": "Microsoft Planetary Computer, 1/32 overviews",
+        "license": "public domain",
+        "files": "8030 of 8030 fetched"
+      },
+      "year": 2021
+    },
+    {
+      "input": "imagery-ring-outer2-second-year",
+      "provenance": "source-derived",
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": 0.6,
+            "renderedM": 240.0
+          }
+        ],
+        "note": "NAIP 2022, averaged to 240 m the same way, where the catalogue holds no NAIP 2021: Nevada, in the west, 31.9 per cent of this part of the disc, and Wyoming, in the north-east, 0.8 per cent. 2022 is the most recent year the catalogue holds there. Where neither year reaches, 4.2 per cent of it, the ground is drawn without imagery, in its plain colour. Nevada's pixels take the gains and offsets the disc's 2022 imagery is given within 185 km, so one state's imagery has one colour. Wyoming's colour is matched to Utah's 2021 at the state line the same way, mirrored: the mean and spread of the Wyoming pixels within 20 km east of the line are set to those of the Utah pixels within 20 km west of it, and that gain and offset applied to every Wyoming pixel. Gains 1.039, 1.076, 1.073; offsets -0.0063, -0.0297, +0.0149, on a scale of 0 to 1; red, green and blue in that order."
+      },
+      "source": {
+        "title": "USDA NAIP 2022",
+        "access_path": "Microsoft Planetary Computer, 1/32 overviews",
+        "license": "public domain",
+        "files": "3546 of 3546 fetched"
+      },
+      "year": 2022
+    }
+  ]
+}

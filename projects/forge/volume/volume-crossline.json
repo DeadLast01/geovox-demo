@@ -1,0 +1,463 @@
+{
+  "_comment": "Baked by bake/bake_volume.py from projects/forge/sections.json and the file it pins. Do not edit.",
+  "type": "volume-slice",
+  "id": "volume-crossline",
+  "name": "Seismic volume: crossline slice, depth migrated",
+  "crs_note": "Positions computed at bake time in EPSG:26912 (NAD83 UTM Zone 12N) and shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -2663.222,
+      -2365.127,
+      -4887.27
+    ],
+    "max": [
+      2735.151,
+      1976.806,
+      117.73
+    ]
+  },
+  "volume": {
+    "asset": "psdm-volume.u8",
+    "encoding": "uint8",
+    "width": 1001,
+    "height": 213,
+    "depth": 170,
+    "layout": "x = depth sample (fastest), y = crossline, z = inline",
+    "codes": "0 not drawn (above the ground, or not finite); 1 to 255 linear over the ramp domain",
+    "corners": [
+      [
+        -2663.222,
+        -2272.44
+      ],
+      [
+        -2589.036,
+        1976.806
+      ],
+      [
+        2660.964,
+        -2365.127
+      ],
+      [
+        2735.151,
+        1884.12
+      ]
+    ],
+    "corners_order": "[first inline, first crossline], [last inline, first crossline], [first inline, last crossline], [last inline, last crossline], at texel edges",
+    "top_z": 117.73,
+    "bottom_z": -4887.27
+  },
+  "slice": {
+    "axis": "crossline",
+    "label": "Slice position",
+    "steps": [
+      "Crossline 1",
+      "Crossline 2",
+      "Crossline 3",
+      "Crossline 4",
+      "Crossline 5",
+      "Crossline 6",
+      "Crossline 7",
+      "Crossline 8",
+      "Crossline 9",
+      "Crossline 10",
+      "Crossline 11",
+      "Crossline 12",
+      "Crossline 13",
+      "Crossline 14",
+      "Crossline 15",
+      "Crossline 16",
+      "Crossline 17",
+      "Crossline 18",
+      "Crossline 19",
+      "Crossline 20",
+      "Crossline 21",
+      "Crossline 22",
+      "Crossline 23",
+      "Crossline 24",
+      "Crossline 25",
+      "Crossline 26",
+      "Crossline 27",
+      "Crossline 28",
+      "Crossline 29",
+      "Crossline 30",
+      "Crossline 31",
+      "Crossline 32",
+      "Crossline 33",
+      "Crossline 34",
+      "Crossline 35",
+      "Crossline 36",
+      "Crossline 37",
+      "Crossline 38",
+      "Crossline 39",
+      "Crossline 40",
+      "Crossline 41",
+      "Crossline 42",
+      "Crossline 43",
+      "Crossline 44",
+      "Crossline 45",
+      "Crossline 46",
+      "Crossline 47",
+      "Crossline 48",
+      "Crossline 49",
+      "Crossline 50",
+      "Crossline 51",
+      "Crossline 52",
+      "Crossline 53",
+      "Crossline 54",
+      "Crossline 55",
+      "Crossline 56",
+      "Crossline 57",
+      "Crossline 58",
+      "Crossline 59",
+      "Crossline 60",
+      "Crossline 61",
+      "Crossline 62",
+      "Crossline 63",
+      "Crossline 64",
+      "Crossline 65",
+      "Crossline 66",
+      "Crossline 67",
+      "Crossline 68",
+      "Crossline 69",
+      "Crossline 70",
+      "Crossline 71",
+      "Crossline 72",
+      "Crossline 73",
+      "Crossline 74",
+      "Crossline 75",
+      "Crossline 76",
+      "Crossline 77",
+      "Crossline 78",
+      "Crossline 79",
+      "Crossline 80",
+      "Crossline 81",
+      "Crossline 82",
+      "Crossline 83",
+      "Crossline 84",
+      "Crossline 85",
+      "Crossline 86",
+      "Crossline 87",
+      "Crossline 88",
+      "Crossline 89",
+      "Crossline 90",
+      "Crossline 91",
+      "Crossline 92",
+      "Crossline 93",
+      "Crossline 94",
+      "Crossline 95",
+      "Crossline 96",
+      "Crossline 97",
+      "Crossline 98",
+      "Crossline 99",
+      "Crossline 100",
+      "Crossline 101",
+      "Crossline 102",
+      "Crossline 103",
+      "Crossline 104",
+      "Crossline 105",
+      "Crossline 106",
+      "Crossline 107",
+      "Crossline 108",
+      "Crossline 109",
+      "Crossline 110",
+      "Crossline 111",
+      "Crossline 112",
+      "Crossline 113",
+      "Crossline 114",
+      "Crossline 115",
+      "Crossline 116",
+      "Crossline 117",
+      "Crossline 118",
+      "Crossline 119",
+      "Crossline 120",
+      "Crossline 121",
+      "Crossline 122",
+      "Crossline 123",
+      "Crossline 124",
+      "Crossline 125",
+      "Crossline 126",
+      "Crossline 127",
+      "Crossline 128",
+      "Crossline 129",
+      "Crossline 130",
+      "Crossline 131",
+      "Crossline 132",
+      "Crossline 133",
+      "Crossline 134",
+      "Crossline 135",
+      "Crossline 136",
+      "Crossline 137",
+      "Crossline 138",
+      "Crossline 139",
+      "Crossline 140",
+      "Crossline 141",
+      "Crossline 142",
+      "Crossline 143",
+      "Crossline 144",
+      "Crossline 145",
+      "Crossline 146",
+      "Crossline 147",
+      "Crossline 148",
+      "Crossline 149",
+      "Crossline 150",
+      "Crossline 151",
+      "Crossline 152",
+      "Crossline 153",
+      "Crossline 154",
+      "Crossline 155",
+      "Crossline 156",
+      "Crossline 157",
+      "Crossline 158",
+      "Crossline 159",
+      "Crossline 160",
+      "Crossline 161",
+      "Crossline 162",
+      "Crossline 163",
+      "Crossline 164",
+      "Crossline 165",
+      "Crossline 166",
+      "Crossline 167",
+      "Crossline 168",
+      "Crossline 169",
+      "Crossline 170",
+      "Crossline 171",
+      "Crossline 172",
+      "Crossline 173",
+      "Crossline 174",
+      "Crossline 175",
+      "Crossline 176",
+      "Crossline 177",
+      "Crossline 178",
+      "Crossline 179",
+      "Crossline 180",
+      "Crossline 181",
+      "Crossline 182",
+      "Crossline 183",
+      "Crossline 184",
+      "Crossline 185",
+      "Crossline 186",
+      "Crossline 187",
+      "Crossline 188",
+      "Crossline 189",
+      "Crossline 190",
+      "Crossline 191",
+      "Crossline 192",
+      "Crossline 193",
+      "Crossline 194",
+      "Crossline 195",
+      "Crossline 196",
+      "Crossline 197",
+      "Crossline 198",
+      "Crossline 199",
+      "Crossline 200",
+      "Crossline 201",
+      "Crossline 202",
+      "Crossline 203",
+      "Crossline 204",
+      "Crossline 205",
+      "Crossline 206",
+      "Crossline 207",
+      "Crossline 208",
+      "Crossline 209",
+      "Crossline 210",
+      "Crossline 211",
+      "Crossline 212",
+      "Crossline 213"
+    ],
+    "initial": 106,
+    "position_template": "This slice is drawn at {step}."
+  },
+  "style": {
+    "ramp": {
+      "stops": [
+        {
+          "at": 0,
+          "colour": "#121212"
+        },
+        {
+          "at": 1,
+          "colour": "#f1f1f1"
+        }
+      ],
+      "nodataColour": "#121212",
+      "domain": [
+        -0.9873,
+        0.9873
+      ]
+    }
+  },
+  "legend": {
+    "rampName": "grey, dark negative to light positive",
+    "units": "relative amplitude, gain balanced",
+    "transform": "linear, symmetric clip",
+    "data": {
+      "min": -6.5307,
+      "max": 5.175
+    },
+    "notes": [
+      "Grey here is reflection amplitude, dark negative and light positive. It is not the grey a well draws where no gamma was logged.",
+      "Amplitude is drawn linearly in 255 grey levels (8-bit), clipped symmetrically at 0.9873, the 99th percentile of absolute amplitude over the drawn samples of the whole volume. 360450 drawn samples (1.02 per cent) sit at the clip."
+    ],
+    "nodataStatement": "Cropped samples are not drawn. The declared no-value colour is the ramp's dark stop and never appears."
+  },
+  "display_notes": [
+    "Drawn from the UnEnhanced anisotropic prestack depth migration. The Enhanced file in the GDR 1141 release cannot be extracted: the archive's directory points to the wrong place for it (ledger item 127).",
+    "The processing applied automatic gain control, so the grey shows reflection strength relative to its surroundings, not true relative amplitude.",
+    "Near the edges of the survey the data have low fold and migration artefacts; upturned events there are not geology (Miller 2019).",
+    "Data: Utah FORGE, 2018-19 Reflection Processing, GDR submission 1141, DOI 10.15121/1542059, licensed CC BY 4.0. Processed by Land Seismic Noise Specialists for Utah FORGE."
+  ],
+  "card_figures": {
+    "inlines": 170,
+    "crosslines": 213,
+    "samples": 1001,
+    "traces": 36210,
+    "samples_total": 36246210,
+    "samples_drawn": 35463468,
+    "samples_not_drawn": 782742,
+    "samples_cropped": 782742,
+    "cropped_traces": 32996,
+    "samples_at_clip": 360450,
+    "bbox": {
+      "min": [
+        -2663.222,
+        -2365.127,
+        -4887.27
+      ],
+      "max": [
+        2735.151,
+        1976.806,
+        117.73
+      ]
+    },
+    "inline_first": 1,
+    "inline_last": 170,
+    "crossline_first": 1,
+    "crossline_last": 213,
+    "inline_step_m": 25.0,
+    "crossline_step_m": 25.0,
+    "placement_error_max_m": 0.51,
+    "datum_m": 1800.0,
+    "sample_m": 5.0,
+    "bottom_below_sea_m": 3200.0,
+    "crop_rms": 0.0131,
+    "near_rms": 0.0986,
+    "near_m": 250,
+    "crop_zero_samples": 352,
+    "drawn_zero_samples": 4444,
+    "samples_nonfinite": 0,
+    "clip": 0.9873,
+    "clip_percentile": 99,
+    "clipped_pct": 1.02,
+    "levels": 255,
+    "bits": 8,
+    "amp_min": -6.5307,
+    "amp_max": 5.175,
+    "source_lateral_m": 25.0,
+    "source_vertical_m": 25,
+    "source_sha256": "d1e07eb1c0bf27ea28ada3a5c30102cf92f3689083857f6d96031c4a1e39ad62",
+    "section_clips": "inline 93 at 0.9396 and crossline 105 at 0.9403",
+    "section_clip_values": [
+      {
+        "id": "il-93-psdm",
+        "axis": "inline",
+        "line": 93,
+        "clip": 0.9396
+      },
+      {
+        "id": "xl-105-psdm",
+        "axis": "crossline",
+        "line": 105,
+        "clip": 0.9403
+      }
+    ],
+    "axis": "crossline",
+    "step_count": 213,
+    "initial_step": 106
+  },
+  "card_text": {
+    "placement": {
+      "template": "A crossline slice through the survey volume of {inlines} inlines and {crosslines} crosslines, {inline_step_m} m apart both ways, drawn on one grid fitted through all {traces} trace positions, none more than {placement_error_max_m} m from where it is drawn.",
+      "text": "A crossline slice through the survey volume of 170 inlines and 213 crosslines, 25 m apart both ways, drawn on one grid fitted through all 36210 trace positions, none more than 0.51 m from where it is drawn."
+    },
+    "datum": {
+      "template": "Depth runs down from a datum {datum_m} m above sea level, in samples {sample_m} m apart, to {bottom_below_sea_m} m below sea level. No trace is drawn above the datum or above the ground. The source does not say which vertical datum its sea level is; the volume is placed as if it were this scene's.",
+      "text": "Depth runs down from a datum 1800 m above sea level, in samples 5 m apart, to 3200 m below sea level. No trace is drawn above the datum or above the ground. The source does not say which vertical datum its sea level is; the volume is placed as if it were this scene's."
+    },
+    "crop": {
+      "template": "Cropped at the ground: {samples_cropped} samples on {cropped_traces} of {traces} traces lie above the ground surface and are not drawn. Their root mean square amplitude was {crop_rms}, against {near_rms} in the first {near_m} m below the ground: processing fill, not recorded data. {crop_zero_samples} of them were exactly zero, as {drawn_zero_samples} drawn samples are.",
+      "text": "Cropped at the ground: 782742 samples on 32996 of 36210 traces lie above the ground surface and are not drawn. Their root mean square amplitude was 0.0131, against 0.0986 in the first 250 m below the ground: processing fill, not recorded data. 352 of them were exactly zero, as 4444 drawn samples are."
+    },
+    "clip": {
+      "template": "Amplitude is drawn linearly in {levels} grey levels ({bits}-bit), clipped symmetrically at {clip}, the {clip_percentile}th percentile of absolute amplitude over the drawn samples of the whole volume. {samples_at_clip} drawn samples ({clipped_pct} per cent) sit at the clip.",
+      "text": "Amplitude is drawn linearly in 255 grey levels (8-bit), clipped symmetrically at 0.9873, the 99th percentile of absolute amplitude over the drawn samples of the whole volume. 360450 drawn samples (1.02 per cent) sit at the clip."
+    },
+    "seam": {
+      "template": "The placed sections are each clipped over their own line instead, {section_clips}, so where this slice meets a section one amplitude can be drawn in two slightly different greys.",
+      "text": "The placed sections are each clipped over their own line instead, inline 93 at 0.9396 and crossline 105 at 0.9403, so where this slice meets a section one amplitude can be drawn in two slightly different greys."
+    },
+    "product": {
+      "authored": true,
+      "text": "Drawn from the UnEnhanced anisotropic prestack depth migration. The Enhanced file in the GDR 1141 release cannot be extracted: the archive's directory points to the wrong place for it (ledger item 127)."
+    },
+    "agc": {
+      "authored": true,
+      "text": "The processing applied automatic gain control, so the grey shows reflection strength relative to its surroundings, not true relative amplitude."
+    },
+    "edges": {
+      "authored": true,
+      "text": "Near the edges of the survey the data have low fold and migration artefacts; upturned events there are not geology (Miller 2019)."
+    },
+    "attribution": {
+      "authored": true,
+      "text": "Data: Utah FORGE, 2018-19 Reflection Processing, GDR submission 1141, DOI 10.15121/1542059, licensed CC BY 4.0. Processed by Land Seismic Noise Specialists for Utah FORGE."
+    },
+    "legend": {
+      "authored": true,
+      "text": "Grey here is reflection amplitude, dark negative and light positive. It is not the grey a well draws where no gamma was logged."
+    },
+    "nodata": {
+      "authored": true,
+      "text": "Cropped samples are not drawn. The declared no-value colour is the ramp's dark stop and never appears."
+    }
+  },
+  "provenance": [
+    {
+      "input": "3D PSDM volume",
+      "provenance": "source-derived",
+      "source": {
+        "data": "GDR 1141, 2018-19 Reflection Processing (Utah FORGE), Forge3d_ANI_PSDM_Stack_UnEnh.segy; DOI 10.15121/1542059; CC BY 4.0",
+        "report": "Miller, J.J., 2019, 2018-2019 reprocessing of the 2D and 3D multichannel seismic surveys at the FORGE Utah EGS Laboratory (GDR 1141)"
+      },
+      "acquisition": {
+        "method": "3D survey recorded 2017, processed 2018 to 2019 by Land Seismic Noise Specialists through anisotropic prestack depth migration. The whole volume, every trace read, each sample kept at its own trace and depth without interpolation, and sliced where the viewer chooses.",
+        "placement": "A crossline slice through the survey volume of 170 inlines and 213 crosslines, 25 m apart both ways, drawn on one grid fitted through all 36210 trace positions, none more than 0.51 m from where it is drawn.",
+        "datum": "Depth runs down from a datum 1800 m above sea level, in samples 5 m apart, to 3200 m below sea level. No trace is drawn above the datum or above the ground. The source does not say which vertical datum its sea level is; the volume is placed as if it were this scene's.",
+        "crop": "Cropped at the ground: 782742 samples on 32996 of 36210 traces lie above the ground surface and are not drawn. Their root mean square amplitude was 0.0131, against 0.0986 in the first 250 m below the ground: processing fill, not recorded data. 352 of them were exactly zero, as 4444 drawn samples are.",
+        "clip": "Amplitude is drawn linearly in 255 grey levels (8-bit), clipped symmetrically at 0.9873, the 99th percentile of absolute amplitude over the drawn samples of the whole volume. 360450 drawn samples (1.02 per cent) sit at the clip.",
+        "seam": "The placed sections are each clipped over their own line instead, inline 93 at 0.9396 and crossline 105 at 0.9403, so where this slice meets a section one amplitude can be drawn in two slightly different greys."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 25.0,
+            "renderedM": 25.0
+          },
+          {
+            "axis": "vertical",
+            "sourceM": 25,
+            "renderedM": 5.0
+          }
+        ],
+        "note": "Inlines are 25 m apart, crosslines 25 m and samples 5 m, each drawn as one texel without interpolation. The survey is binned at 25 m. Vertically the data resolve offsets of about 25 m (the processing report's quarter-wavelength figure), so detail finer than that is drawn but not resolved.",
+        "note_template": "Inlines are {inline_step_m} m apart, crosslines {crossline_step_m} m and samples {sample_m} m, each drawn as one texel without interpolation. The survey is binned at {source_lateral_m} m. Vertically the data resolve offsets of about {source_vertical_m} m (the processing report's quarter-wavelength figure), so detail finer than that is drawn but not resolved."
+      }
+    }
+  ]
+}

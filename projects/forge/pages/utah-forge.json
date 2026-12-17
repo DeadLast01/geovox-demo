@@ -1,0 +1,954 @@
+{
+  "_comment": "Deck page 1 of 19, milestone 6 turn 118 MK3 (ledger 345 MJ1, MJ2). THE OVERVIEW: the terrain alone, opaque, with the sky behind it (MJ8), and the site marker (turn 120 NN3). The title is the approved doc's (docs/m6_page_descriptions_2026-11-05.md, page 1, approved by James 2026-11-05 12:55); tests/deck.test.ts holds it. THE DESCRIPTION AND THE STEPS are turn 144's (XT6, ledger 371 XS8; James 2026-11-10 14:49: \"Can you divide page 1 into subsections as well\"; 14:50, the dimming line cut; 14:51, noun headings; 14:52: \"yes better, 1.5 scope is good\"): the description is the first of turn 141's six paragraphs alone (docs/m6_turn141_opening_page_brief.md, WX2), the next four paragraphs moved, verbatim, into the five steps below, and the sixth (\"Lighting outside the site is dimmed on this page.\") removed at James's word, a reversal of WX2 and of WX4's home for that disclosure. The page's lookAt is replaced by the steps, and its own source is removed: each step carries its own. tests/page1Texts.test.ts holds every text and source to the two briefs. SINCE MILESTONE 6 TURN 306 AQOO2 (ledger 531 AQNN2; JAMES 2026-12-11 14:36 to 14:51, ruling chat's sections one by one, then \"ok yes i agree\" to the rest): this page's words, its description where it has one and every step's title and text, are the approved copy of 11 Dec 2026, docs/copy_final_2026-12-11.md, held by tests/copyTurn306.test.ts. Words quoted in this file's older comments, and any test or brief those comments name as holding the words, are superseded where they differ. Sources, views, cameras and layers are unchanged.",
+  "id": "page-utah-forge",
+  "_layerFadeSeconds_comment": "SINCE MILESTONE 6 TURN 301 APZZ2 (ledger 526 APYY2, R5; JAMES 2026-12-09 12:19 \"just whereever we are switching from terrain to contours just make sure there is an opacity transion and it doens just switch\"): THE GROUND AND THE CONTOURS CROSS, NEVER CUT. In Presentation, where a trip arriving at any view of this page (a step, a page, a jump or Previous) shows or hides the ground, its ring or the ground contours, the one fades out from its weight to 0 and the other in from 0 to its weight over 1.0 s, from the trip's start. None under reduced motion, none on a placed arrival; Browse cuts, as before.",
+  "layerFadeSeconds": {"ground": 1, "ground-ring": 1, "ground-contours": 1},
+  "title": "Utah FORGE",
+  "description": "Utah FORGE (Frontier Observatory for Research in Geothermal Energy) is a U.S. Department of Energy field laboratory for enhanced geothermal systems (EGS), focused on engineered reservoirs in hot, dry rock.",
+  "_opening_comment": "THE OPENING (milestone 6 turn 276 ANP3, ledger 501 ANO2; JAMES 2026-12-02 15:44: \"have the option to switch back if it doesnt work\"): \"cinematic\" (turns 276 and 277: the page's own view a textured globe in Presentation, reshot by turn 277's ANS3; the cuts between 1, 1.1 and 1.2 the glitch cut (276's ANP5, applied by turn 277's ANS5, \"cut\" below); 1.1 a close shot of the same globe, turn 277's ANS4 applied by turn 278's ANV2, \"close\" below; turn 276's map of Utah, ANP4, superseded; SINCE MILESTONE 6 TURN 280 ANBB4 the globe or, as shipped, a photograph, chosen by \"shot\" in the block below) or \"classic\" (the opening as turn 275 left it: the scene on 1, 266's locator globe and Figure I.1 on 1.1, plain cuts). Going back is this one value; classic reads nothing of the \"cinematic\" block below, and nothing of classic was deleted or rewritten. SINCE MILESTONE 6 TURN 296 APFF4 (ledger 521 APEE4; JAMES 2026-12-07 11:01 \"I think we are gonna cut 1.1 altogther\"): 1.1 is cut; the page's own view cuts to Purpose, now 1.1, by the glitch at 1, the join the page had with 1.2.",
+  "opening": "cinematic",
+  "_cinematic_comment": "THE CINEMATIC OPENING'S DATA (ANO4; JAMES 15:44: \"think from the spacestation so the globe is on a tilt with the western united states on screen but the rest of the globe isnt really important. so the globe takes up roughly 2/3 of the screen ... i would like utah highlighted\"). THE GLOBE, the page's own view: the texture and the outline file (266's, its Utah ring and state lines) baked by bake/bake_opening.py and bake/bake_locator_globe.py. THE CAMERA in Earth radii, the globe's frame (x to 0 E on the equator, y north, z to 90 W): SINCE MILESTONE 6 TURN 277 ANS3 (ledger 502 ANR3; JAMES 2026-12-02 20:33: \"i actually [want] the camera facing east -> west and [Utah] highlighted all in red but 1 seconds after the scene loads and lets try it filling more of the frame like 3/4\"), position 1.35 radii from the centre over 38 N 96 W; target the surface at 39.5 N 116 W, west of Utah so the state sits in the lower middle; up the camera's radial direction rolled 12 degrees about the view, so the limb falls to the right; fov vertical, degrees. Chosen by turn 277's probe (its record): at 1,512 by 861 about 0.78 of the scene area between the panels is Earth (0.76 at the push's end), the limb crossing the top from about y 161 on the left to y 290 on the right with black sky and the rim above it, Utah's ring x 552 to 800, y 452 to 615. Turn 276's camera (1.6 radii over 28 N 132 W, target 40.5 N 108 W, rolled 18 degrees, the sun from the upper left and in front) is superseded. THE SUN a direction in the same frame, behind the camera and to its left, a little above, so the western US and the limb ahead are lit; light.sun and light.ambient are fractions of full light. THE RIM, the atmosphere's, in the sky's blue (chat's lean). THE PUSH IN: the distance from the centre falls by pushIn.by over pushIn.seconds, eased out, then holds; none under reduced motion. THE FILL (ANR3): Utah's ring filled in the accent, its opacity 0 until fill.after seconds after the first frame the globe draws on each arrival at this view, rising to fill.opacity over fill.seconds; under reduced motion fill.opacity at once. Every number is Code's starting one, JAMES'S TO TUNE BY EYE. THE SOURCE ENTRY is added to the page's own Sources while the opening is cinematic, the brief's NEW WORDS verbatim, in the form the Natural Earth entry takes; SINCE MILESTONE 6 TURN 279 ANY3 (ledger 504 ANX4) the texture and the Sources entries are the chosen imagery's (\"imagery\" below); SINCE TURN 280 ANBB4, under the shot \"photo\", the photograph's (\"shot\" below).",
+  "cinematic": {
+    "_imagery_comment": "THE IMAGERY (milestone 6 turn 279 ANY3, ledger 504 ANX4; JAMES 2026-12-03 11:24: \"lets find some actual satellite photos of north america and specifically the western united states, clouds are fine lets just make sure that you can see utah\"; 08:14 \"go with your leans\"): one value choosing, together, the globe's texture, 1.1's sharp image, 1.1's source line and the Sources entries the opening adds. Each of those four is a map by the imagery's name, and the one named here is read; only its files are fetched. \"viirs\" (turn 279's): NASA VIIRS (NOAA-20) True Color for the single day 15 June 2026, with that day's clouds (sources[viirs_20260615], baked by bake/bake_opening.py); its globe is filled from Blue Marble where the day has no data (polar night, 20.5 per cent of the texture, none of it in step 1's or 1.1's view), so Blue Marble's entry stays in its Sources. \"blue-marble\": turns 276 to 278's NASA Blue Marble, July 2004, cloud free; its files are still served, so going back is this one value. A missing or other value is refused when the page is read. 1.1's bounds and marks are opening-images.json's for both: the two maps have the same bounds and pixels. Read under the shot \"globe\" alone (turn 280 ANBB4, \"shot\" below): the photograph reads none of it. SINCE MILESTONE 6 TURN 281 ANEE7 (ledger 506 ANDD7; JAMES 2026-12-03 13:01 on the VIIRS globe: \"wow that looks like shit\"): \"blue-marble\" shipped; the VIIRS files stay served, so going back is this one value again.",
+    "imagery": "blue-marble",
+    "_shot_comment": "THE SHOT (milestone 6 turn 280 ANBB3 and ANBB4, ledger 505 ANAA5 and ANAA6; JAMES 2026-12-03 11:40 \"try b, and then again i would like a photo for 1.1 but with those landmarks labled\", 11:49 the real photograph for 1 as well, 12:35 north roughly up): \"photo\", step 1 and 1.1 are two crops of NASA astronaut photograph ISS073-E-248545 (sources[iss073_248545], baked by bake/bake_opening_photo.py), turned so north is 15 degrees off up, with Utah's outline fitted to the photograph through its solved camera: 1 the wide crop, Utah filled as the globe's fill; 1.1 the close crop, outlined, with the site and the places as 278's marks and the photograph's source line; the globe is neither drawn nor fetched, and the Sources entries the opening adds are the photograph's. \"globe\": turns 277 to 279's globe, unchanged, its files still served, so going back is this one value. A missing or other value is refused when the page is read. SINCE MILESTONE 6 TURN 283 ANKK3 (ledger 508 ANJJ4; JAMES 2026-12-03 13:06 \"You know what could work? Is some video\", 15:44 \"ok try 1\"): \"video\" shipped, step 1 NASA's crew time-lapse over the Southwest (`video` below) in place of the wide crop, 1.1 the photograph's close crop exactly as under \"photo\"; \"photo\" and \"globe\" stay as they were, their files still served, so going back is this one value.",
+    "shot": "video",
+    "_photo_comment": "THE PHOTOGRAPH (ANAA5, ANAA6): data, the baked file of both crops' pixels, outline, fill, station hardware and places; wide and close, the two crops; pushIn and closePushIn, the slow push of each, a scale by `by` over `seconds`, eased out; credit, 1.1's source line; source, the Sources entry. Read only when the shot is \"photo\", or \"video\" (turn 283 ANKK3), whose step 1 is the clip and whose 1.1 is this close crop, its Sources entry after the clip's.",
+    "photo": {
+      "data": "../opening/opening-photo.json",
+      "wide": "../opening/photo-wide.jpg",
+      "close": "../opening/photo-close.jpg",
+      "pushIn": {
+        "by": 0.03,
+        "seconds": 12
+      },
+      "closePushIn": {
+        "by": 0.02,
+        "seconds": 10
+      },
+      "_closeShot_comment": "1.1'S LOOK (milestone 6 turn 284 ANNN4, ledger 509 ANMM4; JAMES 2026-12-03 22:15 \"lets just have the utah forge label and highlight the area with a spotlight over 4 seconds\", 22:15 \"in 1 you can see the borders faintly\"; 12:38 \"just interpret my instructions how you want\"), under \"photo\" and \"video\" alike: places, the close places labelled besides the site, none, so the Utah FORGE label alone (Salt Lake City and Milford stay in the close shot's places, which the bake reads, and are not labelled); outline, the state outline's opacity on 1.1, 0.5, about half (the faint border step 1 will have, chat's lean); spotlight, the photograph outside a soft circle on the site's mark dimmed to brightness 0.35 of itself, the circle's radius 0.07 and its feather 0.07 of the crop's shorter side, rising over 4 s eased in and out from when the close crop shows, one CSS radial gradient in the photograph's box under the marks, so the label and its dot stay bright and 280's push carries it; under reduced motion at once. THE CREDIT LINE BELOW IS UNCHANGED (no word may change this turn) and still names the places' source and their fitting, though no place but the site is labelled: on the turn's menu. SINCE MILESTONE 6 TURN 286 ANTT4 (ledger 511 ANSS4, chat's words under JAMES 12:38 as ledger 509 quotes it, \"just interpret my instructions how you want\"): THE LINE NAMES THE SITE ALONE. \"Places: USGS GNIS.\" is dropped (the site's position is GDR 1358's well 58-32, as bake/bake_opening_photo.py places it, not a GNIS place), and \"Outline and places fitted\" reads \"Outline and site fitted\"; no other word changed. What is said above of the line unchanged describes turns 284 and 285. Every number here is Code's starting one, JAMES'S TO TUNE BY EYE. SINCE MILESTONE 6 TURN 296 APFF4 (ledger 521 APEE4): no step is the close step, so no view shows this look.",
+      "closeShot": {
+        "places": [],
+        "outline": 0.5,
+        "spotlight": { "seconds": 4, "radius": 0.07, "feather": 0.07, "brightness": 0.35 }
+      },
+      "credit": "Photo: NASA ISS073-E-248545, 13 June 2025, courtesy ESRS, NASA JSC. Site: Utah FORGE well 58-32. Outline and site fitted to the photo by Geovox.",
+      "source": [
+        {
+          "text": "NASA astronaut photograph ISS073-E-248545, 13 June 2025. Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center, eol.jsc.nasa.gov"
+        }
+      ]
+    },
+    "_video_comment": "THE VIDEO (milestone 6 turn 283 ANKK3, ledger 508 ANJJ2 and ANJJ4): NASA crew time-lapse frames ISS056-E-26950 to 27150, 21 June 2018, from the space station over the Southwest, looking north-east (sources[iss056_timelapse], copied byte for byte by bake/bake_opening_video.py). Read only when the shot is \"video\". Step 1 shows `clip` over the paused scene, covering the area as the photograph's box does, muted, inline, played once from the start on each arrival and held on its last frame, with no overlay (it is the approach, not a map; Utah is barely in it); `poster` its first frame, shown at once; `still` its last frame, shown if the browser refuses to play it and under reduced motion, when nothing plays; `pixels` its size, the box's aspect; `source` the Sources entry, before the photograph's (1.1 draws it). 1.1 is the photograph's close crop, `photo` above, reached by the glitch cut. SINCE MILESTONE 6 TURN 285 ANQQ3 (ledger 510 ANPP3): `clip` is chat's 60 fps master (sources[iss056_timelapse].files.master), the same frames with synthesised frames between them, 10.017 s, played and held exactly as before and still with no overlay (turn 285's camera solve for one failed its gate); `poster` and `still` are 283's. SINCE MILESTONE 6 TURN 288 ANZZ2 (ledger 513 ANYY2; JAMES 2026-12-04 14:54, his sketch, and 15:0x \"Clip, then rise\"; 15:22 \"just the border of utah, not the text in 1\"): `clip` is chat's step 1 master (opening/step1_master_1920x1080_60fps.mp4, 841 frames, 14.017 s, copied byte for byte from chat's folder opening_20261204/, whose README is its record): the time-lapse to source frame 27086, interpolated to 60 frames a second, dissolving from 5.6 to 6.8 s into a view chat rendered from Blue Marble with VIIRS clouds, rising to a still view of Utah north up and centred, the state lines fading in and Utah's spotlight (outside Utah dimmed to 35 per cent) baked in, and no label. Played once and held on its last frame, as before. THERE IS NO `still`: no image of the new last frame exists, so where the browser refuses to play it, and under reduced motion, the clip itself is held at its end once its length is known (src/ui/OpeningPhoto.tsx); `poster` is 283's first frame, still the clip's (its first 5.6 s are the 60 fps master's frames), and is not shown under reduced motion. The source entry is chat's words for the new clip. What is said above of `still` and of the clip describes turns 283 to 287; clip.mp4 and clip-last.jpg stay served and are no longer read. 1.1 UNDER THE VIDEO SINCE TURN 288 ANZZ3 (ledger 513 ANYY3; JAMES 2026-12-04 14:54 \"1.1 should be roughly as shown in the sketch but with a satellite photo as well\", 15:19 \"you can take Utah out of the 1.1\", 15:20 \"just saltlake city and milford are enough\"): `close` is chat's Blue Marble image of Utah (opening/p11_utah_bluemarble_1920x1080.jpg, NASA Blue Marble: Next Generation, July 2004, tile A1, with 35 per cent of step 1's grade mixed in, nothing baked in), shown in the photograph's box as the close crop was, fitted the same way; `map` is chat's (opening/opening_20261204.json, p11_image): north up, linear in latitude and longitude, x = 960 + (longitude + 111.55) x 141.67027, y = 540 + (39.5 - latitude) x 183.6; Utah's ring is the globe outline's highlighted ring (locator/locator-globe.json, Natural Earth 1:50m) in the theme's white at full strength, everything outside it dimmed to `dim`, 0.35, from the first frame (step 1 ends dimmed); Salt Lake City and Milford are the globe's close places (USGS GNIS) as dots labelled right at `labelSize`, 0.028 of the area's height (chat's reading of the sketch), 12 px at least; no site mark, no spotlight, no UTAH label; the push is 1.1's, 2 per cent over 10 s; `credit` is chat's words with \"Places: USGS GNIS.\" added. The photograph's block stays, still read for shot \"photo\", and its Sources entry still follows the clip's. SINCE MILESTONE 6 TURN 289 AOCC2 (ledger 514 AOBB1, AOBB2; JAMES 2026-12-04 15:49 \"the cmaera rotation is making me seasick\", 15:51 \"utah doenst have to be perfectly n -> s in 1\", then his choice of the ISS074 pass): `clip` is chat's step 1 from NASA crew time-lapse ISS074-E-443560 to 443704, 4 April 2026 (opening/step1_iss074_1920x1080_60fps.mp4, 630 frames, 10.5 s, copied byte for byte from chat's folder iss_video_2026/, whose README is its record): real footage, motion-interpolated and slowed to a stop, travel and zoom only, no rotation, the state lines and Utah's spotlight baked in, no label; Utah ends near the centre, north about 35 degrees clockwise of up. Played once and held on its last frame as before. THERE IS NO `poster`: 283's clip-first.jpg is a frame of the 2018 pass, and no image of the new clip's first frame exists, so none is shown before it plays (the browser shows the clip's own first frame once loaded). The Sources entry is chat's words for this clip, and under \"video\" the photograph's entry no longer follows it (AOBB1: no step under \"video\" shows that photograph); it stays in the photograph's block for shot \"photo\". step1_master_1920x1080_60fps.mp4 and clip-first.jpg stay in opening/ and are no longer read under \"video\"; what is said above of the clip and its poster describes turns 283 to 288. SINCE MILESTONE 6 TURN 290 AOFF2 (ledger 515 AOEE2; JAMES 2026-12-04 19:38 \"if you could put 1.1 on a titl as well as if its on a globe that would be great\", 19:39 \"and if its a different map than 1 colour correcct it so that they look simialar\", 19:47 \"not bad maybe a bit less of a tilt\", 20:01 \"still too much\", 21:20 \"acatually add the utaf forge site label to 1.1\"): `close.image` is chat's third render, opening/p11_globe_1920x1080.jpg, Blue Marble as a perspective view of the globe tilted about 28 degrees from straight down, its colour matched to step 1's last frame (chat's folder opening_20261204b/, whose README is its record; its pixels in opening/p11_globe.json, served as that record). The view is not linear, so the linear `map` is gone and every overlay is drawn from image pixels carried here from that json: `outline` Utah's ring (1,956 points, x then y, densified every 0.01 degree), `places` Salt Lake City and Milford at chat's pixels for the globe's close places (USGS GNIS), each named as there, Milford's name LEFT of its dot (`left`), because the site sits about 20 px up and right of it; `site` the site's dot, labelled with the globe's close `site` name to its right, at the pixel chat's local rule gives for well 58-32's point as opening/opening-images.json holds it (GDR 1358: 38.50051644 N, 112.8870119 W): x = 810.9 + 6.73 dlat + 114.67 dlon, y = 752.9 - 138.29 dlat + 0.81 dlon about 38.4994 N, 112.8981 W, so (812.18, 752.75), held to 0.1 as chat's pixels are. The dimming, the ring's two runs, the label size, the push and the credit are as turn 288 set them; what is said above of the linear map and of the Blue Marble flat image describes turn 288 and 289. SINCE MILESTONE 6 TURN 292 AONN2 (ledger 517 AOMM2; JAMES 2026-12-06 16:38 \"1 is great but lets have the borders up right away. also as the spotlight for utah come up for utah in 1 lets have salt lake city, milford, and utah forge site labelled\"): `clip` is chat's v2 of 289's clip (opening/step1_iss074_v2_1920x1080_60fps.mp4, 630 frames, 10.5 s, copied byte for byte from chat's folder opening_20261206/, whose README is its record): the same frames, timing, crop and Utah spotlight, with the state lines at full from the first frame and Salt Lake City, Milford and Utah FORGE (a white dot and a name each, baked in) fading in with the spotlight; still nothing drawn over it by the app. step1_iss074_1920x1080_60fps.mp4 stays in opening/ and is no longer read; what is said above of 289's clip describes turns 289 to 291. 1.1 AS A CLIP SINCE MILESTONE 6 TURN 292 AONN3 (ledger 517 AOMM3; JAMES 2026-12-06 16:38 \"1.1 looks too static so lets have it so that its a shot of milford and the utah forge stie in cnter frame and have a spotlight come up around that area. have utah tilted rather than staright on\"): `closeClip` is chat's moving oblique view of Utah from Blue Marble (opening/p11_oblique_1920x1080_60fps.mp4, 390 frames, 6.5 s: Milford and the site held at the centre, the camera pushing in and orbiting for 6.0 s then still for 0.5 s; state lines; a ground spotlight 70 km round the site and Milford rising from 1.5 s to 4.0 s, outside to 0.40; Salt Lake City, Milford and Utah FORGE labelled; all baked in; copied byte for byte from chat's folder opening_20261206/, whose README is its record), in the box at `pixels`, played once on each arrival at 1.1 and held on its last frame as step 1's clip is, stopped by leaving and restarted on coming back; under reduced motion, and where the browser refuses to play it, held at its end. THE APP DRAWS NOTHING OVER IT: no ring, dim, place, site dot, push or credit line (the clip carries everything on screen in its pixels, and the old credit line described overlays no longer drawn); its source is in the Sources below. `close` above stays, parsed and unused while `closeClip` is set (going back is that one key); nothing is asked for while step 1 shows. What is said above of 1.1 drawn from `close` describes turns 288 to 291. THE SOURCES BELOW SINCE TURN 292 AONN6 (ledger 517 AOMM6, the brief's NEW WORDS): step 1's entry names the places baked into v2, and 1.1's entry is its clip's; what is said above of 1.1's image entry describes turn 291. SINCE MILESTONE 6 TURN 296 APFF3 (ledger 521 APEE3; JAMES 2026-12-07 11:01 \"for 1 use the same lables and fonts as 1.2 for font size and wieght\"): `clip` is chat's v3 (opening/step1_iss074_v3_1920x1080_60fps.mp4, 4,213,918 bytes, copied byte for byte from chat's folder opening_20261207/, whose README is its record): v2 with its three labels, Salt Lake City, Milford and Utah FORGE, drawn as page 1's point labels are (Geist Regular 12 px, #EDEDED, the label shadow, the 12 px ring dot, a 6 px gap, measured at 1,512 by 861 and scaled to the clip's drawn width); nothing else in the clip changed. v2 stays served, so going back is this one value. SINCE MILESTONE 6 TURN 296 APFF4 (ledger 521 APEE4; JAMES 2026-12-07 11:01 \"I think we are gonna cut 1.1 altogther\"): `closeClip`, `close` and the Sources entry that began \"Clip (1.1)\" are removed with 1.1; opening/p11_oblique_1920x1080_60fps.mp4, p11_globe_1920x1080.jpg and p11_globe.json stay served and are no longer read. What is said above of 1.1 describes turns 288 to 295.",
+    "video": {
+      "clip": "../opening/step1_iss074_v3_1920x1080_60fps.mp4",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "_names_comment": "THE STATE NAMES OVER STEP 1 (milestone 6 turn 309 ARAA2, ledger 535; JAMES 2026-12-15 14:06 Vancouver: \"for 1 i meant have the borders but also name UTAH with a light weight font as well as the surrounding states\", then \"Utah and its six neighbours\"): where each of the locator file's names sits once the clip holds, in the clip's pixels: each state's visual centre in the held last frame (the point of its visible part farthest from that part's edge, its part in frame, on the near side, under the limb's haze, off the station's arm and clear of the three baked labels, and the whole of its name's box inside that part and inside the strip between the panels at 1,512 by 861, css x 337 to 1,070, which is the clip's x 434 to 1,354), by a camera fitted to that frame (turn 309's record, ARBB1: 1.25 px rms on nine hand points, the state lines a median 3 px). New Mexico is not placed: all but a sliver of it lies behind the station's arm, so it is not drawn.",
+      "names": [
+        { "name": "Utah", "at": [1182, 538] },
+        { "name": "Nevada", "at": [658, 850] },
+        { "name": "Idaho", "at": [510, 282] },
+        { "name": "Wyoming", "at": [938, 242] },
+        { "name": "Colorado", "at": [1262, 334] },
+        { "name": "Arizona", "at": [1206, 922] }
+      ],
+      "source": [
+        {
+          "text": "Video: NASA crew time-lapse ISS074-E-443560 to 443704, 4 April 2026, courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center, motion-interpolated and slowed to a stop; state lines from Natural Earth and places from USGS GNIS and GDR 1358, fitted to the photographs by Geovox."
+        }
+      ]
+    },
+    "_cut_comment": "THE GLITCH CUT (milestone 6 turn 277 ANS5, ledger 502 ANR5, applying turn 276's ANP5 as its record and saved patch describe it; ledger 501 ANO6; JAMES 2026-12-02 15:44: \"I would like the camera transitions between those first two sections to have little glitch and then cut\"; 15:57 \"your lean\": a hot overexposure, not pure white): between the page's own view and the steps listed here, and between those steps, both ways, by Next, Previous or a Contents pick, in Presentation, while the opening is cinematic; a plain cut under reduced motion. Its timings are src/ui/glitchCut.ts's, one place. SINCE MILESTONE 6 TURN 284 ANNN3 (ledger 509 ANMM3; JAMES 2026-12-03 22:15 \"still have the glitch effect from 1 -> 1.1 but make it more subtle\"): EACH JOIN NAMES TWO VIEWS, `from` and `to` (a step, or this page's own id for its own view), joined both ways, and the glitch's strength between them, above 0 and at most 1: every excursion of 281's table scaled by it on the same clock (the split's and the bands' offsets, the bands' opacity, the flash, the bounce), 1 being 281's look. The page and 1.1 at 0.5 (the flash 0.35 toward white, the bounce 1.02 to 0.9975 to 1); the page and 1.2 at 1, as before. OR A DISSOLVE (turn 284 ANNN5, ledger 509 ANMM5): `dissolve` in seconds in place of `glitch`, the photograph cross-dissolved over the scene; 1.1 and 1.2 at 0.4 (a glitch at 1 until this turn). Until this turn the cut was the list of steps 1.1 and 1.2, each joined to the page and to one another at the one strength. THE 0.5 IS JAMES'S TO TUNE BY EYE: change it here and publish. SINCE MILESTONE 6 TURN 288 ANZZ4 (ledger 513 ANYY4; JAMES 2026-12-04 14:54 \"then the glitch effect is perfect so 1 -> 1.1 glitch eeffect ... then glitch effect 1.1 -> 1.2\"): 1.1 and 1.2 are joined by the same glitch at 0.5 in place of the 0.4 s dissolve; the list keeps its shape. What is said above of a dissolve between 1.1 and 1.2 describes turns 284 to 287; the dissolve stays a form a join may take. SINCE MILESTONE 6 TURN 296 APFF4 (ledger 521 APEE4; JAMES 2026-12-07 11:01 \"I think we are gonna cut 1.1 altogther\"): the list is one join, the page and Purpose (now 1.1) at 1, the page-to-1.2 join as it was; the page's and 1.2's joins with the old 1.1 went with it. What is said above of 1.1 describes turns 277 to 295, and of 1.2 the step now 1.1.",
+    "cut": [
+      { "from": "page-utah-forge", "to": "1.1", "glitch": 1 }
+    ],
+    "_chapterCut_comment": "TAKEN OFF SINCE MILESTONE 6 TURN 298 APNN13 (ledger 523 APMM13; JAMES 2026-12-08 12:46 \"revert that glitch effect between chapters, its more important to see how these surveys are in the world together\"): page 1 states no chapterCut, so a change between pages in Presentation is a move again, as before turn 296; 296's runtime stays, unused; the opening's own cut above stays. Until then: THE GLITCH AT EVERY CHAPTER'S CHANGE (milestone 6 turn 296 APFF7, ledger 521 APEE6; JAMES 2026-12-07 11:04 \"add the glitch effect any where when we are changing chapters. ie: 2.6 -> 3, 3.5 - 4 etc\"): in Presentation, whenever the view changes from one page to another, by Next across a page's end, Previous back across one, or a jump by Contents or the page field, the change is this page's glitch cut (src/ui/glitchCut.ts) at `glitch`, 0.5, the strength 1.1 and 1.2 were joined at until this turn, in place of the trip it made: the new view placed at the cut, as a join's is. Within a page nothing changes, and the joins above still apply; Browse nothing; under reduced motion a plain cut, as the opening's. A deck-wide setting held here, beside the cut it borrows, because the deck's other files are not this turn's to change; read for every page from the page that states it, and only while that page's opening is cinematic. 0.5 IS JAMES'S TO TUNE BY EYE.",
+    "_steps_comment": "1.2 UNDER THE CINEMATIC OPENING (milestone 6 turn 284 ANNN5, applied by turn 286 ANTT2 from its saved patch, ledger 509 ANMM5 and 511 ANSS2; JAMES 2026-12-03 22:15 \"and then into 1.2\"; 12:38 \"just interpret my instructions how you want\"): these keys are laid over step 1.2's own when the opening is cinematic; classic's 1.2 is as it was. THE CAMERA arrives in the photograph's orientation, centred on the site: its target the site marker's point on the ground (-2.44, 138.751, -1.608, the marker's descriptor); its heading 19.415 degrees east of grid north (the scene's +y), so true north stands 18.24 degrees anticlockwise of up on screen, as in the photograph (the baked solve's north_deg_from_up at Milford, 15 km from the site, in opening/opening-photo.json), the grid convergence (-1.175, environment.json) added; its tilt 24.05 degrees above the horizontal, the photograph's look angle at the site (its camera 43.0425 N, 105.8029 W, 421.8 km up, a slant of 909.8 km, the same file); its distance 32,360.5 m, 1.2's distance before this turn, so the corridor it showed stays framed (the fit between the panels still pulls back if it must). Position = target + 32,360.5 x (-sin 19.415 cos 24.05, -cos 19.415 cos 24.05, sin 24.05), rounded to 0.1 m; tests/opening12.test.tsx re-derives it. NO ORBIT: autoRotate false, so bearing and tilt hold. THE ZOOM: pushIn from 2.0 times out over 12 s, cubic ease out, always: from 1.3 or another page the trip in ends at the same start and the same zoom runs; by a cut join (above: from 1 a glitch, from 1.1 a dissolve) the camera is placed at that start and the zoom runs at once. 2.0 and 12 s are Code's starting numbers, JAMES'S TO TUNE BY EYE. THE JOIN WITH 1.1 IS A 0.4 s DISSOLVE (above): write \"glitch\": 1 in its place for the glitch. SINCE MILESTONE 6 TURN 288 ANZZ4 (ledger 513 ANYY4) the join with 1.1 is the glitch at 0.5, and the camera is placed at the zoom's start at the glitch's cut. NORTH UP SINCE MILESTONE 6 TURN 288 ANZZ5 (ledger 513 ANYY5; JAMES 2026-12-04 14:54 \"north has to = up ... 1.2 should be zooming in on milford and renewable energy corridow and roosevelt hotsprings\"): the target is the middle of the box round Milford (the points of interest), the Renewable Energy Corridor's label (its area's descriptor) and Roosevelt Hot Springs' label (its area's descriptor, as page 2's 2.5 labels it; the repo holds no GNIS spring point), at their mean height; the heading is 1.175 degrees of grid, so true north stands straight up (the environment's convergence, -1.175, taken off, as above); the tilt 24.05 as before; the distance 23,952.2 m, the three in the visible frame's middle 70 per cent at 1,512 by 861 with the 472 px panel, Milford on that edge, the site inside; the push from 4 times out (95,809 m; pushIn's ceiling, a step's push being from above 1 to 4; the frame then holds the core ground's extent, the project area round the Milford Valley, but its south-east corner, 1.12 of the half-frame out; 4.418 would hold it all; the repo holds no extent of the valley itself) over 12 s, cubic ease out, always; no orbit; (1.2 is not among the fitted views, so no `fit` is needed;) `labels` the three places alone (Milford's dot and the two areas' labels), each layer as 1.2 shows it. tests/opening12.test.tsx re-derives the camera and the framing. Every number is Code's starting one, JAMES'S TO TUNE BY EYE. What is said above of the photograph's orientation describes turns 284 to 287. SINCE MILESTONE 6 TURN 290 AOFF3 (ledger 515 AOEE3; JAMES 2026-12-04 14:54 \"have the background be blue and atmospheric -> black and a spotlight come up on the area\"): 1.2 carries its own background, an atmospheric gradient from #6f9fd8 at the top to #2a4a7a at the horizon (chat's colours), shown at its first frame; its light rises from none over 4.0 s after the cut's IN, and the gradient goes to black as it rises. Under reduced motion black at once. Classic's 1.2 keeps the page's sky. SINCE AOFF4 (ledger 515 AOEE4): over the same 4.0 s everything outside a soft ellipse dims to 35 per cent, in place of the round pool on the site marker at the environment's 0.1; the ellipse surrounds Milford's point, Roosevelt Hot Springs' label point and the site marker's middle, about their bounding box with a margin of 15 per cent (the box in the ellipse's middle 70 per cent), its edge softening across 7 per cent of the frame height at the view's target. Other pages keep 0.1. SINCE MILESTONE 6 TURN 292 AONN4 (ledger 517 AOMM4; JAMES 2026-12-06 16:42 \"1.2 the camera can orbit gently while it zooms in. have the spotlight shrink so that it highlights milfor and utah forge site (both labelled)\"): `pushIn.orbit` 10 turns the camera 10 degrees clockwise seen from above about its target over the 12 s push, by the push's ease, its tilt held, ending on the camera above, restarted on every arrival; `spotlight.aroundFrom` is 290's three points, the ellipse the light starts as, easing over the background's 4.0 s to `around`, Milford and the site marker, with the same margin, softness and floor; the labels are Milford and the site's, Utah FORGE (`labelsOnly` keeps the hidden marker's label), and Roosevelt Hot Springs and the corridor move to the new 1.3. The blue to black background is kept. What is said above of 1.2's labels and its three point spotlight describes turns 290 and 291. SINCE MILESTONE 6 TURN 293 AORR2 (ledger 518 AOQQ2, chat's ruling): 1.2 carries its own `layers`, step 1.2's four restated since the overlay takes the place of the step's whole map, with the Renewable Energy Corridor's and Roosevelt Hot Springs' areas hidden, so they leave 1.2's legend and first show at 1.3; classic's 1.2 keeps both. Its camera does not move: page 1's views are not fitted, the two areas being in the ground set. SINCE MILESTONE 6 TURN 296 APFF4 (ledger 521 APEE4): these keys are keyed \"1.1\", Purpose's new number; what is said above of 1.2 is of this step, and of 1.1 of the step cut. SINCE MILESTONE 6 TURN 296 APFF5 (ledger 521 APEE5; JAMES 2026-12-07 11:01 \"for 1.2 lets focus on the geographic center of the utah forge site and include the broadest boundary of the survey area for the spotlight and re-add that site pin but maybe elevate it a bit off the ground\"): THE CAMERA looks at the site's centre: the repo holds no boundary of the site, so the site marker's point on the ground (-2.44, 138.751, -1.608), the mean of the five FORGE wellheads (marker/site-marker.json, GDR 1358); heading and tilt as before (true north up, 24.05 degrees); its distance, 152,910.2 m, the one at which the light below with its soft edge just fills the visible frame at 1,512 by 861 with the 472 px panel; the push from 4 times out (611.6 km) and its 10 degree orbit kept. THE LIGHT surrounds the broadest boundary of the survey area: no one survey contains the others (gravity reaches further west and south than the MT survey, the MT stations further east and north than gravity), so it is their union, the box round the plan extents of the MT stations, the MT model, gravity, InSAR, the 2D lines and the 3D survey (`extent`: a layer's box whole), x -47,993 to 54,213 and y -31,672 to 69,836 m; an ellipse about it with the same margin, softness and floor; `aroundFrom` is gone, so it rises in place over the background's 4.0 s and no longer shrinks to Milford and the site. THE SITE PIN is shown again with its label, raised off the ground by `verticalOffset`, 36 CSS px on screen, its own drawn height (about 6,400 m at the landing frame), its line down to its point, in Presentation alone, so Browse draws it as its card says; `labelsOnly` is gone, the pin carrying its own label. Milford is in frame and keeps its label; the corridor and Roosevelt Hot Springs stay hidden. Every number here is Code's starting one, JAMES'S TO TUNE BY EYE. What is said above of 1.2's camera, light and labels describes turns 284 to 295.",
+    "steps": {
+      "1.1": {
+        "camera": { "position": [-2865.8, -139468.0, 62314.5], "target": [-2.44, 138.751, -1.608] },
+        "_pushIn_back_comment": "FORWARD ONLY SINCE MILESTONE 6 TURN 299 APRR7 (ledger 524; JAMES 2026-12-08 19:19): an arrival from a later view of the deck (Previous from 1.2, a later step of page 1, the pager or Contents from further on) is one move to this camera, the push's end, with no push and so no orbit (src/ui/App.tsx goToPage); forward from the page view the push runs as stated. Where this file says the zoom runs on every arrival, read every forward arrival. The swing that move made at 0.3 s was the camera radius sliding the target with the camera during the trip out (src/scene/SceneManager.ts onControlsChange), held on its own line since.",
+        "pushIn": { "from": 4, "seconds": 12, "always": true, "orbit": 10 },
+        "autoRotate": false,
+        "labels": ["milford", "utah-forge"],
+        "labelPriority": ["milford", "utah-forge"],
+        "layers": { "points-of-interest": { "visible": true }, "site-marker": { "visible": true }, "renewable-energy-corridor": { "visible": false }, "roosevelt-hot-springs": { "visible": false } },
+        "verticalOffset": { "site-marker": 36 },
+        "background": { "top": "#6f9fd8", "horizon": "#2a4a7a", "seconds": 4.0 },
+        "spotlight": { "around": [{ "extent": "mt-stations" }, { "extent": "mt" }, { "extent": "gravity-stations" }, { "extent": "insar-los-20240120-20240428" }, { "extent": "2d-seismic-lines" }, { "extent": "seismic-3d-extent" }], "margin": 0.15, "softness": 0.07, "floor": 0.35 }
+      }
+    },
+    "globe": {
+      "texture": {
+        "viirs": "../opening/globe-viirs.jpg",
+        "blue-marble": "../opening/globe.jpg"
+      },
+      "outline": "../locator/locator-globe.json",
+      "camera": {
+        "position": [
+          -0.1112,
+          0.8311,
+          1.058
+        ],
+        "target": [
+          -0.3383,
+          0.6361,
+          0.6935
+        ],
+        "up": [
+          -0.8723,
+          0.3124,
+          0.3762
+        ],
+        "fov": 42
+      },
+      "sun": [
+        -0.0049,
+        0.0445,
+        0.999
+      ],
+      "light": {
+        "sun": 1.4,
+        "ambient": 0.05
+      },
+      "rim": "#6fa8ff",
+      "pushIn": {
+        "by": 0.03,
+        "seconds": 12
+      },
+      "fill": {
+        "after": 1.0,
+        "seconds": 0.4,
+        "opacity": 0.85
+      },
+      "_close_comment": "THE CLOSE SHOT (milestone 6 turn 277 ANS4, applied by turn 278 ANV2, ledger 503 ANU2; ledger 502 ANR4; JAMES 2026-12-02 20:33: \"for 1.1 the same kind of tilt but zoomed in closer on [Utah] and its only outlined in red but still a satellite map\"; asked whether the three labels stay, \"yes\"): step 1.1 shows THIS SAME GLOBE, not made again, from its own camera: 1.15 radii from the centre over 39.8 N 103 W, target the surface at 38.6 N 113.5 W, up rolled 12 degrees as on 1, fov vertical, degrees; pushed in by pushIn.by over pushIn.seconds. By turn 277's probe at 1,512 by 861: the limb a thin arc across the top (about y 15 to 144), Utah's ring x 411 to 1,006, y 364 to 768, about 47 per cent of the height; the brief's lean of 60 per cent cannot be met with Utah whole and a limb, looking west (turn 277's record); ledger 503 ANU2 keeps the limb. Utah outlined, not filled; the other lines at 0.25. THE IMAGE, sharp over Utah and its margin, is the chosen imagery's baked map image (turn 276's or, since turn 279's ANY3, the VIIRS day's), linear in longitude and latitude between the bounds the baked data file holds, laid on its patch of the sphere and feathered into the globe over half a degree. THE MARKS: the site at well 58-32's surface location as the baked data file gives it (GDR 1358), labelled as site; the places at their USGS GNIS coordinates (Salt Lake City, GNIS 1454997; Milford, GNIS 1430317, NAD83). THE CREDIT, bottom left of the area between the panels: the chosen imagery's, turn 276's NEW WORDS verbatim or turn 279's (ledger 504). In classic none of this is read: 1.1 keeps 266's locator globe, Figure I.1 and its legend rows. Every number is Code's starting one, JAMES'S TO TUNE BY EYE. SINCE MILESTONE 6 TURN 296 APFF4 (ledger 521 APEE4): `step` is removed with 1.1, so no view shows this close shot under any shot; its data stays, parsed (a close shot may name no step).",
+      "close": {
+        "camera": {
+          "position": [
+            -0.1988,
+            0.7361,
+            0.8609
+          ],
+          "target": [
+            -0.3116,
+            0.6239,
+            0.7167
+          ],
+          "up": [
+            -0.8423,
+            0.2084,
+            0.4972
+          ],
+          "fov": 42
+        },
+        "pushIn": {
+          "by": 0.02,
+          "seconds": 10
+        },
+        "image": {
+          "viirs": "../opening/utah-map-viirs.jpg",
+          "blue-marble": "../opening/utah-map.jpg"
+        },
+        "data": "../opening/opening-images.json",
+        "places": [
+          {
+            "name": "Salt Lake City",
+            "latitude": 40.7608,
+            "longitude": -111.8911
+          },
+          {
+            "name": "Milford",
+            "latitude": 38.3969,
+            "longitude": -113.0108
+          }
+        ],
+        "site": "Utah FORGE",
+        "credit": {
+          "viirs": "Imagery: NASA VIIRS, 15 June 2026. Places: USGS GNIS. Site: Utah FORGE well 58-32.",
+          "blue-marble": "Imagery: NASA Blue Marble. Places: USGS GNIS. Site: Utah FORGE well 58-32."
+        }
+      }
+    },
+    "source": {
+      "viirs": [
+        {
+          "text": "NASA Worldview, VIIRS NOAA-20 Corrected Reflectance, True Color, 15 June 2026, worldview.earthdata.nasa.gov"
+        },
+        {
+          "text": "NASA Earth Observatory, Blue Marble: Next Generation with Topography, July 2004 (Reto Stockli), science.nasa.gov"
+        }
+      ],
+      "blue-marble": [
+        {
+          "text": "NASA Earth Observatory, Blue Marble: Next Generation with Topography, July 2004 (Reto Stockli), science.nasa.gov"
+        }
+      ]
+    }
+  },
+  "_steps_comment": "Milestone 6 turn 144 XT6 (ledger 371 XS8): page 1's five steps. The establishing sequence still plays on arrival at the page; the steps begin with Next. Each title is James's noun heading; each text is a paragraph or a sentence of turn 141's WX2, verbatim (1.1 its second paragraph, 1.2 its third, 1.3 its fourth, 1.4 the first sentence of its fifth, 1.5 the second); each source is a list of turn 141's WX3 entries (1.1 the fourth, 1.2 the second, 1.3 the fourth, 1.4 the third and the first, 1.5 the fourth), so the page carries WX3's three addresses and no other. THE CAMERAS are Code's but 1.2's and 1.5's, each with its own comment, for chat and James to judge by eye. THE SPOTLIGHTS (XS3, XS4): none on 1.1, which is in full light; on the site marker's point for 1.2 and 1.3 and, wide, for 1.4 (the centre is the middle of the marker layer's box, which has no width, so it is the pin's point; no point is written here); the page's own for 1.5. Each pool's size is derived by the scene from the step's camera. THE LABELS: the points of interest are shown on 1.1, where Milford is emphasised, and on 1.4, where the Blundell plant is. A step shows that layer whole or not at all, so both steps show all seven labels, not only the ones XS8 names; at 1.1's width the five by the site crowd together (turn 144's record, its findings and menu). SINCE MILESTONE 6 TURN 145 YB2 (ledger 372 YA2 and YA3; James 2026-11-10 20:30: \"I also wan the establish shot to last until 1.1 comes up\"; 20:3x: \"nothing much needs to change for 1, just the spotlight comes up for 1.1 the camera doesnt need to jump around just rotate gently\"; 20:34: \"what ever your suggest\"; 20:43: \"For 1.1 you can also slightly decrease the spotlight\"): THE STEPS CARRY NO CAMERA. Each keeps the page's own view, so the camera orbits on through all five and back to the page without a jump; only the spotlight changes, easing from step to step and back to the page's full light. Turn 144's five cameras (XS8) are superseded, a reversal recorded as one: 1.1 at [-11357, -23911, 10930] looking at [-4066, -6309, -70]; 1.2 the CLOSE camera [13923, -3593, 9007] at [-2, 139, -2]; 1.3 [4094, -958, 2648] at the same; 1.4 [-1527, -7806, 4588] at [1456, -605, 88]; 1.5 the page's own. A step without a camera has none to derive its pool's size from (XS3), so each pool's radius and falloff are STATED here, in metres, as YA3 gives them; the centre is still the site marker's point or the page's own, never a typed point (XS4). SINCE MILESTONE 6 TURN 148 YX2c (ledger 375 YW4 and YW5; James 2026-11-11 07:24 to 07:35): THE FIVE STEPS SHARE ONE CAMERA, the page's stepCamera below, orbiting; ONE POOL for all five, the site marker's at 17,000 m and 5,700 m; the UTM grid at 1.1 only; the site marker hidden on every step and shown on the page; the points of interest shown on every step. What is said above of the steps' cameras (none) and of the pools of 1.2 to 1.5 describes turns 145 to 147 and is superseded, a reversal recorded as one. SINCE MILESTONE 6 TURN 157 DT4d (ledger 384 DS6): THE FIVE STEPS SHOW THE RENEWABLE ENERGY CORRIDOR'S AREA and, of the points of interest, MILFORD ALONE (each step's \"labels\"), with the corridor's own label; 1.4 emphasises the corridor's label in place of the Blundell plant, which page 1 no longer shows. What is said above of the labels every step shows describes turns 148 to 156. SINCE MILESTONE 6 TURN 292 AONN5 (ledger 517 AOMM5): a new 1.3, the Renewable Energy Corridor, and the steps that were 1.3 to 1.5 are 1.4 to 1.6; what this file's comments say of steps by number before turn 292 (1.2 to 1.5, all five, 1.3 to 1.5) uses the numbering of those turns. SINCE MILESTONE 6 TURN 296 APFF4 (ledger 521 APEE4; JAMES 2026-12-07 11:01 \"I think we are gonna cut 1.1 altogther\"): 1.1 \"Location\" is cut under both openings, with its globe, its figure and every key of its own; the steps that were 1.2 to 1.6 are 1.1 to 1.5 (Purpose, Renewable Energy Corridor, Funding and partners, Site selection, Scope), their words unchanged; 1.1's one sentence leads Purpose's text, with the source entry it rests on; Natural Earth's entry, the globe's, left with the step. What this file's comments say of steps by number before turn 296 uses that turn's numbering.",
+  "steps": [
+    {
+      "id": "1.1",
+      "title": "Purpose",
+      "_text_comment": "SINCE MILESTONE 6 TURN 296 APFF4 (ledger 521 APEE4, chat's lean): THE FIRST SENTENCE IS THE CUT 1.1's TEXT, moved verbatim to the front, since this step now shows the site, and THE FIRST SOURCE IS THE ENTRY IT RESTS ON, moved with it: turn 141's WX3 fourth entry, as turn 144 sourced the sentence (Utah FORGE, utahforge.com). The rest of the text and its source are as they were.",
+      "text": "The site covers about 5 km², 16 km north of Milford, Utah, adjacent to the Roosevelt Hot Springs geothermal field. Conventional geothermal requires rare, naturally permeable, water-bearing hot rock; EGS engineers the reservoir instead, enabling geothermal power wherever rock is hot. FORGE develops and de-risks the drilling, stimulation and imaging required.",
+      "source": [
+        {
+          "text": "Utah FORGE, Energy & Geoscience Institute at the University of Utah.",
+          "url": "https://utahforge.com"
+        },
+        {
+          "text": "U.S. Department of Energy, Geothermal Technologies Office: the FORGE initiative.",
+          "url": "https://www.energy.gov/forge"
+        }
+      ],
+      "_composition_comment": "SINCE MILESTONE 6 TURN 178 ABM3 (ledger 405 ABL3; JAMES 2026-11-16 13:33: \"1.1 - 1.5 can be remain the same, cut the pin reappearing in 1.3\"; asked which, \"1.1 -1.5 should be the same\"): THIS STEP TAKES 1.1'S COMPOSITION EXACTLY, copied key for key from 1.1 (the page schema has no form for one step to name another's composition, and adding one would be new runtime): its camera, and so its track and its floor (17,000 m, its own camera's height, YW9; it was the page's 5,773 m), its layers (the site pin hidden, the two areas and the places shown), its weights, its grid interval, its labels, its pool and its legend. Stepping 1.1 to 1.5 changes only the text, the source line and the photos: the camera stays on its track and nothing fades. SINCE MILESTONE 6 TURN 266 AML3 (ledger 491 AMK3, AMK4): in Presentation 1.1 shows a globe in place of the scene, so leaving 1.1 for this step is a cut to this composition (a placed showing on this camera's track); between 1.2 and 1.5 nothing else changes. tests/page1Texts.test.ts holds the five steps' views equal. What the comments below say of this step's own camera, pin, pool and labels describes turns 148 to 177.",
+      "_layers_comment": "SINCE MILESTONE 6 TURN 163 GW4e (ledger 390 GV4 (e); JAMES 2026-11-13, his PDF Comments_Nov13: \"Switch to just the Site pin with the Utah FORGE label\"): THE SITE MARKER AND ITS LABEL ALONE, the corridor, the Roosevelt Hot Springs area and the points of interest hidden, each fading as it goes (YA10), and no labels list: the pin's own label is the only one a shown layer carries. What is said below of this step's labels and areas describes turns 148 to 162. Turn 148 YX2c (ledger 375 YW5; James 2026-11-11 07:24: \"Hide Site pin\"; 07:3x: \"Hidden on 1.1 to 1.5\"; the labels on every step, chat's reading): the site marker is hidden and the points of interest are shown, each fading over the environment's layerFadeSeconds (YA10). SINCE MILESTONE 6 TURN 157 DT4d (ledger 384 DS6 (a) and (b); James 2026-11-12, his PDF of comments on section 1, of 1.1 to 1.5: \"Can these six locations be represented by a pin or highlighted area that highlights the Renewable Energy Corridor\"; 15:3x: \"Area around its projects\"): the Renewable Energy Corridor's area is shown, fading in and out over the environment's layerFadeSeconds (YA10), and of the points of interest only Milford is drawn (\"labels\": the label ids this step shows), with the corridor's own label; the other six labels are not shown on page 1 or its steps. The site marker stays hidden here and shown on the page.",
+      "_weights_comment": "SINCE MILESTONE 6 TURN 166 IW4 (ledger 393 IV4 (a); JAMES 2026-11-13 22:37: \"For 1.2 - 1.5 i would like to try it with the UTM grid turned on\"; 22:38: \"maybe even for 1.1\"; 23:15: \"turn the opacity down on it to like 50%, and maybe add that property to the browse mode\"): THE UTM GRID IS SHOWN ON ALL FIVE STEPS, at 0.5 of the opacity it draws at elsewhere (its weight below), fading in and out with the steps (YA10) and its weight easing with the step's change; the page itself still hides it and draws it neutral. THE 0.5 IS JAMES'S TO TUNE BY EYE, step by step: change it here and publish. What 1.1's layers comment says of the grid (KA5 (a), not shown on 1.1) describes turns 158 to 165: a reversal of KA5 (a), recorded as one. SINCE MILESTONE 6 TURN 167 MS4 (ledger 394 MR4; JAMES 2026-11-14 08:07: \"the smaller grid size pops up occasionally and is distracting, if we could constrain it to the larger grid size and turn up the opacity 10 percent\"; 08:1x: \"60%\"): THE WEIGHT IS 0.6, AND THE GRID IS HELD AT ITS 5 KM INTERVAL (gridIntervals below), the coarser of the two this step camera's orbit drew by turns (2 and 5 km at common window sizes), at every camera distance, in Presentation; Browse's grid chooses its own as before. Both James's to tune: change them here and publish. What is said above of 0.5 describes turn 166. SINCE MILESTONE 6 TURN 286 ANTT3 (ledger 511 ANSS3; JAMES 2026-12-03 22:16 \"you can also have utms like we did contours where they are off by default but have a toggle to turn them on. and remove any restrictions that i put on them scalewise\"): THE GRID IS OFF on all five steps and NOT HELD: their utm-grid layer keys and gridIntervals are removed, so each step takes the page's hidden key, and the legend's \"UTM grid\" switch (scene.json's Ground group, on every view) turns it on, its interval chosen by the camera as everywhere, at this 0.6 weight. What is said above of the grid shown and held describes turns 166 to 285.",
+      "_spotlight_comment": "SINCE MILESTONE 6 TURN 163 GW4e (ledger 390 GV4 (b) and (e); JAMES 2026-11-13, his PDF Comments_Nov13: 1.1 \"Lets go back to a round spotlight here that is large enough to include the Renewable Energy Corridor, Millford, and the Roosevelt Hot Springs\"; 1.2 to 1.5 \"Switch to just the Site pin with the Utah FORGE label, along an large spotlight covering the area\"): ONE ROUND POOL ON THE PIN, THE SAME ON ALL FIVE STEPS, centred on the site marker's point (the middle of its box, read, never typed). ITS SIZE BY A RULE: the farthest of the corridor's widened outline (14,278 m), Milford's point (15,877 m) and the Roosevelt Hot Springs outline (6,158 m) from the pin, plus a 1,000 m margin, to the next whole 100 m: 16,900 m; the falloff a third of that, to the next whole 100 m (page 1's own rule, turn 144 XT4): 5,700 m. tests/page1Texts.test.ts re-derives both from the served layers. The pool shaped to the corridor and Milford's round pool of turn 158 KN3 (ledger 385 KA5 (c)) are gone, a reversal recorded as one. THESE TWO NUMBERS ARE JAMES'S TO TUNE BY EYE, on all five steps alike or 1.2 to 1.5 apart: change them here and publish.",
+      "camera": {
+        "position": [
+          21621,
+          -7740,
+          17000
+        ],
+        "target": [
+          -3556,
+          3181,
+          -148
+        ]
+      },
+      "_pushIn_comment": "MILESTONE 6 TURN 250 AKP3a (ledger 475 AKO7; JAMES 2026-11-27 19:00 \"you can add a slow zoom in to where the camera ends up for 1.2\"; chat's leans, the record's AKQ11): ARRIVING AT 1.2 IN PRESENTATION the trip ends along this camera's own line as far out as the camera already is, at most 1.5 times this camera's distance, and the distance then closes to this camera over 6 s, eased out, the lap running throughout (src/core/page.ts, pushIn; src/scene/cameraTrack.ts, pushStart). Reduced motion and ?still=1: this camera at once. SINCE MILESTONE 6 TURN 265 AMI6 (ledger 490 AMH7; JAMES 2026-11-30 13:32 \"the camera is zooming out and then in again for 1.1 -> 1.2 thats not right\"): no trip out first. 1.1 and 1.3 share these six numbers, so from either nothing zooms and the camera stays on its track; from the page's own view, or from Contents on another page, the trip ends 1.5 times out as before; from nearer than this camera, one move to it. Until then the trip always ended 1.5 times out, so from 1.1 or 1.3 the camera first pulled back. The two numbers are James's to tune by eye. CORRECTED BY MILESTONE 6 TURN 266 (265's AMJ17): from Contents on most other pages (2 and 4 to 7) the camera stands nearer this view's target than this camera, so there is no zoom, one move out to it; the zoom plays from page 1's own view and from page 3 (265's probe). SINCE TURN 266 AML3 (ledger 491 AMK4): 1.1 shows a globe in Presentation, and leaving it for 1.2 is a placed showing, so the zoom plays from its start, 1.5 times out, over the 6 s; from 1.3 nothing zooms, as 265 left it.",
+      "pushIn": {"from": 1.5, "seconds": 6},
+      "layers": {
+        "points-of-interest": {
+          "visible": true
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": true
+        },
+        "roosevelt-hot-springs": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "utm-grid": {
+          "opacity": 0.6
+        }
+      },
+      "labels": [
+        "milford",
+        "milford-wind",
+        "escalante-solar",
+        "blundell-plant",
+        "cape-station",
+        "rodatherm-milford-1",
+        "hog-farms"
+      ],
+      "_labelPriority_comment": "MILESTONE 6 TURN 178 ABM5 (ledger 405 ABL5; JAMES 2026-11-16 13:28 \"a.\"): THE LABELS THIS STEP'S TEXT NAMES, by id, in the order it names them: where two labels collide on screen these win, after the step's emphasised label (none here) and before the rest (src/ui/labelCollisions.ts). Chosen by Code from the text, never matched at run time. 1.1's text names Milford, the 306 MW wind farm, the 240 MW solar field and the Blundell plant; 1.2 to 1.5 take 1.1's list with its composition (ABL3), so stepping between them fades nothing.",
+      "labelPriority": [
+        "milford",
+        "milford-wind",
+        "escalante-solar",
+        "blundell-plant"
+      ],
+      "spotlight": {
+        "layer": "site-marker",
+        "radiusM": 17900,
+        "falloffM": 6000
+      },
+      "legend": [
+        {
+          "layer": "roosevelt-hot-springs"
+        },
+        {
+          "layer": "renewable-energy-corridor"
+        }
+      ]
+    },
+    {
+      "id": "1.2",
+      "title": "Renewable Energy Corridor",
+      "text": "The site lies in the state's Renewable Energy Corridor, a North Milford Valley project cluster: a 306 MW wind farm, a 240 MW solar field, the 38 MW Blundell geothermal plant at Roosevelt Hot Springs, plus nearby biogas and compressed-air storage.",
+      "source": [
+        {
+          "text": "Utah FORGE Phase 2B Final Topical Report, DOE project DE-EE0007080, 15 March 2018, section I.",
+          "links": [
+            {
+              "text": "Utah FORGE Phase 2B Final Topical Report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        }
+      ],
+      "_comment": "MILESTONE 6 TURN 292 AONN5 (ledger 517 AOMM5 and AOMM7; JAMES 2026-12-06 16:42 \"and then 1.3 will show the renewable energy corridor. adjust the copy so that any mention of the renewable corridor is moved to 1.3\"; the brief's AOMM5: \"the camera at 1.2's start framing (the distance that framed the corridor, before the push), labels the corridor, Roosevelt Hot Springs and the plants\"): THE CORRIDOR, a step of its own, under both openings. Its text is the second half of what 1.1 said until turn 291, in the brief's words; its source is 1.1's Phase 2B entry. THE CAMERA is cinematic 1.2's own (288's, derived to frame the corridor's label and holding the whole corridor), held (`autoRotate` false), so after 1.2's push lands, 1.2 to 1.3 moves no camera; not 1.2's start 4 times out, where its eight labels fall in 134 by 36 px of the frame and few could be drawn (the record's AOOO8). THE LABELS are the corridor, Roosevelt Hot Springs and the plants of 1.1's list, `labelPriority` those its text names in its order; THE SPOTLIGHT a soft ellipse around those eight label points with 1.2's margin, softness and floor, no background of its own. Layers, weights and legend as 1.4 to 1.6. Steps 1.3 to 1.5 until turn 291 are 1.4 to 1.6 since this turn. SINCE MILESTONE 6 TURN 293 AORR3 (ledger 518 AOQQ3, chat's ruling that no two of 1.3's labels overlap at its arrival framing): THE CAMERA looks from 1.2's heading (north up), its target the middle of the eight label points (the middle of their box, at their mean height: -4,199.929, 2,560.411, -80.646, the middle 1.3's spotlight already has), at a tilt of 28 degrees and 30,000 m (1.2's are 24.05 degrees and 23,952.2 m): moved north alone, the labels at 1,280 by 720 ran under the card; position = target + 30,000 x (-sin 1.175 cos 28, -cos 1.175 cos 28, sin 28), rounded to 0.1 m. Chosen by the turn's probe, the best of the framings it tried; of its four neighbours (27 and 29 degrees at 30,000 m, 29,000 and 31,000 m at 28 degrees) two pass and two leave a pair of names under 1 px apart at 1,512 by 861, so the framing is fragile (the turn's record). At 1.2's own target the collision rules hid Hog farms' name at 1,512 by 861 and at 1,280 by 720 and left Cape Station's 0.1 px under Blundell's at 1,512; no order of `labelPriority` parted them, nor did leaving one label out (the turn's record, AOSS2). Here all eight are drawn, each name 4 px or more clear of the others at both sizes (tests/labelPlacement.test.tsx). 1.2 to 1.3 is now a short trip. What is said above of 1.3's camera describes turn 292. SINCE MILESTONE 6 TURN 296 APFF6 (ledger 521 APEE5; JAMES 2026-12-07 11:01 \"You can remove the label Renewable Energy Corrido from the scene and just have the blue area on the legend\"): the corridor's own label is not drawn (it leaves `labels` and `labelPriority`, under both openings); its blue area and its legend row stay. Its label point still shapes the light: the spotlight's `around` keeps it, so the ellipse is 293's. What is said above of the corridor's label describes turns 292 to 295.",
+      "camera": {
+        "position": [
+          -4743.1,
+          -23922.4,
+          14003.5
+        ],
+        "target": [
+          -4199.929,
+          2560.411,
+          -80.646
+        ]
+      },
+      "autoRotate": false,
+      "layers": {
+        "points-of-interest": {
+          "visible": true
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": true
+        },
+        "roosevelt-hot-springs": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "utm-grid": {
+          "opacity": 0.6
+        }
+      },
+      "labels": [
+        "roosevelt-hot-springs",
+        "milford-wind",
+        "escalante-solar",
+        "blundell-plant",
+        "cape-station",
+        "rodatherm-milford-1",
+        "hog-farms"
+      ],
+      "labelPriority": [
+        "milford-wind",
+        "escalante-solar",
+        "blundell-plant",
+        "roosevelt-hot-springs",
+        "hog-farms"
+      ],
+      "spotlight": {
+        "around": [
+          {
+            "label": "renewable-energy-corridor"
+          },
+          {
+            "label": "roosevelt-hot-springs"
+          },
+          {
+            "label": "milford-wind"
+          },
+          {
+            "label": "escalante-solar"
+          },
+          {
+            "label": "blundell-plant"
+          },
+          {
+            "label": "cape-station"
+          },
+          {
+            "label": "rodatherm-milford-1"
+          },
+          {
+            "label": "hog-farms"
+          }
+        ],
+        "margin": 0.15,
+        "softness": 0.07,
+        "floor": 0.35
+      },
+      "legend": [
+        {
+          "layer": "roosevelt-hot-springs"
+        },
+        {
+          "layer": "renewable-energy-corridor"
+        }
+      ]
+    },
+    {
+      "id": "1.3",
+      "title": "Funding and partners",
+      "text": "Funded by the U.S. Department of Energy, Utah FORGE is operated by the Energy & Geoscience Institute at the University of Utah. Project partners include the Utah Geological Survey, the University of Utah Seismograph Stations and Idaho National Laboratory.",
+      "source": [
+        {
+          "text": "Utah FORGE, Energy & Geoscience Institute at the University of Utah.",
+          "url": "https://utahforge.com"
+        }
+      ],
+      "_composition_comment": "SINCE MILESTONE 6 TURN 178 ABM3 (ledger 405 ABL3; JAMES 2026-11-16 13:33: \"1.1 - 1.5 can be remain the same, cut the pin reappearing in 1.3\"; asked which, \"1.1 -1.5 should be the same\"): THIS STEP TAKES 1.1'S COMPOSITION EXACTLY, copied key for key from 1.1 (the page schema has no form for one step to name another's composition, and adding one would be new runtime): its camera, and so its track and its floor (17,000 m, its own camera's height, YW9; it was the page's 5,773 m), its layers (the site pin hidden, the two areas and the places shown), its weights, its grid interval, its labels, its pool and its legend. Stepping 1.1 to 1.5 changes only the text, the source line and the photos: the camera stays on its track and nothing fades. SINCE MILESTONE 6 TURN 266 AML3 (ledger 491 AMK3, AMK4): in Presentation 1.1 shows a globe in place of the scene, so leaving 1.1 for this step is a cut to this composition (a placed showing on this camera's track); between 1.2 and 1.5 nothing else changes. tests/page1Texts.test.ts holds the five steps' views equal. What the comments below say of this step's own camera, pin, pool and labels describes turns 148 to 177.",
+      "_layers_comment": "SINCE MILESTONE 6 TURN 163 GW4e (ledger 390 GV4 (e); JAMES 2026-11-13, his PDF Comments_Nov13: \"Switch to just the Site pin with the Utah FORGE label\"): THE SITE MARKER AND ITS LABEL ALONE, the corridor, the Roosevelt Hot Springs area and the points of interest hidden, each fading as it goes (YA10), and no labels list: the pin's own label is the only one a shown layer carries. What is said below of this step's labels and areas describes turns 148 to 162. Turn 148 YX2c (ledger 375 YW5; James 2026-11-11 07:24: \"Hide Site pin\"; 07:3x: \"Hidden on 1.1 to 1.5\"; the labels on every step, chat's reading): the site marker is hidden and the points of interest are shown, each fading over the environment's layerFadeSeconds (YA10). SINCE MILESTONE 6 TURN 157 DT4d (ledger 384 DS6 (a) and (b); James 2026-11-12, his PDF of comments on section 1, of 1.1 to 1.5: \"Can these six locations be represented by a pin or highlighted area that highlights the Renewable Energy Corridor\"; 15:3x: \"Area around its projects\"): the Renewable Energy Corridor's area is shown, fading in and out over the environment's layerFadeSeconds (YA10), and of the points of interest only Milford is drawn (\"labels\": the label ids this step shows), with the corridor's own label; the other six labels are not shown on page 1 or its steps. The site marker stays hidden here and shown on the page.",
+      "_weights_comment": "SINCE MILESTONE 6 TURN 166 IW4 (ledger 393 IV4 (a); JAMES 2026-11-13 22:37: \"For 1.2 - 1.5 i would like to try it with the UTM grid turned on\"; 22:38: \"maybe even for 1.1\"; 23:15: \"turn the opacity down on it to like 50%, and maybe add that property to the browse mode\"): THE UTM GRID IS SHOWN ON ALL FIVE STEPS, at 0.5 of the opacity it draws at elsewhere (its weight below), fading in and out with the steps (YA10) and its weight easing with the step's change; the page itself still hides it and draws it neutral. THE 0.5 IS JAMES'S TO TUNE BY EYE, step by step: change it here and publish. What 1.1's layers comment says of the grid (KA5 (a), not shown on 1.1) describes turns 158 to 165: a reversal of KA5 (a), recorded as one. SINCE MILESTONE 6 TURN 167 MS4 (ledger 394 MR4; JAMES 2026-11-14 08:07: \"the smaller grid size pops up occasionally and is distracting, if we could constrain it to the larger grid size and turn up the opacity 10 percent\"; 08:1x: \"60%\"): THE WEIGHT IS 0.6, AND THE GRID IS HELD AT ITS 5 KM INTERVAL (gridIntervals below), the coarser of the two this step camera's orbit drew by turns (2 and 5 km at common window sizes), at every camera distance, in Presentation; Browse's grid chooses its own as before. Both James's to tune: change them here and publish. What is said above of 0.5 describes turn 166. SINCE MILESTONE 6 TURN 286 ANTT3 (ledger 511 ANSS3; JAMES 2026-12-03 22:16 \"you can also have utms like we did contours where they are off by default but have a toggle to turn them on. and remove any restrictions that i put on them scalewise\"): THE GRID IS OFF on all five steps and NOT HELD: their utm-grid layer keys and gridIntervals are removed, so each step takes the page's hidden key, and the legend's \"UTM grid\" switch (scene.json's Ground group, on every view) turns it on, its interval chosen by the camera as everywhere, at this 0.6 weight. What is said above of the grid shown and held describes turns 166 to 285.",
+      "_spotlight_comment": "SINCE MILESTONE 6 TURN 163 GW4e (ledger 390 GV4 (b) and (e); JAMES 2026-11-13, his PDF Comments_Nov13: 1.1 \"Lets go back to a round spotlight here that is large enough to include the Renewable Energy Corridor, Millford, and the Roosevelt Hot Springs\"; 1.2 to 1.5 \"Switch to just the Site pin with the Utah FORGE label, along an large spotlight covering the area\"): ONE ROUND POOL ON THE PIN, THE SAME ON ALL FIVE STEPS, centred on the site marker's point (the middle of its box, read, never typed). ITS SIZE BY A RULE: the farthest of the corridor's widened outline (14,278 m), Milford's point (15,877 m) and the Roosevelt Hot Springs outline (6,158 m) from the pin, plus a 1,000 m margin, to the next whole 100 m: 16,900 m; the falloff a third of that, to the next whole 100 m (page 1's own rule, turn 144 XT4): 5,700 m. tests/page1Texts.test.ts re-derives both from the served layers. The pool shaped to the corridor and Milford's round pool of turn 158 KN3 (ledger 385 KA5 (c)) are gone, a reversal recorded as one. THESE TWO NUMBERS ARE JAMES'S TO TUNE BY EYE, on all five steps alike or 1.2 to 1.5 apart: change them here and publish.",
+      "camera": {
+        "position": [
+          21621,
+          -7740,
+          17000
+        ],
+        "target": [
+          -3556,
+          3181,
+          -148
+        ]
+      },
+      "layers": {
+        "points-of-interest": {
+          "visible": true
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": true
+        },
+        "roosevelt-hot-springs": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "utm-grid": {
+          "opacity": 0.6
+        }
+      },
+      "labels": [
+        "milford",
+        "milford-wind",
+        "escalante-solar",
+        "blundell-plant",
+        "cape-station",
+        "rodatherm-milford-1",
+        "hog-farms"
+      ],
+      "_labelPriority_comment": "MILESTONE 6 TURN 178 ABM5 (ledger 405 ABL5; JAMES 2026-11-16 13:28 \"a.\"): THE LABELS THIS STEP'S TEXT NAMES, by id, in the order it names them: where two labels collide on screen these win, after the step's emphasised label (none here) and before the rest (src/ui/labelCollisions.ts). Chosen by Code from the text, never matched at run time. 1.1's text names Milford, the 306 MW wind farm, the 240 MW solar field and the Blundell plant; 1.2 to 1.5 take 1.1's list with its composition (ABL3), so stepping between them fades nothing.",
+      "labelPriority": [
+        "milford",
+        "milford-wind",
+        "escalante-solar",
+        "blundell-plant"
+      ],
+      "spotlight": {
+        "layer": "site-marker",
+        "radiusM": 17900,
+        "falloffM": 6000
+      },
+      "legend": [
+        {
+          "layer": "roosevelt-hot-springs"
+        },
+        {
+          "layer": "renewable-energy-corridor"
+        }
+      ]
+    },
+    {
+      "id": "1.4",
+      "title": "Site selection",
+      "text": "The Department announced the laboratory in 2014 and selected this site in 2018 from a five-site competition targeting granitic rock at 175 to 225 °C, 1.5 to 4 km depth, unconnected to any existing hydrothermal system.",
+      "_source_comment": "SINCE MILESTONE 6 TURN 164 DW6 (c) (ledger 391 DV6 (c); JAMES 2026-11-13 19:11: \"Why is the white text not a link?\"): the entry that cites the Utah FORGE Phase 2B Final Topical Report links its title, in the entry's own words, to the report's DOI on the Geothermal Data Repository (submission 1038), DOI 10.15121/1530547, as its resolver address; its text is unchanged (a string source became a one-entry list to carry the link). tests/phase2bLink.test.ts holds it.",
+      "source": [
+        {
+          "text": "U.S. Department of Energy: FORGE phases, sites and timeline.",
+          "url": "https://www.energy.gov/eere/forge/timeline/forge-timeline"
+        },
+        {
+          "text": "Utah FORGE Phase 2B Final Topical Report, DOE project DE-EE0007080, 15 March 2018, section I.",
+          "links": [
+            {
+              "text": "Utah FORGE Phase 2B Final Topical Report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        }
+      ],
+      "_composition_comment": "SINCE MILESTONE 6 TURN 178 ABM3 (ledger 405 ABL3; JAMES 2026-11-16 13:33: \"1.1 - 1.5 can be remain the same, cut the pin reappearing in 1.3\"; asked which, \"1.1 -1.5 should be the same\"): THIS STEP TAKES 1.1'S COMPOSITION EXACTLY, copied key for key from 1.1 (the page schema has no form for one step to name another's composition, and adding one would be new runtime): its camera, and so its track and its floor (17,000 m, its own camera's height, YW9; it was the page's 5,773 m), its layers (the site pin hidden, the two areas and the places shown), its weights, its grid interval, its labels, its pool and its legend. Stepping 1.1 to 1.5 changes only the text, the source line and the photos: the camera stays on its track and nothing fades. SINCE MILESTONE 6 TURN 266 AML3 (ledger 491 AMK3, AMK4): in Presentation 1.1 shows a globe in place of the scene, so leaving 1.1 for this step is a cut to this composition (a placed showing on this camera's track); between 1.2 and 1.5 nothing else changes. tests/page1Texts.test.ts holds the five steps' views equal. What the comments below say of this step's own camera, pin, pool and labels describes turns 148 to 177.",
+      "_layers_comment": "SINCE MILESTONE 6 TURN 163 GW4e (ledger 390 GV4 (e); JAMES 2026-11-13, his PDF Comments_Nov13: \"Switch to just the Site pin with the Utah FORGE label\"): THE SITE MARKER AND ITS LABEL ALONE, the corridor, the Roosevelt Hot Springs area and the points of interest hidden, each fading as it goes (YA10), and no labels list: the pin's own label is the only one a shown layer carries. What is said below of this step's labels and areas describes turns 148 to 162. Turn 148 YX2c (ledger 375 YW5; James 2026-11-11 07:24: \"Hide Site pin\"; 07:3x: \"Hidden on 1.1 to 1.5\"; the labels on every step, chat's reading): the site marker is hidden and the points of interest are shown, each fading over the environment's layerFadeSeconds (YA10). SINCE MILESTONE 6 TURN 157 DT4d (ledger 384 DS6 (a) and (b); James 2026-11-12, his PDF of comments on section 1, of 1.1 to 1.5: \"Can these six locations be represented by a pin or highlighted area that highlights the Renewable Energy Corridor\"; 15:3x: \"Area around its projects\"): the Renewable Energy Corridor's area is shown, fading in and out over the environment's layerFadeSeconds (YA10), and of the points of interest only Milford is drawn (\"labels\": the label ids this step shows), with the corridor's own label; the other six labels are not shown on page 1 or its steps. The site marker stays hidden here and shown on the page. SINCE TURN 158 KN3 (ledger 385 KA5 (e)): 1.4's \"label\" (the corridor's, turn 157 DT4d) is removed, so no label is emphasised on any of the five steps.",
+      "_weights_comment": "SINCE MILESTONE 6 TURN 166 IW4 (ledger 393 IV4 (a); JAMES 2026-11-13 22:37: \"For 1.2 - 1.5 i would like to try it with the UTM grid turned on\"; 22:38: \"maybe even for 1.1\"; 23:15: \"turn the opacity down on it to like 50%, and maybe add that property to the browse mode\"): THE UTM GRID IS SHOWN ON ALL FIVE STEPS, at 0.5 of the opacity it draws at elsewhere (its weight below), fading in and out with the steps (YA10) and its weight easing with the step's change; the page itself still hides it and draws it neutral. THE 0.5 IS JAMES'S TO TUNE BY EYE, step by step: change it here and publish. What 1.1's layers comment says of the grid (KA5 (a), not shown on 1.1) describes turns 158 to 165: a reversal of KA5 (a), recorded as one. SINCE MILESTONE 6 TURN 167 MS4 (ledger 394 MR4; JAMES 2026-11-14 08:07: \"the smaller grid size pops up occasionally and is distracting, if we could constrain it to the larger grid size and turn up the opacity 10 percent\"; 08:1x: \"60%\"): THE WEIGHT IS 0.6, AND THE GRID IS HELD AT ITS 5 KM INTERVAL (gridIntervals below), the coarser of the two this step camera's orbit drew by turns (2 and 5 km at common window sizes), at every camera distance, in Presentation; Browse's grid chooses its own as before. Both James's to tune: change them here and publish. What is said above of 0.5 describes turn 166. SINCE MILESTONE 6 TURN 286 ANTT3 (ledger 511 ANSS3; JAMES 2026-12-03 22:16 \"you can also have utms like we did contours where they are off by default but have a toggle to turn them on. and remove any restrictions that i put on them scalewise\"): THE GRID IS OFF on all five steps and NOT HELD: their utm-grid layer keys and gridIntervals are removed, so each step takes the page's hidden key, and the legend's \"UTM grid\" switch (scene.json's Ground group, on every view) turns it on, its interval chosen by the camera as everywhere, at this 0.6 weight. What is said above of the grid shown and held describes turns 166 to 285.",
+      "_spotlight_comment": "SINCE MILESTONE 6 TURN 163 GW4e (ledger 390 GV4 (b) and (e); JAMES 2026-11-13, his PDF Comments_Nov13: 1.1 \"Lets go back to a round spotlight here that is large enough to include the Renewable Energy Corridor, Millford, and the Roosevelt Hot Springs\"; 1.2 to 1.5 \"Switch to just the Site pin with the Utah FORGE label, along an large spotlight covering the area\"): ONE ROUND POOL ON THE PIN, THE SAME ON ALL FIVE STEPS, centred on the site marker's point (the middle of its box, read, never typed). ITS SIZE BY A RULE: the farthest of the corridor's widened outline (14,278 m), Milford's point (15,877 m) and the Roosevelt Hot Springs outline (6,158 m) from the pin, plus a 1,000 m margin, to the next whole 100 m: 16,900 m; the falloff a third of that, to the next whole 100 m (page 1's own rule, turn 144 XT4): 5,700 m. tests/page1Texts.test.ts re-derives both from the served layers. The pool shaped to the corridor and Milford's round pool of turn 158 KN3 (ledger 385 KA5 (c)) are gone, a reversal recorded as one. THESE TWO NUMBERS ARE JAMES'S TO TUNE BY EYE, on all five steps alike or 1.2 to 1.5 apart: change them here and publish.",
+      "camera": {
+        "position": [
+          21621,
+          -7740,
+          17000
+        ],
+        "target": [
+          -3556,
+          3181,
+          -148
+        ]
+      },
+      "layers": {
+        "points-of-interest": {
+          "visible": true
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": true
+        },
+        "roosevelt-hot-springs": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "utm-grid": {
+          "opacity": 0.6
+        }
+      },
+      "labels": [
+        "milford",
+        "milford-wind",
+        "escalante-solar",
+        "blundell-plant",
+        "cape-station",
+        "rodatherm-milford-1",
+        "hog-farms"
+      ],
+      "_labelPriority_comment": "MILESTONE 6 TURN 178 ABM5 (ledger 405 ABL5; JAMES 2026-11-16 13:28 \"a.\"): THE LABELS THIS STEP'S TEXT NAMES, by id, in the order it names them: where two labels collide on screen these win, after the step's emphasised label (none here) and before the rest (src/ui/labelCollisions.ts). Chosen by Code from the text, never matched at run time. 1.1's text names Milford, the 306 MW wind farm, the 240 MW solar field and the Blundell plant; 1.2 to 1.5 take 1.1's list with its composition (ABL3), so stepping between them fades nothing.",
+      "labelPriority": [
+        "milford",
+        "milford-wind",
+        "escalante-solar",
+        "blundell-plant"
+      ],
+      "spotlight": {
+        "layer": "site-marker",
+        "radiusM": 17900,
+        "falloffM": 6000
+      },
+      "legend": [
+        {
+          "layer": "roosevelt-hot-springs"
+        },
+        {
+          "layer": "renewable-energy-corridor"
+        }
+      ]
+    },
+    {
+      "id": "1.5",
+      "title": "Scope",
+      "text": "The following pages present the project's public datasets, spanning the 2017 pilot well through the 2022 to 2024 stimulations and circulation tests that created and flowed an EGS reservoir.",
+      "source": [
+        {
+          "text": "Utah FORGE, Energy & Geoscience Institute at the University of Utah.",
+          "url": "https://utahforge.com"
+        }
+      ],
+      "_composition_comment": "SINCE MILESTONE 6 TURN 178 ABM3 (ledger 405 ABL3; JAMES 2026-11-16 13:33: \"1.1 - 1.5 can be remain the same, cut the pin reappearing in 1.3\"; asked which, \"1.1 -1.5 should be the same\"): THIS STEP TAKES 1.1'S COMPOSITION EXACTLY, copied key for key from 1.1 (the page schema has no form for one step to name another's composition, and adding one would be new runtime): its camera, and so its track and its floor (17,000 m, its own camera's height, YW9; it was the page's 5,773 m), its layers (the site pin hidden, the two areas and the places shown), its weights, its grid interval, its labels, its pool and its legend. Stepping 1.1 to 1.5 changes only the text, the source line and the photos: the camera stays on its track and nothing fades. SINCE MILESTONE 6 TURN 266 AML3 (ledger 491 AMK3, AMK4): in Presentation 1.1 shows a globe in place of the scene, so leaving 1.1 for this step is a cut to this composition (a placed showing on this camera's track); between 1.2 and 1.5 nothing else changes. tests/page1Texts.test.ts holds the five steps' views equal. What the comments below say of this step's own camera, pin, pool and labels describes turns 148 to 177.",
+      "_layers_comment": "SINCE MILESTONE 6 TURN 163 GW4e (ledger 390 GV4 (e); JAMES 2026-11-13, his PDF Comments_Nov13: \"Switch to just the Site pin with the Utah FORGE label\"): THE SITE MARKER AND ITS LABEL ALONE, the corridor, the Roosevelt Hot Springs area and the points of interest hidden, each fading as it goes (YA10), and no labels list: the pin's own label is the only one a shown layer carries. What is said below of this step's labels and areas describes turns 148 to 162. Turn 148 YX2c (ledger 375 YW5; James 2026-11-11 07:24: \"Hide Site pin\"; 07:3x: \"Hidden on 1.1 to 1.5\"; the labels on every step, chat's reading): the site marker is hidden and the points of interest are shown, each fading over the environment's layerFadeSeconds (YA10). SINCE MILESTONE 6 TURN 157 DT4d (ledger 384 DS6 (a) and (b); James 2026-11-12, his PDF of comments on section 1, of 1.1 to 1.5: \"Can these six locations be represented by a pin or highlighted area that highlights the Renewable Energy Corridor\"; 15:3x: \"Area around its projects\"): the Renewable Energy Corridor's area is shown, fading in and out over the environment's layerFadeSeconds (YA10), and of the points of interest only Milford is drawn (\"labels\": the label ids this step shows), with the corridor's own label; the other six labels are not shown on page 1 or its steps. The site marker stays hidden here and shown on the page.",
+      "_weights_comment": "SINCE MILESTONE 6 TURN 166 IW4 (ledger 393 IV4 (a); JAMES 2026-11-13 22:37: \"For 1.2 - 1.5 i would like to try it with the UTM grid turned on\"; 22:38: \"maybe even for 1.1\"; 23:15: \"turn the opacity down on it to like 50%, and maybe add that property to the browse mode\"): THE UTM GRID IS SHOWN ON ALL FIVE STEPS, at 0.5 of the opacity it draws at elsewhere (its weight below), fading in and out with the steps (YA10) and its weight easing with the step's change; the page itself still hides it and draws it neutral. THE 0.5 IS JAMES'S TO TUNE BY EYE, step by step: change it here and publish. What 1.1's layers comment says of the grid (KA5 (a), not shown on 1.1) describes turns 158 to 165: a reversal of KA5 (a), recorded as one. SINCE MILESTONE 6 TURN 167 MS4 (ledger 394 MR4; JAMES 2026-11-14 08:07: \"the smaller grid size pops up occasionally and is distracting, if we could constrain it to the larger grid size and turn up the opacity 10 percent\"; 08:1x: \"60%\"): THE WEIGHT IS 0.6, AND THE GRID IS HELD AT ITS 5 KM INTERVAL (gridIntervals below), the coarser of the two this step camera's orbit drew by turns (2 and 5 km at common window sizes), at every camera distance, in Presentation; Browse's grid chooses its own as before. Both James's to tune: change them here and publish. What is said above of 0.5 describes turn 166. SINCE MILESTONE 6 TURN 286 ANTT3 (ledger 511 ANSS3; JAMES 2026-12-03 22:16 \"you can also have utms like we did contours where they are off by default but have a toggle to turn them on. and remove any restrictions that i put on them scalewise\"): THE GRID IS OFF on all five steps and NOT HELD: their utm-grid layer keys and gridIntervals are removed, so each step takes the page's hidden key, and the legend's \"UTM grid\" switch (scene.json's Ground group, on every view) turns it on, its interval chosen by the camera as everywhere, at this 0.6 weight. What is said above of the grid shown and held describes turns 166 to 285.",
+      "_spotlight_comment": "SINCE MILESTONE 6 TURN 163 GW4e (ledger 390 GV4 (b) and (e); JAMES 2026-11-13, his PDF Comments_Nov13: 1.1 \"Lets go back to a round spotlight here that is large enough to include the Renewable Energy Corridor, Millford, and the Roosevelt Hot Springs\"; 1.2 to 1.5 \"Switch to just the Site pin with the Utah FORGE label, along an large spotlight covering the area\"): ONE ROUND POOL ON THE PIN, THE SAME ON ALL FIVE STEPS, centred on the site marker's point (the middle of its box, read, never typed). ITS SIZE BY A RULE: the farthest of the corridor's widened outline (14,278 m), Milford's point (15,877 m) and the Roosevelt Hot Springs outline (6,158 m) from the pin, plus a 1,000 m margin, to the next whole 100 m: 16,900 m; the falloff a third of that, to the next whole 100 m (page 1's own rule, turn 144 XT4): 5,700 m. tests/page1Texts.test.ts re-derives both from the served layers. The pool shaped to the corridor and Milford's round pool of turn 158 KN3 (ledger 385 KA5 (c)) are gone, a reversal recorded as one. THESE TWO NUMBERS ARE JAMES'S TO TUNE BY EYE, on all five steps alike or 1.2 to 1.5 apart: change them here and publish.",
+      "camera": {
+        "position": [
+          21621,
+          -7740,
+          17000
+        ],
+        "target": [
+          -3556,
+          3181,
+          -148
+        ]
+      },
+      "layers": {
+        "points-of-interest": {
+          "visible": true
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": true
+        },
+        "roosevelt-hot-springs": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "utm-grid": {
+          "opacity": 0.6
+        }
+      },
+      "labels": [
+        "milford",
+        "milford-wind",
+        "escalante-solar",
+        "blundell-plant",
+        "cape-station",
+        "rodatherm-milford-1",
+        "hog-farms"
+      ],
+      "_labelPriority_comment": "MILESTONE 6 TURN 178 ABM5 (ledger 405 ABL5; JAMES 2026-11-16 13:28 \"a.\"): THE LABELS THIS STEP'S TEXT NAMES, by id, in the order it names them: where two labels collide on screen these win, after the step's emphasised label (none here) and before the rest (src/ui/labelCollisions.ts). Chosen by Code from the text, never matched at run time. 1.1's text names Milford, the 306 MW wind farm, the 240 MW solar field and the Blundell plant; 1.2 to 1.5 take 1.1's list with its composition (ABL3), so stepping between them fades nothing.",
+      "labelPriority": [
+        "milford",
+        "milford-wind",
+        "escalante-solar",
+        "blundell-plant"
+      ],
+      "spotlight": {
+        "layer": "site-marker",
+        "radiusM": 17900,
+        "falloffM": 6000
+      },
+      "legend": [
+        {
+          "layer": "roosevelt-hot-springs"
+        },
+        {
+          "layer": "renewable-energy-corridor"
+        }
+      ]
+    }
+  ],
+  "_background_comment": "The sky behind the opening shot (MJ8), drawn in Presentation only; leaving the page restores the viewer's background.",
+  "background": "sky",
+  "_verticalExaggeration_comment": "One, on every page of this deck (the turn 118 brief). James sets others by \"Copy this view as a page\".",
+  "verticalExaggeration": 1,
+  "_camera_comment": "SINCE MILESTONE 6 TURN 157 DT3 (ledger 384 DS5; JAMES 2026-11-12, his PDF of comments on section 1: \"Pin should be focused\"; 15:3x: \"Centre and orbit on pin\"): THE VIEW AND ITS ORBIT ARE CENTRED ON THE SITE MARKER'S GROUND POINT, read from the served marker descriptor (marker/site-marker.json: the point (-2.44, 138.751), the ground -1.608 m, the mean of the five FORGE wellheads, sources[site_marker].point), in whole metres: [-2, 139, -2]. This reverses XT4's centre on the middle of the core ground tile, below, recorded as one. THE DISTANCE, 92,000 m, THE BEARING (the camera 105 degrees from its target) AND THE ELEVATION (32 degrees above the horizontal) ARE KEPT, derived as XT4 derived them, below; only the target moved to the pin and the position with it: the target plus 92,000 m along that line, in whole metres, [75360, -20054, 48751]. The pin is at the middle of the frame, and the orbit circles it. tests/overviewCamera.test.ts re-derives the target from the marker and the distance from the ground. The steps' shared stepCamera is unchanged. UNTIL TURN 157: Milestone 6 turn 144 XT4 (ledger 371 XS5; James 2026-11-10 14:57: \"I want to spotlight on page 1 to cover this whole area so i guess zoom out quite a bit\", of the 1 m ground tile; 14:58: \"Ok ill go with your suggestion\", chat's option A): THE ESTABLISHING VIEW OVER THE WHOLE CORE GROUND TILE. The view, its spotlight and its orbit are centred on the middle of the tile's footprint, not on the site marker; the pin stays on the site, about 15.7 km west-southwest of this centre. EVERY FIGURE IS DERIVED from the served ground descriptor (ground/ground.json, bbox x -20297.291 to 47007.311, y -20965.21 to 37631.39) and re-derived by tests/overviewCamera.test.ts. THE TARGET is the footprint's middle, (13355.01, 8333.09), in whole metres, on the ground there (62.8 m by the bake's own sampler): [13355, 8333, 63]. THE DIRECTION is the CLOSE camera's, kept: the camera on a bearing of 105 degrees from its target, 32 degrees above the horizontal, at vertical exaggeration 1; it frames the circle, so there was no reason to change it. THE DISTANCE is the smallest at which every point of the lit circle (radius 44,700 m, see the intro's comment), taken flat at the target's height, lies inside the visible frame of the default window (893 by 738 of 1233 by 738, the dock's strip excluded; vertical field of view 50 degrees) with a twentieth of the frame clear on every side: 91,602 m, taken to the next whole 1,000 m, 92,000 m. With no margin it is 88,706 m; the circle's near edge, towards the camera, is what binds. So the position is the target plus 92,000 m along that line, in whole metres. THE CLOSE CAMERA (turn 126 SH2, ledger 353 SG3: position [13923, -3593, 9007], target the marker's ground point [-2, 139, -2], 17 km away) was this page's camera from turn 126 to turn 143; it is now step 1.2's. A reversal of SG3 for the page itself, recorded as one. SINCE MILESTONE 6 TURN 178 ABM3 (ledger 405 ABL3): THE PAGE'S stepCamera IS REMOVED, its one use gone: 1.2 to 1.5 take 1.1's own camera (each step's comment). It was {\"position\": [25175, -10782, 17146], \"target\": [-2, 139, -2]}, the site pin's ground point with James's copied offset (turn 164 DW3 (b)); what other comments here say of it describes turns 148 to 177.",
+  "_track_comment": "SINCE MILESTONE 6 TURN 175 (ledger 402 ABC3 to ABC8; JAMES 2026-11-16 05:47: \"Imagine the camera is on a circular track,. The track is completely level ... Camera travel between sections should be desided by a speed limit put on the camera, not by choosing a time for the transition to take place\"): IN PRESENTATION EVERY VIEW'S CAMERA DEFINES A LEVEL TRACK, derived and never typed (src/scene/cameraTrack.ts): centre the target's x and y, focus height the target's z, track height the position's z, radius the horizontal distance between them. The camera circles it counterclockwise seen from above at the project's one lap time, and travels between tracks under the project's speed limit (environment.json presentationCamera), so this page's orbit period, its steps' own orbits, its cameraSeconds and its cameraReturn are gone (turn 175's record lists each). The camera numbers below are kept as authored, so 'Copy this view as a page' still works; the camera's place round its track is not kept. Reduced motion and ?still=1 hold the camera still at the stated view.",
+  "camera": {
+    "position": [
+      75360,
+      -20054,
+      48751
+    ],
+    "target": [
+      -2,
+      139,
+      -2
+    ]
+  },
+  "_intro_comment": "SINCE MILESTONE 6 TURN 175 (ledger 402 ABC8): THE INTRO IS THE FADE FROM BLACK ALONE, over fadeSeconds the first time the page shows; its orbitPeriodSeconds is gone, the camera's circling being the track's (see _track_comment). What follows is the intro's history. Turn 127 TH5 (ledger 354 TG6; ledger 353 SG2 (a) and SG3, James 2026-11-06 14:49 to 15:07), reworked by turn 137 VX2a (ledger 364 VW2 (a), James 2026-11-08 14:19: 'I would like to see the project area from roughly the same elevation but scrap the zoom in. And keep the camera rotation.'): page 1's establishing sequence in Presentation. Circling the camera's target (the site marker's ground point until turn 144 XT4, the middle of the core ground tile since), at the page camera's own height and distance from the first frame, exactly the page camera at 0 s (since turn 144 XT4 the camera over the whole tile; the CLOSE camera until then); the first time the page shows in a session, a fade up from black over fadeSeconds; one turn in orbitPeriodSeconds, clockwise seen from above, until the viewer takes the camera or moves page. The WIDE position (41774, -11055, 27024) and the move in (moveStartSeconds 1.5, moveSeconds 4.0) of turn 127 were removed by turn 137 VX2a; the parser refuses them. THE DIM (turn 137 VX2b, VW2 (b), James 14:22: 'have the scene load with a blue sky, but then fade to black after a 2 second delay'): at dimStartSeconds from the page's arrival, 1 s after the fade ends, the sky fades to black over dimSeconds, eased; a later showing, reduced motion and ?still=1 arrive at the end state at once. Under reduced motion, and with ?still=1, the page camera still. THE SPOTLIGHT (turn 137 VX2c, VW2 (c), James 14:22: 'have a spotlight (with falloff) highlight the project area while the area outside of the project area fades to near black, the low end of the lighting slider I suppose'): with the dim, a pool of light on the ground about the camera's target, full to spotlightRadiusM and falling smoothly to the lighting floor across spotlightFalloffM beyond it, by horizontal distance; outside it the scene is at the master Lighting slider's low end. THE RADIUS IS DERIVED, not chosen by eye, AND SINCE MILESTONE 6 TURN 144 XT4 (ledger 371 XS5, James 2026-11-10 14:57) IT HOLDS THE WHOLE CORE GROUND TILE: the half-diagonal of the tile's footprint (ground/ground.json: 67,304.602 m by 58,596.6 m, so 44,619.1 m from its middle to a corner), taken to the next whole 100 m, 44700. The falloff is a third of the radius, 14,900, which is already a whole 100 m. The pool is centred on the camera's target, the tile's middle (see the camera's comment). tests/overviewCamera.test.ts re-derives both from the served descriptor. UNTIL THEN (turn 137 VX2c, VW2 (c)) the radius was 3800 and the falloff 1300, about the pin: the smallest whole 100 m that held the 3D seismic volume's footprint and the six FORGE wells' collars. That is superseded, a reversal recorded as one. OUTSIDE THE POOL the scene is at the environment's spotlightDimLevel (XS6), no longer the Lighting slider's low end. SINCE MILESTONE 6 TURN 145 YB2c (ledger 372 YA2, James 2026-11-10 20:30: \"I also wan the establish shot to last until 1.1 comes up\"): THE PAGE ITSELF IS IN FULL LIGHT. Its fade from black and its orbit stay; the dim (dimStartSeconds 2.0, dimSeconds 2.0) and the spotlight (spotlightRadiusM 44700, spotlightFalloffM 14900) are removed from the sequence, a reversal of VW2 (b) and (c) and of XS5's establishing dim, recorded as one; the parser refuses the four keys. The whole-tile pool, with XS5's figures, is step 1.5's own, stated there; the spotlight first comes up at 1.1. SINCE MILESTONE 6 TURN 148 YX2c (ledger 375 YW4) no step carries the whole-tile pool: every step takes one pool on the site marker, 17,000 m and 5,700 m; XS5's figures stay the page camera's derivation (its comment; tests/overviewCamera.test.ts). Everything said above about the dim and the spotlight describes turns 137 to 144. SINCE MILESTONE 6 TURN 157 DT3 (ledger 384 DS5) the camera's target, and so the orbit's centre, is the site marker's ground point (see the camera's comment); what is said above of the tile's middle as the centre describes turns 144 to 156.",
+  "intro": {
+    "fadeSeconds": 1.0
+  },
+  "_spotlight_comment": "MILESTONE 6 TURN 246 AKD4 (ledger 471 AKC7; JAMES 2026-11-27 12:27: \"for 1 i think we can show the establishing shot as is but after 2 seconds can we have the spotlight come up on the project area\"; the rest chat's leans): THE OVERVIEW OPENS EXACTLY AS BEFORE, IN FULL LIGHT; 2 s after its camera arrives, one round pool fades up over 1.5 s, the light alone (the camera and its orbit untouched), the same pool every page draws (spotlightDimLevel, the sky to black), centred on the site marker (the Utah FORGE pin; the middle of its served box, read from what loaded, never typed). ITS SIZE PAGE 2'S POOL'S: radiusM 14,300 and falloffM 4,800, as terrain.json's page spotlight states them, the pool that frames the site's area there. It goes as any pool goes when the overview is left, and plays again at every entry; leaving before the 2 s cancels it (src/ui/App.tsx, the late pool). Steps 1.1 to 1.5 keep their own pools, 17,900 m on the same pin, which take its place as before.",
+  "spotlight": { "layer": "site-marker", "radiusM": 14300, "falloffM": 4800, "delaySeconds": 2, "fadeSeconds": 1.5 },
+  "_layers_comment": "Every one of the 76 layers is named, shown or hidden, so the page states its whole composition (as the archived wells.json did). The Map grid is hidden; the site marker (turn 120) is hidden but on the overview.",
+  "layers": {
+    "psdm-velocity-inline": {
+      "visible": false
+    },
+    "psdm-velocity-crossline": {
+      "visible": false
+    },
+    "psdm-velocity-depth": {
+      "visible": false
+    },
+    "ground": {
+      "visible": true
+    },
+    "ground-ring": {
+      "visible": true
+    },
+    "mt": {
+      "visible": false
+    },
+    "mt-stations": {
+      "visible": false
+    },
+    "58-32": {
+      "visible": false
+    },
+    "16A(78)-32": {
+      "visible": false
+    },
+    "16B(78)-32": {
+      "visible": false
+    },
+    "56-32": {
+      "visible": false
+    },
+    "78-32": {
+      "visible": false
+    },
+    "78B-32": {
+      "visible": false
+    },
+    "il-93-psdm": {
+      "visible": false
+    },
+    "xl-105-psdm": {
+      "visible": false
+    },
+    "volume-inline": {
+      "visible": false
+    },
+    "volume-crossline": {
+      "visible": false
+    },
+    "volume-depth": {
+      "visible": false
+    },
+    "utm-grid": {
+      "visible": false
+    },
+    "vp-north-south": {
+      "visible": false
+    },
+    "vp-east-west": {
+      "visible": false
+    },
+    "vp-depth": {
+      "visible": false
+    },
+    "vs-north-south": {
+      "visible": false
+    },
+    "vs-east-west": {
+      "visible": false
+    },
+    "vs-depth": {
+      "visible": false
+    },
+    "top-granitoid": {
+      "visible": false
+    },
+    "negro-mag-fault": {
+      "visible": false
+    },
+    "opal-mound-fault": {
+      "visible": false
+    },
+    "isotherm-175c": {
+      "visible": false
+    },
+    "isotherm-225c": {
+      "visible": false
+    },
+    "gravity-stations": {
+      "visible": false
+    },
+    "microseismic-2019-58-32-matched-filter": {
+      "visible": false
+    },
+    "microseismic-2019-58-32-string": {
+      "visible": false
+    },
+    "microseismic-2024-16a": {
+      "visible": false
+    },
+    "microseismic-2024-16b": {
+      "visible": false
+    },
+    "fractures-16a": {
+      "visible": false
+    },
+    "microseismic-2024-16a-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-16b-not-in-a-stage": {
+      "visible": false
+    },
+    "insar-los-20240120-20240428": {
+      "visible": false
+    },
+    "Acord 1-26": {
+      "visible": false
+    },
+    "16B(78)-32 gamma ray": {
+      "visible": false
+    },
+    "density-north-south": {
+      "visible": false
+    },
+    "density-east-west": {
+      "visible": false
+    },
+    "density-depth": {
+      "visible": false
+    },
+    "gwynn-temperature-wells": {
+      "visible": false
+    },
+    "16B(78)-32 mud temperature": {
+      "visible": false
+    },
+    "granitoid-contact-gdr1205": {
+      "visible": false
+    },
+    "ic-temperature-along-25": {
+      "visible": false
+    },
+    "ic-temperature-along-115": {
+      "visible": false
+    },
+    "ic-temperature-depth": {
+      "visible": false
+    },
+    "microseismic-2022-16a-surface-network": {
+      "visible": false
+    },
+    "microseismic-2023-16a-16b-surface-network": {
+      "visible": false
+    },
+    "microseismic-2022-16a-ges": {
+      "visible": false
+    },
+    "microseismic-2023-16a-16b-das": {
+      "visible": false
+    },
+    "vpvs-north-south": {
+      "visible": false
+    },
+    "vpvs-east-west": {
+      "visible": false
+    },
+    "vpvs-depth": {
+      "visible": false
+    },
+    "microseismic-2024-16a-das": {
+      "visible": false
+    },
+    "microseismic-2024-16a-imaging": {
+      "visible": false
+    },
+    "microseismic-2024-16a-picking": {
+      "visible": false
+    },
+    "microseismic-2024-16a-picking-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-surface-network": {
+      "visible": false
+    },
+    "microseismic-2024-surface-network-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-circulation-ges": {
+      "visible": false
+    },
+    "vp-gdr1744-north-south": {
+      "visible": false
+    },
+    "vp-gdr1744-east-west": {
+      "visible": false
+    },
+    "vp-gdr1744-depth": {
+      "visible": false
+    },
+    "vs-gdr1744-north-south": {
+      "visible": false
+    },
+    "vs-gdr1744-east-west": {
+      "visible": false
+    },
+    "vs-gdr1744-depth": {
+      "visible": false
+    },
+    "fractures-58-32": {
+      "visible": false
+    },
+    "site-marker": {
+      "visible": true
+    },
+    "points-of-interest": {
+      "visible": false
+    },
+    "line-301-psdm": {
+      "visible": false
+    },
+    "line-302-psdm": {
+      "visible": false
+    },
+    "renewable-energy-corridor": {
+      "visible": false
+    },
+    "alluvial-plain": {
+      "visible": false
+    },
+    "blundell-plant-illustrative": {
+      "visible": false
+    },
+    "roosevelt-hot-springs": {
+      "visible": false
+    },
+    "range-front": {
+      "visible": false
+    },
+    "granite-outcrop": {
+      "visible": false
+    },
+    "rhyolite-flows-domes": {
+      "visible": false
+    },
+    "seismic-source-lines": {
+      "visible": false
+    },
+    "seismic-3d-extent": {
+      "visible": false
+    },
+    "2d-seismic-lines": {
+      "visible": false
+    },
+    "edge-effect-free-area": {
+      "visible": false
+    },
+    "pick-il93-top-of-granite": {
+      "visible": false
+    },
+    "pick-xl105-top-of-granite": {
+      "visible": false
+    },
+    "pick-depth-top-of-granite": {
+      "visible": false
+    },
+    "pick-line301-top-of-granite": {
+      "visible": false
+    },
+    "pick-line302-top-of-granite": {
+      "visible": false
+    },
+    "amber-il93": {
+      "visible": false
+    },
+    "ground-contours": {
+      "_comment": "Shown here from milestone 6 turn 240 AJR3 (ledger 467 AJQ3), with a legend row on the page and on 1.1 to 1.5 (AJR5). HIDDEN SINCE MILESTONE 6 TURN 241 AJU3 (ledger 468 AJT3; JAMES 2026-11-27 08:09 \"contour map off for 1\"): page 1 does not offer the ground contours, its overview or its steps, so it draws no legend row for them; page 2 as before.",
+      "visible": false
+    },
+    "granite-contours": {
+      "visible": false
+    },
+    "amber-xl105": {
+      "visible": false
+    },
+    "granite-model": {
+      "visible": false
+    },
+    "basin-fill-model": {
+      "visible": false
+    },
+    "wellheads": {
+      "visible": false
+    },
+    "mt-depth-slice": {
+      "visible": false
+    },
+    "mt-depth-contours": {
+      "visible": false
+    }
+  },
+  "_weights_comment": "The terrain at opacity 1.00: this page's data is at the surface. Both terrain layers alike (item 221). Every other layer neutral; brightness 1.00 everywhere.",
+  "weights": {
+    "ground": {
+      "brightness": 1,
+      "opacity": 1
+    },
+    "ground-ring": {
+      "brightness": 1,
+      "opacity": 1
+    }
+  }
+}

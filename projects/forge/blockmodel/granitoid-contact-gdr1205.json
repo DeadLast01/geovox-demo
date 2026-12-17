@@ -1,0 +1,274 @@
+{
+  "_comment": "Baked by bake/bake_block_contact.py from projects/forge/block_model.json and the archive it pins. Do not edit.",
+  "type": "triangulated-surface",
+  "id": "granitoid-contact-gdr1205",
+  "name": "Top of granitoid (GDR 1205)",
+  "crs_note": "Block centres given by the source with no datum named, taken as NAD83 UTM zone 12N and NAVD 88, the scene's own EPSG:26912 (NAD83 UTM Zone 12N) and vertical datum (an assumption, stated on the card), shifted to scene-local metres from the origin below at bake time. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -2092.766845703125,
+      -1257.3634033203125,
+      -1984.77001953125
+    ],
+    "max": [
+      1229.54833984375,
+      2064.95166015625,
+      -484.7699890136719
+    ]
+  },
+  "positions": {
+    "asset": "granitoid-contact-gdr1205.f32",
+    "count": 16308,
+    "encoding": "float32le",
+    "layout": "x, y, z per vertex, four per square, counter-clockwise from above, columns in the model's order (its turned east fastest); then four per riser, turned east pairs first, then turned north"
+  },
+  "triangles": {
+    "asset": "granitoid-contact-gdr1205.u32",
+    "count": 8154,
+    "encoding": "uint32le",
+    "layout": "three vertex indices per triangle drawn, two per square, then two per riser"
+  },
+  "style": {
+    "colour": "#909830",
+    "opacity": 1
+  },
+  "display_notes": [
+    "Data: Utah FORGE: Data for 3-D Model Development - Lithology, Temperature, Pressure, and Stress, GDR 1205, DOI 10.15121/1605155, CC BY 4.0; Robert Podgorney (Idaho National Laboratory)."
+  ],
+  "card_numbers": {
+    "grid": {
+      "ni": 50,
+      "nj": 50,
+      "nk": 55,
+      "block_m": 50.0,
+      "azimuth_deg": 25.0,
+      "off_grid_max_m": 1.862645149230957e-09
+    },
+    "blocks": 137500,
+    "counts": {
+      "Basin Fill": 38890,
+      "Granitiod": 98610
+    },
+    "model_m": {
+      "floor": -1500.0,
+      "top": 1250.0,
+      "centre_min": -1475.0,
+      "centre_max": 1225.0
+    },
+    "squares": 2500,
+    "columns_without_square": 0,
+    "risers": 1577,
+    "riser_height_m": [
+      50.0,
+      50.0
+    ],
+    "faces_m": {
+      "min": -300.0,
+      "max": 1200.0
+    },
+    "below_ground_m": {
+      "min": 533.5,
+      "max": 1911.2
+    },
+    "compare_gdr1107": {
+      "columns": 2500,
+      "median_m": 5.6,
+      "p25_m": -13.6,
+      "p75_m": 26.4
+    },
+    "well_check": [
+      {
+        "well": "58-32",
+        "name": "Well 58-32",
+        "picks": [
+          {
+            "pick_ft": 3153.6,
+            "pick_elevation_m": 723.6,
+            "column": [
+              36,
+              21
+            ],
+            "face_m": 700.0,
+            "difference_m": -23.6,
+            "uncertainty_m": 25.0,
+            "gdr1107_difference_m": -61.4
+          },
+          {
+            "pick_ft": 3154.1,
+            "pick_elevation_m": 723.4,
+            "column": [
+              36,
+              21
+            ],
+            "face_m": 700.0,
+            "difference_m": -23.4,
+            "uncertainty_m": 25.0,
+            "gdr1107_difference_m": -61.2
+          }
+        ]
+      },
+      {
+        "well": "16A-78-32",
+        "name": "Well 16A(78)-32",
+        "picks": [
+          {
+            "pick_ft": 4521.3,
+            "pick_elevation_m": 271.9,
+            "column": [
+              18,
+              21
+            ],
+            "face_m": 200.0,
+            "difference_m": -71.9,
+            "uncertainty_m": 25.0,
+            "gdr1107_difference_m": -167.0
+          }
+        ]
+      },
+      {
+        "well": "16B-78-32",
+        "name": "Well 16B(78)-32",
+        "picks": [
+          {
+            "pick_ft": 4357.4,
+            "pick_elevation_m": 322.6,
+            "column": [
+              18,
+              22
+            ],
+            "face_m": 200.0,
+            "difference_m": -122.6,
+            "uncertainty_m": 25.0,
+            "gdr1107_difference_m": -212.7
+          }
+        ]
+      },
+      {
+        "well": "56-32",
+        "name": "Well 56-32",
+        "picks": [
+          {
+            "pick_ft": 3078.6,
+            "pick_elevation_m": 723.3,
+            "column": [
+              34,
+              29
+            ],
+            "face_m": 700.0,
+            "difference_m": -23.3,
+            "uncertainty_m": 25.0,
+            "gdr1107_difference_m": -50.8
+          }
+        ]
+      },
+      {
+        "well": "78-32",
+        "name": "Well 78-32",
+        "picks": [
+          {
+            "pick_ft": 2579.7,
+            "pick_elevation_m": 915.6,
+            "column": [
+              42,
+              23
+            ],
+            "face_m": 850.0,
+            "difference_m": -65.6,
+            "uncertainty_m": 25.0,
+            "gdr1107_difference_m": -121.9
+          },
+          {
+            "pick_ft": 2645.2,
+            "pick_elevation_m": 895.7,
+            "column": [
+              42,
+              23
+            ],
+            "face_m": 850.0,
+            "difference_m": -45.7,
+            "uncertainty_m": 25.0,
+            "gdr1107_difference_m": -101.9
+          }
+        ]
+      },
+      {
+        "well": "78B-32",
+        "name": "Well 78B-32",
+        "picks": [
+          {
+            "pick_ft": 2619.6,
+            "pick_elevation_m": 907.2,
+            "column": [
+              44,
+              23
+            ],
+            "face_m": 900.0,
+            "difference_m": -7.2,
+            "uncertainty_m": 25.0,
+            "gdr1107_difference_m": -88.2
+          },
+          {
+            "pick_ft": 2639.6,
+            "pick_elevation_m": 901.1,
+            "column": [
+              44,
+              23
+            ],
+            "face_m": 900.0,
+            "difference_m": -1.1,
+            "uncertainty_m": 25.0,
+            "gdr1107_difference_m": -82.1
+          }
+        ]
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "input": "granitoid contact (GDR 1205)",
+      "provenance": "interpreted",
+      "source": {
+        "title": "Utah FORGE: Data for 3-D Model Development - Lithology, Temperature, Pressure, and Stress",
+        "authors": "Robert Podgorney",
+        "organization": "Idaho National Laboratory",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1205",
+        "data date": "21 August 2019 (the model's date in its cell file's name and header); the archive file dated 17 March 2020",
+        "doi": "10.15121/1605155",
+        "license": "CC BY 4.0",
+        "file": "2019.08.21_global_cell.csv, one row per 50 m block: its centre x, y, z and its lithology, in Mesh Files.zip"
+      },
+      "acquisition": {
+        "what it is": "A block model of the FORGE site's lithology, exported from Leapfrog Geothermal. In the archive's own words: “A model domain of 2.5 km x 2.5 km x 2.75 km is located approximately between depths of 400 to 3200 meters below the surface aligned with the principle stress direction. A uniform mesh spacing of 50 m was applied, with a total of 137,500 grid cells. Meshes were created in both UTM and a local coordinate systems.”",
+        "cells": "The model's cell file (2019.08.21_global_cell.csv) is 50 by 50 by 55 blocks, each 50 m on a side, 137,500 in all, each labelled \"Basin Fill\" (38,890) or \"Granitiod\" (98,610), spelled so in the file.",
+        "rotation": "The blocks lie on a grid turned 25° clockwise from grid north, in the file's words \"azimuth: 25.0 degrees (rotate clockwise when looking down)\"; every block centre lies within a millimetre of that grid.",
+        "steps": "Drawn as one flat square for each of the model's 2,500 columns, 50 m across on its turned grid, at the face between the column's lowest \"Basin Fill\" block and its highest \"Granitiod\" block: the model's own blocks, not a surface anyone smoothed. Where two neighbouring columns' faces differ, a riser in the same colour joins them: 1,577 risers, each 50 m high, one block, so the steps read as closed. Every column has basin fill above granitoid with one face between them: no column goes without a square.",
+        "footprint": "The model covers 2.5 by 2.5 km, from -1,500 to 1,250 m elevation (blocks centred -1,475 to 1,225 m). Its contact lies from -300 to 1,200 m elevation, 534 to 1,911 m below the scene's ground at the columns' centres.",
+        "datum": "The files name no horizontal or vertical datum. Geovox assumes NAD83 UTM zone 12N and NAVD 88, the scene's own, as GDR 1107 and GDR 1144 are, and shifts by the scene's origin only. The check: at the centres of all 2,500 columns, the contact minus GDR 1107's top of granitoid is a median +5.6 m, positive where this contact is higher (half the columns within -13.6 to +26.4 m); and the well check below. That shows the two models agree with each other, not that either is right; a datum difference smaller than the 50 m blocks would not show in either check.",
+        "well check": "The drawn contact against each well's granitoid contact picks, at the pick's depth straight down below ground, in metres, positive where the model's contact is above the pick, ±25 m because a face can sit only on a block boundary; GDR 1107's top of granitoid, measured the same way, beside it: Well 58-32 -23.6 m ±25 m at 3,153.6 ft (GDR 1107: -61.4 m) and -23.4 m ±25 m at 3,154.1 ft (GDR 1107: -61.2 m); Well 16A(78)-32 -71.9 m ±25 m at 4,521.3 ft (GDR 1107: -167.0 m); Well 16B(78)-32 -122.6 m ±25 m at 4,357.4 ft (GDR 1107: -212.7 m); Well 56-32 -23.3 m ±25 m at 3,078.6 ft (GDR 1107: -50.8 m); Well 78-32 -65.6 m ±25 m at 2,579.7 ft (GDR 1107: -121.9 m) and -45.7 m ±25 m at 2,645.2 ft (GDR 1107: -101.9 m); Well 78B-32 -7.2 m ±25 m at 2,619.6 ft (GDR 1107: -88.2 m) and -1.1 m ±25 m at 2,639.6 ft (GDR 1107: -82.1 m). GDR 1205's contact is closer to the drilled contact than GDR 1107's at all 9 picks, below it at 9 of 9, and within ±25 m of it at 5.",
+        "colour": "Drawn in #909830, a colour of its own, not #c8beff, the colour GDR 1107's top of granitoid is drawn in, so the two models can be told apart where both are shown: 57.8 (CIE76) from the nearest of GDR 1107's 5 surfaces and faults, its 175°C isotherm (347°F); lit by the scene's lights, so it reads lighter or darker than that."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 50.0,
+            "renderedM": 50.0
+          },
+          {
+            "axis": "vertical",
+            "sourceM": 50.0,
+            "renderedM": 50.0
+          }
+        ],
+        "note": "The model's blocks are 50 m on each side and every square is one block's top: nothing is resampled. The contact can sit only on a block boundary, so the steps are the model's own resolution, 50 m across and 50 m in height; detail finer than a block is not in the model."
+      }
+    }
+  ]
+}

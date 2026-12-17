@@ -1,0 +1,84 @@
+{
+  "_comment": "MILESTONE 6 TURN 269 AMU2 (ledger 494 AMT2 to AMT4; JAMES 2026-11-30 15:34 \"are you able to make picks or show pick for the 2d seismic lines?\", then \"ok 1\" to chat's first offer, GDR 1107's top-granitoid surface where it crosses each 2D section, as the crossline and depth picks were made): AUTHORED, NOT BAKED, as pick-xl105-top-of-granite is (turn 238 AJL7): no bake wrote that pick, so none is run here. WHERE THE TOP-OF-GRANITE SURFACE (top-granitoid, GDR 1107) CROSSES LINE 302's SECTION (line-302-psdm): its plane the section's own served quad, start to end, bottom_z to top_z (the section is served on one straight line fitted through its traces, so there is no bend to follow), computed from the surface's served positions and the triangles it draws when first shown (src/layers/mapLine, line.crossing); its box the plane's, which is the section's. No extrapolation: where the surface is not drawn there is no line. Measured (the turn's record): 66 segments in three pieces, 0 to 513, 1,473 to 2,585 and 3,808 to 3,838 m east of the section's west end (43 per cent of the line); the gaps are the surface's own cut where the granitoid comes within 10 m of the ground, its land check's margin, so the line runs over the surface's whole defensible extent. The style and provenance block of the crossline pick, copied verbatim (turn 247 AKG2a's #ffe600, 3 CSS px, 1 CSS px #0a0a0a edges). ITS WORDS: its name is the brief's NEW WORDS, the other picks' pattern with the line's name; no card note (the picks' note says \"slice\", and a 2D line is a section; on the turn's menu); no acquisition sentence.",
+  "type": "map-line",
+  "id": "pick-line302-top-of-granite",
+  "name": "Top of granite, Line 302",
+  "bbox": {
+    "min": [
+      2291.343,
+      717.495,
+      -5585.27
+    ],
+    "max": [
+      6088.07,
+      1275.989,
+      415.73
+    ]
+  },
+  "line": {
+    "crossing": {
+      "surface": {
+        "positions": {
+          "asset": "../surfaces/top-granitoid.f32",
+          "count": 103455
+        },
+        "triangles": {
+          "asset": "../surfaces/top-granitoid.u32",
+          "count": 122196
+        }
+      },
+      "plane": {
+        "vertical": {
+          "from": [
+            2291.343,
+            717.495
+          ],
+          "to": [
+            6088.07,
+            1275.989
+          ],
+          "bottom": -5585.27,
+          "top": 415.73
+        }
+      }
+    }
+  },
+  "style": {
+    "colour": "#ffe600",
+    "width_px": 6,
+    "pull_px": 3,
+    "on_ground": false,
+    "edge": {
+      "colour": "#0a0a0a",
+      "width_px": 2
+    }
+  },
+  "notes": [],
+  "provenance": [
+    {
+      "input": "top of granitoid",
+      "provenance": "interpreted",
+      "source": {
+        "title": "Utah FORGE: Earth Model Mesh Data for Selected Surfaces",
+        "authors": "Robert Podgorney",
+        "organization": "Idaho National Laboratory",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1107",
+        "data date": "7 December 2018, updated 12 March 2020",
+        "doi": "10.15121/1495398",
+        "license": "CC BY 4.0",
+        "file": "top_granitoid_vertices.csv, vertices x, y, z, in NAD83 UTM zone 12N and NAVD 88 metres"
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 50.0,
+            "renderedM": 50.0
+          }
+        ],
+        "note": "The source's grid is 50 m and every node is a vertex: nothing is resampled. The triangles between nodes are flat, so detail finer than the grid is not there to see."
+      }
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "_comment": "Baked by bake/bake_microseismic.py from projects/forge/microseismic.json and the files it pins. Do not edit.",
+  "type": "glyphs",
+  "id": "microseismic-2024-16a-imaging",
+  "name": "Microseismic events: April 2024 stimulation of 16A(78)-32, DAS source imaging (GDR 1765)",
+  "crs_note": "Positions computed at bake time in EPSG:26912 (NAD83 UTM Zone 12N) and shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -466.989990234375,
+      -413.9100036621094,
+      -3173.423583984375
+    ],
+    "max": [
+      546.560546875,
+      858.090087890625,
+      -1708.3848876953125
+    ]
+  },
+  "shape": "sphere",
+  "records": {
+    "asset": "microseismic-2024-16a-imaging.f32",
+    "count": 2369,
+    "field_order": [
+      "x",
+      "y",
+      "z",
+      "radius",
+      "class",
+      "magnitude",
+      "row"
+    ],
+    "field_encoding": "float32le",
+    "bytes_per_record": 28,
+    "layout": "one record per event of this layer, in catalogue order; class indexes style.classes; magnitude recorded, drawn only as the radius; row the event's data row in its CSV, recorded and not drawn"
+  },
+  "style": {
+    "classes": {
+      "title": "One class (the catalogue has no stage and no time)",
+      "classes": [
+        {
+          "label": "April 2024 stimulation of 16A(78)-32, located by DAS source imaging",
+          "colour": "#7570b3"
+        }
+      ],
+      "notes": [
+        "Spheres sized by magnitude: radius 16 m at magnitude -1, 24 m at magnitude 0, 32 m at magnitude 1.",
+        "One colour for the layer, ColorBrewer's Dark2 (Cynthia Brewer), its third: the catalogue has no stage and no time."
+      ]
+    }
+  },
+  "display_notes": [
+    "Data: Utah FORGE: Source Imaging DAS-Based Seismic Event Catalog - April 2024 Stimulation, as the GDR page titles it, GDR 1765, CC BY 4.0, no DOI recorded in the repo; not named in the file; the source-imaging workflow is described by Zhang, Shimony, Song, Wygodny, Zhu, Lellouch and Dvory (2026), the paper filed with GDR 1817 (not named in the file; the paper's authors are at the University of Utah, Tel Aviv University and UC Berkeley). Code read the file and the paper filed with GDR 1817; the title, the licence, the zone and the count of 2,679 events are the GDR page's, read by chat, not a repo file (ledger 317).",
+    "Under vertical exaggeration each sphere is stretched with the scene."
+  ],
+  "card_numbers": {
+    "z_as_depth_median_m": 845.7,
+    "events": 2369,
+    "rows": 2369,
+    "by_class": [
+      2369
+    ],
+    "tie": [
+      {
+        "class": "April 2024 stimulation of 16A(78)-32, located by DAS source imaging",
+        "events": 2369,
+        "median_m": 184.7,
+        "p10_m": 63.6,
+        "p90_m": 382.6,
+        "to": "Well 16A(78)-32"
+      }
+    ],
+    "tie_median_m": 184.7,
+    "not_drawn_kind": {},
+    "outside": {},
+    "dropped": [],
+    "above_reference": [],
+    "layer": {
+      "events": 2369,
+      "catalogue_classes": [
+        0
+      ],
+      "by_class": [
+        2369
+      ]
+    },
+    "nn_m": [
+      1.5e-05,
+      360.4
+    ],
+    "radius_m": [
+      16.0,
+      16.0
+    ]
+  },
+  "provenance": [
+    {
+      "input": "DAS source-imaging catalogue",
+      "provenance": "source-derived",
+      "source": {
+        "title": "Utah FORGE: Source Imaging DAS-Based Seismic Event Catalog - April 2024 Stimulation, as the GDR page titles it",
+        "authors": "not named in the file; the source-imaging workflow is described by Zhang, Shimony, Song, Wygodny, Zhu, Lellouch and Dvory (2026), the paper filed with GDR 1817",
+        "organization": "not named in the file; the paper's authors are at the University of Utah, Tel Aviv University and UC Berkeley",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1765",
+        "access_path": "https://gdr.openei.org/submissions/1765",
+        "license": "CC BY 4.0",
+        "doi note": "no DOI recorded in the repo",
+        "data date": "the file as served, last modified 26 August 2025 (the fetch record); its name carries 20250821",
+        "citation read": "Code read the file and the paper filed with GDR 1817; the title, the licence, the zone and the count of 2,679 events are the GDR page's, read by chat, not a repo file (ledger 317)",
+        "paper": "Microseismic Location in EGS: Comparing picking-based and source-imaging workflows on downhole DAS data, Stanford Geothermal Workshop, February 2026 (SGP-TR-230), filed with GDR 1817; read by Code",
+        "file": "FORGE_locations Tau 20250821.csv",
+        "colour classes": "ColorBrewer's Dark2, its third class (Cynthia Brewer). This product includes color specifications and designs developed by Cynthia Brewer (http://colorbrewer.org/)."
+      },
+      "acquisition": {
+        "what it is": "A catalogue of event locations from the April 2024 stimulation of 16A(78)-32 by DAS source imaging: positions only.",
+        "instruments": "The paper: an eight-sensor three-component geophone array in borehole 78B-32 and a 1496-channel DAS array in borehole 16A(78)-32.",
+        "methods": "The paper: source scanning, STA/LTA traces time-shifted over a search grid by travel times from the velocity model and summed into a brightness volume, each event placed at the geometric median of its probability density.",
+        "events": "2,369 events drawn of the 2,369 rows in the file.",
+        "frame": "x and y in metres, UTM zone 12 by the GDR page; the page and the file name no datum: read as the scene's own, NAD83 / UTM zone 12N. z in metres, which the file does not name: read as elevation above sea level, negative below, the scene's vertical datum taken for sea level.",
+        "frame check": "The file states neither reading of z. Read as elevation the events lie a median 184.7 m from Well 16A(78)-32's drawn path; read as depth below sea level, the sign turned, 845.7 m. Drawn as elevation.",
+        "tie check": "Each event's distance to the nearest point of a well's whole drawn path, as the scene draws it: from Well 16A(78)-32, median 184.7 m, 10th percentile 63.6 m, 90th 382.6 m (2,369 events). No repo file gives the 2024 stage intervals in this frame, and this catalogue has no stage, so the tie is to the whole drawn path. Read in another UTM zone the events would lie hundreds of kilometres away; they lie among the wells.",
+        "not shown": "The catalogue has no origin time, no magnitude and no stage: every event is drawn alike, in one colour at one size. Its event_index runs 3 to 2,679 with gaps over 2,369 rows; the GDR page counts 2,679 events (chat's reading of the page), and the paper filed with GDR 1817 describes a source-imaging catalogue of 2680. Its event_index is not GDR 1817's, so the two are not joined.",
+        "magnitude": "The file has no magnitude column. Every event is drawn at the size of magnitude -1 and recorded with no magnitude.",
+        "size": "Sphere radius 24 m plus 8 m per unit of magnitude (Geovox's rule, the same for every catalogue): 16.0 to 16.0 m here. A display size, not a source size."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": {
+              "minM": 1.5e-05,
+              "maxM": 360.4
+            },
+            "renderedM": {
+              "minM": 1.5e-05,
+              "maxM": 360.4
+            }
+          }
+        ],
+        "note": "An event has no posting: the figures are the distance from each event to its nearest distinct neighbour in this layer, 0.000015 to 360.4 m, the same drawn as published, because every event is drawn at its own location. The paper filed with GDR 1817 states for its source-imaging catalogue an average spatial uncertainty of 5 m, on a 40 m search grid; the file gives each position in metres to many decimals, which is not a precision. A sphere's size is a display choice, not a resolution or a location error."
+      }
+    }
+  ]
+}

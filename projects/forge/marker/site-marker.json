@@ -1,0 +1,62 @@
+{
+  "type": "marker",
+  "id": "site-marker",
+  "name": "Site marker: Utah FORGE",
+  "_comment": "Baked by bake/bake_marker.py from sources[site_marker] in projects/<id>/project.json: the tip over the mean of the named wellheads, tip_above_ground_m above the core ground there, read on the ground's own triangles. Scene-local metres.",
+  "tip": [
+    -2.44,
+    138.751,
+    148.392
+  ],
+  "ground": -1.608,
+  "bbox": {
+    "min": [
+      -2.44,
+      138.751,
+      -1.608
+    ],
+    "max": [
+      -2.44,
+      138.751,
+      148.392
+    ]
+  },
+  "label": {
+    "id": "utah-forge",
+    "name": "Utah FORGE"
+  },
+  "notes": [
+    "The pin marks the mean of the 5 FORGE wellheads (58-32, 16A(78)-32, 56-32, 78-32, 78B-32) in the project's well locations (GDR 1358).",
+    "Its tip is drawn 150 m above the ground at that point, with a line down to the ground. The pin keeps one size on screen at any distance: it marks a place, not an extent. Under a vertical exaggeration the height of the tip is exaggerated with the scene."
+  ],
+  "_card_figures_comment": "Computed by the bake; re-derived by bake/card_figures.py from the wells file and the core ground (turn 125 RF6), and again by hand by bake/test_marker.py; the commit hook runs both.",
+  "card_figures": {
+    "wells_count": "5",
+    "wells": "58-32, 16A(78)-32, 56-32, 78-32, 78B-32",
+    "tip_above_ground_m": "150",
+    "ground_m": -1.608,
+    "point_local_m": [
+      -2.44,
+      138.751
+    ],
+    "point_projected_m": [
+      335448.55,
+      4263176.661
+    ]
+  },
+  "provenance": [
+    {
+      "input": "site-marker",
+      "provenance": "source-derived",
+      "source": {
+        "wellheads": "GDR 1358, Utah FORGE Well and Seismic Locations (GPS survey of the FORGE wells)",
+        "derivation": "the mean of the named wellheads' eastings and northings, in the project frame"
+      },
+      "acquisition": {
+        "wells": "58-32, 16A(78)-32, 56-32, 78-32, 78B-32",
+        "wells_file": "projects/forge/wells.json",
+        "ground": "the core ground's surface at the point, -1.608 m scene-local"
+      }
+    }
+  ]
+}

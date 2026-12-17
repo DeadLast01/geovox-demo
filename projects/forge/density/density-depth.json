@@ -1,0 +1,443 @@
+{
+  "_comment": "Baked by bake/bake_density.py from projects/forge/density.json and the files it pins. Do not edit.",
+  "type": "volume-slice",
+  "id": "density-depth",
+  "name": "Density: depth slice",
+  "crs_note": "Positions given by the authors in EPSG:26912 (NAD83 UTM Zone 12N) and NAVD88, the scene's own, shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -3600.99,
+      -3137.91,
+      -3004.77
+    ],
+    "max": [
+      4799.01,
+      2162.09,
+      355.23
+    ]
+  },
+  "volume": {
+    "asset": "density.u8",
+    "encoding": "uint8",
+    "width": 112,
+    "height": 106,
+    "depth": 168,
+    "layout": "x = depth node from the top (fastest), y = north node, z = east node",
+    "codes": "0 not drawn (above the ground, or no model cell); 1 to 255 linear over the ramp domain",
+    "corners": [
+      [
+        -3600.99,
+        -3137.91
+      ],
+      [
+        4799.01,
+        -3137.91
+      ],
+      [
+        -3600.99,
+        2162.09
+      ],
+      [
+        4799.01,
+        2162.09
+      ]
+    ],
+    "corners_order": "[first east, first north], [last east, first north], [first east, last north], [last east, last north], at texel edges",
+    "top_z": 355.23,
+    "bottom_z": -3004.77
+  },
+  "slice": {
+    "axis": "depth",
+    "label": "Slice position",
+    "steps": [
+      "2025 m above sea level",
+      "1995 m above sea level",
+      "1965 m above sea level",
+      "1935 m above sea level",
+      "1905 m above sea level",
+      "1875 m above sea level",
+      "1845 m above sea level",
+      "1815 m above sea level",
+      "1785 m above sea level",
+      "1755 m above sea level",
+      "1725 m above sea level",
+      "1695 m above sea level",
+      "1665 m above sea level",
+      "1635 m above sea level",
+      "1605 m above sea level",
+      "1575 m above sea level",
+      "1545 m above sea level",
+      "1515 m above sea level",
+      "1485 m above sea level",
+      "1455 m above sea level",
+      "1425 m above sea level",
+      "1395 m above sea level",
+      "1365 m above sea level",
+      "1335 m above sea level",
+      "1305 m above sea level",
+      "1275 m above sea level",
+      "1245 m above sea level",
+      "1215 m above sea level",
+      "1185 m above sea level",
+      "1155 m above sea level",
+      "1125 m above sea level",
+      "1095 m above sea level",
+      "1065 m above sea level",
+      "1035 m above sea level",
+      "1005 m above sea level",
+      "975 m above sea level",
+      "945 m above sea level",
+      "915 m above sea level",
+      "885 m above sea level",
+      "855 m above sea level",
+      "825 m above sea level",
+      "795 m above sea level",
+      "765 m above sea level",
+      "735 m above sea level",
+      "705 m above sea level",
+      "675 m above sea level",
+      "645 m above sea level",
+      "615 m above sea level",
+      "585 m above sea level",
+      "555 m above sea level",
+      "525 m above sea level",
+      "495 m above sea level",
+      "465 m above sea level",
+      "435 m above sea level",
+      "405 m above sea level",
+      "375 m above sea level",
+      "345 m above sea level",
+      "315 m above sea level",
+      "285 m above sea level",
+      "255 m above sea level",
+      "225 m above sea level",
+      "195 m above sea level",
+      "165 m above sea level",
+      "135 m above sea level",
+      "105 m above sea level",
+      "75 m above sea level",
+      "45 m above sea level",
+      "15 m above sea level",
+      "15 m below sea level",
+      "45 m below sea level",
+      "75 m below sea level",
+      "105 m below sea level",
+      "135 m below sea level",
+      "165 m below sea level",
+      "195 m below sea level",
+      "225 m below sea level",
+      "255 m below sea level",
+      "285 m below sea level",
+      "315 m below sea level",
+      "345 m below sea level",
+      "375 m below sea level",
+      "405 m below sea level",
+      "435 m below sea level",
+      "465 m below sea level",
+      "495 m below sea level",
+      "525 m below sea level",
+      "555 m below sea level",
+      "585 m below sea level",
+      "615 m below sea level",
+      "645 m below sea level",
+      "675 m below sea level",
+      "705 m below sea level",
+      "735 m below sea level",
+      "765 m below sea level",
+      "795 m below sea level",
+      "825 m below sea level",
+      "855 m below sea level",
+      "885 m below sea level",
+      "915 m below sea level",
+      "945 m below sea level",
+      "975 m below sea level",
+      "1005 m below sea level",
+      "1035 m below sea level",
+      "1065 m below sea level",
+      "1095 m below sea level",
+      "1125 m below sea level",
+      "1155 m below sea level",
+      "1185 m below sea level",
+      "1215 m below sea level",
+      "1245 m below sea level",
+      "1275 m below sea level",
+      "1305 m below sea level"
+    ],
+    "initial": 55,
+    "position_template": "This slice is drawn at {step}."
+  },
+  "style": {
+    "ramp": {
+      "stops": [
+        {
+          "at": 0.0,
+          "colour": "#053061"
+        },
+        {
+          "at": 0.1,
+          "colour": "#2166ac"
+        },
+        {
+          "at": 0.2,
+          "colour": "#4393c3"
+        },
+        {
+          "at": 0.3,
+          "colour": "#92c5de"
+        },
+        {
+          "at": 0.4,
+          "colour": "#d1e5f0"
+        },
+        {
+          "at": 0.5,
+          "colour": "#f7f7f7"
+        },
+        {
+          "at": 0.6,
+          "colour": "#fddbc7"
+        },
+        {
+          "at": 0.7,
+          "colour": "#f4a582"
+        },
+        {
+          "at": 0.8,
+          "colour": "#d6604d"
+        },
+        {
+          "at": 0.9,
+          "colour": "#b2182b"
+        },
+        {
+          "at": 1.0,
+          "colour": "#67001f"
+        }
+      ],
+      "nodataColour": "#8a8a8a",
+      "domain": [
+        2.4,
+        2.7
+      ]
+    }
+  },
+  "legend": {
+    "rampName": "ColorBrewer RdBu, reversed: blue low density, red high",
+    "units": "g/cm3",
+    "transform": "linear",
+    "data": {
+      "min": 2.2,
+      "max": 2.86
+    },
+    "notes": [
+      "The report colours its density models with warm colours high and cool colours low; red reads as dense here as it reads as a high Bouguer anomaly on the gravity stations, the same ramp from the same file.",
+      "Centred on 2.55 g/cm3, the report's terrain correction density, which it calls a good approximation of the average density of the model volume; it lies between the inversion's starting densities, 2.42 for basin fill and 2.65 for granitoid basement. A diverging ramp needs a meaningful centre (Crameri et al., 2020). The ramp runs 2.40 to 2.70 g/cm3, the same distance either side of 2.55.",
+      "The ends: the bottom colour means 2.40 or less (82711 drawn cells are below 2.40); the top colour means 2.70 or more (35652 are above 2.70)."
+    ],
+    "nodataStatement": "Base cells above the ground, or in no model cell, are not drawn. The declared no-value colour never appears."
+  },
+  "display_notes": [
+    "Data: Utah FORGE: 3D Gravity Data, GDR 1144, DOI 10.15121/1542061, CC BY 4.0; Christian Hardwick (Utah Geological Survey) and Jeff Witter (Innovate Geothermal Ltd.)."
+  ],
+  "card_numbers": {
+    "cells": 268773,
+    "levels": [
+      179831,
+      73216,
+      15726
+    ],
+    "base_mesh": [
+      168,
+      106,
+      112
+    ],
+    "base_cells": 1994496,
+    "covered": 1772023,
+    "drawn": 1772022,
+    "cropped": 1,
+    "below_ground_no_cell": 40868,
+    "not_drawn": 222474,
+    "strip_empty": 19008,
+    "strip_north_m": [
+      4265100,
+      4265200
+    ],
+    "strip_top_m": 600,
+    "model_top_below_ground_median_m": 15.8,
+    "drawn_min": 2.2,
+    "drawn_max": 2.86,
+    "domain": [
+      2.4,
+      2.7
+    ],
+    "centre": 2.55,
+    "level_g_cm3": 0.0012,
+    "below_domain": 82711,
+    "above_domain": 35652,
+    "misfit": {
+      "stations": 323,
+      "min_mgal": -0.06,
+      "max_mgal": 0.06,
+      "rms_mgal": 0.0301
+    },
+    "boundary": {
+      "surface": "top-granitoid",
+      "vertices": 17808,
+      "window_m": 45,
+      "contrast": {
+        "-120": 0.004,
+        "-60": 0.037,
+        "-30": 0.124,
+        "0": 0.161,
+        "30": 0.148,
+        "60": 0.079,
+        "120": 0.011
+      },
+      "columns": 15450,
+      "median_offset_m": 2.4,
+      "within_cell_share": 0.596
+    },
+    "tie": [
+      {
+        "well": "Well 58-32",
+        "pick_ft": 3153.6,
+        "elevation_m": 723.6,
+        "at": 2.42,
+        "above": 2.42,
+        "below": 2.42,
+        "first_dense_below_m": 63.6
+      },
+      {
+        "well": "Well 58-32",
+        "pick_ft": 3154.1,
+        "elevation_m": 723.4,
+        "at": 2.42,
+        "above": 2.42,
+        "below": 2.42,
+        "first_dense_below_m": 63.4
+      },
+      {
+        "well": "Well 16A(78)-32",
+        "pick_ft": 4521.3,
+        "elevation_m": 271.9,
+        "at": 2.43,
+        "above": 2.43,
+        "below": 2.43,
+        "first_dense_below_m": 151.9
+      },
+      {
+        "well": "Well 56-32",
+        "pick_ft": 3078.6,
+        "elevation_m": 723.3,
+        "at": 2.43,
+        "above": 2.42,
+        "below": 2.43,
+        "first_dense_below_m": 63.3
+      },
+      {
+        "well": "Well 78-32",
+        "pick_ft": 2579.7,
+        "elevation_m": 915.6,
+        "at": 2.43,
+        "above": 2.43,
+        "below": 2.43,
+        "first_dense_below_m": 135.6
+      },
+      {
+        "well": "Well 78-32",
+        "pick_ft": 2645.2,
+        "elevation_m": 895.7,
+        "at": 2.43,
+        "above": 2.43,
+        "below": 2.43,
+        "first_dense_below_m": 115.7
+      },
+      {
+        "well": "Well 78B-32",
+        "pick_ft": 2619.6,
+        "elevation_m": 907.2,
+        "at": 2.43,
+        "above": 2.43,
+        "below": 2.43,
+        "first_dense_below_m": 67.2
+      },
+      {
+        "well": "Well 78B-32",
+        "pick_ft": 2639.6,
+        "elevation_m": 901.1,
+        "at": 2.43,
+        "above": 2.43,
+        "below": 2.43,
+        "first_dense_below_m": 61.1
+      }
+    ],
+    "granite_below_contacts_m": [
+      50.8,
+      212.7
+    ]
+  },
+  "provenance": [
+    {
+      "input": "Density model",
+      "provenance": "interpreted",
+      "source": {
+        "title": "Utah FORGE: 3D Gravity Data",
+        "authors": "Christian Hardwick (Utah Geological Survey) and Jeff Witter (Innovate Geothermal Ltd.)",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1144",
+        "data date": "24 June 2019 (the README's date)",
+        "doi": "10.15121/1542061",
+        "license": "CC BY 4.0",
+        "report": "Witter, J., Utah FORGE 3D Gravity Modelling Report, May 2019 (in the zip)",
+        "file": "UtahFORGE_1_Original_Top_Granite_Density_Model.csv, density model 1 (the original top of granite), in FORGE_3D_gravity (1).zip"
+      },
+      "acquisition": {
+        "method": "A 3D inversion of the complete Bouguer anomaly at 323 gravity stations, on an octree mesh made with the SimPEG code, with the top of the granitoid basement held fixed.",
+        "model": "Model 1, the inversion with the original top of granite. Model 2 (the modified top of granite) is not drawn. The README: \"The modified basement model is a TEST case in this layer-cake model and should not be taken as a final model/interpretation.\"",
+        "mesh": "The report: a mesh of cells 50 m by 50 m by 30 m, then an octree by SimPEG: \"For depths 0-300 m, the model cells are 30 m thick; from 300-1200 m depth, the model cells are 60 m thick; and at even greater depths, the model cells are 120 m thick.\" The file's 268773 cell centres show cells of 50 by 50 by 30 m (179831), 100 by 100 by 60 m (73216) and 200 by 200 by 120 m (15726): the octree grows across as well as down. Each cell's size is read from its centre, and the cells fill the mesh with no overlap. Along the north edge, N 4265100 to 4265200 m, the file has no cells below 600 m elevation, so none is drawn there.",
+        "resampling": "Drawn on the report's base mesh, 168 by 106 by 112 cells of 50 by 50 by 30 m: each takes the density of the one model cell it lies in, with no interpolation, so a 200 by 200 by 120 m cell is drawn as the 64 base cells it is made of.",
+        "crop": "1772022 of 1994496 base cells are drawn. Cut at the scene's ground, a model cell's base cell with its centre above it: 1. Below the ground with no model cell, so not drawn: 40868, under the model's own top, which runs a median 15.8 m below the scene's ground, and in the north strip.",
+        "boundary": "The inversion held a top-of-basement surface fixed. The report: \"This top-of-basement geologic horizon was downloaded from the Utah FORGE website\" (its address is in the report) and \"For the geophysical inversion modelling, we utilized this top-of-basement geologic horizon as a fixed constraint.\" It is GDR 1107's granite top, the scene's own: across its 17808 vertices in the model, the density 45 m below the surface minus 45 m above it is 0.161 g/cm3, against 0.124 30 m deeper and 0.148 30 m shallower, and in 15450 columns the model's sharpest step sits a median 2.4 m from it. That surface lies 50.8 to 212.7 m below every drilled contact (ledger item 293, BD6), so the model's step from basin fill to basement lies below them too.",
+        "tie check": "At each drilled contact as the scene's wells have it, at the pick's depth straight down below ground: Well 58-32, its contact 3153.6 ft below ground (723.6 m elevation): 2.42 g/cm3 at it, 2.42 g/cm3 60 m above and 2.42 g/cm3 60 m below; the model first reaches 2.55 g/cm3 63.6 m below it; Well 58-32, its contact 3154.1 ft below ground (723.4 m elevation): 2.42 g/cm3 at it, 2.42 g/cm3 60 m above and 2.42 g/cm3 60 m below; the model first reaches 2.55 g/cm3 63.4 m below it; Well 16A(78)-32, its contact 4521.3 ft below ground (271.9 m elevation): 2.43 g/cm3 at it, 2.43 g/cm3 60 m above and 2.43 g/cm3 60 m below; the model first reaches 2.55 g/cm3 151.9 m below it; Well 56-32, its contact 3078.6 ft below ground (723.3 m elevation): 2.43 g/cm3 at it, 2.42 g/cm3 60 m above and 2.43 g/cm3 60 m below; the model first reaches 2.55 g/cm3 63.3 m below it; Well 78-32, its contact 2579.7 ft below ground (915.6 m elevation): 2.43 g/cm3 at it, 2.43 g/cm3 60 m above and 2.43 g/cm3 60 m below; the model first reaches 2.55 g/cm3 135.6 m below it; Well 78-32, its contact 2645.2 ft below ground (895.7 m elevation): 2.43 g/cm3 at it, 2.43 g/cm3 60 m above and 2.43 g/cm3 60 m below; the model first reaches 2.55 g/cm3 115.7 m below it; Well 78B-32, its contact 2619.6 ft below ground (907.2 m elevation): 2.43 g/cm3 at it, 2.43 g/cm3 60 m above and 2.43 g/cm3 60 m below; the model first reaches 2.55 g/cm3 67.2 m below it; Well 78B-32, its contact 2639.6 ft below ground (901.1 m elevation): 2.43 g/cm3 at it, 2.43 g/cm3 60 m above and 2.43 g/cm3 60 m below; the model first reaches 2.55 g/cm3 61.1 m below it.",
+        "starting": "The report: \"we selected 2.42 g/cm 3 as the average starting density of the basin fill materials and 2.65 g/cm 3 as the average starting density of the granitoid basement rocks.\"",
+        "misfit": "At the 323 stations of the model's misfit file: -0.06 to 0.06 mGal, RMS 0.0301 mGal (values given to 0.01 mGal). The report: \"the RMS misfit is 0.0298 mGal for Model #1\".",
+        "levels": "Drawn in 255 levels (8-bit) from 2.40 to 2.70 g/cm3, 0.0012 g/cm3 a level. The file gives densities to 0.01 g/cm3, 2.2 to 2.86 drawn. Inside the ramp every drawn level rounds back to its cell's density exactly. The bottom colour means 2.40 or less (82711 drawn cells are below 2.40) and the top colour 2.70 or more (35652 are above 2.70).",
+        "non-uniqueness": "The report: \"Non-uniqueness is an unavoidable problem in geophysical modelling, so no model is a 100% correct representation of reality.\" This is one model.",
+        "datum": "The report: \"All 3D modelling and analysis for this project were performed in UTM NAD83 zone 12 coordinate system and datum. NAVD88 was used as the vertical datum.\" The scene's own; no transform, only the origin subtracted."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": {
+              "minM": 50,
+              "maxM": 200
+            },
+            "renderedM": {
+              "minM": 50,
+              "maxM": 200
+            }
+          },
+          {
+            "axis": "vertical",
+            "sourceM": {
+              "minM": 30,
+              "maxM": 120
+            },
+            "renderedM": {
+              "minM": 30,
+              "maxM": 120
+            }
+          }
+        ],
+        "note": "The model's cells are 50 to 200 m across and 30 to 120 m thick, and each is drawn at its own size: the texel on screen is one 50 by 50 by 30 m base cell, so a large cell shows as many texels of one density, not as finer detail."
+      }
+    }
+  ]
+}

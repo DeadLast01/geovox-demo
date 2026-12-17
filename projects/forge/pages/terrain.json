@@ -1,0 +1,1180 @@
+{
+  "_comment": "Deck page 2 of 19, milestone 6 turn 118 MK3 (ledger 345 MJ1, MJ2). THE PAGE OF THE GROUP \"Terrain\" (MJ2): its 2 layer(s) shown, with the terrain. ITS TITLE AND DESCRIPTION are milestone 6 turn 144's (XT7, ledger 371 XS9; James 2026-11-10 14:39: \"Terrain and imagery will be cut ... The sources can be sited\", \"Yes the shorter version\"; 14:42; 14:49: \"yes happy with those\"): \"Geologic setting\", and two paragraphs, the second saying that each step dims the ground outside the area it describes, which is this page's disclosure of its steps' spotlights. Both are verbatim from docs/m6_turn144_pages_spotlight_brief.md; tests/page2Steps.test.ts holds them to it. Until then the title was \"Terrain and imagery\" and the description the approved doc's (docs/m6_page_descriptions_2026-11-05.md, page 2, approved by James 2026-11-05 12:55), which is marked superseded for this page. The page's id, its source and its camera are unchanged; tests/deck.test.ts still holds its source to that doc. SINCE MILESTONE 6 TURN 158 KN6a (ledger 385 KA8 (a) and (b); JAMES 2026-11-12, his PDF of comments on section 2): THE TITLE IS \"Geologic Setting\" and THE DESCRIPTION IS XS9's FIRST PARAGRAPH ALONE, unchanged; its second paragraph, \"Each step dims the ground outside the area it describes.\", and the blank line before it are removed. docs/m6_turn144_pages_spotlight_brief.md is SUPERSEDED for the title and that paragraph by this ruling; tests/page2Steps.test.ts holds both to docs/m6_turn158_sections12_brief.md, verbatim. SINCE MILESTONE 6 TURN 306 AQOO2 (ledger 531 AQNN2; JAMES 2026-12-11 14:36 to 14:51, ruling chat's sections one by one, then \"ok yes i agree\" to the rest): this page's words, its description where it has one and every step's title and text, are the approved copy of 11 Dec 2026, docs/copy_final_2026-12-11.md, held by tests/copyTurn306.test.ts. Words quoted in this file's older comments, and any test or brief those comments name as holding the words, are superseded where they differ. Sources, views, cameras and layers are unchanged.",
+  "id": "page-terrain",
+  "_layerFadeSeconds_comment": "SINCE MILESTONE 6 TURN 301 APZZ2 (ledger 526 APYY2, R5; JAMES 2026-12-09 12:19 \"just whereever we are switching from terrain to contours just make sure there is an opacity transion and it doens just switch\"): THE GROUND AND THE CONTOURS CROSS, NEVER CUT. In Presentation, where a trip arriving at any view of this page (a step, a page, a jump or Previous) shows or hides the ground, its ring or the ground contours, the one fades out from its weight to 0 and the other in from 0 to its weight over 1.0 s, from the trip's start. None under reduced motion, none on a placed arrival; Browse cuts, as before.",
+  "layerFadeSeconds": {"ground": 1, "ground-ring": 1, "ground-contours": 1},
+  "title": "Geologic Setting",
+  "description": "FORGE sits on the alluvial plain at the western foot of the Mineral Mountains, above granite extending west beneath the valley fill. That buried granite is the reservoir rock. The following steps highlight its surrounding structure: the range front, the faults isolating FORGE from Roosevelt Hot Springs next door, and young volcanic rock along the range.",
+  "_legend_comment": "Milestone 6 turn 158 KN6b (ledger 385 KA8 (c); JAMES 2026-11-12, his PDF of comments on section 2, and \"Panel, under paragraph\"): THE LEGEND under the description in the Description panel, one row per layer named here while the view shows it, each with the layer's own drawn colour (read from its style; the points of interest their own dot) and its name. On this page that is the two faults where a step shows them (2.3, 2.4) and the points of interest as \"Place\" at every step; the page itself shows none of them, so it has no legend. The steps take these rows. SINCE MILESTONE 6 TURN 163 GW3b (ledger 390 GV3 (b); JAMES 2026-11-13: \"'Place' never needs to be included on the legend\"): THE POINTS OF INTEREST'S \"Place\" ROW IS REMOVED; no legend lists a place, and the steps that show only the labels (2.1, 2.2, 2.5, 2.6) have no legend. SINCE MILESTONE 6 TURN 159 MW4b (ledger 386 MV4 (f)): \"Alluvial plain\" IS LISTED FIRST, its patch the fill's own colour; the page itself shows the plain, so the page itself now has a legend, of that one row; the steps hide the plain, so their rows are as they were. SINCE MILESTONE 6 TURN 177 (ledger 404 ABI4, ABI5, ABI8): the granite outcrop, the rhyolites and Roosevelt Hot Springs are rows too, each shown where a step shows it (the style guide's section 5: a step lists what is on screen); the 175 C isotherm, which 2.6 shows, is in no legend group, so it has no row (ABK27). SINCE MILESTONE 6 TURN 240 AJR5 (ledger 467 AJQ5): the ground contours' row last, drawn with a switch on every view, as the page and every step show the layer.",
+  "legend": [
+    {
+      "layer": "alluvial-plain"
+    },
+    {
+      "layer": "granite-outcrop"
+    },
+    {
+      "layer": "rhyolite-flows-domes"
+    },
+    {
+      "layer": "opal-mound-fault"
+    },
+    {
+      "layer": "negro-mag-fault"
+    },
+    {
+      "layer": "roosevelt-hot-springs"
+    },
+    {
+      "layer": "isotherm-175c"
+    },
+    {
+      "layer": "ground-contours"
+    }
+  ],
+  "_steps_comment": "Turn 129 TX4 (ledger 356 TV5, James 2026-11-06 15:26, texts approved; cameras chat's, checked on cac8d33): page 2's six steps, in place of its lookAt (TV4). Each title is that brief's, verbatim (docs/m6_turn129_points_of_interest_brief.md, TV5). EACH TEXT AND SOURCE is milestone 6 turn 144's (XT7, ledger 371 XS9, James 2026-11-10), verbatim from docs/m6_turn144_pages_spotlight_brief.md, replacing turn 129's; tests/page2Steps.test.ts holds the titles and cameras to the one brief and the texts and sources to the other. No figure in them is computed by the bake: each is the cited source's. 2.3 and 2.4 turn the X-ray on and show the two faults. Each step's label was the point of interest it emphasised (TX5, TV6); SINCE MILESTONE 6 TURN 163 GW5d (ledger 390 GV5 (b); JAMES 2026-11-13 12:34, \"go with your lean\"; docs/MAP_FEATURES_STYLE.md section 4, audit A9) NO STEP EMPHASISES ONE: every label is drawn in one style on 2.1 to 2.6, as turn 158 KA5 (e) made it for 1.1 to 1.5; each step still names its place by its spotlight and its labels list. The points of interest are shown by every step and hidden on the page itself, where at the overview's camera the six clump into one unreadable knot (turn 131 UH2, ledger 358 UG2). EACH STEP'S SPOTLIGHT (milestone 6 turn 144 XT3, ledger 371 XS3, XS4 and XS9; James 2026-11-10 14:43: \"When focusing on each area I want spotlight with falloff around the area, while the rest of the map dims\"; 14:59: \"no rectangular light though, stick with a spotlight\"): each step is shown under a round pool of light centred on its own label's point, the ground outside it dimmed to the environment's spotlightDimLevel, never hidden. No size and no point is written here: the scene reads the point from the points of interest and derives the pool from the step's camera, its radius a quarter of the ground width the camera shows at its target, to the next whole 100 m, its falloff a third of that, to the next whole 100 m. 2.3 and 2.4, the two faults, are marked wide and take 0.4 of the width. The page itself was in full light until milestone 6 turn 159 MW4b; it is now lit by its own pool, shaped to the alluvial plain (the page's spotlight, below).",
+  "steps": [
+    {
+      "id": "2.1",
+      "_fillOpacity_comment": "MILESTONE 6 TURN 194 ADU8 (ledger 421 ADT8; JAMES 2026-11-19 13:07: \"for 2.1 can we increase the contrast of the granite outcrop? you have to look pretty hard to see what is being shown.\"): THE GRANITE OUTCROP'S FILL DRAWN AT 0.70 ON THIS STEP, where its descriptor's own is 0.45 (unchanged, no rebake; 0.45 on every other view); the colour #d6c9b0 unchanged. By the step's own fillOpacity, eased within the page over the view's time. Chat's numbers (0.70 on 2.1, 0.56 on 2.2, subtler), JAMES'S TO TUNE BY EYE: change them here and publish. No card states the fill's opacity.",
+      "fillOpacity": {
+        "granite-outcrop": 0.70
+      },
+      "_place_comment": "SINCE MILESTONE 6 TURN 175 ABD8 (ledger 402 ABC14; JAMES 2026-11-16 06:10: \"Can we zoom out to here for the range front section. This should probably be 2.1\"): THIS STEP AND THE OTHER OF THE FIRST TWO CHANGED PLACES, each keeping everything of its own (title, text, sources, photos, camera and so its track, layers, labels, pool); only the id follows the place. What the comments in this step say of '2.1' or '2.2' describes the order before turn 175.",
+      "title": "The range front",
+      "text": "At the western range front, granite meets valley fill at the surface along an old fault, inactive for more than six million years, dipping about 20 to 35° west beneath the site. No other faults are known here, fault scarps and faceted spurs are absent, and no earthquakes were recorded beneath the site from 1965 to 2012. DOE required that low seismic hazard and low induced-seismicity risk. Shown here as the mapped contact between granite and valley fill.",
+      "_source_comment": "SINCE MILESTONE 6 TURN 172 AAS3e (ledger 399 AAR3 (e)): the text gains one sentence at its end, verbatim from that brief (chat's; JAMES 2026-11-14 17:26 approved the line), and the list gains the geology map the step's line is drawn from, last, in the deck's own form for a GDR dataset (page 9's GDR 1255 entry), its title linked to its DOI, title and DOI as docs/m6_fetch_gdr1034_manifest.json records them; the brief asked for it \"as 2.4's names it\", but 2.4 names no geology map entry (turn 172 AAU53). tests/page2Steps.test.ts holds both. SINCE MILESTONE 6 TURN 164 DW6 (c) (ledger 391 DV6 (c); JAMES 2026-11-13 19:11: \"Why is the white text not a link?\"): the entry that cites the Utah FORGE Phase 2B Final Topical Report links its title, in the entry's own words, to the report's DOI on the Geothermal Data Repository (submission 1038), DOI 10.15121/1530547, as its resolver address; its text is unchanged (a string source became a one-entry list to carry the link). tests/phase2bLink.test.ts holds it. Milestone 6 turn 163 GW6c (ledger 390 GV6 (c)): A LIST SINCE THIS TURN, the step's own source (turn 144's, unchanged) and then the chapter's own bibliographic citation, verbatim from its PDF (UGS MP 169-B), its DOI linked to itself. tests/page2Steps.test.ts holds both.",
+      "source": [
+        {
+          "text": "Phase 2B report, sections I and II.1.",
+          "links": [
+            {
+              "text": "Phase 2B report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        },
+        {
+          "text": "Knudsen, T., Kleber, E., Hiscock, A., and Kirby, S.M., 2019, Quaternary geology of the Utah FORGE site and vicinity, Millard and Beaver Counties, Utah, in Allis, R., and Moore, J.N., editors, Geothermal characteristics of the Roosevelt Hot Springs system and adjacent FORGE EGS site, Milford, Utah: Utah Geological Survey Miscellaneous Publication 169-B, 21 p., 2 appendices, https://doi.org/10.34191/MP-169-B.",
+          "links": [
+            {
+              "text": "https://doi.org/10.34191/MP-169-B",
+              "url": "https://doi.org/10.34191/MP-169-B"
+            }
+          ]
+        },
+        {
+          "text": "GDR 1034, Utah FORGE: Geology Map and GIS Data (Kirby and others, 2018; DOI 10.15121/1452761).",
+          "links": [
+            {
+              "text": "Utah FORGE: Geology Map and GIS Data",
+              "url": "https://doi.org/10.15121/1452761"
+            }
+          ]
+        }
+      ],
+      "_photos_comment": "Milestone 6 turn 163 GW6c (ledger 390 GV6; JAMES 2026-11-13 11:10: \"If photos are included with any reports for Utah FORGE consider them available for use\", \"with credit\"; 11:34 his picks; 11:36 \"Approve\" of every caption and credit): THIS STEP'S PHOTO FROM UTAH GEOLOGICAL SURVEY MISCELLANEOUS PUBLICATION 169 (Allis and Moore, editors, 2019), the PDF's own image resized and nothing else (its provenance file, beside it); its description and credit verbatim from docs/m6_turn163_sections12_photos_brief.md, the publication's name in the credit linked to its chapter's DOI, and the chapter's own bibliographic citation, verbatim from its PDF, added to the step's Sources with its DOI linked. Shown as turn 161's photo is: a thumbnail over the scene that opens the larger image, its description and its credit; between steps the photos cross-fade (GW6b). tests/page2Steps.test.ts holds them. SINCE MILESTONE 6 TURN 174 AAZ5 (ledger 401 AAY8; JAMES 2026-11-16 05:34, \"approve\", on chat's wording of 15 Nov): THE DESCRIPTION is that turn's brief's, verbatim; its credit and links unchanged. Turn 172's AAS4 closed by it.",
+      "photos": [
+        {
+          "id": "mp169b-fig17-range-front-scarp",
+          "files": {
+            "thumbnail": "../photos/mp169b-fig17-range-front-scarp-320.jpg",
+            "image": "../photos/mp169b-fig17-range-front-scarp-1600.jpg",
+            "provenance": "../photos/mp169b-fig17-range-front-scarp.provenance.json"
+          },
+          "description": "A low fault scarp, under 5 m high, on the alluvial fans north of Ranch Canyon, 2 km out from the Mineral Mountains range front behind it. View to the southeast, September 2017.",
+          "credit": "Photo: Knudsen and others, 2019, Utah Geological Survey Miscellaneous Publication 169-B, Fig. 17",
+          "links": [
+            {
+              "text": "Utah Geological Survey Miscellaneous Publication 169-B",
+              "url": "https://doi.org/10.34191/MP-169-B"
+            }
+          ]
+        }
+      ],
+      "_camera_comment": "SINCE MILESTONE 6 TURN 178 ABM6 (ledger 405 ABL6; JAMES 2026-11-16 14:49: \"the camera distance for 2 -> 2.1 can stay the same, just the focus should switch tho the geographic center of the range front\"): THIS STEP'S CAMERA IS PAGE 2'S OWN, MOVED: its offset from its target is page 2's, (-30511, -4857, 17837), so its distance from the target, its height above it and its view direction (the track's radius, 30,895 m, its angle and its bearing) are page 2's, and its target is the middle of the range front layer's own bounding box as loaded, on the ground there (cameraTarget below; resolveCameraTargets aims it at load, the offset kept). The target written here is that middle and ground height in whole metres, [4167, -4541, 286], read from rangefront/range-front.json and the core ground; the camera is moved to the box's exact middle at load. So 2 to 2.1 is a pan under the trip limits. Its floor is its own camera's height as resolved (a step's floor, YW9, turn 177 ABK31). tests/page2Cameras.test.ts holds the offset equal to page 2's. THIS SUPERSEDES JAMES'S 13:28 VIEW of turn 177 ABJ8 (ledger 404 ABI9), [-21672, -250, 14017] at [3350, -4182, -1851], which the text below describes; it is kept here as superseded, not cut. SINCE MILESTONE 6 TURN 177 ABJ8 (ledger 404 ABI9; JAMES 2026-11-16 13:28, his \"This camera\" view on 97295bc: \"2.1 should be zoomed out to here\"): THIS STEP'S CAMERA IS JAMES'S, exactly as he gave it, at exaggeration 1; its track is derived from it as every view's is (turn 175 ABC7).",
+      "camera": {
+        "position": [
+          -26344,
+          -9398,
+          18123
+        ],
+        "target": [
+          4167,
+          -4541,
+          286
+        ]
+      },
+      "_cameraTarget_comment": "Milestone 6 turn 178 ABM6 (ledger 405 ABL6): the range front layer by its id; its box's middle on the ground is the target, read from what loaded (turn 177 ABJ7a's step form), never typed.",
+      "cameraTarget": {
+        "layer": "range-front"
+      },
+      "layers": {
+        "range-front": {
+          "visible": true
+        },
+        "granite-outcrop": {
+          "visible": true
+        },
+        "points-of-interest": {
+          "visible": true
+        },
+        "alluvial-plain": {
+          "visible": false
+        }
+      },
+      "labels": [
+        "granite",
+        "range-front",
+        "negro-mag-fault",
+        "blundell-plant",
+        "bailey-ridge",
+        "milford"
+      ],
+      "_labelPriority_comment": "MILESTONE 6 TURN 178 ABM5 (ledger 405 ABL5; JAMES 2026-11-16 13:28 \"a.\"): THE LABELS THIS STEP'S TEXT NAMES, by id, in the order it names them: where two labels collide on screen these win, after the step's emphasised label (none here) and before the rest (src/ui/labelCollisions.ts). Chosen by Code from the text, never matched at run time. The text names the range front (the mapped contact) first, then the granite. SINCE MILESTONE 6 TURN 237 AJI7 (ledger 464 AJH7; JAMES 2026-11-26 15:34, chat's lean): \"opal-mound-fault\" is left off this step's labels, so \"Blundell, 38 MW\" shows and \"Opal Mound fault\" does not at every size and bearing; the two names collide here and which won depended on the window (turn 232 measured 1,280 by 720 alone; the turn's record). The step's text does not name either.",
+      "labelPriority": [
+        "range-front",
+        "granite"
+      ],
+      "_spotlight_comment": "SINCE MILESTONE 6 TURN 172 AAS3d (ledger 399 AAR3 (d)): THE POOL FOLLOWS THE LINE, not a circle round a point: shaped to the range front layer's outline (its descriptor's outline: the westernmost and easternmost of the line's vertices about eight northings, widened by 250 m), full light inside it, falling to the floor across falloffM beyond it. The 1,000 m falloff and the layer's 250 m widening are Code's starting numbers, JAMES'S TO TUNE. Until then the pool was round, about the points of interest's range front point ({\"label\": \"range-front\"}).",
+      "spotlight": {
+        "area": "range-front",
+        "falloffM": 1000
+      }
+    },
+    {
+      "id": "2.1.1",
+      "_comment": "A HIDDEN CAPTURE STEP (milestone 6 turn 308 AQXX2; JAMES 2026-12-14 12:36: \"I had an i dead for the opening shot of the video ... it would require a 2.1.1 but only for purposes of me capturing the video and then we will hide it again\"; 12:4x, ruling (d): hidden from Contents and the step arrows, reached only by typing 2.1.1 in the step box, removed when James says so). Step 2.1 copied, its title, text, source, photos, camera and cameraTarget unchanged, with these differences alone: \"hidden\": true (delete that line and the step is an ordinary one); the granite outcrop hidden, and the labels Granite, Range front, Negro Mag fault, Blundell, 38 MW and Bailey Ridge hidden (James's marked screenshot, docs/img/turn308_2-1-1_start_box.png); Milford, which he did not mark, kept. fillOpacity and labelPriority, which name only what is hidden here, left off.",
+      "hidden": true,
+      "title": "The range front",
+      "text": "At the western range front, granite meets valley fill at the surface along an old fault, inactive for more than six million years, dipping about 20 to 35° west beneath the site. No other faults are known here, fault scarps and faceted spurs are absent, and no earthquakes were recorded beneath the site from 1965 to 2012. DOE required that low seismic hazard and low induced-seismicity risk. Shown here as the mapped contact between granite and valley fill.",
+      "source": [
+        {
+          "text": "Phase 2B report, sections I and II.1.",
+          "links": [
+            {
+              "text": "Phase 2B report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        },
+        {
+          "text": "Knudsen, T., Kleber, E., Hiscock, A., and Kirby, S.M., 2019, Quaternary geology of the Utah FORGE site and vicinity, Millard and Beaver Counties, Utah, in Allis, R., and Moore, J.N., editors, Geothermal characteristics of the Roosevelt Hot Springs system and adjacent FORGE EGS site, Milford, Utah: Utah Geological Survey Miscellaneous Publication 169-B, 21 p., 2 appendices, https://doi.org/10.34191/MP-169-B.",
+          "links": [
+            {
+              "text": "https://doi.org/10.34191/MP-169-B",
+              "url": "https://doi.org/10.34191/MP-169-B"
+            }
+          ]
+        },
+        {
+          "text": "GDR 1034, Utah FORGE: Geology Map and GIS Data (Kirby and others, 2018; DOI 10.15121/1452761).",
+          "links": [
+            {
+              "text": "Utah FORGE: Geology Map and GIS Data",
+              "url": "https://doi.org/10.15121/1452761"
+            }
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "id": "mp169b-fig17-range-front-scarp",
+          "files": {
+            "thumbnail": "../photos/mp169b-fig17-range-front-scarp-320.jpg",
+            "image": "../photos/mp169b-fig17-range-front-scarp-1600.jpg",
+            "provenance": "../photos/mp169b-fig17-range-front-scarp.provenance.json"
+          },
+          "description": "A low fault scarp, under 5 m high, on the alluvial fans north of Ranch Canyon, 2 km out from the Mineral Mountains range front behind it. View to the southeast, September 2017.",
+          "credit": "Photo: Knudsen and others, 2019, Utah Geological Survey Miscellaneous Publication 169-B, Fig. 17",
+          "links": [
+            {
+              "text": "Utah Geological Survey Miscellaneous Publication 169-B",
+              "url": "https://doi.org/10.34191/MP-169-B"
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "position": [
+          -26344,
+          -9398,
+          18123
+        ],
+        "target": [
+          4167,
+          -4541,
+          286
+        ]
+      },
+      "cameraTarget": {
+        "layer": "range-front"
+      },
+      "layers": {
+        "range-front": {
+          "visible": true
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": true
+        },
+        "alluvial-plain": {
+          "visible": false
+        }
+      },
+      "labels": [
+        "milford"
+      ],
+      "spotlight": {
+        "_comment": "AQXX3, JAMES 2026-12-14 12:36: the box from his first screenshot, widening west to his second over 2 s, 0.5 s after the camera arrives; the record's AQYY1 reads them against the labels.",
+        "boxFrom": [10000, -21800, 20200, 11800],
+        "box": [-2100, -21800, 20200, 11800],
+        "falloffM": 1000,
+        "delaySeconds": 0.5,
+        "boxSeconds": 2
+      },
+      "sun": {
+        "_comment": "AQXX4, JAMES 2026-12-14 12:36, \"cast shadows as if the sun was coming up over the mountains\", rulings (b) and (c): from the east, rising from 2 to 25 degrees over the box's 2 s; intensity 6 brings the box to about 2.1's band's brightness at 25 degrees (the record's brightness reading).",
+        "azimuthDegrees": 90,
+        "elevationDegrees": [2, 25],
+        "intensity": 6
+      }
+    },
+    {
+      "id": "2.2",
+      "_fillOpacity_comment": "MILESTONE 6 TURN 194 ADU8 (ledger 421 ADT8; JAMES 2026-11-19 13:07: \"same for 2.2, subtly though. I like the effect, its just a little hard to see\"): THE GRANITE OUTCROP'S FILL DRAWN AT 0.56 ON THIS STEP, where its descriptor's own is 0.45 (unchanged, no rebake; 0.45 on every other view); the colour #d6c9b0 unchanged. By the step's own fillOpacity, eased within the page over the view's time. Chat's numbers (0.70 on 2.1, 0.56 on 2.2, subtler), JAMES'S TO TUNE BY EYE: change them here and publish. No card states the fill's opacity.",
+      "fillOpacity": {
+        "granite-outcrop": 0.56
+      },
+      "_place_comment": "SINCE MILESTONE 6 TURN 175 ABD8 (ledger 402 ABC14; JAMES 2026-11-16 06:10: \"Can we zoom out to here for the range front section. This should probably be 2.1\"): THIS STEP AND THE OTHER OF THE FIRST TWO CHANGED PLACES, each keeping everything of its own (title, text, sources, photos, camera and so its track, layers, labels, pool); only the id follows the place. What the comments in this step say of '2.1' or '2.2' describes the order before turn 175.",
+      "title": "Granite of the Mineral Mountains",
+      "text": "The range core east of FORGE is exposed granitoid, where surface fracture patterns have been mapped. The same rock continues west beneath the valley fill, dipping shallowly under the Milford basin; well 58-32 intersected it at about 975 m. Hot, crystalline and low in permeability, this buried granite is the host rock DOE required for engineering an EGS reservoir.",
+      "_source_comment": "SINCE MILESTONE 6 TURN 164 DW6 (c) (ledger 391 DV6 (c); JAMES 2026-11-13 19:11: \"Why is the white text not a link?\"): the entry that cites the Utah FORGE Phase 2B Final Topical Report links its title, in the entry's own words, to the report's DOI on the Geothermal Data Repository (submission 1038), DOI 10.15121/1530547, as its resolver address; its text is unchanged (a string source became a one-entry list to carry the link). tests/phase2bLink.test.ts holds it. Milestone 6 turn 161 NW4f (ledger 388 NV5 (c); JAMES 12 Nov, his PDF, 2.1: \"add links to them in Sources\"): A LIST SINCE THIS TURN, the step's own source (turn 144's, unchanged) and then the photo's entry, verbatim from docs/m6_turn161_photo_brief.md, its title linked to the photo's page on Wikimedia Commons and its licence's name to the licence (Creative Commons' recommended attribution, TASL). tests/page2Steps.test.ts holds both.",
+      "source": [
+        {
+          "text": "Phase 2B report, sections I and II.1; Moore et al., 2020.",
+          "links": [
+            {
+              "text": "Phase 2B report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        },
+        {
+          "text": "Photo: Bill Golladay, \"Mineral Mountains near Milford\", Wikimedia Commons, 2017, CC BY-SA 4.0",
+          "links": [
+            {
+              "text": "Mineral Mountains near Milford",
+              "url": "https://commons.wikimedia.org/wiki/File:Mineral_Mountains_near_Milford.jpg"
+            },
+            {
+              "text": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+            }
+          ]
+        },
+        {
+          "text": "Gwynn, M., Allis, R., Hardwick, C., Jones, C., Nielsen, P., and Hurlbut, W., 2019, Compilation of rock properties from FORGE well 58-32, Milford, Utah, in Allis, R., and Moore, J.N., editors, Geothermal characteristics of the Roosevelt Hot Springs system and adjacent FORGE EGS site, Milford, Utah: Utah Geological Survey Miscellaneous Publication 169-L, 36 p., https://doi.org/10.34191/MP-169-L.",
+          "links": [
+            {
+              "text": "https://doi.org/10.34191/MP-169-L",
+              "url": "https://doi.org/10.34191/MP-169-L"
+            }
+          ]
+        }
+      ],
+      "_photos_comment": "SINCE MILESTONE 6 TURN 163 GW6c (ledger 390 GV6 (b)) A SECOND PHOTO FOLLOWS THE FIRST, Gwynn and others' Fig. 11 from UGS MP 169-L, its description and credit verbatim from docs/m6_turn163_sections12_photos_brief.md, and the chapter's citation follows in the Sources; the two thumbnails side by side, each opening its own panel. Milestone 6 turn 161 NW4f (ledger 388 NV3 to NV6; JAMES 12 Nov, his PDF, 2.1: \"If site specific photos of the granitoid exposed at the surface exist, extract them and add them in this area. Add a hover interaction where a panel comes up with a description of the photo\"; 13 Nov 08:18 \"ok sounds good\" to this photo): THIS STEP ALONE NAMES A PHOTO, shown over the scene while 2.1 is the step, as a thumbnail that opens the larger image, its description and its credit. Bill Golladay's \"Mineral Mountains near Milford\" (Wikimedia Commons, 16 October 2017, CC BY-SA 4.0), resized and nothing else (its provenance file, beside it). The description and the credit are verbatim from docs/m6_turn161_photo_brief.md (NV5 (b)). The photo's exact place in the range is not recorded on Commons, so the description says \"near Milford\" and claims no particular outcrop (NV6). tests/page2Steps.test.ts holds them.",
+      "photos": [
+        {
+          "id": "mineral-mountains-near-milford",
+          "files": {
+            "thumbnail": "../photos/mineral-mountains-near-milford-320.jpg",
+            "image": "../photos/mineral-mountains-near-milford-1600.jpg",
+            "provenance": "../photos/mineral-mountains-near-milford.provenance.json"
+          },
+          "description": "Granite crags in the Mineral Mountains near Milford: the core of the range, exposed at the surface. The same granitoid continues west beneath the valley fill under FORGE.",
+          "credit": "Photo: Bill Golladay, 2017, Wikimedia Commons, CC BY-SA 4.0",
+          "links": [
+            {
+              "text": "Wikimedia Commons",
+              "url": "https://commons.wikimedia.org/wiki/File:Mineral_Mountains_near_Milford.jpg"
+            },
+            {
+              "text": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+            }
+          ]
+        },
+        {
+          "id": "mp169l-fig11-granite-outcrop",
+          "files": {
+            "thumbnail": "../photos/mp169l-fig11-granite-outcrop-320.jpg",
+            "image": "../photos/mp169l-fig11-granite-outcrop-1600.jpg",
+            "provenance": "../photos/mp169l-fig11-granite-outcrop.provenance.json"
+          },
+          "description": "Small intrusions of lighter granite and darker diorite in an outcrop about 2.4 miles northeast of well 58-32. Similar variations occur in outcrops across the Mineral Mountains east of FORGE.",
+          "credit": "Photo: Gwynn and others, 2019, Utah Geological Survey Miscellaneous Publication 169-L, Fig. 11",
+          "links": [
+            {
+              "text": "Utah Geological Survey Miscellaneous Publication 169-L",
+              "url": "https://doi.org/10.34191/MP-169-L"
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "position": [
+          -3157,
+          139,
+          4141
+        ],
+        "target": [
+          5000,
+          139,
+          337
+        ]
+      },
+      "layers": {
+        "range-front": {
+          "visible": true
+        },
+        "granite-outcrop": {
+          "visible": true
+        },
+        "points-of-interest": {
+          "visible": true
+        },
+        "alluvial-plain": {
+          "visible": false
+        }
+      },
+      "labels": [
+        "granite",
+        "range-front",
+        "opal-mound-fault",
+        "negro-mag-fault",
+        "blundell-plant",
+        "bailey-ridge",
+        "milford"
+      ],
+      "_labelPriority_comment": "MILESTONE 6 TURN 178 ABM5 (ledger 405 ABL5; JAMES 2026-11-16 13:28 \"a.\"): THE LABELS THIS STEP'S TEXT NAMES, by id, in the order it names them: where two labels collide on screen these win, after the step's emphasised label (none here) and before the rest (src/ui/labelCollisions.ts). Chosen by Code from the text, never matched at run time. The text names the granite of the range.",
+      "labelPriority": [
+        "granite"
+      ],
+      "spotlight": {
+        "label": "granite"
+      }
+    },
+    {
+      "id": "2.3",
+      "title": "Opal Mound fault",
+      "text": "Exposed east of the site, this north-northeast-trending fault acts as a hydraulic barrier. East of it lies the hot, circulating Roosevelt Hot Springs system; west of it, beneath FORGE, heat transfers through the rock by conduction alone. Soil gas surveys detected carbon dioxide and mantle helium east of the fault and none over FORGE. The fault bounds the dry, conductively heated rock and isolates FORGE from the natural hydrothermal system, as DOE required.",
+      "_source_comment": "SINCE MILESTONE 6 TURN 164 DW6 (c) (ledger 391 DV6 (c); JAMES 2026-11-13 19:11: \"Why is the white text not a link?\"): the entry that cites the Utah FORGE Phase 2B Final Topical Report links its title, in the entry's own words, to the report's DOI on the Geothermal Data Repository (submission 1038), DOI 10.15121/1530547, as its resolver address; its text is unchanged (a string source became a one-entry list to carry the link). tests/phase2bLink.test.ts holds it. Milestone 6 turn 163 GW6c (ledger 390 GV6 (c)): A LIST SINCE THIS TURN, the step's own source (turn 144's, unchanged) and then the chapter's own bibliographic citation, verbatim from its PDF (UGS MP 169-B), its DOI linked to itself. tests/page2Steps.test.ts holds both.",
+      "source": [
+        {
+          "text": "Moore et al., 2020; Phase 2B report, sections I and II.1. The fault's modelled surface is shown.",
+          "links": [
+            {
+              "text": "Phase 2B report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        },
+        {
+          "text": "Knudsen, T., Kleber, E., Hiscock, A., and Kirby, S.M., 2019, Quaternary geology of the Utah FORGE site and vicinity, Millard and Beaver Counties, Utah, in Allis, R., and Moore, J.N., editors, Geothermal characteristics of the Roosevelt Hot Springs system and adjacent FORGE EGS site, Milford, Utah: Utah Geological Survey Miscellaneous Publication 169-B, 21 p., 2 appendices, https://doi.org/10.34191/MP-169-B.",
+          "links": [
+            {
+              "text": "https://doi.org/10.34191/MP-169-B",
+              "url": "https://doi.org/10.34191/MP-169-B"
+            }
+          ]
+        }
+      ],
+      "_photos_comment": "Milestone 6 turn 163 GW6c (ledger 390 GV6; JAMES 2026-11-13 11:10: \"If photos are included with any reports for Utah FORGE consider them available for use\", \"with credit\"; 11:34 his picks; 11:36 \"Approve\" of every caption and credit): THIS STEP'S PHOTO FROM UTAH GEOLOGICAL SURVEY MISCELLANEOUS PUBLICATION 169 (Allis and Moore, editors, 2019), the PDF's own image resized and nothing else (its provenance file, beside it); its description and credit verbatim from docs/m6_turn163_sections12_photos_brief.md, the publication's name in the credit linked to its chapter's DOI, and the chapter's own bibliographic citation, verbatim from its PDF, added to the step's Sources with its DOI linked. Shown as turn 161's photo is: a thumbnail over the scene that opens the larger image, its description and its credit; between steps the photos cross-fade (GW6b). tests/page2Steps.test.ts holds them.",
+      "photos": [
+        {
+          "id": "mp169b-fig9-opal-mound-vent",
+          "files": {
+            "thumbnail": "../photos/mp169b-fig9-opal-mound-vent-320.jpg",
+            "image": "../photos/mp169b-fig9-opal-mound-vent-1485.jpg",
+            "provenance": "../photos/mp169b-fig9-opal-mound-vent.provenance.json"
+          },
+          "description": "A spring vent on Opal Mound, where hot water rising along the fault laid down banded opal. View to the south, September 2017.",
+          "credit": "Photo: Knudsen and others, 2019, Utah Geological Survey Miscellaneous Publication 169-B, Fig. 9",
+          "links": [
+            {
+              "text": "Utah Geological Survey Miscellaneous Publication 169-B",
+              "url": "https://doi.org/10.34191/MP-169-B"
+            }
+          ]
+        }
+      ],
+      "_camera_comment": "SINCE MILESTONE 6 TURN 158 KN7a (ledger 385 KA8 (e) and (f); JAMES 2026-11-12, his PDF of comments on section 2): THIS STEP'S CAMERA ORBITS GENTLY ABOUT THE OPAL MOUND FAULT LABEL'S POINT, read from the served points of interest (poi: opal-mound-fault, (2004.78, -1832.596, 123.807)), in whole metres: [2005, -1833, 124]. Its distance and its angle below the horizontal are kept: the position is that target plus the camera's own offset from its target as turn 129's brief gave it ([-3383, 128, 4136] about [2005, -1833, 121]), so [-3383, 128, 4139]. It circles with the page's sequence (orbit: true), at the page's period. NO CAMERA FLOOR on this step (cameraFloor: false), which answers TC24 for 2.3; tests/page2Cameras.test.ts re-derives the camera from the label.",
+      "camera": {
+        "position": [
+          -3383,
+          128,
+          4139
+        ],
+        "target": [
+          2005,
+          -1833,
+          124
+        ]
+      },
+      "xray": true,
+      "_transitionSeconds_comment": "Milestone 6 turn 158 KN7b (ledger 385 KA8 (g); JAMES 2026-11-12: \"The transparency transition from 2.2 -2.3 should happen over .3 seconds\"): THE CHANGE INTO THIS STEP FROM 2.2 AND BACK OUT TO IT TAKES 0.30 s: the X-ray easing in or out (until this turn a cut) and the two faults fading in or out (until this turn they took no fade). A step-level value, read for a change within the page into or out of this step: the step arrived at's first, then the step left's; a change between steps that state none takes the environment's layerFadeSeconds. Under reduced motion and ?still=1 a cut. THIS NUMBER IS JAMES'S TO TUNE: change it here and publish. SINCE MILESTONE 6 TURN 175 (ledger 402 ABC8, kept by ABE17 as a fade James timed for itself): a change between steps that state none runs over the camera's trip time, or the page ease where the trip has no length, in place of layerFadeSeconds.",
+      "transitionSeconds": 0.3,
+      "layers": {
+        "range-front": {
+          "visible": true
+        },
+        "granite-outcrop": {
+          "visible": true
+        },
+        "opal-mound-fault": {
+          "visible": true
+        },
+        "negro-mag-fault": {
+          "visible": true
+        },
+        "points-of-interest": {
+          "visible": true
+        },
+        "alluvial-plain": {
+          "visible": false
+        }
+      },
+      "_weights_comment": "Milestone 6 turn 158 KN7c (ledger 385 KA8 (h); JAMES 2026-11-12, his PDF of comments on section 2: \"it should be brighter in 2.4 than the Opal mound fault\"): THE FAULTS' BRIGHTNESS ON 2.3 AND 2.4, by display weights laid over the page's, never by a new colour: one multiplier on each fault's own style colour in linear light (the legend's swatch drawn at the same). 2.3: the Opal Mound fault at 1.5, brighter than until this turn (1.0), the Negro Mag fault as it was. 2.4: the Negro Mag fault at 2.0 and the Opal Mound fault at 0.6, so the Negro Mag fault is the brighter by relative luminance (ITU-R BT.709, of each style colour in linear light times its weight: about 0.29 against 0.24; at equal weights the pink Opal Mound fault is the brighter, 0.39 against 0.15). Between 2.3 and 2.4 the weights ease over 2.3's transitionSeconds. The faults' see-through is unchanged. THESE NUMBERS ARE CODE'S STARTING NUMBERS AND JAMES'S TO TUNE BY EYE: change them here and publish. SINCE MILESTONE 6 TURN 271 ANA6 (ledger 496 AMZ6; JAMES 2026-12-01 11:46 \"lets have the countours only slightly visible for 2.3 - 2.4, like 10%\"): Ground contours at opacity 0.10 here, an authored weight under the viewer's 0.25 floor (src/core/displayWeights.ts), eased with the step both ways.",
+      "weights": {
+        "opal-mound-fault": {
+          "brightness": 1.5
+        },
+        "ground-contours": {
+          "opacity": 0.1
+        }
+      },
+      "labels": [
+        "granite",
+        "range-front",
+        "opal-mound-fault",
+        "negro-mag-fault",
+        "blundell-plant",
+        "bailey-ridge",
+        "milford"
+      ],
+      "_labelPriority_comment": "MILESTONE 6 TURN 178 ABM5 (ledger 405 ABL5; JAMES 2026-11-16 13:28 \"a.\"): THE LABELS THIS STEP'S TEXT NAMES, by id, in the order it names them: where two labels collide on screen these win, after the step's emphasised label (none here) and before the rest (src/ui/labelCollisions.ts). Chosen by Code from the text, never matched at run time. The text names the Opal Mound fault.",
+      "labelPriority": [
+        "opal-mound-fault"
+      ],
+      "spotlight": {
+        "label": "opal-mound-fault",
+        "wide": true
+      }
+    },
+    {
+      "id": "2.4",
+      "title": "Negro Mag fault",
+      "text": "An east-west fault intersecting the Opal Mound fault at a right angle. Together they bound the Roosevelt Hot Springs reservoir, terminating the natural hydrothermal system and leaving the rock beneath FORGE outside it.",
+      "_source_comment": "SINCE MILESTONE 6 TURN 164 DW6 (c) (ledger 391 DV6 (c); JAMES 2026-11-13 19:11: \"Why is the white text not a link?\"): the entry that cites the Utah FORGE Phase 2B Final Topical Report links its title, in the entry's own words, to the report's DOI on the Geothermal Data Repository (submission 1038), DOI 10.15121/1530547, as its resolver address; its text is unchanged (a string source became a one-entry list to carry the link). tests/phase2bLink.test.ts holds it. Milestone 6 turn 163 GW6c (ledger 390 GV6 (c)): A LIST SINCE THIS TURN, the step's own source (turn 144's, unchanged) and then the chapter's own bibliographic citation, verbatim from its PDF (UGS MP 169-B), its DOI linked to itself. tests/page2Steps.test.ts holds both.",
+      "source": [
+        {
+          "text": "Moore et al., 2020; Phase 2B report, section II.1. The fault's modelled surface is shown.",
+          "links": [
+            {
+              "text": "Phase 2B report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        },
+        {
+          "text": "Knudsen, T., Kleber, E., Hiscock, A., and Kirby, S.M., 2019, Quaternary geology of the Utah FORGE site and vicinity, Millard and Beaver Counties, Utah, in Allis, R., and Moore, J.N., editors, Geothermal characteristics of the Roosevelt Hot Springs system and adjacent FORGE EGS site, Milford, Utah: Utah Geological Survey Miscellaneous Publication 169-B, 21 p., 2 appendices, https://doi.org/10.34191/MP-169-B.",
+          "links": [
+            {
+              "text": "https://doi.org/10.34191/MP-169-B",
+              "url": "https://doi.org/10.34191/MP-169-B"
+            }
+          ]
+        }
+      ],
+      "_photos_comment": "Milestone 6 turn 163 GW6c (ledger 390 GV6; JAMES 2026-11-13 11:10: \"If photos are included with any reports for Utah FORGE consider them available for use\", \"with credit\"; 11:34 his picks; 11:36 \"Approve\" of every caption and credit): THIS STEP'S PHOTO FROM UTAH GEOLOGICAL SURVEY MISCELLANEOUS PUBLICATION 169 (Allis and Moore, editors, 2019), the PDF's own image resized and nothing else (its provenance file, beside it); its description and credit verbatim from docs/m6_turn163_sections12_photos_brief.md, the publication's name in the credit linked to its chapter's DOI, and the chapter's own bibliographic citation, verbatim from its PDF, added to the step's Sources with its DOI linked. Shown as turn 161's photo is: a thumbnail over the scene that opens the larger image, its description and its credit; between steps the photos cross-fade (GW6b). tests/page2Steps.test.ts holds them.",
+      "photos": [
+        {
+          "id": "mp169b-fig6-negro-mag-wash",
+          "files": {
+            "thumbnail": "../photos/mp169b-fig6-negro-mag-wash-320.jpg",
+            "image": "../photos/mp169b-fig6-negro-mag-wash-1600.jpg",
+            "provenance": "../photos/mp169b-fig6-negro-mag-wash.provenance.json"
+          },
+          "description": "Negro Mag Wash near Roosevelt Hot Springs, cut about 45 m into older alluvial fans. View to the west, September 2017.",
+          "credit": "Photo: Knudsen and others, 2019, Utah Geological Survey Miscellaneous Publication 169-B, Fig. 6",
+          "links": [
+            {
+              "text": "Utah Geological Survey Miscellaneous Publication 169-B",
+              "url": "https://doi.org/10.34191/MP-169-B"
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "position": [
+          2404,
+          -5235,
+          3639
+        ],
+        "target": [
+          4085,
+          -616,
+          198
+        ]
+      },
+      "_fit_comment": "MILESTONE 6 TURN 188 (ledger 415 ADB3; JAMES 2026-11-17 20:5x \"Pull back to fit\", and chat's ruling on turn 187's ADA5): THIS STEP KEEPS ITS AUTHORED CAMERA in Presentation, where every other view with a box is pulled back along its own line to fit between the panels: the faults' close-up, approved by James on its framing. Without this it would be pulled back about 2.9 times at 1,280 by 720 (turn 187's table). Its camera is unchanged.",
+      "fit": false,
+      "xray": true,
+      "layers": {
+        "range-front": {
+          "visible": true
+        },
+        "granite-outcrop": {
+          "visible": true
+        },
+        "opal-mound-fault": {
+          "visible": true
+        },
+        "negro-mag-fault": {
+          "visible": true
+        },
+        "points-of-interest": {
+          "visible": true
+        },
+        "alluvial-plain": {
+          "visible": false
+        }
+      },
+      "_weights_comment": "Milestone 6 turn 158 KN7c (ledger 385 KA8 (h); JAMES 2026-11-12, his PDF of comments on section 2: \"it should be brighter in 2.4 than the Opal mound fault\"): THE FAULTS' BRIGHTNESS ON 2.3 AND 2.4, by display weights laid over the page's, never by a new colour: one multiplier on each fault's own style colour in linear light (the legend's swatch drawn at the same). 2.3: the Opal Mound fault at 1.5, brighter than until this turn (1.0), the Negro Mag fault as it was. 2.4: the Negro Mag fault at 2.0 and the Opal Mound fault at 0.6, so the Negro Mag fault is the brighter by relative luminance (ITU-R BT.709, of each style colour in linear light times its weight: about 0.29 against 0.24; at equal weights the pink Opal Mound fault is the brighter, 0.39 against 0.15). Between 2.3 and 2.4 the weights ease over 2.3's transitionSeconds. The faults' see-through is unchanged. THESE NUMBERS ARE CODE'S STARTING NUMBERS AND JAMES'S TO TUNE BY EYE: change them here and publish. SINCE MILESTONE 6 TURN 271 ANA6 (ledger 496 AMZ6; JAMES 2026-12-01 11:46 \"lets have the countours only slightly visible for 2.3 - 2.4, like 10%\"): Ground contours at opacity 0.10 here, an authored weight under the viewer's 0.25 floor (src/core/displayWeights.ts), eased with the step both ways.",
+      "weights": {
+        "opal-mound-fault": {
+          "brightness": 0.6
+        },
+        "negro-mag-fault": {
+          "brightness": 2
+        },
+        "ground-contours": {
+          "opacity": 0.1
+        }
+      },
+      "labels": [
+        "granite",
+        "range-front",
+        "opal-mound-fault",
+        "negro-mag-fault",
+        "blundell-plant",
+        "bailey-ridge",
+        "milford"
+      ],
+      "_labelPriority_comment": "MILESTONE 6 TURN 178 ABM5 (ledger 405 ABL5; JAMES 2026-11-16 13:28 \"a.\"): THE LABELS THIS STEP'S TEXT NAMES, by id, in the order it names them: where two labels collide on screen these win, after the step's emphasised label (none here) and before the rest (src/ui/labelCollisions.ts). Chosen by Code from the text, never matched at run time. The text names the Negro Mag fault, then the Opal Mound fault it meets.",
+      "labelPriority": [
+        "negro-mag-fault",
+        "opal-mound-fault"
+      ],
+      "spotlight": {
+        "label": "negro-mag-fault",
+        "wide": true
+      }
+    },
+    {
+      "id": "2.5",
+      "title": "Roosevelt Hot Springs",
+      "text": "This producing geothermal field east of the Opal Mound fault covers about 10 km². PacifiCorp's 38 MWe Blundell plant draws from a roughly 250 °C reservoir circulating through fractured granitoid, showing what this rock yields where naturally permeable. Unconnected west of the fault as DOE required, FORGE tests whether that can be engineered. The 175 °C isotherm of FORGE's geologic model nears the surface beneath the field, but sits about 2 km down beneath FORGE.",
+      "_source_comment": "SINCE MILESTONE 6 TURN 164 DW6 (c) (ledger 391 DV6 (c); JAMES 2026-11-13 19:11: \"Why is the white text not a link?\"): the entry that cites the Utah FORGE Phase 2B Final Topical Report links its title, in the entry's own words, to the report's DOI on the Geothermal Data Repository (submission 1038), DOI 10.15121/1530547, as its resolver address; its text is unchanged (a string source became a one-entry list to carry the link). tests/phase2bLink.test.ts holds it. SINCE MILESTONE 6 TURN 164 DW6 (a) (ledger 391 DV6 (a)): A LIST, the step's source as it was, unchanged, then MP 169-D's own bibliographic citation, verbatim from its PDF (lines joined with single spaces), its DOI linked to itself, as turn 163 GW6c added each chapter's to 2.1 to 2.4.",
+      "source": [
+        {
+          "text": "Moore et al., 2020; Phase 2B report, sections I and II.1. Plant location from EIA-860, via Global Energy Monitor.",
+          "links": [
+            {
+              "text": "Phase 2B report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        },
+        {
+          "text": "Allis, R., Gwynn, M., Hardwick, C., Hurlbut, W., Kirby, S.M., and Moore, J.N., 2019, Thermal characteristics of the Roosevelt Hot Springs system, with focus on the FORGE EGS site, Milford, Utah, in Allis, R., and Moore, J.N., editors, Geothermal characteristics of the Roosevelt Hot Springs system and adjacent FORGE EGS site, Milford, Utah: Utah Geological Survey Miscellaneous Publication 169-D, 22 p., https://doi.org/10.34191/MP-169-D.",
+          "links": [
+            {
+              "text": "https://doi.org/10.34191/MP-169-D",
+              "url": "https://doi.org/10.34191/MP-169-D"
+            }
+          ]
+        },
+        {
+          "text": "Utah FORGE: Earth Model Mesh Data for Selected Surfaces, GDR 1107, DOI 10.15121/1495398, CC BY 4.0; Robert Podgorney (Idaho National Laboratory)."
+        }
+      ],
+      "_photos_comment": "Milestone 6 turn 164 DW6 (a) (ledger 391 DV6 (a); JAMES 2026-11-13 19:16 \"yes\" to converting them; 11:36 \"Approve\" of the captions and credit): THIS STEP'S TWO PHOTOS, Allis and others' Fig. 2 from UTAH GEOLOGICAL SURVEY MISCELLANEOUS PUBLICATION 169-D, 1955 first (its own lettering, and the left image on page D3) and 2016 second, side by side, each opening its own panel. The PDF draws them in CMYK, which a browser shows inverted unless converted (turn 163 GX2), so each is converted to sRGB by ColorSync's default CMYK profile and the thumbnail resized (their provenance files, beside them). Captions and credit verbatim from docs/m6_turn164_section12_fixes_brief.md, the publication's name linked to the chapter's DOI; the chapter's citation follows in the Sources. tests/page2Steps.test.ts holds them.",
+      "photos": [
+        {
+          "id": "mp169d-fig2a-rhs-1955",
+          "files": {
+            "thumbnail": "../photos/mp169d-fig2a-rhs-1955-320.jpg",
+            "image": "../photos/mp169d-fig2a-rhs-1955-930.jpg",
+            "provenance": "../photos/mp169d-fig2a-rhs-1955.provenance.json"
+          },
+          "description": "Roosevelt Hot Springs in 1955, before development. The dashed outlines mark ground that later became steam-heated.",
+          "credit": "Imagery: Allis and others, 2019, Utah Geological Survey Miscellaneous Publication 169-D, Fig. 2",
+          "links": [
+            {
+              "text": "Utah Geological Survey Miscellaneous Publication 169-D",
+              "url": "https://doi.org/10.34191/MP-169-D"
+            }
+          ]
+        },
+        {
+          "id": "mp169d-fig2b-rhs-2016",
+          "files": {
+            "thumbnail": "../photos/mp169d-fig2b-rhs-2016-320.jpg",
+            "image": "../photos/mp169d-fig2b-rhs-2016-925.jpg",
+            "provenance": "../photos/mp169d-fig2b-rhs-2016.provenance.json"
+          },
+          "description": "The same area in 2016. Power production enlarged the steam-heated ground and killed vegetation; a fire in 2007 also burned much of it.",
+          "credit": "Imagery: Allis and others, 2019, Utah Geological Survey Miscellaneous Publication 169-D, Fig. 2",
+          "links": [
+            {
+              "text": "Utah Geological Survey Miscellaneous Publication 169-D",
+              "url": "https://doi.org/10.34191/MP-169-D"
+            }
+          ]
+        }
+      ],
+      "_camera_comment": "SINCE MILESTONE 6 TURN 163 GW5e (ledger 390 GV5 (e); JAMES 2026-11-13, his PDF Comments_Nov13, 2.5: \"Zoom in a bit here, you change the camera constraint to {\\\"camera\\\":{\\\"position\\\":[4322,-2059,719],\\\"target\\\":[2914,-1349,162]},\\\"verticalExaggeration\\\":1}\"): THIS STEP'S CAMERA IS JAMES'S, its target the one it had (the Blundell plant's point, rounded), 4,851 m across the ground from the site pin, well inside the zoom-out limit about it (turn 162 OW4); it circles that target (below). Until then turn 129's [-341, -2534, 2162]. SINCE MILESTONE 6 TURN 177 ABJ7 (ledger 404 ABI8; JAMES 2026-11-16 13:32: \"the focus here should be on the Roosevelt Hot Springs not Blundell plant. keep the models in there but hightlight the hot springs with the same colour as 1.2\"): THE CAMERA IS AIMED AT THE ROOSEVELT HOT SPRINGS AREA'S OWN MIDDLE, read from what loaded (cameraTarget, the layer's box's horizontal middle on the ground there), from this step's view direction as James set it, at the distance at which the area's box fills 0.80 of the visible frame by turn 118's framing rule (fill width 0.800, height 0.379; 7,293 m). The target written here is that point rounded, for a reader; the one drawn is resolved at load. CODE'S DISTANCE, JAMES'S TO TUNE BY EYE. SINCE MILESTONE 6 TURN 192 ADO8 (ledger 419 ADN8 (b); JAMES 2026-11-18 18:41: \"zoom out a little\"): PULLED BACK ALONG ITS OWN LINE FROM ITS TARGET BY 1.20, chat's reading of \"a little\": the position is the written target plus 1.20 times the offset it had, its decimals kept so the bearing and the tilt are exactly as before; 7,292.8 m to 8,751.4 m from the target, inside the zoom-out limit about the site pin (turn 162 OW4); the target, the cameraTarget and \"fit\": false unchanged. What is said above of its distance (7,293 m, the box filling 0.80 of the frame) describes turns 177 to 191. These numbers are ADN8's, the one exception to ADN7's \"no authored camera number changed\". Its tilt limit is off since the same turn (cameraFloor, below).",
+      "camera": {
+        "position": [
+          10069,
+          -6799.2,
+          3058.8
+        ],
+        "target": [
+          2701,
+          -3084,
+          144
+        ]
+      },
+      "cameraTarget": {
+        "layer": "roosevelt-hot-springs"
+      },
+      "_fit_comment": "MILESTONE 6 TURN 188 (ledger 415 ADB3; JAMES 2026-11-17 20:5x \"Pull back to fit\", and chat's ruling on turn 187's ADA5): THIS STEP KEEPS ITS AUTHORED CAMERA in Presentation, where every other view with a box is pulled back along its own line to fit between the panels: the Roosevelt Hot Springs framing, approved by James. Its box is the isotherm's since turn 187 ACZ10 (14 by 16 km against a camera about 8.75 km from its target since turn 192 ADO8, ledger 419 ADN8, which pulled the authored camera back 1.20 times along its own line and took off its tilt limit; about 7.3 km until then), so without this it would be pulled back about 4.0 times at 1,280 by 720 (about 4.8 at the camera turn 188 measured; turn 193 ADR5 computed 4.0 by the real fit) and the close view of the hot springs lost. It keeps its authored camera, the one ADO8 pulled back.",
+      "fit": false,
+      "layers": {
+        "range-front": {
+          "visible": true
+        },
+        "granite-outcrop": {
+          "visible": true
+        },
+        "points-of-interest": {
+          "visible": true
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": true
+        },
+        "roosevelt-hot-springs": {
+          "visible": true
+        },
+        "isotherm-175c": {
+          "visible": true
+        }
+      },
+      "_isotherm_comment": "MILESTONE 6 TURN 187 ACZ10 (ledger 414 ACY11; JAMES 2026-11-17 21:00: \"remember we had that big orange object ... it was on 2.6. Does it actually belong on 2.5?\"; 21:04 \"sounds good\" to drawing it here with one sentence): THIS STEP DRAWS THE 175 \u00b0C ISOTHERM (GDR 1107's, as built: see-through by real blending, its own colour), seen beneath the ground by the X-ray (xray, below), as 2.6 drew it from turn 177 ABI7 until turn 179 ABQ2c took it off; its legend row under Geothermal (the page's legend and scene.json's legend groups). The 225 \u00b0C surface stays hidden; 2.6 is unchanged. The text's last sentence, verbatim from ACY11, is held by tests/isotherm25.test.ts from the served surface and ground: inside the area's outline its highest drawn point is 10.5 m below the ground (the bake cuts it 10 m below; the source surface rises 400.8 m above the ground there), and at 58-32's wellhead it lies 2,011 m down. Its source line is the isotherm card's own, added to the Sources.",
+      "_xray_comment": "SINCE MILESTONE 6 TURN 189 (ledger 416 ADE3; JAMES 2026-11-18 05:25: \"2.5 is cool but can you turn on xray for the isotherm\"; chat's eye on 27a1673: the isotherm at full strength one salmon mass over most of the view): THE X-RAY IS ON ON THIS STEP AND REACHES THE 175 C ISOTHERM ALONE (xrayLayers, below): the isotherm is drawn see-through at the X-ray's 25 per cent by real blending, its whole extent, no clip; the Blundell stand-in, the Roosevelt Hot Springs area's dashed edge, the granite outcrop and the ground are not reached, so the stand-in is drawn at full strength, the edge at full strength above the isotherm (outlineOnly, below) and the ground at its weight (0.40, below) as on 27a1673. Every other view's X-ray reaches every layer, as before. What is said next describes turn 188: THE X-RAY WAS OFF ON THIS STEP AND THE ISOTHERM SHOWN BY THE GROUND'S WEIGHT (weights, below), so it drew at its own strength, as did the Blundell stand-in, which the X-ray drew at 25 per cent. Until turn 188 the X-ray was on (turn 187 ACZ10, the _isotherm_comment above).",
+      "xray": true,
+      "xrayLayers": [
+        "isotherm-175c"
+      ],
+      "_weights_comment": "MILESTONE 6 TURN 188 (ledger 415 ADB4): THE GROUND EASED TO OPACITY 0.40, both terrain layers alike (item 221), so the 175 C isotherm below it reads through it: the deck's own weight for a view whose data is below the ground (ruling C8), the geologic model page's for this same isotherm. Every other layer neutral; brightness 1.00 everywhere. Between 2.4 and 2.5 it eases over the camera's trip, with the X-ray. A PRECEDENT, NOT A MEASUREMENT: JAMES'S TO TUNE BY EYE.",
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "_outlineOnly_comment": "MILESTONE 6 TURN 188 (ledger 415 ADB4): THE ROOSEVELT HOT SPRINGS AREA IS DRAWN AS ITS DASHED OUTLINE ALONE on this step, at full strength, with no fill (ArcGIS Pro's hollow fill, QGIS's No Brush), so the isotherm's dome shows the heat inside the line the area draws; its legend square is the dashed edge alone, and its card says so. Every other view draws the area filled, as before.",
+      "outlineOnly": [
+        "roosevelt-hot-springs"
+      ],
+      "_layers_comment": "Milestone 6 turn 159 MW5b (ledger 386 MV5; JAMES 2026-11-12, his PDF of comments on section 2, 2.5, and 16:5x: \"Yes, low-poly stand-in\"): THIS STEP ALONE SHOWS THE BLUNDELL PLANT'S STAND-IN, an illustrative low-poly model built from the scene's own 2021 NAIP imagery (no photo), fading in and out with the step as its other layers do. No text of this step changes.",
+      "labels": [
+        "granite",
+        "range-front",
+        "opal-mound-fault",
+        "negro-mag-fault",
+        "blundell-plant",
+        "bailey-ridge",
+        "milford",
+        "roosevelt-hot-springs"
+      ],
+      "_labelPriority_comment": "MILESTONE 6 TURN 178 ABM5 (ledger 405 ABL5; JAMES 2026-11-16 13:28 \"a.\"): THE LABELS THIS STEP'S TEXT NAMES, by id, in the order it names them: where two labels collide on screen these win, after the step's emphasised label (none here) and before the rest (src/ui/labelCollisions.ts). Chosen by Code from the text, never matched at run time. The text names the Roosevelt Hot Springs field, the Blundell plant and the Opal Mound fault.",
+      "labelPriority": [
+        "roosevelt-hot-springs",
+        "blundell-plant",
+        "opal-mound-fault"
+      ],
+      "_spotlight_comment": "SINCE MILESTONE 6 TURN 177 ABJ7 (ledger 404 ABI8): THE POOL IS ON THE ROOSEVELT HOT SPRINGS AREA, not on the Blundell label: a round pool on the area's own label (its outline's centroid, read from what loaded), its radius the farthest vertex of the area's outline from that point to the next 100 m (3,200 m), so the whole area is in full light, falling to the floor over falloffM (2.1's 1,000 m). NOT SHAPED TO THE AREA AS 2.1'S IS TO THE RANGE FRONT: a shaped pool takes at most 16 outline vertices (AREA_OUTLINE_MAX_VERTICES, the spotlight shader's array) and this area's outline has 32; raising the limit enlarges a uniform array in every shaded program, which this turn could not check in a browser (the record's ABK29). CODE'S NUMBERS, JAMES'S TO TUNE. The area itself is drawn, in its one colour, as on page 1; its own label is named in this step's labels. The Blundell pin and the illustrative plant stay shown.",
+      "spotlight": {
+        "label": "roosevelt-hot-springs",
+        "radiusM": 3200,
+        "falloffM": 1000
+      }
+    },
+    {
+      "id": "2.6",
+      "title": "Bailey Ridge",
+      "text": "Rhyolite lava less than a million years old erupted from domes along the range crest; the flow west of Bailey spring forms Bailey Ridge. Volcanism this young suggests a cooling shallow-crustal magma chamber beneath the range, a possible heat source: granite temperatures around FORGE rise 50 to 70 °C per kilometre of depth, with more than 100 km³ above 175 °C.",
+      "_source_comment": "SINCE MILESTONE 6 TURN 164 DW6 (c) (ledger 391 DV6 (c); JAMES 2026-11-13 19:11: \"Why is the white text not a link?\"): the entry that cites the Utah FORGE Phase 2B Final Topical Report links its title, in the entry's own words, to the report's DOI on the Geothermal Data Repository (submission 1038), DOI 10.15121/1530547, as its resolver address; its text is unchanged (a string source became a one-entry list to carry the link). tests/phase2bLink.test.ts holds it.",
+      "source": [
+        {
+          "text": "Phase 2B report, section II.1; Moore et al., 2020; Wannamaker et al., 2020. Location from the USGS place-name database, via TopoZone.",
+          "links": [
+            {
+              "text": "Phase 2B report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "position": [
+          1839,
+          -5144,
+          3022
+        ],
+        "target": [
+          6949,
+          -3284,
+          486
+        ]
+      },
+      "_xray_comment": "WITHDRAWN SINCE MILESTONE 6 TURN 179 ABQ2c (ledger 406 ABP11; JAMES 2026-11-16 19:07 to 19:09, on 2.6 in 95976a1: \"not sure what the big orange differed object is?\", \"weigh where it belongs\"; chat's call 19:10): THE 175 C ISOTHERM IS HIDDEN AND THE X-RAY OFF on this step, so the rhyolites read in daylight; the text is unchanged (its 175 C sentence points ahead to the geologic model page, which draws both isotherms with the granitoid top). Turn 177 ABI7's isotherm and X-ray here are withdrawn, and ABK27 and ABK41 lapse with them. The record of turn 177 follows. SINCE MILESTONE 6 TURN 177 ABJ6 (ledger 404 ABI7; JAMES 2026-11-16 13:37, on this step's text: \"are you available to identify and highlight what the paragarph refers too?\"; 13:38 \"whatever you think\"): THIS STEP SHOWS WHAT ITS TEXT NAMES that a dataset locates: the young rhyolite flows and domes (rhyolite-flows-domes, twelve of the geology map's Qr units, its lava flows and domes) and the 175 C isotherm (isotherm-175c, GDR 1107's, as built), with the ground see-through as 2.3 and 2.4 have it. NOT DRAWN: a magma chamber, which no dataset locates (the text infers it). Its pool, its camera and its text are unchanged.",
+      "xray": false,
+      "_weights_comment": "MILESTONE 6 TURN 188 (ledger 415 ADB4): THIS STEP STATES ITS OWN NEUTRAL WEIGHTS, both terrain layers at opacity 1.00 and brightness 1.00, every other layer neutral, so nothing of 2.5's ground weight carries into it. It resolved to the same before this turn (the page's own weights reach every step that states none), so it draws as on a6dcd9e; tests/isotherm25.test.ts holds it to a6dcd9e's.",
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 1
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 1
+        }
+      },
+      "layers": {
+        "range-front": {
+          "visible": true
+        },
+        "granite-outcrop": {
+          "visible": true
+        },
+        "rhyolite-flows-domes": {
+          "visible": true
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": true
+        },
+        "alluvial-plain": {
+          "visible": false
+        }
+      },
+      "labels": [
+        "granite",
+        "range-front",
+        "opal-mound-fault",
+        "negro-mag-fault",
+        "blundell-plant",
+        "bailey-ridge",
+        "milford"
+      ],
+      "_labelPriority_comment": "MILESTONE 6 TURN 178 ABM5 (ledger 405 ABL5; JAMES 2026-11-16 13:28 \"a.\"): THE LABELS THIS STEP'S TEXT NAMES, by id, in the order it names them: where two labels collide on screen these win, after the step's emphasised label (none here) and before the rest (src/ui/labelCollisions.ts). Chosen by Code from the text, never matched at run time. The text names Bailey Ridge, then the granite.",
+      "labelPriority": [
+        "bailey-ridge",
+        "granite"
+      ],
+      "spotlight": {
+        "label": "bailey-ridge"
+      }
+    }
+  ],
+  "_source_comment": "SINCE MILESTONE 6 TURN 164 DW6 (c) (ledger 391 DV6 (c); JAMES 2026-11-13 19:11: \"Why is the white text not a link?\"): the entry that cites the Utah FORGE Phase 2B Final Topical Report links its title, in the entry's own words, to the report's DOI on the Geothermal Data Repository (submission 1038), DOI 10.15121/1530547, as its resolver address; its text is unchanged (a string source became a one-entry list to carry the link). tests/phase2bLink.test.ts holds it.",
+  "source": [
+    {
+      "text": "GDR 1084, Utah FORGE Area LiDAR Bare Earth DEM Mosaic (DOI 10.15121/1464526); USGS 3D Elevation Program; Phase 2B Final Topical Report (basin geometry).",
+      "links": [
+        {
+          "text": "Phase 2B Final Topical Report",
+          "url": "https://doi.org/10.15121/1530547"
+        }
+      ]
+    }
+  ],
+  "_verticalExaggeration_comment": "One, on every page of this deck (the turn 118 brief). James sets others by \"Copy this view as a page\".",
+  "verticalExaggeration": 1,
+  "_camera_comment": "Proposed by Code (turn 118 brief): box of 1 layer(s) [-20297, -20965, -306] to [47007, 37631, 2022]; distance 106586 m; fill width 0.80, height 0.62 of the visible frame. One view direction for the deck: from the south-southwest (azimuth 202.5 degrees from the target), looking down 30 degrees; the visible frame is 893 by 738 at 1233 by 738, the dock's strip excluded. Rounded to whole metres. James adjusts with \"Copy this view as a page\". SINCE MILESTONE 6 TURN 159 MW4b (ledger 386 MV4 (e); JAMES 2026-11-12, his PDF of comments on section 2: \"Focuse the center of the highlihgted area and have the camera gently rotate around it\"): THE PAGE'S OWN VIEW TARGETS THE ALLUVIAL PLAIN'S CENTROID ON THE GROUND, read from the served layer's label point (plain: alluvial-plain, (-1367.002, -903.7, -42.782)), in whole metres: [-1367, -904, -43]. Its distance (106,586 m), its angle below the horizontal and its bearing are kept: the position is that target plus the camera's own offset from its target as proposed above ([-21969, -76947, 54151] about [13355, 8333, 858]), so [-36691, -86184, 53250]. It still circles at the intro's period. tests/page2Plain.test.tsx re-derives the camera from the label. SINCE MILESTONE 6 TURN 163 GW5c (ledger 390 GV5 (a); JAMES 2026-11-13, his PDF Comments_Nov13, page 2: \"Zoom in a bit here\"): THE CAMERA IS 0.75 OF THAT DISTANCE FROM ITS TARGET, the same target, angle below the horizontal and bearing: the target plus 0.75 times the offset above, in whole metres, [-27860, -64864, 39927], 79,940 m from its target (was 106,586 m) and 70.7 km across the ground from the site pin, inside the camera radius. 0.75 IS CODE'S STARTING NUMBER AND JAMES'S TO TUNE BY EYE. tests/page2Plain.test.tsx re-derives it. SINCE MILESTONE 6 TURN 164 DW3 (a) (ledger 391 DV3 (a); JAMES 2026-11-13 19:20, a view state from Presentation: {\"camera\":{\"position\":[-31878,-5761,17794],\"target\":[-1367,-904,-43]},\"verticalExaggeration\":1}; then \"for that section target the geographic center between the two markers\"): THE CAMERA BELOW IS JAMES'S VIEW STATE AS HE GAVE IT, and cameraTarget (below) RE-AIMS IT AT THE GROUND POINT MIDWAY BETWEEN THE ALLUVIAL PLAIN'S LABEL AND THE MINERAL MOUNTAINS LABEL: at load the target becomes the two labels' horizontal midpoint, at the core ground's height there (its nearest node), and the position that target plus James's offset from his own target (-30511, -4857, 17837), so his distance (35,675 m), bearing and angle below the horizontal are kept (src/core/page.ts, resolveCameraTargets). No point is typed here but his. It still circles at the intro's period. tests/cameraTarget.test.ts resolves it from the served labels and ground and holds it inside the camera radius. What is said above of the camera describes turns 118 to 163.",
+  "_track_comment": "SINCE MILESTONE 6 TURN 175 (ledger 402 ABC3 to ABC8; JAMES 2026-11-16 05:47: \"Imagine the camera is on a circular track,. The track is completely level ... Camera travel between sections should be desided by a speed limit put on the camera, not by choosing a time for the transition to take place\"): IN PRESENTATION EVERY VIEW'S CAMERA DEFINES A LEVEL TRACK, derived and never typed (src/scene/cameraTrack.ts): centre the target's x and y, focus height the target's z, track height the position's z, radius the horizontal distance between them. The camera circles it counterclockwise seen from above at the project's one lap time, and travels between tracks under the project's speed limit (environment.json presentationCamera), so this page's orbit period, its steps' own orbits, its cameraSeconds and its cameraReturn are gone (turn 175's record lists each). The camera numbers below are kept as authored, so 'Copy this view as a page' still works; the camera's place round its track is not kept. Reduced motion and ?still=1 hold the camera still at the stated view.",
+  "camera": {
+    "position": [
+      -31878,
+      -5761,
+      17794
+    ],
+    "target": [
+      -1367,
+      -904,
+      -43
+    ]
+  },
+  "_cameraTarget_comment": "Milestone 6 turn 164 DW3 (a) (ledger 391 DV3 (a); JAMES 2026-11-13: \"for that section target the geographic center between the two markers\"): the two labels the page's camera is aimed between, read from what loaded: the alluvial plain's own label (its centroid) and the points of interest's Mineral Mountains label (the range's crest by its rule). Never a typed point.",
+  "cameraTarget": {
+    "between": [
+      "alluvial-plain",
+      "mineral-mountains"
+    ]
+  },
+  "_spotlight_comment": "Milestone 6 turn 159 MW4b (ledger 386 MV4 (d); JAMES 2026-11-12, his PDF of comments on section 2: \"Highlight the alluvial plain, add a spotlight highlighting the larger area\"): THE PAGE'S OWN VIEW IS LIT BY A POOL SHAPED TO THE ALLUVIAL PLAIN'S OUTLINE, read from the served layer and never typed here: full light inside the outline, falling to the environment's spotlightDimLevel across falloffM beyond it, the sky going to black as under every pool. Each step keeps its own round pool, which takes this one's place at the step. In Presentation only, as every pool is. THE FALLOFF IS CODE'S STARTING NUMBER AND JAMES'S TO TUNE BY EYE: change it here and publish. SINCE MILESTONE 6 TURN 163 GW5c (ledger 390 GV5 (a); JAMES 2026-11-13, his PDF Comments_Nov13, page 2: \"Use a round spotlight for the surrounding area including a bit of the mineral mountains\"): ONE ROUND POOL, centred between the alluvial plain's label point (its centroid) and the Mineral Mountains label (the points of interest), their midpoint read from what loaded, never typed. ITS SIZE BY A RULE: the farthest of the plain's outline vertices (13,224 m) and the range label (4,830 m) from that centre, plus 1,000 m, to the next whole 100 m: 14,300 m; the falloff a third, to the next whole 100 m: 4,800 m. tests/page2Plain.test.tsx re-derives both. The pool shaped to the plain (falloff 6,000 m) is gone, a reversal recorded as one; the plain's fill stays. THESE NUMBERS ARE JAMES'S TO TUNE BY EYE.",
+  "spotlight": {
+    "between": [
+      "alluvial-plain",
+      "mineral-mountains"
+    ],
+    "radiusM": 14300,
+    "falloffM": 4800
+  },
+  "_layers_comment": "Every one of the 76 layers is named, shown or hidden, so the page states its whole composition (as the archived wells.json did). The Map grid is hidden; the site marker (turn 120) is hidden but on the overview. The points of interest (turn 129 TX5) are shown on this page alone: by its six steps, and since turn 163 GW5c by the page itself, its Mineral Mountains label alone. The alluvial plain (turn 159 MW4b) is shown on this page itself alone, and hidden by each of its steps. The Blundell plant's stand-in (turn 159 MW5b) is hidden here and shown by step 2.5 alone. The range front, the mapped contact (milestone 6 turn 172 AAS3, ledger 399 AAR3; 77 layers since), is hidden here and shown by the six steps, each of which names its label where the place \"Range front\" was shown (AAR3 (c)): a label is drawn only with its layer. SINCE MILESTONE 6 TURN 177 ABJ4 (ledger 404 ABI4; JAMES 2026-11-16 13:29 and 13:32): THE GRANITE OUTCROP (granite-outcrop, the mapped outcrop of the range's seven plutonic units) is shown by steps 2.1 to 2.6, under the range front's line, and hidden on the page itself and every other page.",
+  "layers": {
+    "psdm-velocity-inline": {
+      "visible": false
+    },
+    "psdm-velocity-crossline": {
+      "visible": false
+    },
+    "psdm-velocity-depth": {
+      "visible": false
+    },
+    "ground": {
+      "visible": true
+    },
+    "ground-ring": {
+      "visible": true
+    },
+    "mt": {
+      "visible": false
+    },
+    "mt-stations": {
+      "visible": false
+    },
+    "58-32": {
+      "visible": false
+    },
+    "16A(78)-32": {
+      "visible": false
+    },
+    "16B(78)-32": {
+      "visible": false
+    },
+    "56-32": {
+      "visible": false
+    },
+    "78-32": {
+      "visible": false
+    },
+    "78B-32": {
+      "visible": false
+    },
+    "il-93-psdm": {
+      "visible": false
+    },
+    "xl-105-psdm": {
+      "visible": false
+    },
+    "volume-inline": {
+      "visible": false
+    },
+    "volume-crossline": {
+      "visible": false
+    },
+    "volume-depth": {
+      "visible": false
+    },
+    "utm-grid": {
+      "visible": false
+    },
+    "vp-north-south": {
+      "visible": false
+    },
+    "vp-east-west": {
+      "visible": false
+    },
+    "vp-depth": {
+      "visible": false
+    },
+    "vs-north-south": {
+      "visible": false
+    },
+    "vs-east-west": {
+      "visible": false
+    },
+    "vs-depth": {
+      "visible": false
+    },
+    "top-granitoid": {
+      "visible": false
+    },
+    "negro-mag-fault": {
+      "visible": false
+    },
+    "opal-mound-fault": {
+      "visible": false
+    },
+    "isotherm-175c": {
+      "visible": false
+    },
+    "isotherm-225c": {
+      "visible": false
+    },
+    "gravity-stations": {
+      "visible": false
+    },
+    "microseismic-2019-58-32-matched-filter": {
+      "visible": false
+    },
+    "microseismic-2019-58-32-string": {
+      "visible": false
+    },
+    "microseismic-2024-16a": {
+      "visible": false
+    },
+    "microseismic-2024-16b": {
+      "visible": false
+    },
+    "fractures-16a": {
+      "visible": false
+    },
+    "microseismic-2024-16a-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-16b-not-in-a-stage": {
+      "visible": false
+    },
+    "insar-los-20240120-20240428": {
+      "visible": false
+    },
+    "Acord 1-26": {
+      "visible": false
+    },
+    "16B(78)-32 gamma ray": {
+      "visible": false
+    },
+    "density-north-south": {
+      "visible": false
+    },
+    "density-east-west": {
+      "visible": false
+    },
+    "density-depth": {
+      "visible": false
+    },
+    "gwynn-temperature-wells": {
+      "visible": false
+    },
+    "16B(78)-32 mud temperature": {
+      "visible": false
+    },
+    "granitoid-contact-gdr1205": {
+      "visible": false
+    },
+    "ic-temperature-along-25": {
+      "visible": false
+    },
+    "ic-temperature-along-115": {
+      "visible": false
+    },
+    "ic-temperature-depth": {
+      "visible": false
+    },
+    "microseismic-2022-16a-surface-network": {
+      "visible": false
+    },
+    "microseismic-2023-16a-16b-surface-network": {
+      "visible": false
+    },
+    "microseismic-2022-16a-ges": {
+      "visible": false
+    },
+    "microseismic-2023-16a-16b-das": {
+      "visible": false
+    },
+    "vpvs-north-south": {
+      "visible": false
+    },
+    "vpvs-east-west": {
+      "visible": false
+    },
+    "vpvs-depth": {
+      "visible": false
+    },
+    "microseismic-2024-16a-das": {
+      "visible": false
+    },
+    "microseismic-2024-16a-imaging": {
+      "visible": false
+    },
+    "microseismic-2024-16a-picking": {
+      "visible": false
+    },
+    "microseismic-2024-16a-picking-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-surface-network": {
+      "visible": false
+    },
+    "microseismic-2024-surface-network-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-circulation-ges": {
+      "visible": false
+    },
+    "vp-gdr1744-north-south": {
+      "visible": false
+    },
+    "vp-gdr1744-east-west": {
+      "visible": false
+    },
+    "vp-gdr1744-depth": {
+      "visible": false
+    },
+    "vs-gdr1744-north-south": {
+      "visible": false
+    },
+    "vs-gdr1744-east-west": {
+      "visible": false
+    },
+    "vs-gdr1744-depth": {
+      "visible": false
+    },
+    "fractures-58-32": {
+      "visible": false
+    },
+    "site-marker": {
+      "visible": false
+    },
+    "points-of-interest": {
+      "visible": true
+    },
+    "line-301-psdm": {
+      "visible": false
+    },
+    "line-302-psdm": {
+      "visible": false
+    },
+    "renewable-energy-corridor": {
+      "visible": false
+    },
+    "alluvial-plain": {
+      "visible": true
+    },
+    "blundell-plant-illustrative": {
+      "visible": false
+    },
+    "roosevelt-hot-springs": {
+      "visible": false
+    },
+    "range-front": {
+      "visible": false
+    },
+    "granite-outcrop": {
+      "visible": false
+    },
+    "rhyolite-flows-domes": {
+      "visible": false
+    },
+    "seismic-source-lines": {
+      "visible": false
+    },
+    "seismic-3d-extent": {
+      "visible": false
+    },
+    "2d-seismic-lines": {
+      "visible": false
+    },
+    "edge-effect-free-area": {
+      "visible": false
+    },
+    "pick-il93-top-of-granite": {
+      "visible": false
+    },
+    "pick-xl105-top-of-granite": {
+      "visible": false
+    },
+    "pick-depth-top-of-granite": {
+      "visible": false
+    },
+    "pick-line301-top-of-granite": {
+      "visible": false
+    },
+    "pick-line302-top-of-granite": {
+      "visible": false
+    },
+    "amber-il93": {
+      "visible": false
+    },
+    "ground-contours": {
+      "_comment": "HIDDEN SINCE MILESTONE 6 TURN 282 ANHH4 (ledger 507 ANGG4; JAMES 2026-12-03 12:37 \"i think we will always have the ground contours off by default but have the option to turn them on in the legend panel\"): off on the page and every step, as no words of the page or its steps name the contours or their elevations; the legend's Ground contours row turns them on (scene.json's legend groups, everyView), at 2.3 and 2.4 at their weights' 0.10. Shown here from milestone 6 turn 240 AJR3 to turn 281.",
+      "visible": false
+    },
+    "granite-contours": {
+      "visible": false
+    },
+    "amber-xl105": {
+      "visible": false
+    },
+    "granite-model": {
+      "visible": false
+    },
+    "basin-fill-model": {
+      "visible": false
+    },
+    "wellheads": {
+      "visible": false
+    },
+    "mt-depth-slice": {
+      "visible": false
+    },
+    "mt-depth-contours": {
+      "visible": false
+    }
+  },
+  "_labels_comment": "Milestone 6 turn 163 GW5c (ledger 390 GV5 (a); JAMES 2026-11-13, his PDF Comments_Nov13, page 2: \"Add a marker for the Mineral Mountains\"): THE PAGE ITSELF SHOWS THE POINTS OF INTEREST'S \"Mineral Mountains\" LABEL ALONE, on the range's crest east of FORGE by its rule (sources[points_of_interest]), beside the alluvial plain's own name (a view's list names every label it draws, of any layer); the other seven, which clump at this camera (turn 131 UH2), are not drawn here. Each step lists the seven it showed before, so the new label is the page's alone; between the page and a step the labels fade in and out (YA10).",
+  "labels": [
+    "mineral-mountains",
+    "alluvial-plain"
+  ],
+  "_weights_comment": "The terrain at opacity 1.00: this page's data is at the surface. Both terrain layers alike (item 221). Every other layer neutral; brightness 1.00 everywhere.",
+  "weights": {
+    "ground": {
+      "brightness": 1,
+      "opacity": 1
+    },
+    "ground-ring": {
+      "brightness": 1,
+      "opacity": 1
+    }
+  }
+}

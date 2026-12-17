@@ -1,0 +1,176 @@
+{
+  "type": "map-line",
+  "id": "seismic-3d-extent",
+  "name": "3D seismic volume extent",
+  "_comment": "Baked by bake/bake_seismic_navigation.py: the four corners of the depth-migrated 3D volume as its own bake wrote them into each slice descriptor, joined as a closed line and draped on the core ground's triangles. Scene-local metres.",
+  "bbox": {
+    "min": [
+      -2663.221923828125,
+      -2365.126953125,
+      -110.7134780883789
+    ],
+    "max": [
+      2735.15087890625,
+      1976.8060302734375,
+      158.03103637695312
+    ]
+  },
+  "line": {
+    "asset": "seismic-3d-extent.f32",
+    "encoding": "float32le",
+    "strokes": [
+      1527
+    ],
+    "dashed": [
+      false
+    ],
+    "layout": "x, y, z of each vertex, float32, stroke after stroke, in the order strokes lists"
+  },
+  "style": {
+    "colour": "#000000",
+    "width_px": 3,
+    "pull_px": 3
+  },
+  "label": {
+    "id": "seismic-3d-extent",
+    "name": "3D seismic volume extent",
+    "point": [
+      -1.129,
+      -2318.784,
+      28.58
+    ]
+  },
+  "outline": {
+    "hull": [
+      [
+        -2663.222,
+        -2365.127
+      ],
+      [
+        -2663.222,
+        -1970.406
+      ],
+      [
+        -2657.879,
+        -1575.685
+      ],
+      [
+        -2650.874,
+        -1180.963
+      ],
+      [
+        -2644.132,
+        -786.242
+      ],
+      [
+        -2637.037,
+        -391.521
+      ],
+      [
+        -2630.113,
+        3.2
+      ],
+      [
+        -2623.344,
+        397.921
+      ],
+      [
+        -2616.574,
+        792.642
+      ],
+      [
+        -2609.544,
+        1187.364
+      ],
+      [
+        -2602.583,
+        1582.085
+      ],
+      [
+        -2595.813,
+        1976.806
+      ],
+      [
+        2735.151,
+        1976.806
+      ],
+      [
+        2735.151,
+        1582.085
+      ],
+      [
+        2729.854,
+        1187.364
+      ],
+      [
+        2722.913,
+        792.642
+      ],
+      [
+        2715.863,
+        397.921
+      ],
+      [
+        2709.166,
+        3.2
+      ],
+      [
+        2702.071,
+        -391.521
+      ],
+      [
+        2695.419,
+        -786.242
+      ],
+      [
+        2688.332,
+        -1180.963
+      ],
+      [
+        2681.562,
+        -1575.685
+      ],
+      [
+        2674.577,
+        -1970.406
+      ],
+      [
+        2667.571,
+        -2365.127
+      ]
+    ],
+    "widen_m": 100.0,
+    "_comment": "For a pool of light (map-line requires one): the westernmost and easternmost of the drawn vertices about each of 12 northings, widened; every vertex lies inside it."
+  },
+  "notes": [
+    "The corners of the depth-migrated 3D seismic volume, 4,250 by 5,325 m, joined and drawn on the ground. It shows where the processed volume lies, not where every source and receiver stood."
+  ],
+  "_card_figures_comment": "Computed by bake/bake_seismic_navigation.py; re-derived by bake/card_figures.py with the bake's own rules, and independently by bake/test_seismic_navigation.py.",
+  "card_figures": {
+    "width": "4,250",
+    "length": "5,325"
+  },
+  "provenance": [
+    {
+      "input": "extent",
+      "provenance": "source-derived",
+      "source": {
+        "data": "GDR 1141, 2018-19 Reflection Processing (Utah FORGE), Forge3d_ANI_PSDM_Stack_UnEnh.segy; DOI 10.15121/1542059; CC BY 4.0",
+        "report": "Miller, J.J., 2019, 2018-2019 reprocessing of the 2D and 3D multichannel seismic surveys at the FORGE Utah EGS Laboratory (GDR 1141)"
+      },
+      "acquisition": {
+        "corners": "the four corners of the drawn 3D volume, at the outer edges of its outermost cells, read from its baked slices",
+        "drawn": "a closed line of 1,527 vertices after the drape on the ground's 25.4 m posting"
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 25.0,
+            "renderedM": 25.4
+          }
+        ]
+      }
+    }
+  ]
+}

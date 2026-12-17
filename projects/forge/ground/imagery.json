@@ -1,0 +1,67 @@
+{
+  "type": "imagery",
+  "id": "imagery",
+  "name": "Imagery drape: NAIP 2021",
+  "crs_note": "Scene-local metres, translated from the scene origin. Horizontal frame is EPSG 26912; the imagery is already EPSG 26912, so the bake is a shift into local metres, not a reprojection. CRS below is display and audit only, never runtime maths.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "texture": {
+    "format": "WEBP",
+    "width": 11335,
+    "height": 9869,
+    "tiles": [
+      [
+        {
+          "asset": "imagery_r0c0.webp"
+        },
+        {
+          "asset": "imagery_r0c1.webp"
+        }
+      ],
+      [
+        {
+          "asset": "imagery_r1c0.webp"
+        },
+        {
+          "asset": "imagery_r1c1.webp"
+        }
+      ]
+    ]
+  },
+  "extent_local_m": {
+    "min": [
+      -20309.99,
+      -20977.91
+    ],
+    "max": [
+      47020.01,
+      37644.09
+    ]
+  },
+  "crs_epsg": 26912,
+  "provenance": [
+    {
+      "input": "imagery",
+      "provenance": "source-derived",
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": 0.6,
+            "renderedM": 5.940009
+          }
+        ]
+      },
+      "source": {
+        "title": "USDA NAIP 2021",
+        "access_path": "Microsoft Planetary Computer",
+        "license": "public domain"
+      },
+      "year": 2021
+    }
+  ]
+}

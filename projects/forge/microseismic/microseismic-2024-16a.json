@@ -1,0 +1,283 @@
+{
+  "_comment": "Baked by bake/bake_microseismic.py from projects/forge/microseismic.json and the files it pins. Do not edit.",
+  "type": "glyphs",
+  "id": "microseismic-2024-16a",
+  "name": "Microseismic events: April 2024 stimulation of 16A(78)-32 (GDR 1674)",
+  "crs_note": "Positions computed at bake time in EPSG:26912 (NAD83 UTM Zone 12N) and shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -223.49646186828613,
+      -412.20280838012695,
+      -2895.8731060028076
+    ],
+    "max": [
+      343.2875347137451,
+      659.2931861877441,
+      -1893.049057006836
+    ]
+  },
+  "shape": "sphere",
+  "records": {
+    "asset": "microseismic-2024-16a.f32",
+    "count": 2454,
+    "field_order": [
+      "x",
+      "y",
+      "z",
+      "radius",
+      "class",
+      "magnitude",
+      "row"
+    ],
+    "field_encoding": "float32le",
+    "bytes_per_record": 28,
+    "layout": "one record per event of this layer, in catalogue order; class indexes style.classes; magnitude recorded, drawn only as the radius; row the event's index in its catalogue, recorded and not drawn"
+  },
+  "style": {
+    "classes": {
+      "title": "By stimulation stage",
+      "classes": [
+        {
+          "label": "Stage 3 (file 3R)",
+          "colour": "#1b9e77"
+        },
+        {
+          "label": "Stage 4",
+          "colour": "#d95f02"
+        },
+        {
+          "label": "Stage 5",
+          "colour": "#7570b3"
+        },
+        {
+          "label": "Stage 6",
+          "colour": "#e7298a"
+        },
+        {
+          "label": "Stage 7 (files 7, 7C, 7b)",
+          "colour": "#66a61e"
+        },
+        {
+          "label": "Stage 8 (files 8, 8b)",
+          "colour": "#e6ab02"
+        },
+        {
+          "label": "Stage 9 (files 9, 9B, 9C, 9D)",
+          "colour": "#a6761d"
+        },
+        {
+          "label": "Stage 10 (files 10, 10B, 10C)",
+          "colour": "#999999"
+        }
+      ],
+      "notes": [
+        "Spheres sized by magnitude: radius 16 m at magnitude -1, 24 m at magnitude 0, 32 m at magnitude 1.",
+        "Colours from ColorBrewer's Dark2 (Cynthia Brewer), in order, an eighth from Set1's grey, which stands off the Grey background."
+      ]
+    }
+  },
+  "display_notes": [
+    "Data: Utah FORGE: GES Well 16A(78)-32 and Well 16B(78)-32 Stimulation Seismic Event Catalogs, GDR 1674, DOI 10.15121/2455012, CC BY 4.0; Ben Dyer, Dimitrios Karvounis, Peter Meier, Remi Fiori and Paul Jaques, of Geo Energy Suisse (University of Utah Seismograph Stations).",
+    "Under vertical exaggeration each sphere is stretched with the scene."
+  ],
+  "card_numbers": {
+    "events": 2662,
+    "files": 20,
+    "check_shots": 18,
+    "by_class": [
+      64,
+      82,
+      91,
+      85,
+      492,
+      669,
+      693,
+      278,
+      208
+    ],
+    "column_disagrees": {
+      "FORGE16aApril24BackgroundStage 10C.csv": {
+        "25": 81
+      }
+    },
+    "tie": [
+      {
+        "stage": 3,
+        "events": 64,
+        "from_ft": 10757.0,
+        "to_ft": 10925.0,
+        "median_m": 276.5
+      },
+      {
+        "stage": 4,
+        "events": 82,
+        "from_ft": 10040.0,
+        "to_ft": 10046.0,
+        "median_m": 170.6
+      },
+      {
+        "stage": 5,
+        "events": 91,
+        "from_ft": 9990.0,
+        "to_ft": 9996.0,
+        "median_m": 193.7
+      },
+      {
+        "stage": 6,
+        "events": 85,
+        "from_ft": 9929.0,
+        "to_ft": 9946.0,
+        "median_m": 201.8
+      },
+      {
+        "stage": 7,
+        "events": 492,
+        "from_ft": 9768.0,
+        "to_ft": 9871.0,
+        "median_m": 233.5
+      },
+      {
+        "stage": 8,
+        "events": 669,
+        "from_ft": 9515.0,
+        "to_ft": 9693.0,
+        "median_m": 247.6
+      },
+      {
+        "stage": 9,
+        "events": 693,
+        "from_ft": 9290.0,
+        "to_ft": 9463.0,
+        "median_m": 344.1
+      },
+      {
+        "stage": 10,
+        "events": 278,
+        "from_ft": 9240.0,
+        "to_ft": 9246.0,
+        "median_m": 458.6
+      }
+    ],
+    "tie_median_m": 267.9,
+    "tie_events": 2454,
+    "sensors": {
+      "convergence_deg": 1.181,
+      "wells": [
+        {
+          "well": "56-32",
+          "sensors": 1,
+          "grid_m": 0.21,
+          "true_m": 18.1
+        },
+        {
+          "well": "58-32",
+          "sensors": 12,
+          "grid_m": 2.19,
+          "earlier_m": 0.68,
+          "true_m": 16.44
+        },
+        {
+          "well": "78B-32",
+          "sensors": 8,
+          "grid_m": 0.26,
+          "true_m": 26.93
+        },
+        {
+          "well": "16B-78-32",
+          "sensors": 1496,
+          "grid_m": 8.46,
+          "true_m": 6.78
+        }
+      ]
+    },
+    "dates": [
+      "2024-04-03",
+      "2024-04-08"
+    ],
+    "layer": {
+      "events": 2454,
+      "catalogue_classes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "by_class": [
+        64,
+        82,
+        91,
+        85,
+        492,
+        669,
+        693,
+        278
+      ]
+    },
+    "nn_m": [
+      3.0,
+      201.4
+    ],
+    "radius_m": [
+      15.3,
+      38.8
+    ]
+  },
+  "provenance": [
+    {
+      "input": "16A catalogues",
+      "provenance": "source-derived",
+      "source": {
+        "title": "Utah FORGE: GES Well 16A(78)-32 and Well 16B(78)-32 Stimulation Seismic Event Catalogs",
+        "authors": "Ben Dyer, Dimitrios Karvounis, Peter Meier, Remi Fiori and Paul Jaques, of Geo Energy Suisse",
+        "organization": "University of Utah Seismograph Stations",
+        "report": "GES Microseismic Monitoring of 16A and 16B Stimulations at Utah FORGE, April 2024, in the zip; its authors as it gives them: Ben Dyer; team Ben Dyer, Dimitrios Karvounis, Peter Meier, Remi Fiori (GES, Geo Energie Suisse as its logo reads) and Paul Jaques (Geoware)",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1674",
+        "access_path": "https://gdr.openei.org/submissions/1674",
+        "data date": "30 April 2024; submitted 29 September 2024; last updated 21 October 2024; the report: 24 August 2024, printed 17 October 2024",
+        "doi": "10.15121/2455012",
+        "license": "CC BY 4.0",
+        "citation read": "from the GDR page by chat, 28 October 2026",
+        "file": "the 20 16A catalogue files (16AStimulationCatalogues) and FracoFileHeaders.csv in GES16Aand16BStimulationMonitoringApril2024.zip, the current upload, which the GDR page lists as Stimulation Seismic Catalogs.zip, 13.05 MB, beside a 13.12 MB one it marks OUTDATED",
+        "colour classes": "ColorBrewer's Dark2, the first seven of its 8 classes, and Set1's grey #999999 for the eighth stage (Cynthia Brewer). This product includes color specifications and designs developed by Cynthia Brewer (http://colorbrewer.org/)."
+      },
+      "acquisition": {
+        "what it is": "GES's checked microseismic locations from its monitoring of the April 2024 stimulation of well 16A(78)-32, by stage.",
+        "events": "2,662 located events from 20 catalogue files, every row but the 18 check shots (Location L2 Check, Status 4), which are not microseismic events and are not drawn. Every location is GES's L2 minimisation, visually checked; the files give no location error (1000000 in every row, the headers file says not reported). 2024-04-03 to 2024-04-08, read day/month/year.",
+        "stages": "Each file's stage is the number in its name; a file whose name gives no stage is in none, here the four Post Stim files. Stage 3 (file 3R): 64, Stage 4: 82, Stage 5: 91, Stage 6: 85, Stage 7 (files 7, 7C, 7b): 492, Stage 8 (files 8, 8b): 669, Stage 9 (files 9, 9B, 9C, 9D): 693, Stage 10 (files 10, 10B, 10C): 278, Not in a stage (the four Post Stim files): 208. The Stage column agrees with the name except: the file FORGE16aApril24BackgroundStage 10C.csv gives 81 as stage 25.",
+        "frame": "X east and Y north in feet from ground level at the 16A wellhead, depth true vertical beneath it, as the headers file states; placed from the scene's own 16A ground point. The source states no north reference and no foot: read as grid north, as the 16A survey states, and the international foot.",
+        "frame check": "GES's own sensor positions, in the same frame, against the scene's wells, median distance under grid north: Well 56-32 0.21 m (1 sensor); Well 58-32 2.19 m (12 sensors); Well 78B-32 0.26 m (8 sensors); Well 16B(78)-32 8.46 m (1,496 sensors). Under true north (a 1.181° rotation): 18.1 m; 16.44 m; 26.93 m; 6.78 m. The three wells with geophones fit grid north; 16B's fibre lies more than 6 m from the scene's 16B line under either, which the files do not explain. GES appears to have placed its Well 58-32 sensors on GRG's directional survey report in GDR 1006, whose first 15 azimuths are magnetic: they lie a median 0.68 m from the path drawn from it.",
+        "tie check": "Each stage's events against that stage's perforated interval along Well 16A(78)-32 (the workbook's Log sheet, from the kelly bushing, here in ft along the hole below ground; stage 3 is the open hole, from the casing's end), median distance 267.9 m over 2,454 events: stage 3 276.5 m (10,757.0 to 10,925.0 ft, 64 events); stage 4 170.6 m (10,040.0 to 10,046.0 ft, 82 events); stage 5 193.7 m (9,990.0 to 9,996.0 ft, 91 events); stage 6 201.8 m (9,929.0 to 9,946.0 ft, 85 events); stage 7 233.5 m (9,768.0 to 9,871.0 ft, 492 events); stage 8 247.6 m (9,515.0 to 9,693.0 ft, 669 events); stage 9 344.1 m (9,290.0 to 9,463.0 ft, 693 events); stage 10 458.6 m (9,240.0 to 9,246.0 ft, 278 events).",
+        "magnitude": "GES's MomMag, a time domain magnitude from the P or S waves at wells 56 and 78B, as the headers file says: -1.09 to 1.85. Not stated to be the same scale as the 2019 catalogue's Mw.",
+        "size": "Sphere radius 24 m plus 8 m per unit of magnitude (Geovox's rule; GES draws larger events larger): 15.3 to 38.8 m here. A display size, not a source size.",
+        "layer": "This layer draws 2,454 of the catalogue's 2,662 events: those of its 8 stages. The other 208 are drawn by the layer “Microseismic events: April 2024 stimulation of 16A(78)-32, not in a stage (Post Stim files, GDR 1674)”."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": {
+              "minM": 3.0,
+              "maxM": 201.4
+            },
+            "renderedM": {
+              "minM": 3.0,
+              "maxM": 201.4
+            }
+          }
+        ],
+        "note": "An event has no posting: the figures are the distance from each event to its nearest distinct neighbour in this layer, 3.0 to 201.4 m, the same drawn as published, because every event is drawn at its own location. GES located on a search grid of 100 ft and then 10 ft, its report says, so a 2024 location is given to 10 ft (3.05 m). A sphere's size is a display choice, not a resolution or a location error."
+      }
+    }
+  ]
+}

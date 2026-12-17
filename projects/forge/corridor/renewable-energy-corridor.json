@@ -1,0 +1,182 @@
+{
+  "type": "area-fill",
+  "id": "renewable-energy-corridor",
+  "name": "Renewable Energy Corridor",
+  "_comment": "Baked by bake/bake_corridor.py from sources[renewable_energy_corridor] in projects/<id>/project.json: the convex hull of the members' points, widened by shape.buffer_m with round corners, the fill fading to nothing over shape.feather_m inside the edge, on the core ground's own facets. Scene-local metres.",
+  "bbox": {
+    "min": [
+      -14303.3720703125,
+      -3363.370361328125,
+      -201.33421325683594
+    ],
+    "max": [
+      4922.88623046875,
+      12866.8974609375,
+      493.1433410644531
+    ]
+  },
+  "mesh": {
+    "asset": "renewable-energy-corridor-mesh.f32",
+    "encoding": "float32le",
+    "x0": -20297.291018,
+    "y0": 37631.39026,
+    "dx": 25.397963,
+    "dy": -25.39948,
+    "col0": 236,
+    "row0": 975,
+    "ncols": 758,
+    "nrows": 640,
+    "layout": "the core ground's own heights for its nodes col0 to col0 + ncols - 1 and row0 to row0 + nrows - 1, row-major from (col0, row0), as the ground ships them"
+  },
+  "shape": {
+    "hull": [
+      [
+        -12280.696,
+        137.318
+      ],
+      [
+        2913.975,
+        -1348.894
+      ],
+      [
+        -821.468,
+        10862.061
+      ]
+    ],
+    "buffer_m": 2000.0,
+    "feather_m": 1000.0,
+    "_measures_comment": "Computed by the bake and re-derived by bake/test_corridor.py: the widened shape's area (hull area, plus perimeter times the widening, plus pi times its square) and its extent; the members inside the hull.",
+    "area_km2": 190.025,
+    "extent_local_m": {
+      "min": [
+        -14280.696,
+        -3348.894
+      ],
+      "max": [
+        4913.975,
+        12862.061
+      ]
+    },
+    "members_inside_hull": [
+      "corridor-forge",
+      "corridor-milford-wind-1"
+    ]
+  },
+  "fill": {
+    "colour": "#377eb8",
+    "opacity": 0.35
+  },
+  "edge": {
+    "style": "dashed",
+    "dash_px": 8,
+    "gap_px": 8,
+    "width_px": 1.5
+  },
+  "label": {
+    "id": "renewable-energy-corridor",
+    "name": "Renewable Energy Corridor",
+    "point": [
+      -3555.935,
+      3180.959,
+      -148.235
+    ]
+  },
+  "notes": [
+    "The Renewable Energy Corridor has no published boundary. Utah FORGE's Phase 2B report and Moore et al. (2020) describe it by the projects around the site: a 306 MWe wind farm, a 240 MWe solar field and the 38 MWe Blundell geothermal plant. This area is drawn by Geovox: the smallest shape around those projects and the FORGE site, widened by 2 km. Thermo's geothermal field and a biogas facility, south of Milford, are not included.",
+    "Milford Wind, phase 1: 38.5315 N, 112.9230 W; Global Energy Monitor, \"Milford Wind Corridor wind farm\", phase 1 \"exact\", from EIA-860 (2012).",
+    "Milford Wind, phase 2: 38.5982 N, 112.8990 W; the same page, phase 2 \"exact\".",
+    "Escalante Solar (the 240 MWe solar field): 38.4994 N, 113.0278 W; EIA plant 59388 (Escalante Solar II) as infrasure.ai gives it.",
+    "Blundell plant: 38.4889 N, 112.8533 W, the points of interest's value (Global Energy Monitor's Blundell 1 page, \"exact\", from EIA-860).",
+    "FORGE: the site marker's point, the mean of the 5 FORGE wellheads (58-32, 16A(78)-32, 56-32, 78-32, 78B-32) in the project's well locations (GDR 1358).",
+    "Sources: Phase 2B report, section I; Moore et al., 2020 (Fig. 1)."
+  ],
+  "_card_figures_comment": "Computed by the bake; re-derived by bake/card_figures.py with the bake's own rules, and independently by bake/test_corridor.py; the hook runs both.",
+  "card_figures": {
+    "buffer_km": "2",
+    "corridor-milford-wind-1": {
+      "latitude": "38.5315",
+      "longitude": "112.9230"
+    },
+    "corridor-milford-wind-2": {
+      "latitude": "38.5982",
+      "longitude": "112.8990"
+    },
+    "corridor-escalante-solar": {
+      "latitude": "38.4994",
+      "longitude": "113.0278"
+    },
+    "corridor-blundell-plant": {
+      "latitude": "38.4889",
+      "longitude": "112.8533"
+    },
+    "corridor-forge": {
+      "wells_count": "5",
+      "wells": "58-32, 16A(78)-32, 56-32, 78-32, 78B-32"
+    }
+  },
+  "provenance": [
+    {
+      "input": "renewable-energy-corridor",
+      "provenance": "interpreted",
+      "source": {
+        "description": "Utah FORGE Phase 2B Final Topical Report, DOE project DE-EE0007080, 15 March 2018, section I; Moore et al., 2020 (Fig. 1)",
+        "derivation": "drawn by Geovox: the convex hull of the members' points, widened by the stated distance with round corners; the fill fades to nothing over the feather inside the edge, so nothing is drawn beyond that shape"
+      }
+    },
+    {
+      "input": "corridor-milford-wind-1",
+      "provenance": "source-derived",
+      "source": {
+        "location": "Global Energy Monitor, Milford Wind Corridor wind farm, phase 1 (location given as exact), from the U.S. EIA Form 860 (2012)",
+        "derivation": "the authored latitude and longitude, read on the project CRS's own geographic datum and projected to the scene frame"
+      },
+      "acquisition": {
+        "point": "[-3066.567, 3503.412] scene-local m"
+      }
+    },
+    {
+      "input": "corridor-milford-wind-2",
+      "provenance": "source-derived",
+      "source": {
+        "location": "Global Energy Monitor, Milford Wind Corridor wind farm, phase 2 (location given as exact)",
+        "derivation": "the authored latitude and longitude, read on the project CRS's own geographic datum and projected to the scene frame"
+      },
+      "acquisition": {
+        "point": "[-821.468, 10862.061] scene-local m"
+      }
+    },
+    {
+      "input": "corridor-escalante-solar",
+      "provenance": "source-derived",
+      "source": {
+        "location": "U.S. EIA plant 59388 (Escalante Solar II), as infrasure.ai gives it",
+        "derivation": "the authored latitude and longitude, read on the project CRS's own geographic datum and projected to the scene frame"
+      },
+      "acquisition": {
+        "point": "[-12280.696, 137.318] scene-local m"
+      }
+    },
+    {
+      "input": "corridor-blundell-plant",
+      "provenance": "source-derived",
+      "source": {
+        "location": "the points of interest's Blundell plant: Global Energy Monitor, Blundell 1 (location given as exact), from the U.S. EIA Form 860",
+        "derivation": "read from sources[points_of_interest], read on the project CRS's own geographic datum and projected to the scene frame"
+      },
+      "acquisition": {
+        "point": "[2913.975, -1348.894] scene-local m"
+      }
+    },
+    {
+      "input": "corridor-forge",
+      "provenance": "source-derived",
+      "source": {
+        "wellheads": "GDR 1358, Utah FORGE Well and Seismic Locations (GPS survey of the FORGE wells)",
+        "derivation": "the site marker's point: the mean of the named wellheads' eastings and northings, in the project frame"
+      },
+      "acquisition": {
+        "point": "[-2.44, 138.751] scene-local m"
+      }
+    }
+  ]
+}

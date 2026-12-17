@@ -1,0 +1,264 @@
+{
+  "type": "ground",
+  "id": "ground-ring",
+  "name": "Ground: regional ring",
+  "crs_note": "Scene-local metres, translated from the scene origin. Horizontal frame is NAD83 UTM Zone 12N (EPSG 26912); this asset is reprojected into that frame from the source's geographic coordinates by the bake, then shifted into local metres. Metadata below is for display and audit only, never runtime maths.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "clip": {
+    "horizontal_frame": {
+      "source": "sources[dem_ring].clip.horizontal_frame",
+      "min_easting": 256450.99,
+      "max_easting": 422450.99,
+      "min_northing": 4211037.91,
+      "max_northing": 4327037.91
+    }
+  },
+  "grid": {
+    "asset": "terrain.f32",
+    "encoding": "float32le",
+    "layout": "row-major",
+    "node": "pixel-centre",
+    "ncols": 831,
+    "nrows": 581,
+    "x0": -79000.0,
+    "y0": 64000.0,
+    "dx": 200.0,
+    "dy": -200.0,
+    "posting_m": 200.0,
+    "nodata": "NaN",
+    "nodata_count": 98741
+  },
+  "_publishes_surface_comment": "False: the ring is context, and has a hole under the core. Offered as a clip surface it would clip a layer against that hole whenever the core is hidden (milestone 6 turn 44, S5).",
+  "publishes_surface": false,
+  "_outerMesh_comment": "Free vertices and triangles drawn with the grid (item 225; turn 120; named stitch until turn 125 RF5): float32 xyz for the vertices, then uint32 triangle indices into the grid's nodes followed by those vertices. First the band joining the ring's first row outside the core to the core's own edge nodes; with a disc, then the lattice beyond the box, the band joining it to the box's edge nodes, and the rim on the circle (see disc); with a band beyond the disc (turn 157), the circle's points are shared by the lattice inside it and the band's coarser lattice outside it, and the band ends on a rim of its own.",
+  "outerMesh": {
+    "asset": "stitch.bin",
+    "vertices": 1072261,
+    "triangles": 2134998
+  },
+  "notes": [
+    "The ground changes resolution three times: inside the survey frame, terrain is drawn at 25.4 m and imagery at 5.9 m; out to the edge of a 166 by 116 km box, at 200 m and 30 m; beyond it, to 185 km from the disc's centre, at 400 m and 60 m; and beyond that, to the disc's edge, at 800 m and 240 m, for regional context only.",
+    "The regional ground is a disc of radius 370 km, centred on the mean of the 5 FORGE wellheads (58-32, 16A(78)-32, 56-32, 78-32, 78B-32) in the project's well locations (GDR 1358); the source data continues beyond it.",
+    "It is drawn from 58 USGS 3DEP 1 arc-second tiles, 36 of them read only as the publisher's 1/8 overviews, 8,030 NAIP 2021 quarter-quad overviews and, where the catalogue holds no NAIP 2021, 3,546 NAIP 2022 overviews, in 3 imagery textures.",
+    "The scene is one flat map frame, EPSG 26912. At the disc's west edge, 3.1 degrees of longitude beyond its zone's western limit, that frame draws distances 0.31 per cent longer than they are and turns grid north 3.8 degrees from true north.",
+    "Within one 200 m posting of the survey frame, the ring is joined to the frame's edge by a band of triangles, so the two surfaces meet exactly; the box's edge is joined the same way; at 185 km the two lattices meet on points of that circle, shared by both, and the disc's rim is on points of its own circle. In those bands the ground is not a reading."
+  ],
+  "seam": {
+    "edge_nodes": 9914,
+    "edge_nodes_on_a_ring_vertex": 9914,
+    "open_edge_segments": 0,
+    "step_max_m": {
+      "1": 0.0,
+      "2": 0.0,
+      "4": 0.0
+    },
+    "triangles_over_core": 0,
+    "triangles_not_counter_clockwise": 0,
+    "stitch_vertices": 9914,
+    "stitch_triangles": 11178,
+    "ring_nodes_changed_outside_the_hole": 0
+  },
+  "disc": {
+    "centre": [
+      -2.44,
+      138.751
+    ],
+    "radius_m": 370000.0,
+    "outer_posting_m": 400.0,
+    "outer2_from_m": 185000.0,
+    "outer2_posting_m": 800.0,
+    "wells": [
+      "58-32",
+      "16A(78)-32",
+      "56-32",
+      "78-32",
+      "78B-32"
+    ],
+    "centre_file": "projects/forge/wells.json",
+    "lattice_vertices": 550202,
+    "rim_vertices": 5548,
+    "lattice_triangles": 1095294,
+    "join_triangles": 4238,
+    "rim_triangles": 9240,
+    "outer_loop_vertices": 3692,
+    "band_lattice_vertices": 502903,
+    "band_rim_vertices": 3694,
+    "band_lattice_triangles": 1000256,
+    "band_join_triangles": 7404,
+    "band_rim_triangles": 7388,
+    "band_inner_loop_vertices": 1856,
+    "band_outer_loop_vertices": 3694,
+    "circle_points_from_band_only": 1856,
+    "_layout_comment": "The stitch's vertices are, in order: the core band's 9914, the lattice's 550202, the 5548 points of the circle at 185 km, shared by the lattice inside it and the band outside it, the band's lattice's 502903, then the rim's 3694, each on the circle at 370 km.",
+    "outline": {
+      "open_edges_on_core": 9914,
+      "open_edges_on_rim": 3694,
+      "rim_off_circle_max_m": 0.017
+    },
+    "circle_seam": {
+      "circle_points": 5548,
+      "segments": 5548,
+      "segments_not_two_triangles": 0,
+      "segments_not_both_sides": 0,
+      "open_edges_touching": 0,
+      "step_max_m": {
+        "1": 0.0,
+        "2": 0.0,
+        "4": 0.0
+      },
+      "off_circle_max_m": 0.0086
+    },
+    "card_figures": {
+      "radius_km": "370",
+      "outer_terrain_m": "400",
+      "wells_count": "5",
+      "wells": "58-32, 16A(78)-32, 56-32, 78-32, 78B-32",
+      "dem_tiles": "58",
+      "naip_files": "8,030",
+      "epsg": "26912",
+      "beyond_deg": "3.1",
+      "scale_pct": "0.31",
+      "rotation_deg": "3.8",
+      "outer_imagery_m": "60",
+      "texture_count": "3",
+      "no_imagery_pct": "0.0",
+      "second_year": "2022",
+      "second_pct": "16.5",
+      "naip2_files": "3,546",
+      "match_band_km": "20",
+      "match_gains": "1.215, 1.280, 1.309",
+      "match_offsets": "+0.0004, -0.0153, -0.0573",
+      "outer2_from_km": "185",
+      "outer2_terrain_m": "800",
+      "dem_ov_tiles": "36",
+      "dem_overview": "8",
+      "dem_overview_m": "247.1",
+      "outer2_imagery_m": "240",
+      "band_no_imagery_pct": "4.2",
+      "band_match_km": "20",
+      "band_pct_az": "23.0",
+      "band_pct_co": "2.5",
+      "band_pct_ut": "37.5",
+      "band_pct_nv": "31.9",
+      "band_pct_wy": "0.8",
+      "co_gains": "1.234, 1.208, 1.222",
+      "co_offsets": "-0.0184, -0.0263, -0.0168",
+      "wy_gains": "1.039, 1.076, 1.073",
+      "wy_offsets": "-0.0063, -0.0297, +0.0149"
+    },
+    "west_edge": {
+      "x": -370002.406,
+      "y": -0.226,
+      "lon": -117.115468,
+      "lat": 38.355838,
+      "central_meridian": -111.0,
+      "scale_factor": 1.0031209,
+      "convergence_deg": -3.803903
+    }
+  },
+  "bbox": {
+    "min": [
+      -370002.40625,
+      -369861.1875,
+      -1488.42
+    ],
+    "max": [
+      369997.53125,
+      370138.6875,
+      2273.855
+    ]
+  },
+  "vertical_datum": "NAVD88 (GEOID12)",
+  "vertical_confidence": "assumed",
+  "provenance": [
+    {
+      "input": "dem-ring",
+      "provenance": "measured",
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": 30.8,
+            "renderedM": 200.0
+          }
+        ],
+        "note": "Applies to the regional ring out to the edge of the 166 by 116 km box around the survey frame. The source is 1 arc-second, which is 24 m east-west and 30.8 m north-south here. This surface is coarser than the ground inside the frame: there the ground is drawn at 25.4 m from 0.5 m and 1 m sources."
+      },
+      "source": {
+        "title": "USGS 3D Elevation Program 1 arc-second Digital Elevation Model (seamless)",
+        "repository": "The National Map, U.S. Geological Survey",
+        "access_path": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1/TIFF/current/",
+        "license": "public domain",
+        "files": "6 of 22 fetched"
+      },
+      "acquisition": {
+        "record": "USGS 3DEP seamless 1 arc-second, current, per one-degree tile",
+        "vertical_datum_status": "NAVD88, as published by USGS; the geoid model of these tiles is not stated in their metadata and is assumed, not verified. The datum shown on this tag is the project's, carried over.",
+        "publication_dates": "Thu, 02 Jul 2026 22:50:35 GMT; Thu, 02 Jul 2026 22:50:45 GMT; Thu, 02 Jul 2026 22:50:53 GMT; Thu, 31 Oct 2024 18:55:58 GMT; Tue, 30 Jan 2024 18:52:28 GMT; Wed, 20 May 2026 18:24:45 GMT",
+        "native_crs": "geographic, 1 arc-second; reprojected to EPSG 26912 by the bake"
+      },
+      "vertical_datum": "NAVD88 (GEOID12)"
+    },
+    {
+      "input": "dem-ring-outer",
+      "provenance": "measured",
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": 30.8,
+            "renderedM": 400.0
+          }
+        ],
+        "note": "Applies beyond the 166 by 116 km box, to 185 km from the disc's centre: the same 1 arc-second source, drawn at 400 m."
+      },
+      "source": {
+        "title": "USGS 3D Elevation Program 1 arc-second Digital Elevation Model (seamless)",
+        "repository": "The National Map, U.S. Geological Survey",
+        "access_path": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1/TIFF/current/",
+        "license": "public domain",
+        "files": "22 of 22 fetched"
+      },
+      "acquisition": {
+        "record": "USGS 3DEP seamless 1 arc-second, current, per one-degree tile",
+        "vertical_datum_status": "NAVD88, as published by USGS; the geoid model of these tiles is not stated in their metadata and is assumed, not verified. The datum shown on this tag is the project's, carried over.",
+        "publication_dates": "Mon, 17 Jun 2024 16:25:00 GMT; Mon, 26 Oct 2026 17:40:37 GMT; Thu, 02 Jul 2026 22:50:35 GMT; Thu, 02 Jul 2026 22:50:45 GMT; Thu, 02 Jul 2026 22:50:53 GMT; Thu, 02 Jul 2026 22:51:03 GMT; Thu, 02 Jul 2026 22:57:35 GMT; Thu, 02 Jul 2026 23:00:28 GMT; Thu, 16 Jan 2025 18:59:52 GMT; Thu, 16 Jan 2025 19:01:04 GMT; Thu, 31 Oct 2024 18:55:18 GMT; Thu, 31 Oct 2024 18:55:58 GMT; Thu, 31 Oct 2024 18:56:08 GMT; Tue, 30 Jan 2024 18:52:28 GMT; Wed, 14 Jan 2026 17:17:28 GMT; Wed, 14 Jan 2026 17:17:59 GMT; Wed, 20 May 2026 18:23:45 GMT; Wed, 20 May 2026 18:23:54 GMT; Wed, 20 May 2026 18:24:45 GMT; Wed, 20 May 2026 18:25:22 GMT; Wed, 28 Oct 2026 15:08:10 GMT; Wed, 28 Oct 2026 15:08:25 GMT",
+        "native_crs": "geographic, 1 arc-second; reprojected to EPSG 26912 by the bake"
+      },
+      "vertical_datum": "NAVD88 (GEOID12)"
+    },
+    {
+      "input": "dem-ring-outer2",
+      "provenance": "measured",
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": 247.1,
+            "renderedM": 800.0
+          }
+        ],
+        "note": "Applies beyond 185 km from the disc's centre, to its edge 370 km out: the same 1 arc-second tiles, read as the publisher's own 1/8 overviews, 247.1 m north-south here, and drawn at 800 m."
+      },
+      "source": {
+        "title": "USGS 3D Elevation Program 1 arc-second Digital Elevation Model (seamless)",
+        "repository": "The National Map, U.S. Geological Survey",
+        "access_path": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1/TIFF/current/",
+        "license": "public domain",
+        "files": "58 of 58 fetched"
+      },
+      "acquisition": {
+        "record": "USGS 3DEP seamless 1 arc-second, current, per one-degree tile, read as each tile's own internal overview",
+        "vertical_datum_status": "NAVD88, as published by USGS; the geoid model of these tiles is not stated in their metadata and is assumed, not verified. The datum shown on this tag is the project's, carried over.",
+        "publication_dates": "Fri, 15 May 2026 18:50:32 GMT; Fri, 15 May 2026 18:50:39 GMT; Fri, 15 May 2026 18:51:15 GMT; Mon, 01 Jun 2026 19:35:45 GMT; Mon, 01 Jun 2026 19:36:18 GMT; Mon, 17 Jun 2024 16:25:00 GMT; Mon, 26 Oct 2026 17:40:20 GMT; Mon, 26 Oct 2026 17:40:37 GMT; Mon, 26 Oct 2026 17:41:00 GMT; Mon, 26 Oct 2026 17:41:13 GMT; Thu, 02 Jul 2026 22:50:35 GMT; Thu, 02 Jul 2026 22:50:45 GMT; Thu, 02 Jul 2026 22:50:53 GMT; Thu, 02 Jul 2026 22:51:03 GMT; Thu, 02 Jul 2026 22:51:12 GMT; Thu, 02 Jul 2026 22:57:35 GMT; Thu, 02 Jul 2026 23:00:28 GMT; Thu, 02 Jul 2026 23:00:36 GMT; Thu, 11 Jun 2026 17:38:45 GMT; Thu, 11 Jun 2026 17:40:10 GMT; Thu, 11 Jun 2026 17:41:00 GMT; Thu, 11 Jun 2026 17:49:12 GMT; Thu, 12 Nov 2026 20:15:47 GMT; Thu, 12 Nov 2026 20:15:58 GMT; Thu, 12 Nov 2026 20:16:47 GMT; Thu, 12 Nov 2026 20:17:52 GMT; Thu, 16 Jan 2025 18:55:02 GMT; Thu, 16 Jan 2025 18:57:28 GMT; Thu, 16 Jan 2025 18:59:52 GMT; Thu, 16 Jan 2025 19:01:04 GMT; Thu, 31 Oct 2024 18:55:02 GMT; Thu, 31 Oct 2024 18:55:08 GMT; Thu, 31 Oct 2024 18:55:18 GMT; Thu, 31 Oct 2024 18:55:58 GMT; Thu, 31 Oct 2024 18:56:08 GMT; Tue, 30 Jan 2024 18:50:20 GMT; Tue, 30 Jan 2024 18:50:39 GMT; Tue, 30 Jan 2024 18:52:28 GMT; Wed, 08 Jul 2026 16:59:44 GMT; Wed, 14 Jan 2026 17:16:46 GMT; Wed, 14 Jan 2026 17:16:54 GMT; Wed, 14 Jan 2026 17:17:01 GMT; Wed, 14 Jan 2026 17:17:13 GMT; Wed, 14 Jan 2026 17:17:20 GMT; Wed, 14 Jan 2026 17:17:28 GMT; Wed, 14 Jan 2026 17:17:42 GMT; Wed, 14 Jan 2026 17:17:51 GMT; Wed, 14 Jan 2026 17:17:59 GMT; Wed, 20 May 2026 18:22:59 GMT; Wed, 20 May 2026 18:23:07 GMT; Wed, 20 May 2026 18:23:26 GMT; Wed, 20 May 2026 18:23:45 GMT; Wed, 20 May 2026 18:23:54 GMT; Wed, 20 May 2026 18:24:01 GMT; Wed, 20 May 2026 18:24:45 GMT; Wed, 20 May 2026 18:25:22 GMT; Wed, 28 Oct 2026 15:08:10 GMT; Wed, 28 Oct 2026 15:08:25 GMT",
+        "native_crs": "geographic, 1 arc-second, read as the publisher's own 1/8 overviews (8.01 arc-seconds); reprojected to EPSG 26912 by the bake"
+      },
+      "vertical_datum": "NAVD88 (GEOID12)"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "type": "ground",
+  "id": "ground",
+  "name": "Ground: terrain",
+  "crs_note": "Scene-local metres, translated from the scene origin. Horizontal frame is NAD83 UTM Zone 12N (EPSG 26912); this asset is a shift into local metres, not a reprojection. Metadata below is for display and audit only, never runtime maths.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "grid": {
+    "asset": "terrain.f32",
+    "encoding": "float32le",
+    "layout": "row-major",
+    "node": "pixel-centre",
+    "ncols": 2651,
+    "nrows": 2308,
+    "x0": -20297.291018,
+    "y0": 37631.39026,
+    "dx": 25.397963,
+    "dy": -25.39948,
+    "posting_m": 25.398,
+    "nodata": "NaN",
+    "nodata_count": 0
+  },
+  "notes": [
+    "The ground changes resolution at the edge of the survey frame: inside it, terrain is drawn at 25.4 m and imagery at 5.9 m; outside it, at 200 m and 30 m to the edge of the regional box, and coarser beyond it to the disc's edge, for regional context only."
+  ],
+  "bbox": {
+    "min": [
+      -20297.291,
+      -20965.21,
+      -306.011
+    ],
+    "max": [
+      47007.311,
+      37631.39,
+      2022.27
+    ]
+  },
+  "vertical_datum": "NAVD88 (GEOID12)",
+  "vertical_confidence": "confirmed",
+  "provenance": [
+    {
+      "input": "dem",
+      "provenance": "measured",
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": 0.5,
+            "renderedM": 25.398
+          }
+        ],
+        "note": "Applies where this source supplies the ground: measured footprint E 322310.52 to 342298.52, N 4248179.83 to 4274938.33, contributing 822372 of 6118508 nodes in this frame. Source resolution is this source's own; it is not blended with any other tier's."
+      },
+      "source": {
+        "title": "Utah FORGE: Area LiDAR Bare Earth DEM Mosaic",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1084",
+        "doi": "10.15121/1464526",
+        "license": "CC-BY 4.0"
+      },
+      "acquisition": {
+        "_comment": "Acquisition detail comes from GDR 1083, the acquisition record, not from GDR 1084. See docs/OPEN_ITEMS.md for the spec discrepancy against the Phase 2B report.",
+        "record": "GDR 1083",
+        "flown": "2016-10-26 to 2016-11-03",
+        "operator": "AGRC and Utah Geological Survey",
+        "quality_level": "QL1",
+        "point_density_pts_m2": 8,
+        "vertical_rmse_cm": "10.0",
+        "vertical_datum_status": "CONFIRMED for this tier. Wellhead check 2026-07-16 against GDR 1358: DEM 1685.365 m at the well 58-32 wellhead against a surveyed collar of 1684.770 m, difference +0.595 m. The datum stated on this tag is checked, not assumed."
+      },
+      "vertical_datum": "NAVD88 (GEOID12)"
+    },
+    {
+      "input": "dem-regional",
+      "provenance": "measured",
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": 1.0,
+            "renderedM": 25.398
+          }
+        ],
+        "note": "Applies where this source supplies the ground: measured footprint E 309994.00 to 390006.00, N 4239994.00 to 4310006.00, contributing 5296136 of 6118508 nodes in this frame. Source resolution is this source's own; it is not blended with any other tier's."
+      },
+      "source": {
+        "title": "USGS 3D Elevation Program 1 metre Digital Elevation Model",
+        "repository": "The National Map, U.S. Geological Survey",
+        "access_path": "https://tnmaccess.nationalmap.gov/api/v1/products",
+        "product": "Digital Elevation Model (DEM) 1 meter",
+        "license": "public domain",
+        "files": "88 of 93 fetched, over 54 10 km cells"
+      },
+      "acquisition": {
+        "record": "USGS 3DEP project metadata, per tile",
+        "vertical_datum_status": "ASSUMED FOR THIS TIER, NOT VERIFIED. 3DEP publishes this product in NAVD88, but the geoid model of these tiles is not present in the GeoTIFF metadata this bake reads, and no independent check exists for this tier as the wellhead check exists for the lidar. The datum shown on this tag is the project's, carried over. Where the two tiers meet, a step of up to about a metre would not be detectable from the metadata alone; a seam check by eye is the next measurement.",
+        "projects": "UT_COUTAML_D24; UT_Southern_B1_2018; UT_Southern_B1_TL_2018; UT_Southern_QL1_2018; UT_StatewideCenSouth_2020_A20; UT_StatewideNCentral_2020_A20; UT_WestEast_B22",
+        "publication_dates": "2026-06-30; 2020-03-30; 2020-03-30; 2020-03-30; 2022-04-08; 2021-11-21; 2024-10-30",
+        "native_crs": "EPSG 26912, the project CRS, so no reprojection is performed"
+      },
+      "vertical_datum": "NAVD88 (GEOID12)"
+    }
+  ]
+}

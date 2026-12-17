@@ -1,0 +1,44 @@
+{
+  "_comment": "Baked by bake/bake_opening.py from sources[viirs_20260615] in projects/<id>/project.json (milestone 6 turn 279 ANY2, ledger 504 ANX3). The provenance of globe-viirs.jpg and utah-map-viirs.jpg: their pixels, the fill and its share, the source files. Their bounds and display formula are opening-images.json's map, which page 1 reads for either imagery (the bake refuses if they differ). Not a layer; the runtime does not read this file.",
+  "map": {
+    "pixels": [
+      1800,
+      1555
+    ]
+  },
+  "globe": {
+    "pixels": [
+      2048,
+      1024
+    ]
+  },
+  "fill": {
+    "from": "blue_marble",
+    "below": 4,
+    "square": 3,
+    "share": 0.204975
+  },
+  "provenance": {
+    "images": "source-derived",
+    "credit": "NASA Worldview, VIIRS NOAA-20 Corrected Reflectance (15 June 2026)",
+    "fill_credit": "NASA Earth Observatory, Blue Marble: Next Generation with Topography, July 2004 (Reto Stockli)",
+    "files": [
+      {
+        "name": "viirs_noaa20_truecolor_20260615_global_8192x4096.jpg",
+        "bytes": 7464775,
+        "sha256": "fa383f36c320336eed7cbf4e5a75d7496e868c55bb316b7ef690b8ec75525723"
+      },
+      {
+        "name": "viirs_noaa20_truecolor_20260615_utah_W117.5-W105.5_N35-N43_4800x3200.jpg",
+        "bytes": 1803892,
+        "sha256": "9d8193b41e261c46ec186455d8428e37386adf605459f91e31c94ed53812530c"
+      },
+      {
+        "name": "world.topo.200407.3x5400x2700.jpg",
+        "bytes": 1629528,
+        "sha256": "85a24885616097b5e06532b7d8e30fa5d749a782e70ea55971dd8539a0899206"
+      }
+    ],
+    "resampling": "GDAL's area average; JPEG"
+  }
+}

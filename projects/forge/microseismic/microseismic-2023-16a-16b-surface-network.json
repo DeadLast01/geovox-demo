@@ -1,0 +1,209 @@
+{
+  "_comment": "Baked by bake/bake_microseismic.py from projects/forge/microseismic.json and the files it pins. Do not edit.",
+  "type": "glyphs",
+  "id": "microseismic-2023-16a-16b-surface-network",
+  "name": "Microseismic events: July 2023 circulation between 16A(78)-32 and 16B(78)-32, surface network (GDR 1584)",
+  "crs_note": "Positions computed at bake time in EPSG:26912 (NAD83 UTM Zone 12N) and shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -256.1808967590332,
+      -96.49700164794922,
+      -3379.965019226074
+    ],
+    "max": [
+      741.379072189331,
+      540.9030075073242,
+      -1270.2451419830322
+    ]
+  },
+  "shape": "sphere",
+  "records": {
+    "asset": "microseismic-2023-16a-16b-surface-network.f32",
+    "count": 514,
+    "field_order": [
+      "x",
+      "y",
+      "z",
+      "radius",
+      "class",
+      "magnitude",
+      "row"
+    ],
+    "field_encoding": "float32le",
+    "bytes_per_record": 28,
+    "layout": "one record per event of this layer, in catalogue order; class indexes style.classes; magnitude recorded, drawn only as the radius; row the event's index in its catalogue, recorded and not drawn"
+  },
+  "style": {
+    "classes": {
+      "title": "Campaign (the catalogue has no stage column)",
+      "classes": [
+        {
+          "label": "July 2023 circulation between 16A(78)-32 and 16B(78)-32 (the catalogue's CIRC rows)",
+          "colour": "#e7298a"
+        }
+      ],
+      "notes": [
+        "Spheres sized by magnitude: radius 16 m at magnitude -1, 24 m at magnitude 0, 32 m at magnitude 1.",
+        "One colour for the layer, ColorBrewer's Dark2 (Cynthia Brewer), its fourth: the catalogue has no stage column."
+      ]
+    }
+  },
+  "display_notes": [
+    "Data: Consistent microseismic surface network catalogs for Utah FORGE (Stimulation 2022 and Circulation 2023), as its README1.txt titles it, GDR 1584, DOI 10.15121/2301597, CC BY 4.0 (the page: “Publicly accessible”, linked to CC BY 4.0); Peter Niemz, Kristine Pankow, John McLennan, James Rutledge, Kevin England (2024); the catalogue of Niemz et al. (2024), “Circulation experiments at Utah FORGE: Near-surface seismic monitoring reveals fracture growth after shut-in”, Geothermics, DOI 10.1016/j.geothermics.2024.102947 (open access, CC BY 4.0), which the README1.txt names as the catalogue's source. Code read the zip's README1.txt. The authors, DOI and licence are the GDR page's, read by chat, not a repo file (ledger 309); the page's own title is not stated here; the paper's facts were read by chat (ledger 308).",
+    "Under vertical exaggeration each sphere is stretched with the scene."
+  ],
+  "card_numbers": {
+    "events": 609,
+    "rows": 1600,
+    "counts": {
+      "STIM": {
+        "rows": 638,
+        "final": 95,
+        "not_final": {
+          "gc": 485,
+          "dtc": 58
+        }
+      },
+      "CIRC": {
+        "rows": 962,
+        "final": 515,
+        "not_final": {
+          "dtc": 81,
+          "gc": 366
+        }
+      }
+    },
+    "final_loc_types": [
+      "gc"
+    ],
+    "above_reference": [
+      {
+        "evid": "CIRC_001431",
+        "date": "2023-07-21",
+        "east_m": 1472.9,
+        "north_m": -480.4,
+        "depth_m": -235.1,
+        "magnitude": -0.52,
+        "above_ground_m": 167.4
+      }
+    ],
+    "by_class": [
+      95,
+      514
+    ],
+    "reference": {
+      "row": "16A-32-WELL",
+      "easting": "334641.1891",
+      "northing": "4263443.693",
+      "latitude": "38.50402147",
+      "longitude": "-112.8963897",
+      "elevation": "1650.0249"
+    },
+    "reference_lat_lon_equal": true,
+    "head_from_drawn_m": 0.027,
+    "tie": {
+      "STIM": [
+        {
+          "well": "16A-78-32",
+          "median_m": 92.4,
+          "p10_m": 50.5,
+          "p90_m": 177.1
+        }
+      ],
+      "CIRC": [
+        {
+          "well": "16A-78-32",
+          "median_m": 150.4,
+          "p10_m": 96.6,
+          "p90_m": 273.7
+        },
+        {
+          "well": "16B-78-32",
+          "median_m": 141.4,
+          "p10_m": 58.4,
+          "p90_m": 253.8
+        }
+      ]
+    },
+    "dates": {
+      "STIM": [
+        "2022-04-17",
+        "2022-04-22"
+      ],
+      "CIRC": [
+        "2023-07-05",
+        "2023-07-27"
+      ]
+    },
+    "layer": {
+      "events": 514,
+      "catalogue_classes": [
+        1
+      ],
+      "by_class": [
+        514
+      ]
+    },
+    "nn_m": [
+      1.1,
+      684.9
+    ],
+    "radius_m": [
+      18.1,
+      27.6
+    ]
+  },
+  "provenance": [
+    {
+      "input": "surface network catalogue",
+      "provenance": "source-derived",
+      "source": {
+        "title": "Consistent microseismic surface network catalogs for Utah FORGE (Stimulation 2022 and Circulation 2023), as its README1.txt titles it",
+        "paper": "Niemz et al. (2024), “Circulation experiments at Utah FORGE: Near-surface seismic monitoring reveals fracture growth after shut-in”, Geothermics, DOI 10.1016/j.geothermics.2024.102947 (open access, CC BY 4.0), which the README1.txt names as the catalogue's source",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1584",
+        "access_path": "https://gdr.openei.org/submissions/1584",
+        "authors": "Peter Niemz, Kristine Pankow, John McLennan, James Rutledge, Kevin England (2024)",
+        "doi": "10.15121/2301597",
+        "license": "CC BY 4.0 (the page: “Publicly accessible”, linked to CC BY 4.0)",
+        "data date": "the zip as served, last modified 13 February 2024 (the fetch record)",
+        "citation read": "Code read the zip's README1.txt. The authors, DOI and licence are the GDR page's, read by chat, not a repo file (ledger 309); the page's own title is not stated here; the paper's facts were read by chat (ledger 308)",
+        "file": "Microseismic_catalog_Utah_FORGE_surface_network_2022_2023.csv and README1.txt in Microseismic Catalog.zip",
+        "colour classes": "One colour for each layer: ColorBrewer's Paired, its fifth of 12 classes, for the 2022 layer, and Dark2, its fourth of 8 classes, for the 2023 layer (Cynthia Brewer). This product includes color specifications and designs developed by Cynthia Brewer (http://colorbrewer.org/)."
+      },
+      "acquisition": {
+        "what it is": "The surface network's microseismic catalogue of the April 2022 stimulation of 16A(78)-32 and the July 2023 circulation between 16A(78)-32 and 16B(78)-32, relocated.",
+        "the paper, read by chat": "Read by chat, not a repo file (ledger 308), from Niemz et al. (2024): five near-surface stations; M_FORK a relative single-station magnitude at station FORK, calibrated by regression against the downhole catalogue's magnitudes; locations relatively relocated with GrowClust and shifted as a whole to the largest stimulation event's downhole location; four circulation tests in July 2023, most of the seismicity after shut-in.",
+        "events": "1,600 rows: 638 STIM and 962 CIRC. Drawn: the rows in the final catalogue (final_cat 1), 95 STIM and 515 CIRC, every one loc_type gc, “gc = GrowClust relocation”, less the one above the reference point: 609 events. Not drawn: the rows “0 = not in final catalog”, STIM 543 (58 dtc, 485 gc); CIRC 447 (81 dtc, 366 gc); the ReadMe gives the preliminary detector's code as dct, the data write dtc. The final row CIRC_001431 (2023-07-21, M_FORK -0.52) gives a depth of -235.1 m, 235.1 m above the reference elevation and 167.4 m above the scene's ground at its position: not drawn. Dates, UTC: STIM 2022-04-17 to 2022-04-22; CIRC 2023-07-05 to 2023-07-27.",
+        "frame": "East, north and depth in metres, “coordinates of the (re)located microseismic events relative to the local reference location”, the ReadMe says; its “local reference point at Utah FORGE wellhead of 16A(78)-32 (injection borehole)”. Placed from the scene's own record of that wellhead, GDR 1358's row 16A-32-WELL (E 334641.1891, N 4263443.693, elevation 1650.0249 m); depth below the reference elevation, positive down. East and north are read along the UTM grid: the ReadMe gives the point in UTM and states no other north. The ReadMe names “UTM Zone N12 NAD83(2011), EPSG:6341”; GDR 1358's header names NAD 1983 (Conus) (Molodensky) and GEOID18. Each is named as its source states it, and no shift is applied between them.",
+        "frame check": "The ReadMe's reference_utm_e, reference_utm_n and reference_elev are, to every digit, GDR 1358's row for the well: 334641.1891, 4263443.693 and 1650.0249, and the bake refuses if they differ. Its reference_lat and reference_lon are that row's too (38.50402147, -112.8963897). The events are placed from the row; the well's drawn path begins 0.027 m from it, at ground level, where the hole has begun to follow its survey.",
+        "magnitude": "M_FORK, which the ReadMe calls “magnitude estimated using a single station”: -0.74 to 0.45. A single-station magnitude, not a moment magnitude, so these sizes are not to be compared with another catalogue's.",
+        "size": "Sphere radius 24 m plus 8 m per unit of magnitude (Geovox's rule, the same for every catalogue): 18.1 to 27.6 m here. A display size, not a source size.",
+        "layer": "This layer draws the 514 CIRC events of the 609 drawn from the catalogue; the layer “Microseismic events: April 2022 stimulation of 16A(78)-32, surface network (GDR 1584)” draws the 95 STIM. The rows neither draws are counted under Events.",
+        "tie check": "Each event's distance to the nearest point of a well's whole drawn path, as the scene draws it: from Well 16A(78)-32, median 150.4 m, 10th percentile 96.6 m, 90th 273.7 m; from Well 16B(78)-32, median 141.4 m, 10th percentile 58.4 m, 90th 253.8 m."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": {
+              "minM": 1.1,
+              "maxM": 684.9
+            },
+            "renderedM": {
+              "minM": 1.1,
+              "maxM": 684.9
+            }
+          }
+        ],
+        "note": "An event has no posting: the figures are the distance from each event to its nearest distinct neighbour in this layer, 1.1 to 684.9 m, the same drawn as published, because every event is drawn at its own location. The catalogue gives each location to 0.1 m, a relative relocation (loc_type gc). A sphere's size is a display choice, not a resolution or a location error."
+      }
+    }
+  ]
+}

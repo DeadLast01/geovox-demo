@@ -1,0 +1,207 @@
+{
+  "type": "map-line",
+  "id": "seismic-source-lines",
+  "name": "Seismic source lines",
+  "_comment": "Baked by bake/bake_seismic_navigation.py from sources[seismic_navigation] in projects/<id>/project.json: the survey's source lines as its navigation file records them, each vibrator point at its own position, joined in station order along each line and draped on the core ground's triangles. Scene-local metres. The archive's receiver file is never read.",
+  "bbox": {
+    "min": [
+      -2647.590087890625,
+      -2355.7099609375,
+      -104.9989242553711
+    ],
+    "max": [
+      2797.510009765625,
+      1993.68994140625,
+      119.71507263183594
+    ]
+  },
+  "line": {
+    "asset": "seismic-source-lines.f32",
+    "encoding": "float32le",
+    "strokes": [
+      414,
+      572,
+      401,
+      281,
+      455,
+      584,
+      569,
+      535,
+      513,
+      493,
+      548,
+      536,
+      381
+    ],
+    "dashed": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "layout": "x, y, z of each vertex, float32, stroke after stroke, in the order strokes lists"
+  },
+  "style": {
+    "colour": "#ffffff",
+    "width_px": 3,
+    "pull_px": 3
+  },
+  "label": {
+    "id": "seismic-source-lines",
+    "name": "Seismic source lines",
+    "point": [
+      -470.09,
+      153.09,
+      -22.2
+    ]
+  },
+  "outline": {
+    "hull": [
+      [
+        -486.88,
+        -2355.71
+      ],
+      [
+        -2143.545,
+        -1960.31
+      ],
+      [
+        -2647.59,
+        -1564.91
+      ],
+      [
+        -2647.59,
+        -1169.51
+      ],
+      [
+        -2640.19,
+        -774.11
+      ],
+      [
+        -2619.69,
+        -378.71
+      ],
+      [
+        -2619.69,
+        16.69
+      ],
+      [
+        -2607.29,
+        412.09
+      ],
+      [
+        -2599.79,
+        807.49
+      ],
+      [
+        -2590.59,
+        1202.89
+      ],
+      [
+        -2583.79,
+        1598.29
+      ],
+      [
+        -2579.69,
+        1993.69
+      ],
+      [
+        1560.01,
+        1993.69
+      ],
+      [
+        2749.81,
+        1598.29
+      ],
+      [
+        2797.51,
+        1202.89
+      ],
+      [
+        2797.51,
+        807.49
+      ],
+      [
+        2252.51,
+        412.09
+      ],
+      [
+        1940.31,
+        16.69
+      ],
+      [
+        1940.31,
+        -378.71
+      ],
+      [
+        1776.81,
+        -774.11
+      ],
+      [
+        1686.01,
+        -1169.51
+      ],
+      [
+        1831.693,
+        -1564.91
+      ],
+      [
+        1902.91,
+        -1960.31
+      ],
+      [
+        1902.91,
+        -2355.71
+      ]
+    ],
+    "widen_m": 100.0,
+    "_comment": "For a pool of light (map-line requires one): the westernmost and easternmost of the drawn vertices about each of 12 northings, widened; every vertex lies inside it."
+  },
+  "notes": [
+    "The source lines of the 3D seismic survey as recorded in its navigation file: 1,114 vibrator points on 13 lines, joined in station order along each line and drawn on the ground. The receiver lines are not drawn: the file holds only some of them."
+  ],
+  "_card_figures_comment": "Computed by bake/bake_seismic_navigation.py; re-derived by bake/card_figures.py with the bake's own rules, and independently by bake/test_seismic_navigation.py.",
+  "card_figures": {
+    "points": "1,114",
+    "lines": "13"
+  },
+  "provenance": [
+    {
+      "input": "source lines",
+      "provenance": "source-derived",
+      "source": {
+        "title": "Utah FORGE: 2D and 3D Seismic Data",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1015",
+        "access_path": "https://gdr.openei.org/files/1015/Navigation.zip",
+        "file": "Navigation.zip, its member Forge-3D-Source-Survey-NAD83-UTM12.sp1",
+        "license": "CC BY 4.0",
+        "sha256": "6eed5871c8d43ecbea4cff241514a4c724ca79e02a804557060c3b208e42ec99"
+      },
+      "acquisition": {
+        "positions": "easting and northing to 0.1 m, in NAD83 / UTM zone 12N, from the file's header, the project's own; shifted to scene metres from the origin",
+        "spacing": "50.0 m on average between consecutive vibrator points on a line, 32.1 to 73.1 m",
+        "gaps": "0: a line is broken only where its station number steps by more than 1",
+        "drawn": "13 lines, 1,114 points, 6,282 vertices after the drape on the ground's 25.4 m posting; heights are the ground's, not the file's elevations"
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 0.1,
+            "renderedM": 25.4
+          }
+        ]
+      }
+    }
+  ]
+}

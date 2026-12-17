@@ -1,0 +1,417 @@
+{
+  "type": "point-labels",
+  "id": "points-of-interest",
+  "name": "Points of interest",
+  "_comment": "Baked by bake/bake_points_of_interest.py from sources[points_of_interest] in projects/<id>/project.json: each label's point by the rule its note states, on the core ground. Scene-local metres. Drawn over the scene, not in its canvas.",
+  "labels": [
+    {
+      "id": "granite",
+      "name": "Granite",
+      "point": [
+        5049.01,
+        312.09,
+        307.127
+      ]
+    },
+    {
+      "id": "opal-mound-fault",
+      "name": "Opal Mound fault",
+      "point": [
+        2004.78,
+        -1832.596,
+        123.807
+      ]
+    },
+    {
+      "id": "negro-mag-fault",
+      "name": "Negro Mag fault",
+      "point": [
+        4084.744,
+        -616.193,
+        198.892
+      ]
+    },
+    {
+      "id": "blundell-plant",
+      "name": "Blundell, 38 MW",
+      "point": [
+        2913.975,
+        -1348.894,
+        160.546
+      ]
+    },
+    {
+      "id": "milford-wind",
+      "name": "Milford Wind, 306 MW",
+      "point": [
+        -3870.73,
+        6735.583,
+        -170.531
+      ]
+    },
+    {
+      "id": "escalante-solar",
+      "name": "Escalante Solar, 240 MW",
+      "point": [
+        -11313.832,
+        1025.925,
+        -173.375
+      ]
+    },
+    {
+      "id": "bailey-ridge",
+      "name": "Bailey Ridge",
+      "point": [
+        6949.391,
+        -3284.064,
+        491.292
+      ]
+    },
+    {
+      "id": "milford",
+      "name": "Milford",
+      "point": [
+        -11045.547,
+        -11269.194,
+        -171.197
+      ]
+    },
+    {
+      "id": "mineral-mountains",
+      "name": "Mineral Mountains",
+      "point": [
+        8249.01,
+        12.09,
+        599.616
+      ]
+    },
+    {
+      "id": "cape-station",
+      "name": "Cape Station, 33 MW operating",
+      "point": [
+        -2644.496,
+        741.86,
+        -105.704
+      ]
+    },
+    {
+      "id": "rodatherm-milford-1",
+      "name": "Rodatherm Milford 1, 1.8 MW planned",
+      "point": [
+        -7813.302,
+        8197.697,
+        -193.886
+      ]
+    },
+    {
+      "id": "hog-farms",
+      "name": "Hog farms (biogas source)",
+      "point": [
+        -6150.0,
+        2350.0,
+        -172.431
+      ]
+    }
+  ],
+  "bbox": {
+    "min": [
+      -11313.832,
+      -11269.194,
+      -193.886
+    ],
+    "max": [
+      8249.01,
+      8197.697,
+      599.616
+    ]
+  },
+  "notes": [
+    "Granite: 2 km east of the range front point, on the ground.",
+    "The range front point, from which Granite is placed (not drawn): the westernmost of the 1358 vertices of GDR 1107's top of granitoid within 15 m of its land surface in a band 600 m wide about the site marker's northing (of those equally far west, the nearest that northing).",
+    "Opal Mound fault: the mean position of the 368 vertices of GDR 1107's modelled fault within 40 m of its land surface, where the fault reaches the ground.",
+    "Negro Mag fault: the mean position of the 254 vertices of GDR 1107's modelled fault within 40 m of its land surface, where the fault reaches the ground.",
+    "Blundell, 38 MW: 38.4889 N, 112.8533 W, as Global Energy Monitor's Blundell 1 page gives it (\"exact\"), from EIA-860; Blundell (plant 299, 38.4889 N, 112.8533 W, 0 m from the pin) in 2025 Form EIA-860 Data - Schedule 2, 'Plant Data'. 38 MW is the nameplate capacity of its operable generators in that release, 26.1 + 12 = 38.1 MW, to the whole MW. EIA data is in the public domain.",
+    "Milford Wind, 306 MW: the mean of the scene points of Milford Wind Corridor I LLC (plant 57079, 38.53569 N, 112.935 W, 2,755 m from the pin); Milford Wind Corridor Stage II LLC (plant 57107, 38.58523 N, 112.931 W, 2,755 m from the pin); each plant's latitude and longitude read from 2025 Form EIA-860 Data - Schedule 2, 'Plant Data' and projected to the scene frame. 306 MW is the nameplate capacity of their operable generators in the same release, 203.5 + 102 = 305.5 MW, to the whole MW. EIA data is in the public domain.",
+    "Escalante Solar, 240 MW: the mean of the scene points of Escalante Solar I, LLC (plant 59387, 38.524167 N, 113.033889 W, 2,360 m from the pin); Escalante Solar II, LLC (plant 59388, 38.500833 N, 113.03 W, 1,364 m from the pin); Escalante Solar III, LLC (plant 59389, 38.497778 N, 112.986944 W, 2,834 m from the pin); each plant's latitude and longitude read from 2025 Form EIA-860 Data - Schedule 2, 'Plant Data' and projected to the scene frame. 240 MW is the nameplate capacity of their operable generators in the same release, 80 + 80 + 80 = 240 MW, to the whole MW. EIA data is in the public domain.",
+    "Bailey Ridge: 38.4721915 N, 112.8066164 W, the USGS place-name database (GNIS) as TopoZone gives it.",
+    "Milford: 38.39691 N, 113.01079 W, the USGS place-name database (GNIS) as TopoQuest gives it.",
+    "Mineral Mountains: the highest ground at the 1358 vertices of GDR 1107's top of granitoid within 15 m of its land surface in a band 600 m wide about the site marker's northing, where the model's granite is exposed in the range.",
+    "Cape Station, 33 MW operating: Fervo Energy's enhanced geothermal plant. Its first 33 MW unit entered commercial operation on 30 September 2026, and the other two Phase I units, about 100 MW in all, are expected by 1 January 2027 (Fervo Energy, 1 October 2026). Form EIA-860's 2025 release, which gives the position (plant 68068), lists three 53 MW units under construction at the end of 2025. EIA data is in the public domain.",
+    "Rodatherm Milford 1, 1.8 MW planned: A geothermal pilot plant, under construction at the end of 2025 and planned for January 2028 (Form EIA-860, 2025 release, plant 68044, which also gives the position). EIA data is in the public domain.",
+    "Hog farms (biogas source): Placed by Geovox by eye on one farm site seen in the NAIP 2021 imagery: a lagoon beside long barns. Many such sites lie across the valley north of Milford; this pin marks one of them, not an official location.",
+    "Each label is a dot on the ground at its point and the place's short name, drawn over the scene; it marks where a page's text points and measures nothing. The dot is hidden when its point is behind the camera or off the screen."
+  ],
+  "_card_figures_comment": "Computed by the bake; re-derived by bake/card_figures.py with the bake's own rules, and independently by bake/test_points_of_interest.py; the hook runs both.",
+  "card_figures": {
+    "granite": {
+      "point_local_m": [
+        5049.01,
+        312.09,
+        307.127
+      ],
+      "east_km": "2"
+    },
+    "range-front": {
+      "point_local_m": [
+        3049.01,
+        312.09,
+        146.661
+      ],
+      "vertices": "1358",
+      "within_m": "15",
+      "band_m": "600"
+    },
+    "opal-mound-fault": {
+      "point_local_m": [
+        2004.78,
+        -1832.596,
+        123.807
+      ],
+      "vertices": "368",
+      "within_m": "40"
+    },
+    "negro-mag-fault": {
+      "point_local_m": [
+        4084.744,
+        -616.193,
+        198.892
+      ],
+      "vertices": "254",
+      "within_m": "40"
+    },
+    "blundell-plant": {
+      "point_local_m": [
+        2913.975,
+        -1348.894,
+        160.546
+      ],
+      "latitude": "38.4889",
+      "longitude": "112.8533",
+      "plants": "Blundell (plant 299, 38.4889 N, 112.8533 W, 0 m from the pin)",
+      "mw_sum": "26.1 + 12 = 38.1",
+      "mw": "38",
+      "nearest_m": "0",
+      "release": "2025 Form EIA-860 Data - Schedule 2, 'Plant Data'"
+    },
+    "milford-wind": {
+      "point_local_m": [
+        -3870.73,
+        6735.583,
+        -170.531
+      ],
+      "plants": "Milford Wind Corridor I LLC (plant 57079, 38.53569 N, 112.935 W, 2,755 m from the pin); Milford Wind Corridor Stage II LLC (plant 57107, 38.58523 N, 112.931 W, 2,755 m from the pin)",
+      "mw_sum": "203.5 + 102 = 305.5",
+      "mw": "306",
+      "nearest_m": "2,755",
+      "release": "2025 Form EIA-860 Data - Schedule 2, 'Plant Data'"
+    },
+    "escalante-solar": {
+      "point_local_m": [
+        -11313.832,
+        1025.925,
+        -173.375
+      ],
+      "plants": "Escalante Solar I, LLC (plant 59387, 38.524167 N, 113.033889 W, 2,360 m from the pin); Escalante Solar II, LLC (plant 59388, 38.500833 N, 113.03 W, 1,364 m from the pin); Escalante Solar III, LLC (plant 59389, 38.497778 N, 112.986944 W, 2,834 m from the pin)",
+      "mw_sum": "80 + 80 + 80 = 240",
+      "mw": "240",
+      "nearest_m": "1,364",
+      "release": "2025 Form EIA-860 Data - Schedule 2, 'Plant Data'"
+    },
+    "bailey-ridge": {
+      "point_local_m": [
+        6949.391,
+        -3284.064,
+        491.292
+      ],
+      "latitude": "38.4721915",
+      "longitude": "112.8066164"
+    },
+    "milford": {
+      "point_local_m": [
+        -11045.547,
+        -11269.194,
+        -171.197
+      ],
+      "latitude": "38.39691",
+      "longitude": "113.01079"
+    },
+    "mineral-mountains": {
+      "point_local_m": [
+        8249.01,
+        12.09,
+        599.616
+      ],
+      "vertices": "1358",
+      "within_m": "15",
+      "band_m": "600"
+    },
+    "cape-station": {
+      "point_local_m": [
+        -2644.496,
+        741.86,
+        -105.704
+      ],
+      "year": "2025",
+      "plant": "68068",
+      "units": "three",
+      "unit_mw": "53",
+      "status": "under construction"
+    },
+    "rodatherm-milford-1": {
+      "point_local_m": [
+        -7813.302,
+        8197.697,
+        -193.886
+      ],
+      "year": "2025",
+      "plant": "68044",
+      "mw": "1.8",
+      "status": "under construction",
+      "planned": "January 2028"
+    },
+    "hog-farms": {
+      "point_local_m": [
+        -6150.0,
+        2350.0,
+        -172.431
+      ]
+    }
+  },
+  "provenance": [
+    {
+      "input": "granite",
+      "provenance": "interpreted",
+      "source": {
+        "model": "GDR 1107, Utah FORGE geologic model (Phase 2C): vertices of the modelled surfaces and of its land surface",
+        "derivation": "a fixed distance east of the range front point, where the model's granite is exposed in the range"
+      },
+      "acquisition": {
+        "point": "[5049.01, 312.09, 307.127] scene-local m, on the core ground"
+      }
+    },
+    {
+      "input": "opal-mound-fault",
+      "provenance": "interpreted",
+      "source": {
+        "model": "GDR 1107, Utah FORGE geologic model (Phase 2C): vertices of the modelled surfaces and of its land surface",
+        "derivation": "the mean of the fault's vertices near the model's land surface"
+      },
+      "acquisition": {
+        "point": "[2004.78, -1832.596, 123.807] scene-local m, on the core ground"
+      }
+    },
+    {
+      "input": "negro-mag-fault",
+      "provenance": "interpreted",
+      "source": {
+        "model": "GDR 1107, Utah FORGE geologic model (Phase 2C): vertices of the modelled surfaces and of its land surface",
+        "derivation": "the mean of the fault's vertices near the model's land surface"
+      },
+      "acquisition": {
+        "point": "[4084.744, -616.193, 198.892] scene-local m, on the core ground"
+      }
+    },
+    {
+      "input": "blundell-plant",
+      "provenance": "source-derived",
+      "source": {
+        "location": "Global Energy Monitor, Blundell 1 (location given as exact), from the U.S. EIA Form 860",
+        "derivation": "the authored latitude and longitude, read on the project CRS's own geographic datum and projected to the scene frame"
+      },
+      "acquisition": {
+        "point": "[2913.975, -1348.894, 160.546] scene-local m, on the core ground"
+      }
+    },
+    {
+      "input": "milford-wind",
+      "provenance": "source-derived",
+      "source": {
+        "location": "U.S. Energy Information Administration, Form EIA-860, 2025 final release (released 2026-09-10), the plant data (Schedule 2) and the operable generators (Schedule 3): plants 57079, Milford Wind Corridor I LLC, and 57107, Milford Wind Corridor Stage II LLC; public domain, a work of the U.S. government",
+        "derivation": "each plant's latitude and longitude, read by the bake from the release, on the project CRS's own geographic datum, and projected to the scene frame; the pin at the mean of the plants' scene points"
+      },
+      "acquisition": {
+        "point": "[-3870.73, 6735.583, -170.531] scene-local m, on the core ground"
+      }
+    },
+    {
+      "input": "escalante-solar",
+      "provenance": "source-derived",
+      "source": {
+        "location": "U.S. Energy Information Administration, Form EIA-860, 2025 final release (released 2026-09-10), the plant data (Schedule 2) and the operable generators (Schedule 3): plants 59387, 59388 and 59389, Escalante Solar I, II and III, LLC; public domain, a work of the U.S. government",
+        "derivation": "each plant's latitude and longitude, read by the bake from the release, on the project CRS's own geographic datum, and projected to the scene frame; the pin at the mean of the plants' scene points"
+      },
+      "acquisition": {
+        "point": "[-11313.832, 1025.925, -173.375] scene-local m, on the core ground"
+      }
+    },
+    {
+      "input": "bailey-ridge",
+      "provenance": "source-derived",
+      "source": {
+        "location": "USGS Geographic Names Information System (GNIS), Bailey Ridge, Beaver County, Utah, as TopoZone gives it",
+        "derivation": "the authored latitude and longitude, read on the project CRS's own geographic datum and projected to the scene frame"
+      },
+      "acquisition": {
+        "point": "[6949.391, -3284.064, 491.292] scene-local m, on the core ground"
+      }
+    },
+    {
+      "input": "milford",
+      "provenance": "source-derived",
+      "source": {
+        "location": "USGS Geographic Names Information System (GNIS), populated place Milford, Utah (feature 1430317), as TopoQuest gives it",
+        "derivation": "the authored latitude and longitude, read on the project CRS's own geographic datum and projected to the scene frame"
+      },
+      "acquisition": {
+        "point": "[-11045.547, -11269.194, -171.197] scene-local m, on the core ground"
+      }
+    },
+    {
+      "input": "mineral-mountains",
+      "provenance": "interpreted",
+      "source": {
+        "model": "GDR 1107, Utah FORGE geologic model (Phase 2C): vertices of the modelled surfaces and of its land surface",
+        "ground": "the scene's core ground (the DEM it is baked from), sampled at those vertices",
+        "derivation": "the vertex of the top of granitoid near the model's land surface, about the site's northing, where the ground is highest: the range's crest east of FORGE"
+      },
+      "acquisition": {
+        "point": "[8249.01, 12.09, 599.616] scene-local m, on the core ground"
+      }
+    },
+    {
+      "input": "cape-station",
+      "provenance": "source-derived",
+      "source": {
+        "location": "U.S. Energy Information Administration, Form EIA-860, 2025 final release (released 2026-09-10), the plant data (Schedule 2) and the proposed generators (Schedule 3, Proposed Units Only): plant 68068, Cape Generating Station; public domain, a work of the U.S. government",
+        "status": "Fervo Energy, release of 1 October 2026: its first 33 MW GeoBlock in commercial operation on 30 September 2026, the other two Phase I GeoBlocks, about 100 MW in all, expected by 1 January 2027; as reported by ThinkGeoEnergy (a secondary report of the release, at source_page; not fetched by Geovox)",
+        "source_page": "https://www.thinkgeoenergy.com/fervo-energy-announces-commercial-operation-of-first-geothermal-power-plant-in-cape-station-utah/",
+        "derivation": "the plant's latitude and longitude, read by the bake from the release, on the project CRS's own geographic datum, and projected to the scene frame"
+      },
+      "acquisition": {
+        "point": "[-2644.496, 741.86, -105.704] scene-local m, on the core ground"
+      }
+    },
+    {
+      "input": "rodatherm-milford-1",
+      "provenance": "source-derived",
+      "source": {
+        "location": "U.S. Energy Information Administration, Form EIA-860, 2025 final release (released 2026-09-10), the plant data (Schedule 2) and the proposed generators (Schedule 3, Proposed Units Only): plant 68044, Rodatherm Milford 1; public domain, a work of the U.S. government",
+        "derivation": "the plant's latitude and longitude, read by the bake from the release, on the project CRS's own geographic datum, and projected to the scene frame"
+      },
+      "acquisition": {
+        "point": "[-7813.302, 8197.697, -193.886] scene-local m, on the core ground"
+      }
+    },
+    {
+      "input": "hog-farms",
+      "provenance": "interpreted",
+      "source": {
+        "imagery": "USDA NAIP 2021, the scene's own imagery drape (ground/imagery.json)",
+        "derivation": "a point placed by Geovox by eye on one farm site seen in the imagery (a dark lagoon beside long barns), written as an easting and northing in the project CRS; not an official location"
+      },
+      "acquisition": {
+        "point": "[-6150.0, 2350.0, -172.431] scene-local m, on the core ground"
+      }
+    }
+  ]
+}

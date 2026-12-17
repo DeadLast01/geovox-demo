@@ -1,0 +1,523 @@
+{
+  "_comment": "Baked by bake/bake_mt_slices.py from projects/<id>/mt_slices.json and the served MT model. Do not edit.",
+  "type": "volume-slice",
+  "id": "mt-depth-slice",
+  "name": "MT: resistivity depth slice",
+  "crs_note": "Scene-local metres, translated from the scene origin. Horizontal frame is NAD83 UTM Zone 12N (EPSG 26912); this asset is a shift into local metres, not a reprojection. Metadata below is for display and audit only, never runtime maths.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -20309.99,
+      -20972.91,
+      -7050.77
+    ],
+    "max": [
+      47010.01,
+      37641.09,
+      1891.23
+    ]
+  },
+  "volume": {
+    "asset": "mt-depth-slice.u8",
+    "encoding": "uint8",
+    "width": 36,
+    "height": 586,
+    "depth": 673,
+    "layout": "x = step from the top (fastest), y = north texel, z = east texel",
+    "codes": "0 not drawn (above the ground, in no column, between layers, or no value); 1 to 255 linear in log10 over the ramp domain",
+    "corners": [
+      [
+        -20309.99,
+        -20972.91
+      ],
+      [
+        47010.01,
+        -20972.91
+      ],
+      [
+        -20309.99,
+        37641.09
+      ],
+      [
+        47010.01,
+        37641.09
+      ]
+    ],
+    "corners_order": "[first east, first north], [last east, first north], [first east, last north], [last east, last north], at texel edges",
+    "top_z": 1891.23,
+    "bottom_z": -7050.77,
+    "prefetch": false
+  },
+  "slice": {
+    "axis": "depth",
+    "label": "Slice position",
+    "steps": [
+      "3452 m above sea level",
+      "3203 m above sea level",
+      "2955 m above sea level",
+      "2707 m above sea level",
+      "2458 m above sea level",
+      "2210 m above sea level",
+      "1961 m above sea level",
+      "1713 m above sea level",
+      "1465 m above sea level",
+      "1216 m above sea level",
+      "968 m above sea level",
+      "720 m above sea level",
+      "471 m above sea level",
+      "223 m above sea level",
+      "26 m below sea level",
+      "274 m below sea level",
+      "522 m below sea level",
+      "771 m below sea level",
+      "1019 m below sea level",
+      "1268 m below sea level",
+      "1516 m below sea level",
+      "1764 m below sea level",
+      "2013 m below sea level",
+      "2261 m below sea level",
+      "2510 m below sea level",
+      "2758 m below sea level",
+      "3006 m below sea level",
+      "3255 m below sea level",
+      "3503 m below sea level",
+      "3751 m below sea level",
+      "4000 m below sea level",
+      "4248 m below sea level",
+      "4497 m below sea level",
+      "4745 m below sea level",
+      "4993 m below sea level",
+      "5242 m below sea level"
+    ],
+    "initial": 14,
+    "position_template": "This slice is drawn at {step}."
+  },
+  "style": {
+    "ramp": {
+      "stops": [
+        {
+          "at": 0,
+          "colour": "#440154"
+        },
+        {
+          "at": 0.25,
+          "colour": "#3b528b"
+        },
+        {
+          "at": 0.5,
+          "colour": "#21918c"
+        },
+        {
+          "at": 0.75,
+          "colour": "#5ec962"
+        },
+        {
+          "at": 1,
+          "colour": "#fde725"
+        }
+      ],
+      "nodataColour": "#ff00ff",
+      "domain": [
+        1,
+        3162
+      ],
+      "scene": true
+    }
+  },
+  "legend": {
+    "rampName": "Viridis",
+    "units": "ohm-m",
+    "transform": "log10",
+    "data": {
+      "min": 0.001,
+      "max": 31622.8
+    },
+    "notes": [
+      "14055 cells fall below 1 ohm-m and are drawn at the low end colour. They are not equal to each other and the colour does not separate them.",
+      "28377 cells rise above 3162 ohm-m and are drawn at the high end colour. They are not equal to each other and the colour does not separate them.",
+      "74 cells sit exactly at 0.001 and 1451 exactly at 31622.8 ohm-m. Those are the source model's own bounds, so those cells record a limit the inversion reached rather than a resistivity it resolved."
+    ],
+    "nodataStatement": "Cells above the ground are not drawn. The declared no-value colour never appears."
+  },
+  "card_numbers": {
+    "model_sha256": "27daaf9e674cb8c7ff59dacee2d9858d157cc5b8f6a96f6cebd60bf8d327da5e",
+    "cells": 530903,
+    "steps": 36,
+    "texels": [
+      673,
+      586
+    ],
+    "posting_m": [
+      100.03,
+      100.024
+    ],
+    "levels": 255,
+    "per_step": [
+      {
+        "elevation_m": 3451.81,
+        "drawn": 191,
+        "above_ground": 335,
+        "in_no_column": 21979,
+        "no_value": 371873,
+        "below_domain": 0,
+        "above_domain": 0
+      },
+      {
+        "elevation_m": 3203.42,
+        "drawn": 3102,
+        "above_ground": 1345,
+        "in_no_column": 21979,
+        "no_value": 367952,
+        "below_domain": 0,
+        "above_domain": 0
+      },
+      {
+        "elevation_m": 2955.03,
+        "drawn": 8475,
+        "above_ground": 926,
+        "in_no_column": 21979,
+        "no_value": 362998,
+        "below_domain": 4,
+        "above_domain": 0
+      },
+      {
+        "elevation_m": 2706.64,
+        "drawn": 18095,
+        "above_ground": 1526,
+        "in_no_column": 21979,
+        "no_value": 352778,
+        "below_domain": 50,
+        "above_domain": 0
+      },
+      {
+        "elevation_m": 2458.25,
+        "drawn": 33540,
+        "above_ground": 2211,
+        "in_no_column": 21979,
+        "no_value": 336648,
+        "below_domain": 28,
+        "above_domain": 3
+      },
+      {
+        "elevation_m": 2209.86,
+        "drawn": 65529,
+        "above_ground": 2832,
+        "in_no_column": 21979,
+        "no_value": 304038,
+        "below_domain": 177,
+        "above_domain": 186
+      },
+      {
+        "elevation_m": 1961.47,
+        "drawn": 120522,
+        "above_ground": 2226,
+        "in_no_column": 21979,
+        "no_value": 249651,
+        "below_domain": 400,
+        "above_domain": 1370
+      },
+      {
+        "elevation_m": 1713.08,
+        "drawn": 197496,
+        "above_ground": 2343,
+        "in_no_column": 21979,
+        "no_value": 172560,
+        "below_domain": 588,
+        "above_domain": 2089
+      },
+      {
+        "elevation_m": 1464.69,
+        "drawn": 364538,
+        "above_ground": 1428,
+        "in_no_column": 21979,
+        "no_value": 6433,
+        "below_domain": 10108,
+        "above_domain": 2213
+      },
+      {
+        "elevation_m": 1216.31,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 15057,
+        "above_domain": 3043
+      },
+      {
+        "elevation_m": 967.92,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 14288,
+        "above_domain": 4623
+      },
+      {
+        "elevation_m": 719.53,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 12038,
+        "above_domain": 6682
+      },
+      {
+        "elevation_m": 471.14,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 10569,
+        "above_domain": 8592
+      },
+      {
+        "elevation_m": 222.75,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 8264,
+        "above_domain": 10660
+      },
+      {
+        "elevation_m": -25.64,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 6914,
+        "above_domain": 12967
+      },
+      {
+        "elevation_m": -274.03,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 4074,
+        "above_domain": 15461
+      },
+      {
+        "elevation_m": -522.42,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 2057,
+        "above_domain": 18828
+      },
+      {
+        "elevation_m": -770.81,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 1487,
+        "above_domain": 21226
+      },
+      {
+        "elevation_m": -1019.19,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 1371,
+        "above_domain": 24520
+      },
+      {
+        "elevation_m": -1267.58,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 198,
+        "above_domain": 26841
+      },
+      {
+        "elevation_m": -1515.97,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 198,
+        "above_domain": 29388
+      },
+      {
+        "elevation_m": -1764.36,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 93,
+        "above_domain": 33315
+      },
+      {
+        "elevation_m": -2012.75,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 42,
+        "above_domain": 35284
+      },
+      {
+        "elevation_m": -2261.14,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 42,
+        "above_domain": 38916
+      },
+      {
+        "elevation_m": -2509.53,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 0,
+        "above_domain": 42863
+      },
+      {
+        "elevation_m": -2757.92,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 0,
+        "above_domain": 46073
+      },
+      {
+        "elevation_m": -3006.31,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 0,
+        "above_domain": 47677
+      },
+      {
+        "elevation_m": -3254.69,
+        "drawn": 372399,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 0,
+        "below_domain": 0,
+        "above_domain": 51845
+      },
+      {
+        "elevation_m": -3503.08,
+        "drawn": 372139,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 260,
+        "below_domain": 0,
+        "above_domain": 53056
+      },
+      {
+        "elevation_m": -3751.47,
+        "drawn": 367945,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 4454,
+        "below_domain": 0,
+        "above_domain": 57730
+      },
+      {
+        "elevation_m": -3999.86,
+        "drawn": 362208,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 10191,
+        "below_domain": 0,
+        "above_domain": 58625
+      },
+      {
+        "elevation_m": -4248.25,
+        "drawn": 349112,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 23287,
+        "below_domain": 0,
+        "above_domain": 60995
+      },
+      {
+        "elevation_m": -4496.64,
+        "drawn": 327754,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 44645,
+        "below_domain": 0,
+        "above_domain": 52132
+      },
+      {
+        "elevation_m": -4745.03,
+        "drawn": 277940,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 94459,
+        "below_domain": 0,
+        "above_domain": 36231
+      },
+      {
+        "elevation_m": -4993.42,
+        "drawn": 202448,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 169951,
+        "below_domain": 0,
+        "above_domain": 20491
+      },
+      {
+        "elevation_m": -5241.81,
+        "drawn": 74395,
+        "above_ground": 0,
+        "in_no_column": 21979,
+        "no_value": 298004,
+        "below_domain": 0,
+        "above_domain": 7
+      }
+    ],
+    "asset_bytes": 14197608,
+    "asset_sha256": "bdf0f10d813164a1a32337127d0c664a4f4970999e12bb864952837ed19bfd8b"
+  },
+  "provenance": [
+    {
+      "input": "mt",
+      "provenance": "interpolated",
+      "source": {
+        "title": "Utah FORGE: 3D magnetotelluric resistivity model, model 17",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1255",
+        "doi": "10.15121/1776598",
+        "license": "CC-BY 4.0"
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": {
+              "minM": 1118.0,
+              "maxM": 3224.98
+            },
+            "renderedM": {
+              "minM": 100.02,
+              "maxM": 100.03
+            }
+          },
+          {
+            "axis": "vertical",
+            "sourceM": "no-source-analogue",
+            "renderedM": 248.39
+          }
+        ],
+        "note": "Resistivity is a 3D inverse-model product, tagged interpolated rather than measured, and every figure in this note is computed by the bake from the asset it describes. WHAT THE SURVEY CONSTRAINS, AND WHERE. Each cell carries the horizontal distance from its centre to the nearest MT station, computed from the 122 stations of this survey. Those distances run from 7.72 m to 26501.05 m, a median of 4916.42 m. The client set a constraint distance of 2000 m: 157180 cells are within it and 373723 are beyond it, which is 29.61 per cent of cells and 15.90 per cent of the volume within it. THE DISTANCE IS A PROXY AND NOT A RESOLUTION TEST: what an inversion resolves depends on the data errors, the regularisation and the model covariance, none of which are published with this model, and the threshold is a disclosure decision rather than a measurement. PRIOR SURVEYS ARE NOT IN THE DISTANCE. This model's mesh was built for a combined dataset that reaches east of this survey, and those earlier station positions are not published with it, so the distance overstates how far the eastern part of this volume is from data and does not overstate it in the north and west. STATION SPACING IS STATED PER BLOCK AND NOT AS ONE FIGURE. The survey is two surveys: the dense MilfordForge block of 75 stations sits a median 1118 m apart and the 47 regional Wannamaker stations a median 3224.98 m, and the largest gap between neighbouring stations anywhere in the survey is 13207.27 m. The source figure above is those two medians and is not an average of them. LATERAL CELL SIZE IS NOT UNIFORM: it spans 11.7 to 4801.49 m across the volume. Vertical cell thickness spans 12 to 1168 m and is not monotonic with depth, so the thinnest cell is not the shallowest. Neither may be shown as a single size. THE FRAME REACHES BEYOND THE MODEL'S FINE INTERIOR. The frame was derived as the axis-aligned bounding box of every mesh cell whose lattice edges are at most 800 m, and because the mesh is rotated and the frame is not, the frame's corners reach past that interior: 120959 cells, 22.78 per cent of cells and 53.18 per cent of the volume, have a lattice edge longer than that criterion. They are drawn and disclosed rather than cropped. That cell size is a property of the inversion mesh rather than of data density, and this descriptor cannot establish whether resistivity is better resolved where the cells are finer. Colour encodes resistivity on a log10 scale over the authored domain of 1 to 3162 ohm-m, and values outside it are clamped to the ends of the ramp; a clamped cell is drawn at the end colour and carries no reading beyond being outside the domain. THE SOURCE MODEL HAS ITS OWN BOUNDS AND CELLS SIT ON BOTH OF THEM. Resistivity in this volume runs from 0.001 to 31622.8 ohm-m. 74 cells hold exactly the low bound and 1451 hold exactly the high one. A pile of cells on a bound is the inversion reporting that it reached its own limit there rather than a resistivity it resolved, so those cells carry no reading beyond being at the limit. That is a property of the model as it was delivered and is a different thing from the ramp clamp above, which is a display choice made here. The ground under this volume is two tiers at two source resolutions, disclosed separately on the ground card. This slice draws every cell at full colour, whatever Beyond constraint distance is set to."
+      }
+    }
+  ]
+}

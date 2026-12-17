@@ -1,0 +1,159 @@
+{
+  "type": "area-fill",
+  "id": "alluvial-plain",
+  "name": "Alluvial plain",
+  "_comment": "Baked by bake/bake_model_area.py from sources[alluvial_plain] in projects/<id>/project.json and the GDR 1107 files projects/<id>/surfaces.json pins: the largest connected part of the model's cells whose corners all meet the rule, its outline simplified to within shape.simplify_m, the fill fading to nothing over shape.feather_m inside the outline, on the core ground's own facets. Scene-local metres.",
+  "bbox": {
+    "min": [
+      -5515.6767578125,
+      -10195.8310546875,
+      -191.97105407714844
+    ],
+    "max": [
+      4414.9267578125,
+      7913.99853515625,
+      605.921875
+    ]
+  },
+  "mesh": {
+    "asset": "alluvial-plain-mesh.f32",
+    "encoding": "float32le",
+    "x0": -20297.291018,
+    "y0": 37631.39026,
+    "dx": 25.397963,
+    "dy": -25.39948,
+    "col0": 582,
+    "row0": 1170,
+    "ncols": 392,
+    "nrows": 714,
+    "layout": "the core ground's own heights for its nodes col0 to col0 + ncols - 1 and row0 to row0 + nrows - 1, row-major from (col0, row0), as the ground ships them"
+  },
+  "shape": {
+    "outline": [
+      [
+        -5500.99,
+        -10187.91
+      ],
+      [
+        2299.01,
+        -10187.91
+      ],
+      [
+        1649.01,
+        -9687.91
+      ],
+      [
+        2549.01,
+        -7937.91
+      ],
+      [
+        1599.01,
+        -7437.91
+      ],
+      [
+        2149.01,
+        -5187.91
+      ],
+      [
+        1699.01,
+        -4437.91
+      ],
+      [
+        2599.01,
+        -4437.91
+      ],
+      [
+        3149.01,
+        -2987.91
+      ],
+      [
+        2749.01,
+        -2137.91
+      ],
+      [
+        4399.01,
+        -1037.91
+      ],
+      [
+        2949.01,
+        -337.91
+      ],
+      [
+        2699.01,
+        862.09
+      ],
+      [
+        3449.01,
+        1762.09
+      ],
+      [
+        2599.01,
+        7912.09
+      ],
+      [
+        -5500.99,
+        7912.09
+      ]
+    ],
+    "simplify_m": 400.0,
+    "feather_m": 500.0,
+    "_measures_comment": "Computed by the bake and re-derived by bake/test_model_area.py: the simplified outline's area (shoelace) and its extent.",
+    "area_km2": 148.855,
+    "extent_local_m": {
+      "min": [
+        -5500.99,
+        -10187.91
+      ],
+      "max": [
+        4399.01,
+        7912.09
+      ]
+    }
+  },
+  "fill": {
+    "colour": "#ffcd82",
+    "opacity": 0.45
+  },
+  "label": {
+    "id": "alluvial-plain",
+    "name": "Alluvial plain",
+    "point": [
+      -1367.002,
+      -903.7,
+      -42.782
+    ]
+  },
+  "notes": [
+    "This area is drawn by Geovox from GDR 1107: the ground where the model's top of granitoid lies more than 15 m below the land surface, within the model's extent. It is the valley fill that covers the buried granite, which the Phase 2B report describes as gently sloping alluvial cover. It is not a mapped geologic unit: the report's geologic map (Fig. II.1.1) divides this fill into Lake Bonneville sediments and alluvial fan deposits.",
+    "Area: 149 km². It is 9.9 km east to west and 18.1 km north to south: from 5.5 km west to 4.4 km east, and from 10.2 km south to 7.9 km north, of the scene's origin (Well 58-32 wellhead).",
+    "How it is drawn: the model's top of granitoid is a 50 m grid, and a cell is in the area when the rule holds at all four of its corners. The largest connected part is drawn; 11 smaller parts in the range, 1.4 km² together, are not. Its outline is simplified to within 400 m, and the fill fades to nothing over 500 m inside it.",
+    "Sources: GDR 1107 (the model's vertices); Phase 2B report, section II.1 and Fig. II.1.1."
+  ],
+  "_card_figures_comment": "Computed by the bake; re-derived by bake/card_figures.py with the bake's own rules, and independently by bake/test_model_area.py; the hook runs both.",
+  "card_figures": {
+    "below_land_m": "15",
+    "grid_m": "50",
+    "area_km2": "149",
+    "width_km": "9.9",
+    "height_km": "18.1",
+    "west_km": "5.5",
+    "east_km": "4.4",
+    "south_km": "10.2",
+    "north_km": "7.9",
+    "parts_not_drawn": "11",
+    "parts_not_drawn_km2": "1.4",
+    "simplify_m": "400",
+    "feather_m": "500"
+  },
+  "provenance": [
+    {
+      "input": "alluvial-plain",
+      "provenance": "interpreted",
+      "source": {
+        "model": "GDR 1107, Utah FORGE geologic model (Phase 2C): vertices of the modelled surfaces and of its land surface",
+        "report": "Utah FORGE Phase 2B Final Topical Report, DOE project DE-EE0007080, 15 March 2018, section II.1 and Fig. II.1.1",
+        "derivation": "drawn by Geovox: the largest connected part of the model's grid cells at whose four corners the top of granitoid lies more than the stated distance below the model's land surface, its outline simplified to the stated tolerance; the fill fades to nothing over the feather inside the outline, so nothing is drawn beyond it"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "_comment": "Baked by bake/bake_opening.py from sources[blue_marble] in projects/<id>/project.json (milestone 6 turn 276 ANP2, ledger 501 ANO3). The Utah map image's bounds in degrees, its display formula (x = (longitude - centralMeridian) cos(standardParallel), y = latitude, both in degrees, the image stretched to that rectangle), its pixels, and the tile window it was cut from; the globe texture's pixels; the site's latitude and longitude. Not a layer; page 1's cinematic opening reads it.",
+  "map": {
+    "west": -117.5,
+    "east": -105.5,
+    "north": 43.0,
+    "south": 35.0,
+    "centralMeridian": -111.5,
+    "standardParallel": 39.5,
+    "pixels": [
+      1800,
+      1555
+    ],
+    "window": {
+      "column": 15000,
+      "row": 11280,
+      "width": 2880,
+      "height": 1920
+    }
+  },
+  "globe": {
+    "pixels": [
+      4096,
+      2048
+    ]
+  },
+  "site": {
+    "well": "58-32",
+    "latitude": 38.50051644,
+    "longitude": -112.8870119
+  },
+  "provenance": {
+    "images": "source-derived",
+    "credit": "NASA Earth Observatory, Blue Marble: Next Generation with Topography, July 2004 (Reto Stockli)",
+    "files": [
+      {
+        "name": "world.topo.200407.3x5400x2700.jpg",
+        "bytes": 1629528,
+        "sha256": "85a24885616097b5e06532b7d8e30fa5d749a782e70ea55971dd8539a0899206"
+      },
+      {
+        "name": "world.topo.200407.3x21600x21600.A1.jpg",
+        "bytes": 47207835,
+        "sha256": "42ce6711025379127b33e94a5d3b66ddabacae5650673ccbb5e94b528eca89fb"
+      }
+    ],
+    "resampling": "GDAL's area average; JPEG",
+    "site": "GDR 1358, Utah FORGE Well and Seismic Locations, row 58-32-WELL, as written (UTM Zone:12 North, Datum Trans:NAD 1983 (Conus)  (Molodensky), Global Ref Datum:WGS 1984, Global Ref Epoch:2005, Geoid Model:GEOID18 (Conus))"
+  }
+}

@@ -1,0 +1,107 @@
+{
+ "_comment": "Baked by bake/bake_lattice_solids.py from projects/forge/solids.json and the files it reads. Do not edit.",
+ "type": "lattice-solid",
+ "id": "granite-model",
+ "name": "Granite, below the top-of-granitoid surface",
+ "crs_note": "Vertices given by the source in NAD83 UTM zone 12N and NAVD 88 metres, the scene's own EPSG:26912 (NAD83 UTM Zone 12N) and vertical datum, shifted to scene-local metres from the origin below at bake time. The runtime does no georeferencing.",
+ "origin": {
+  "easting": 335450.99,
+  "northing": 4263037.91,
+  "elevation": 1684.77,
+  "reference": "Well 58-32 wellhead"
+ },
+ "bbox": {
+  "min": [
+   -2650.506,
+   -2352.412,
+   -4884.77
+  ],
+  "max": [
+   2722.434,
+   1964.091,
+   106.88
+  ]
+ },
+ "lattice": {
+  "corners": [
+   [
+    -2663.222,
+    -2272.44
+   ],
+   [
+    -2589.036,
+    1976.806
+   ],
+   [
+    2660.964,
+    -2365.127
+   ],
+   [
+    2735.151,
+    1884.12
+   ]
+  ],
+  "top_z": 117.73,
+  "bottom_z": -4887.27,
+  "inlines": 170,
+  "crosslines": 213,
+  "samples": 1001
+ },
+ "heights": {
+  "asset": "granite-model.f32",
+  "encoding": "float32le",
+  "surfaces": 1,
+  "layout": "per trace centre, inline-major (inline, then crossline): its top"
+ },
+ "style": {
+  "colour": "#c8beff",
+  "opacity": 1
+ },
+ "display_notes": [
+  "Data: Utah FORGE: Earth Model Mesh Data for Selected Surfaces, GDR 1107, DOI 10.15121/1495398, CC BY 4.0; Robert Podgorney (Idaho National Laboratory).",
+  "Drawn only inside the 3D seismic survey's box, cut off at its lowest depth; the surface it is built from reaches well beyond it."
+ ],
+ "bake_checks": {
+  "nodes": 36210,
+  "least_cover_m": 17.52,
+  "ground_above_top_nodes": 3217,
+  "ground_above_top_crosslines": [
+   175,
+   213
+  ],
+  "ground_above_top_max_m": 41.92,
+  "volume_top_sample_z": 115.23,
+  "volume_base_sample_z": -4884.77
+ },
+ "provenance": [
+  {
+   "input": "top of granitoid",
+   "provenance": "interpreted",
+   "source": {
+    "title": "Utah FORGE: Earth Model Mesh Data for Selected Surfaces",
+    "authors": "Robert Podgorney",
+    "organization": "Idaho National Laboratory",
+    "repository": "DOE Geothermal Data Repository",
+    "submission": "GDR 1107",
+    "data date": "7 December 2018, updated 12 March 2020",
+    "doi": "10.15121/1495398",
+    "license": "CC BY 4.0",
+    "file": "top_granitoid_vertices.csv, vertices x, y, z, in NAD83 UTM zone 12N and NAVD 88 metres"
+   },
+   "acquisition": {
+    "what it is": "Vertices for meshed or interpolated surfaces used in the Phase 2B earth model (the submission's own description).",
+    "land check": "GDR 1107's land surface (413,250 points about 25 m apart, made from a 10 m DEM, in NAVD 88 as the scene's terrain is) against the scene's terrain beneath each point: median -0.18 m; half the points within -1.91 to +0.90 m; 98% within -9.92 to +8.76 m. A datum check: the two agree.",
+    "colour": "Drawn in #c8beff, the wells' colour for plutonic rock, so it agrees with their Lithology view; lit by the scene's lights, so it reads lighter or darker than that."
+   },
+   "resolution": {
+    "axes": [
+     {
+      "axis": "lateral",
+      "sourceM": 50.0,
+      "renderedM": 25.0
+     }
+    ]
+   }
+  }
+ ]
+}

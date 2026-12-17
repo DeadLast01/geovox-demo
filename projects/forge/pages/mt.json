@@ -1,0 +1,1328 @@
+{
+  "_comment": "Deck page 3 of 19, milestone 6 turn 118 MK3 (ledger 345 MJ1, MJ2). THE PAGE OF THE GROUP \"MT Resistivity\" (MJ2): its 2 layer(s) shown, with the terrain and the FORGE wells 58-32, 16A(78)-32, 16B(78)-32, 56-32, 78-32, 78B-32 as reference. (SINCE TURN 170 WQ4, ledger 397 TZ4 (a): no well or borehole on the page or any step.) The title and two texts, the description and the source, are copied exactly from docs/m6_page_descriptions_2026-11-05.md, page 3 (approved by James 2026-11-05 12:55); tests/deck.test.ts holds them to it. The third, \"What to look at\", was removed by turn 152 ZV3 (ledger 378 ZO4, James 2026-11-12 07:4x: \"(b) Steps replace it\"; ledger 379 ZU5): the five steps below take its place, as on pages 1 and 2. REBUILT BY MILESTONE 6 TURN 227 (AID3, ledger 454 AIC2; JAMES 2026-11-24 12:59 to 13:17): the page runs 3.1, 3.1.1, 3.2, 3.2.1, 3.2.2, 3.3. 3.1 and 3.1.1 are unchanged. \"Around the wells\" is removed; the conductive step is 3.2 again, at the model's full limits and exaggeration 6; 3.2.1 eases to true scale after re-centring the camera; 3.2.2 wipes the cells to a solid; 3.3 is the brief's \"At the site\". The brief's 3.3 and 3.3.1 (the resistive rock, and its solid) are STOPPED and absent: see step 3.3's comment. Each step's own _comment is the record of what it draws; the step comments above that speak of steps 3.2 to 3.4 as they stood before this turn are history. SINCE MILESTONE 6 TURN 234 (ledger 461 AIY2, AIY3): the page runs 3.1, 3.1.1, 3.2, 3.2.1, 3.2.2, 3.2.3, 3.3, 3.3.1, 3.3.2, 3.4; 3.2.3 and 3.3.2 strip each solid back to its surface by a second wipe, and 3.4 draws 3.3.2's surface (turns 234 to 267; SINCE MILESTONE 6 TURN 268 AMR2 AND AMR5, ledger 493 AMQ2 to AMQ4, 3.2.3 and 3.3.2 are \"Slice by slice\", each window's cells inside a box travelling down through fifteen levels, and 3.4 draws its own surface after them); from 3.2.1 on the camera stands beneath the ground with the ground hold off (3.2.1's _beneath_comment). SINCE MILESTONE 6 TURN 236 (ledger 463 AJE4 to AJE7): from 3.2.1 on the camera is arrived at on the bearing it carries, at James's distance and height, and circles on through 3.4 with no return to a set spot (3.2.1's _james_camera_comment); 3.2.3, 3.3.2 and 3.4 draw the surface under the X-ray, reaching the MT layer alone (their _xray_comment), in place of the 0.4 opacity; the solid of 3.2.2 and 3.3.1 is closed where Beyond constraint distance at 0 cuts it (src/layers/mt/caps.ts, constraintFaceGeometry). What is said next describes turn 235: SINCE MILESTONE 6 TURN 235 (ledger 462 AJB2 to AJB5): from 3.2.1 on the camera is James's, arrived at on its own bearing (3.2.1's _james_camera_comment); the UTM grid is hidden there (_grid_comment); 3.2.3, 3.3.2 and 3.4 draw the surface at 0.4 opacity (their _weights_comment); 3.2.2 to 3.4 draw no Beyond constraint distance row on the legend (3.2.2's _constraintLegend_comment). SINCE MILESTONE 6 TURN 272 AND10 (ledger 497 ANC11): ELEVEN STEPS, the new 3.4 \"The whole range\" after 3.3.2. A \"3.4\" IN A COMMENT WRITTEN BEFORE THAT TURN is \"At the site\", 3.5 since; the lists there that end at 3.4 (\"3.2.1 to 3.4\", \"3.3.2 and 3.4\", \"from 3.2.2 to 3.4\") hold for 3.5, and the new 3.4 states each of their keys as 3.3.1 does (its _comment). SINCE MILESTONE 6 TURN 291 AOII4 (ledger 516 AOKK4): TWELVE STEPS, 3.4.1 \"The resistive rock\" under 3.4, carrying the wipe 3.4 carried; those lists hold for 3.4.1 as for 3.4 (3.4.1's _comment). SINCE MILESTONE 6 TURN 306 AQOO2 (ledger 531 AQNN2; JAMES 2026-12-11 14:36 to 14:51, ruling chat's sections one by one, then \"ok yes i agree\" to the rest): this page's words, its description where it has one and every step's title and text, are the approved copy of 11 Dec 2026, docs/copy_final_2026-12-11.md, held by tests/copyTurn306.test.ts. Words quoted in this file's older comments, and any test or brief those comments name as holding the words, are superseded where they differ. Sources, views, cameras and layers are unchanged.",
+  "id": "page-mt",
+  "_layerFadeSeconds_comment": "SINCE MILESTONE 6 TURN 301 APZZ2 (ledger 526 APYY2, R2 and R5; JAMES 2026-12-09 12:15 \"as well have the terrain opacity turn down over 1.5 sec from 3 to 3.1\", 12:18 \"a quick opacity fade up for the terrain there, 1 sec or so\", 12:19 \"just whereever we are switching from terrain to contours just make sure there is an opacity transion and it doens just switch\"): THE GROUND AND THE CONTOURS CROSS, NEVER CUT. In Presentation, where a trip arriving at any view of this page shows or hides the ground, its ring or the ground contours, the one fades out from its weight to 0 and the other in from 0 to its weight over these seconds, from the trip's start; 3.1 states 1.5 s for the trip from this page's own view (layerFadeSecondsFromPage). None under reduced motion, none on a placed arrival; Browse cuts, as before.",
+  "layerFadeSeconds": {"ground": 1, "ground-ring": 1, "ground-contours": 1},
+  "_title_comment": "SINCE MILESTONE 6 TURN 166 IW5 (ledger 393 IV5 (b) and (c); JAMES 2026-11-13 22:55 to 23:09): THE TITLE AND THE DESCRIPTION are that turn's brief's, VERBATIM (docs/m6_turn166_fault_grid_page3_brief.md), the description in two paragraphs; its \"about 73 by 86 km\" is the stations bake's extent over every one of the 122 stations, east-west by north-south in whole km (bake/bake_mt_stations.py, the stations card's extent_source_km), which tests/page3Steps.test.ts reads. Their facts' sources, as the brief records them: GDR 1255's page and Wannamaker and others (2020), section 5 (122 sites, tensor with the vertical field, 0.5 km spacing, Quantec, the Nevada reference, the finite-element mesh, the two aims); GDR 1255 (the DC transmission line of the Delta IPP); \"2019\" from the station names FRG19xxx and the archive name FORGE_MT_190812, approved by James. Until then the title was \"MT resistivity\" and the description the approved doc's (docs/m6_page_descriptions_2026-11-05.md, page 3), which is marked superseded for this page by tests/deck.test.ts. SINCE MILESTONE 6 TURN 167 MS6 (a) (ledger 394 MR6 (a); JAMES 2026-11-14: \"start another paragraph with The volume shown\"): THREE PARAGRAPHS, the second split before \"The volume shown\", no other word changed; \"about 73 by 86 km\" is re-measured from the 122 points the stations layer now draws (MR5): 73.05 by 86.23 km. tests/page3Steps.test.ts holds both.",
+  "title": "Resistivity beneath FORGE",
+  "description": "Resistivity distinguishes dry, unaltered granite (resistive) from clay-altered or fluid-bearing rock (conductive) to depths of several kilometres. Magnetotellurics (MT) measures it passively: surface sensors record the Earth's natural electric and magnetic fields, with longer periods sampling greater depths.\n\nQuantec Geoscience acquired tensor MT (including the vertical magnetic field) in 2019 for the University of Utah's Energy & Geoscience Institute at 122 sites covering about 73 by 86 km, spaced about 0.5 km apart over FORGE, using a western Nevada remote reference station to cancel geothermal-field and DC transmission-line noise.\n\nShown here is a 3D finite-element inverse model of the data, on a mesh that follows topography. The survey was acquired to test the structural model and establish a pre-stimulation baseline.",
+  "_source_comment": "SINCE MILESTONE 6 TURN 166 IW5 (e) (ledger 393 IV5 (e)): EVERY SOURCE ON THIS PAGE, its own and each step's, is a one-entry list of its text unchanged, linking its GDR 1255 citation (the model's title) and its Wannamaker and others (2020) citation (the paper's title where the entry gives it, \"Wannamaker et al., 2020\" where it gives the author and year alone) to the submission's DOI, 10.15121/1776598 (its resolver address), to which the paper is attached. tests/page3Steps.test.ts holds the links; tests/deck.test.ts still holds the page's text to the approved doc. SINCE TURN 185 ACT3 (ledger 412 ACS3): 3.4 also cites the Phase 2B report, section II.1, linked to its DOI as page 4 links it; 3.5 cites LBNL's milestone 4.3 report by its authors and title from its first page, unlinked, as no address for it is on record.",
+  "source": [
+    {
+      "text": "GDR 1255, Utah FORGE 3D magnetotelluric resistivity model, model 17 (DOI 10.15121/1776598); Wannamaker et al., 2020, Geophysical Activities over the Utah FORGE Site at the Outset of Project Phase 3, Stanford Geothermal Workshop.",
+      "links": [
+        {
+          "text": "Utah FORGE 3D magnetotelluric resistivity model",
+          "url": "https://doi.org/10.15121/1776598"
+        },
+        {
+          "text": "Geophysical Activities over the Utah FORGE Site at the Outset of Project Phase 3",
+          "url": "https://doi.org/10.15121/1776598"
+        }
+      ]
+    }
+  ],
+  "_volumes_comment": "Milestone 6 turn 152 ZV3 (ledger 379 ZU5; turn 150 ZJ3 and ZJ5, ledger 377 ZI6): THE PAGE NAMES HOW ITS VOLUME IS DRAWN, so arriving at page 3 always opens on the cells: Points, no outline, no window, which is the scene's default. Each step below names its own state in full. The level 100 ohm-m is ZI7's N, 100 by ZI7's rule and not by the measurement (docs/m6_turn150_page3_mt_steps.md, ZJ4). This key and the steps' volume states are turn 150's, unlanded until turn 152 (docs/m6_turn150_zj5_unlanded.md, docs/m6_turn151_zp3_unlanded.md), unchanged.",
+  "volumes": {
+    "mt": {
+      "display": "points",
+      "outline": false,
+      "window": [null, null]
+    }
+  },
+  "_steps_comment": "SINCE MILESTONE 6 TURN 297 APII4 (ledger 522 APKK4; JAMES 2026-12-07 11:03): TEN STEPS, the page ending at 3.4.1: 3.5 \"At the site\" is merged into 3.4.1 (its _turn297_comment); a 3.5 in a comment written before this turn is that step, part of 3.4.1 since. Milestone 6 turn 152 ZV3 (ledger 379 ZU5 to ZU7; James 2026-11-12 07:5x: \"Approve redraft\", and 08:07: \"ok yes\"): page 3's five steps, in place of its lookAt. Every step shares the page's camera, layers and light: no step camera, no intro, no orbit, no camera return, no floor, no crop, no spotlight, no label. Each title, text and source is ZU5's, verbatim, its figures checked against the model as baked and drawn by bake/analysis/m6_turn151_page3_figures.py (docs/m6_turn152_page3_land.md). tests/page3Steps.test.ts holds them. SINCE MILESTONE 6 TURN 166 IW5 (d) (ledger 393 IV5 (d); JAMES 2026-11-13 22:55 to 23:09): EACH STEP'S HEADING AND TEXT are that turn's brief's, verbatim, every figure in them checked again against the model by the same script (all checks passing); the sources, layers, cameras, volumes and filters are unchanged. What is said above of the titles and texts describes turns 152 to 165. SINCE MILESTONE 6 TURN 168 LZ3d (ledger 395 BZ3 (a) to (e); JAMES 2026-11-14 09:29 and 09:5x): 3.1 IS SUPERSEDED IN \"no step camera ... no crop\": it states a camera of its own (James's view state, no orbit), an exaggeration (6), a time each way (2 s, cameraSeconds and transitionSeconds), the ground at 0.60 and the model at full weight, so page 3 into 3.1 is one 2 s change (src/core/page.ts, a step's cameraSeconds and verticalExaggeration). EVERY STEP STATES THE MODEL'S CROP AT REST (its whole box), over the page's, which crops it to nothing (_crops_comment below); 3.2 to 3.5 draw what they drew before, and take the page's camera, orbit and exaggeration as before. SINCE MILESTONE 6 TURN 169 RZ4 (ledger 396 PZ4 (b)): 3.1'S LAST SENTENCE AND 3.2'S LAST CLAUSE are that brief's, verbatim (docs/m6_turn169_31_depth_legends_brief.md), James's to change at his eye row; no other word changed. SINCE MILESTONE 6 TURN 185 ACT3 (ledger 412 ACS3; JAMES 2026-11-16 14:17 \"approved\" and 2026-11-17 17:0x \"Approve both\"): SIX STEPS. 3.1 and 3.2 unchanged; 3.3 to 3.6 turn 184's brief's (ACN4), verbatim, but for ACS3's two sentences on 3.4 and 3.5, and no 3.7 (model 17 as baked holds no such body: turn 184 ACQ7). Each of 3.3 to 3.6 takes the layers, weights, pool, crop and camera of the step whose scene it takes (the present 3.3 for the new 3.3 and 3.4). tests/page3Steps.test.ts holds the words to the briefs; bake/test_page3_figures.py holds every figure to its source. SINCE MILESTONE 6 TURN 189 (ledger 416 ADE9; JAMES 2026-11-18 05:36): 3.2 TO 3.5 STATE 3.1'S CAMERA AND EXAGGERATION 6, copied, so the camera keeps circling 3.1's track from 3.1 to 3.5 with no trip; 3.6 states exaggeration 1 and 3.1's camera with every height divided by 6, below the ground at true scale. Each step keeps its layers, weights, pool and crop. These camera numbers are ADE9's, the one exception to that turn's \"no authored camera number changed\". SINCE MILESTONE 6 TURN 225 AHX4 (ledger 452 AHW5): seven steps, the new 3.2 (\"Around the wells\") after 3.1.1 and the steps after it renumbered 3.3 to 3.6; from 3.2 on, the model cropped to the 3D seismic survey's footprint at exaggeration 3 under one camera framed for the crop. SINCE MILESTONE 6 TURN 226 AIA3 (ledger 453 AHZ7; JAMES 2026-11-23 21:43, 21:49): FIVE STEPS, 3.1, 3.1.1, 3.2, 3.3 and 3.4; the old 3.4, 3.5 and 3.6 are the one step 3.4 (its _id_comment). Step numbers in the comments above and in the steps' older comments are as they stood when written. SINCE MILESTONE 6 TURN 310 ARDD4 (ledger 536 ARCC2; JAMES 2026-12-15 14:44 \"so cut 3.2.3 and 3.3.2\"): THE TWO \"Elevation slices\" STEPS ARE CUT, every other id kept: 3.2.2 goes to 3.3 (the solid to the resistive cells, one dissolve over 3.3's 1.5 s, the window told, as 3.2.3 to 3.3 was) and 3.3.1 to 3.4 (the window widened under the dissolve, as 3.3.2 to 3.4 was: 3.3.2 drew 3.3.1's solid). The box's top no longer runs down on this page, so nothing here states cropSweep. A comment naming 3.2.3 or 3.3.2 is history.",
+  "steps": [
+    {
+      "id": "3.1",
+      "_layerFadeSecondsFromPage_comment": "SINCE MILESTONE 6 TURN 301 APZZ2 (ledger 526 APYY2, R2; JAMES 2026-12-09 12:15, quoted at the page's layerFadeSeconds): FROM PAGE 3'S OWN VIEW, the ground and its ring fade out and the ground contours in over 1.5 s, crossing; from any other view, the page's 1.0 s.",
+      "layerFadeSecondsFromPage": {"ground": 1.5, "ground-ring": 1.5, "ground-contours": 1.5},
+      "_labels_comment": "SINCE MILESTONE 6 TURN 297 APII2 (ledger 522 APKK2; JAMES 2026-12-07 11:01 \"your lean is good for all of those\"): FOUR OF THE GROUND CONTOURS' INDEX VALUES, 1,500 m to 3,000 m, as screen labels on this step alone: the contours' named-only places in scene.json, drawn only where a view names them. No other layer shown here offers a label, so this list hides none.",
+      "labels": ["ground-contour-1500", "ground-contour-2000", "ground-contour-2500", "ground-contour-3000"],
+      "title": "The ground before stimulation",
+      "text": "Pre-stimulation electrical resistivity, from conductive to resistive, provides a baseline for detecting change in repeat surveys. Shown here as points, one per cell of the 3D inverse model's mesh. Every cell is drawn at full strength, including those far from the 122 stations, which the data constrain least.",
+      "_layers_comment": "Since turn 167 MS6 (d) (ledger 394 MR6 (d)): what this step drew before the page's overview changed, over it: the model and the six wells shown, the grid hidden (until turn 223), the terrain at 0.40 (C8). SINCE TURN 170 WQ4 (ledger 397 TZ4 (a); JAMES 2026-11-14 14:56: \"No wells or boreholes should be visible in section 3 so they shouldnt be on the legend\"; 15:25: \"all the sections are going to be chronological\", the MT survey of about August 2019 coming before 16A(78)-32, drilled late 2020, and 16B(78)-32, 2023): THE SIX WELLS ARE NO LONGER NAMED, so the step takes the page's own state, every well and borehole hidden, and no key of one is drawn; the model shown and the grid hidden (until turn 223) as before. SINCE MILESTONE 6 TURN 223 (ledger 450 AHQ5; JAMES 2026-11-23 13:10: \"we can turn the utm grid on for all of section 3\"): THE UTM GRID IS SHOWN on this step, at the page's held 10 km interval (gridIntervals, which the step takes from the page); what is said above of the grid hidden describes turns 167 to 222. SINCE MILESTONE 6 TURN 286 ANTT3 (ledger 511 ANSS3; JAMES 2026-12-03 22:16 \"you can also have utms like we did contours where they are off by default but have a toggle to turn them on. and remove any restrictions that i put on them scalewise\"): the grid's key on this step is removed, so it takes the page's hidden key; the legend's \"UTM grid\" switch (scene.json's Ground group, on every view) turns it on, its interval chosen by the camera as everywhere. What is said above of the grid shown describes turns 223 to 285.",
+      "_camera_comment": "Milestone 6 turn 168 LZ3d (ledger 395 BZ3 (a); JAMES 2026-11-14 09:29, his PDF Comments_Nov14, 3.1: \"again notice camera position and vertical exaggeration\"; his view state {\"camera\":{\"position\":[1356,108247,-47409],\"target\":[12996,7594,-10704]},\"verticalExaggeration\":5.9}): HIS POSITION AND TARGET EXACTLY, a camera of this step's own. Until turn 169 no orbit: the page's circling ended where it was and the camera moved from there to this one over cameraSeconds, and held still; back to the overview it glides over the same time to the page's camera and circles from there, from the orbit's start. Captured at 5.9 and drawn here at 6 (BZ3 (b)), the six numbers being in the drawn scene: the scene is stretched 1.7 per cent more than he framed it. THE CAMERA IS UNDER THE GROUND: 36,705 m below its target in the drawn scene (about 7.9 km below the scene's zero at 6), 101.3 km north of it, looking up at the model at 19.9 degrees. Inside the camera radius, so placed as given. tests/cameraTarget.test.ts holds it. KEPT UNDER THE GROUND by JAMES 2026-11-14 13:09 (\"Yes, the 3.1s camera is meant to be underground\", ledger 396 PZ1 on XZ52); his 13:09 screenshot's view state is read as a moment of his viewing, not a new camera (PZ4 (d)).",
+      "camera": {
+        "position": [1356, 108247, -47409],
+        "target": [12996, 7594, -10704]
+      },
+      "_verticalExaggeration_comment": "Milestone 6 turn 168 LZ3d (ledger 395 BZ3 (b); JAMES 2026-11-14 09:5x: \"Vertical Exaggeration (Z Axis Scale) 6x (from 1x at 3)\"): 6, James's 6x and not his view state's 5.9. The whole scene's (hard rule 6), labelled on screen while it is in force. Eased from the page's 1 over cameraSeconds, in force (and labelled) from the start of the change.",
+      "verticalExaggeration": 6,
+      "_extraTripSeconds_comment": "MILESTONE 6 TURN 187 ACZ6 (ledger 414 ACY6; JAMES 2026-11-17 17:05: \"because its kind of a grand shot, you can add another second to the camera transition from 3 -> 3.1\"): one second added to any trip arriving at this step, over the trip the speed limit computes (1.6 s from page 3, the floor, so 2.6 s). No other view states one; the project's track numbers are unchanged. SINCE MILESTONE 6 TURN 194 ADU9 (ledger 421 ADT9; JAMES 2026-11-19 13:09: \"for 3 -> 3.1 can we increase the orbit speed of the camera for the transition by 50%\"; 13:18: \"hmm im not sure\", then \"go with your lean\"): chat's lean, a middle step on the same path: 0.4 s where it was 1.0, so the trip from page 3 is 2.0 s (the 1.6 s floor plus 0.4) where it was 2.6 s. No other camera number changes. JAMES'S TO TUNE BY EYE.",
+      "extraTripSeconds": 0.4,
+      "_unconstrained_comment": "Milestone 6 turn 169 RZ4 (ledger 396 PZ4 (a); JAMES 2026-11-14 13:09: \"The constraint distance should be set to full\"): BEYOND CONSTRAINT DISTANCE AT FULL, 1: every cell at full strength, as this step's text (PZ4 (b)) now says. In Presentation, eased from the page's 0.25 over the camera's trip from page 3, and back over the trip to it; where the camera makes no trip (to or from a step on this step's track), over the page ease, 1.2 s; to and from 3.1.1, over 3.1.1's unconstrainedSeconds, 1.0 s (turn 191 ADL7, ledger 418 ADK7). Until turn 175 (59c55f9, ledger 402 ABC8) it eased over this step's own transitionSeconds, 4 s (turn 169 RZ4b, 00ce156). Corrected by turn 192 ADO6 (ledger 419 ADN6).",
+      "unconstrained": 1,
+      "layers": {
+        "mt": {
+          "visible": true
+        },
+        "ground": {
+          "_comment": "THE SURFACE HIDDEN AND THE GROUND CONTOURS SHOWN ON EVERY STEP, 3.1 TO 3.5 (milestone 6 turn 282 ANHH7, ledger 507 ANGG7; JAMES 2026-12-03 12:57 \"starting at 3.1 turn the surface visibility off but keep the contours visible and have them be the light version\"): the Surface is the ground and its ring together (Browse's Surface row); with no surface shown the contours take the bare ground's light ink (SceneManager's surface tone): every line and value white, the halo #0a0a0a; at the page's 0.20. The page's own view keeps the Surface, the contours hidden (ANGG4). The legend's Ground contours row can still turn them off. Each step's weights for the ground and its ring stay as authored (0.60 on 3.1, 0.40 after) and draw nothing while the Surface is hidden.",
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.6
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.6
+        },
+        "mt": {
+          "brightness": 1,
+          "opacity": 1
+        }
+      },
+      "_source_comment": "Since turn 166 IW5 (e): a one-entry list of its text unchanged, its citations linked (the page's _source_comment).",
+      "source": [
+        {
+          "text": "GDR 1255, Utah FORGE 3D magnetotelluric resistivity model, model 17 (DOI 10.15121/1776598); Wannamaker et al., 2020.",
+          "links": [
+            {
+              "text": "Utah FORGE 3D magnetotelluric resistivity model",
+              "url": "https://doi.org/10.15121/1776598"
+            },
+            {
+              "text": "Wannamaker et al., 2020",
+              "url": "https://doi.org/10.15121/1776598"
+            }
+          ]
+        }
+      ],
+      "_photos_comment": "Since turn 166 IW6 (ledger 393 IV6): Fig. 14, the finite-element mesh (the page's _photos_comment). SINCE TURN 167 MS6 (c) (ledger 394 MR6 (c); JAMES 2026-11-14: \"Both, as one figure\"): THEN FIG. 13's TWO SOUNDINGS AS ONE FIGURE of two panels (src/core/page.ts, a photo's panels), the files served in turn 166, unaltered, under the one description and credit turn 166 gave each; on the page's own overview until then. SINCE TURN 170 WQ5 (ledger 397 TZ5; JAMES 2026-11-14 14:57: \"you can remove one of the figures from 3.1, one of the fig 13s\"): ONE SOUNDING, THE LEFT PANEL (the first as served, station FRG19087, about 1.0 km east of 58-32's wellhead), a figure of one image's files as Figs. 12 and 14 are, its id its image's; ITS DESCRIPTION turn 166's reduced to the one sounding, its words otherwise unchanged (\"Two example soundings\" to \"An example sounding\", \"either side of\" to \"from\"); its credit unchanged. The right panel's three files (station FRG19080) are deleted from projects/forge/photos/, so from the published photos and the build; no other page named them.",
+      "photos": [
+        {
+          "id": "wannamaker2020-fig14-fe-mesh",
+          "files": {
+            "thumbnail": "../photos/wannamaker2020-fig14-fe-mesh-320.jpg",
+            "image": "../photos/wannamaker2020-fig14-fe-mesh-1126.jpg",
+            "provenance": "../photos/wannamaker2020-fig14-fe-mesh.provenance.json"
+          },
+          "description": "The finite-element mesh the resistivity model is computed on: the ground divided into cells that follow the topography. Red: FORGE stations; black: earlier stations.",
+          "credit": "Figure: Wannamaker and others, 2020, Fig. 14",
+          "links": [
+            {
+              "text": "Wannamaker and others, 2020",
+              "url": "https://doi.org/10.15121/1776598"
+            }
+          ]
+        },
+        {
+          "id": "wannamaker2020-fig13a-sounding",
+          "files": {
+            "thumbnail": "../photos/wannamaker2020-fig13a-sounding-320.png",
+            "image": "../photos/wannamaker2020-fig13a-sounding-1286.png",
+            "provenance": "../photos/wannamaker2020-fig13a-sounding.provenance.json"
+          },
+          "description": "An example sounding from the FORGE survey, recorded 1 to 2 km from well 58-32: the measured response the model is built from.",
+          "credit": "Figure: Wannamaker and others, 2020, Fig. 13 (left)",
+          "links": [
+            {
+              "text": "Wannamaker and others, 2020",
+              "url": "https://doi.org/10.15121/1776598"
+            }
+          ]
+        }
+      ],
+      "volumes": {
+        "mt": {
+          "display": "points",
+          "outline": false,
+          "window": [null, null]
+        }
+      },
+      "spotlight": {
+        "layer": "mt",
+        "radiusM": 45700,
+        "falloffM": 15300
+      },
+      "_weights_comment": "Since turn 167 MS6 (d) the terrain at 0.40 (C8). SINCE TURN 168 LZ3d (ledger 395 BZ3 (b); JAMES 2026-11-14 09:29: \"Between 3 - 3.1 Terrain opacity should fall to 60 percent\"; 09:5x: \"Mt volume at 100% weight and opacity at 100%\"): THE GROUND AND ITS RING (Surface) AT 0.60, the MT model stated at brightness 1 and opacity 1 (what the page's weights give it unstated, written out as ruled).",
+      "_crops_comment": "Since turn 168 LZ3d (ledger 395 BZ3 (c)): the model's crop at rest, its whole box, over the page's, which crops it to nothing. So 3.1 reveals it: its bottom falls from its highest position to the box's own bottom over cameraSeconds.",
+      "crops": {
+        "mt": {
+          "box": {
+            "min": [-20309.99, -20972.91, -7050.77],
+            "max": [47010.01, 37641.09, 1891.23]
+          }
+        }
+      }
+    },
+    {
+      "_id_comment": "MILESTONE 6 TURN 189 (ledger 416 ADE11; JAMES 2026-11-18 05:42: \"turn off data range outline for 3.2. Actually, turn 3.2 into 3.1.1 and remove mention about the outline but put a word in about the contraint distance\"; 05:4x, the words below \"Approve as written\", and \"Renumber\"): WAS 3.2, NOW 3.1.1, A STEP UNDER 3.1 (drawn one level in on the card and in Contents; the pager shows \"3.1.1\"). Its outline is off (volumes.mt.outline false) and its text is ADE11's, verbatim: the 2 km is the constraint distance, project.json's constraint_threshold_m (2000), held by tests/page3Steps.test.ts. Its title, its scene (unconstrained 0.25, its weights, pool and crop) and its photo are unchanged; its camera and exaggeration are ADE9's (3.1's). What the comments below say of this step's text and outline describes turns 166 to 188. MILESTONE 6 TURN 201 AEX8 (ledger 428 AEW8; JAMES 2026-11-20 13:11, the title: \"Constraint distance\"; 15:37, the long draft of its text, reversing his 14:09 choice of the short one): ITS TITLE AND TEXT ARE THESE, verbatim, in Contents, on the card and in the pager; the 2 km is still project.json's constraint_threshold_m (2000), held by tests/page3Steps.test.ts. Its title was \"Where the survey can see\" (turn 166) and its text ADE11's until this turn; nothing else of the step changed with them.",
+      "id": "3.1.1",
+      "title": "Constraint distance",
+      "_text_comment": "SINCE MILESTONE 6 TURN 226 AIA4 (ledger 453 AHZ8; JAMES 2026-11-23 21:55: \"we can drop beyond constaint distance to 0% at 3.1.1 on\"; 2026-11-24 06:49: \"a\", with chat's words): AHZ8's text, verbatim from the committed brief docs/m6_turn226_merge_fixes_brief.md: the cells beyond the constraint distance are hidden here, not drawn faint. Its title unchanged. Its \"2 km\" is still the project's constraint distance (project.json's constraint_threshold_m, held by tests/page3Steps.test.ts). Until this turn its text was turn 201's AEW8 (\"... before this display draws it faint, set here at 2 km. ... Read the reservoir from the cells close to the stations; the faint cells show the model's form, not a measurement.\").",
+      "text": "Constraint distance sets how far a cell's centre can lie from the nearest survey station before being hidden, set here at 2 km. Beyond that, the data constrain the inverse model least, and cell values reflect inversion interpolation more than measurement. From here on, only cells within 2 km are shown: read the reservoir from these.",
+      "_camera_comment": "MILESTONE 6 TURN 189 (ledger 416 ADE9; JAMES 2026-11-18 05:36: \"the camera track and vertical exageration can stay in the same place for 3.1 - 3.5\"): 3.1'S CAMERA AND EXAGGERATION, COPIED, the same position and target in the drawn scene at 6, so from 3.1 to this step there is no trip (the camera is already on this view's track and keeps circling it) and no change of exaggeration; 3.1's extraTripSeconds stays on 3.1 alone. Until this turn this step took the page's camera, above the ground, at 1. These numbers are ADE9's, the one exception to ADE7's \"no authored camera number changed\".",
+      "camera": {
+        "position": [1356, 108247, -47409],
+        "target": [12996, 7594, -10704]
+      },
+      "verticalExaggeration": 6,
+      "_unconstrained_comment": "SINCE MILESTONE 6 TURN 226 AIA4 (ledger 453 AHZ8; JAMES 2026-11-23 21:55, 2026-11-24 06:49): BEYOND CONSTRAINT DISTANCE AT 0 on this step and on every step after it (3.2, 3.3 and 3.4 each state it): the cells further than the constraint distance from a station are hidden, as this step's text now says. The page's overview keeps 0.25 and 3.1 keeps 1. Until this turn: Milestone 6 turn 169 RZ4 (ledger 396 PZ4 (a)): BEYOND CONSTRAINT DISTANCE AT 0.25, the page's, stated: the far cells drawn faint, as this step's text (PZ4 (b)) now says.",
+      "unconstrained": 0,
+      "_unconstrainedSeconds_comment": "SINCE MILESTONE 6 TURN 226 AIA4 (ledger 453 AHZ8): the same 1.0 s now times 100 per cent to 0 from 3.1, and back. Until this turn: MILESTONE 6 TURN 191 ADL7 (ledger 418 ADK7; JAMES 2026-11-18 13:45: \"from 3.1 - 3.1.1 I want to see the transtion from 100% to 25% over 1 sec.\"): BEYOND CONSTRAINT DISTANCE CHANGES OVER 1.0 s into this step and out of it, within the page: from 3.1 (100 per cent) to here (25) and back, on smoothstep, the curve the ground's weight eases on (turn 189 ADE6), the legend's slider and number following the value as drawn. It times that one change alone: the weights, fades, photos and camera keep their own time. Until this turn the change took the page ease, 1.2 s, the legend jumping to the new value at once (src/core/page.ts, a step's unconstrainedSeconds).",
+      "unconstrainedSeconds": 1.0,
+      "_layers_comment": "Since turn 167 MS6 (d) (ledger 394 MR6 (d)): what this step drew before the page's overview changed, over it: the model and the six wells shown, the grid hidden (until turn 223), the terrain at 0.40 (C8). SINCE TURN 170 WQ4 (ledger 397 TZ4 (a); JAMES 2026-11-14 14:56: \"No wells or boreholes should be visible in section 3 so they shouldnt be on the legend\"; 15:25: \"all the sections are going to be chronological\", the MT survey of about August 2019 coming before 16A(78)-32, drilled late 2020, and 16B(78)-32, 2023): THE SIX WELLS ARE NO LONGER NAMED, so the step takes the page's own state, every well and borehole hidden, and no key of one is drawn; the model shown and the grid hidden (until turn 223) as before. SINCE MILESTONE 6 TURN 223 (ledger 450 AHQ5; JAMES 2026-11-23 13:10: \"we can turn the utm grid on for all of section 3\"): THE UTM GRID IS SHOWN on this step, at the page's held 10 km interval (gridIntervals, which the step takes from the page); what is said above of the grid hidden describes turns 167 to 222. SINCE MILESTONE 6 TURN 286 ANTT3 (ledger 511 ANSS3; JAMES 2026-12-03 22:16 \"you can also have utms like we did contours where they are off by default but have a toggle to turn them on. and remove any restrictions that i put on them scalewise\"): the grid's key on this step is removed, so it takes the page's hidden key; the legend's \"UTM grid\" switch (scene.json's Ground group, on every view) turns it on, its interval chosen by the camera as everywhere. What is said above of the grid shown describes turns 223 to 285.",
+      "layers": {
+        "mt": {
+          "visible": true
+        },
+        "ground": {
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "_source_comment": "Since turn 166 IW5 (e): a one-entry list of its text unchanged, its citations linked (the page's _source_comment).",
+      "source": [
+        {
+          "text": "GDR 1255, Utah FORGE 3D magnetotelluric resistivity model, model 17 (DOI 10.15121/1776598).",
+          "links": [
+            {
+              "text": "Utah FORGE 3D magnetotelluric resistivity model",
+              "url": "https://doi.org/10.15121/1776598"
+            }
+          ]
+        }
+      ],
+      "_photos_comment": "Since turn 166 IW6 (ledger 393 IV6): Fig. 12, the station map (the page's _photos_comment).",
+      "photos": [
+        {
+          "id": "wannamaker2020-fig12-station-map",
+          "files": {
+            "thumbnail": "../photos/wannamaker2020-fig12-station-map-320.jpg",
+            "image": "../photos/wannamaker2020-fig12-station-map-1125.jpg",
+            "provenance": "../photos/wannamaker2020-fig12-station-map.provenance.json"
+          },
+          "description": "MT stations of the FORGE survey (red) and earlier surveys (blue) around the FORGE property (green outline). The grey rectangle marks the Roosevelt Hot Springs production area.",
+          "credit": "Figure: Wannamaker and others, 2020, Fig. 12",
+          "links": [
+            {
+              "text": "Wannamaker and others, 2020",
+              "url": "https://doi.org/10.15121/1776598"
+            }
+          ]
+        }
+      ],
+      "volumes": {
+        "mt": {
+          "display": "points",
+          "outline": false,
+          "window": [null, null]
+        }
+      },
+      "spotlight": {
+        "layer": "mt",
+        "radiusM": 45700,
+        "falloffM": 15300
+      },
+      "_crops_comment": "Since turn 168 LZ3d (ledger 395 BZ3 (c)): the model's crop at rest, its whole box, over the page's, which crops it to nothing. This step draws what it drew before.",
+      "crops": {
+        "mt": {
+          "box": {
+            "min": [-20309.99, -20972.91, -7050.77],
+            "max": [47010.01, 37641.09, 1891.23]
+          }
+        }
+      }
+    },
+    {
+      "_comment": "Step 3.2, the conductive rock at the model's full limits (milestone 6 turn 227 AID3, ledger 454 AIC2; JAMES 2026-11-24 12:59 to 13:17, the words approved 13:16 and 13:17). ITS TITLE AND TEXT ARE THE ONES THIS PAGE'S 3.3 CARRIED UNTIL THIS TURN, unchanged, as AIC2 (a) quotes them; the step that stood here, \"Around the wells\" (turn 225 AHX4), is REMOVED with its crop to the wells and its exaggeration of 3. Every step from here on is at constraint distance 0 under 3.1's crop box, which is the layer's own box (the model's full limits: nothing is cropped), so hard rule 8 has nothing to disclose. Points, the cells above 100 ohm-m hidden, the outline of the data range on, and THE MODEL'S BOUNDING BOX DRAWN (boundingBoxes, new this turn: the twelve edges of the crop box in force), at exaggeration 6 from 3.1.1's camera, value for value, so Next from 3.1.1 makes no trip. From 3.1.1 the outline dissolves in and the window then eases from the whole range to its upper end at 100 ohm-m over volumeSeconds 1.5 (turn 201's order, AEX9), the outline following the cells frame by frame (turn 223's worker). Its sources the entry it had as 3.3.",
+      "id": "3.2",
+      "title": "Conductive rock: valley fill and altered zones",
+      "text": "Rock below about 100 ohm-m represents water-bearing valley fill west of the range, plus clay-altered or fluid-bearing rock. Shown here with cells above 100 ohm-m hidden.",
+      "camera": {
+        "position": [1356, 108247, -47409],
+        "target": [12996, 7594, -10704]
+      },
+      "verticalExaggeration": 6,
+      "unconstrained": 0,
+      "volumeSeconds": 1.5,
+      "layers": {
+        "mt": {
+          "visible": true
+        },
+        "ground": {
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "source": [
+        {
+          "text": "GDR 1255, Utah FORGE 3D magnetotelluric resistivity model, model 17 (DOI 10.15121/1776598); Wannamaker et al., 2020.",
+          "links": [
+            {
+              "text": "Utah FORGE 3D magnetotelluric resistivity model",
+              "url": "https://doi.org/10.15121/1776598"
+            },
+            {
+              "text": "Wannamaker et al., 2020",
+              "url": "https://doi.org/10.15121/1776598"
+            }
+          ]
+        }
+      ],
+      "volumes": {
+        "mt": {
+          "display": "points",
+          "outline": true,
+          "window": [null, 100]
+        }
+      },
+      "boundingBoxes": ["mt"],
+      "spotlight": {
+        "layer": "mt",
+        "radiusM": 45700,
+        "falloffM": 15300
+      },
+      "crops": {
+        "mt": {
+          "box": {
+            "min": [-20309.99, -20972.91, -7050.77],
+            "max": [47010.01, 37641.09, 1891.23]
+          }
+        }
+      }
+    },
+    {
+      "_comment": "Step 3.2.1, new (milestone 6 turn 227 AID3, ledger 454 AIC2; JAMES 2026-11-24 12:59 to 13:17, the words approved 13:16 and 13:17; AIC2 (b)): its title and text verbatim from the committed brief. DISPLAY AS 3.2; the exaggeration 1. ITS CAMERA is 3.1.1's offset from its target, value for value, about a new target: the centre of the model's box as this step draws it, in whole metres, [13350, 8334, -2580] (the crop box's centre, (13350.01, 8334.09, -2579.77); the box is the volume drawn, its edges on screen). ON ENTERING FROM 3.2 (shapeAfterCamera, new this turn): FIRST the camera's trip, to this view as it stands at the exaggeration still drawn, 6, where its target is six times as deep, (13350, 8334, -15480): the re-centre on the volume's centre as drawn; THEN the exaggeration eases 6 to 1 over shapeSeconds 2.0, the camera's track riding it between that pose and this one, each fitted between the panels for the box as drawn then, so the volume stays in frame as it flattens. Leaving it for 3.2, the reverse: the exaggeration first, then the trip. Arrived at from anywhere else, placed as any view is. Its sources 3.2's entry, copied whole. SINCE MILESTONE 6 TURN 229 AIK6 (ledger 456 AIJ2; JAMES 2026-11-24 21:05 to 21:15): drawn under James's crop of the FORGE project area, at exaggeration 3, from his camera, kept as authored (\"fit\": false); the camera, the exaggeration and the crop this comment gives above are superseded (3.2.1's own _project_area_comment).",
+      "id": "3.2.1",
+      "title": "The project area",
+      "text": "The bounding box narrows to the Utah FORGE project area, enclosing most stations, the wells and the seismic survey, and hides outer cells. Vertical exaggeration eases from 6 to 1.",
+      "_project_area_comment": "Milestone 6 turn 229 AIK6 (ledger 456 AIJ2; JAMES 2026-11-24 21:05 to 21:15: \"3.2 -> 3.2.1 we can move the reveal bounding box to focus on this area, set vertical exageration to 3 and keep the data outline\"; words approved 21:08). The camera, the exaggeration and the crop box are James's Browse capture on 7174a59 (\"Copy this view as a page\"; chat's copy capture_3-2-1_2026-11-24.json, sha256 3b53f9e6...), its layers and weights not used. A view's six numbers are in the drawn space of the exaggeration it states; the capture was made at 3, as this step states, so they are his verbatim. The crop's west edge and its depth are the layer's own. FIRST the camera's trip (shapeAfterCamera: to this view as it stands at the exaggeration still drawn, 6), THEN over shapeSeconds the crop, the box drawn and the exaggeration 6 to 3 together; back, the reverse. From here to 3.4 the same crop, camera and exaggeration. The crop is a claim (hard rule 8), disclosed by these words; the model's card states it in Browse. Facts held by bake/test_page3_figures.py: 108 of the 122 stations, the six wellheads and the 3D survey's four corners inside the box. SINCE MILESTONE 6 TURN 231 AIQ5 (ledger 458 AIP3; JAMES 2026-11-25 05:40 to 05:54, the last sentence approved 05:54): AT 1x, IN ONE MOVE. The text's last figure 3 to 1. JAMES'S CAPTURE CARRIED TO 1x: his target's depth scaled by a third (z -12095 to -4032), his bearing (-151.78 degrees) and elevation angle (5.601 degrees) kept, the distance refitted so the crop box takes the gap between the panels at 1,280 by 720 as his capture does at 3 (1.055 of it; 70,522 m out, his 71,679): camera [-64337, -27543, 2851] to [-2496, 5649, -4032]; at 1,920 by 1,080 the box takes 0.695 of the gap (his 0.755). Matched at 1,920 by 1,080 instead, it would reach further under the panels at 1,280 by 720 (1.146): not taken. ONE MOVE (05:43 \"it zooms in and then back out\"): shapeWithCamera in place of shapeAfterCamera and shapeSeconds 2.0: the crop and the exaggeration ease with the camera's trip, at the share of its length covered, landing on its frame; no pose between (src/core/page.ts). The time is the trip's: the project's 1.6 s floor and this view's extraTripSeconds 0.9, 2.5 s arriving (AIP3: about 2.5 s); back to 3.2, 1.6 s. 3.2.2 to 3.4 take the same camera, exaggeration 1 and crop. SINCE MILESTONE 6 TURN 234 AIZ3: those carried numbers stood above the ground; the camera is now beneath it, its bearing and distance kept (_beneath_comment), from here to 3.4 as before. SINCE MILESTONE 6 TURN 235 AJC3 (ledger 462 AJB2): James's camera on 3.2.1 to 3.4, \"keepBearing\" false; still one move with the crop and the exaggeration, the trip 2.8 s from 3.2 at rest and up to 4.0 s after half a lap (the turn to its own bearing), back 1.8 s.",
+      "_above_ground_comment": "SINCE MILESTONE 6 TURN 246 AKD5 (ledger 471 AKC8; JAMES 2026-11-27 12:28 \"remove the elevation constraint on the camera, just have it so that the camera cant go underground\", 13:14 \"constrain the camera so that it cant dip underground\", every page, page 4 included); JAMES 13:45 \"for 3.2.1 to 3.4 lets change the elevation of the camera to above ground\": THIS CAMERA ABOVE THE GROUND by its elevation alone, chat's lean of 25 degrees above the horizontal at the target, the target, the distance (41,233 m) and the bearing (21.24 degrees from east) kept: from [34343, 14976, -12672] (15.73 degrees below the horizontal, 13,402.8 m under the served ground) to [32181, 14136, 15930], 15,251.2 m above the ground under it. The same on 3.2.1 to 3.4. What is said here of a camera beneath the ground describes turns 234 to 245.",
+      "camera": {
+        "position": [32181, 14136, 15930],
+        "target": [-2651, 599, -1496]
+      },
+      "_fit_comment": "Milestone 6 turn 229 AIK6 (ledger 456 AIJ2 (b)): kept as James captured it, \"fit\": false on 3.2.1 to 3.4. Fitted between the panels to what the step shows, the stations' box (drawn across their whole survey, beyond the crop) would pull his camera back 2.6 times at 1,280 by 720 and 1.7 at 1,920 by 1,080; his crop alone, 1.05 and 1.00. An approved view, kept as authored (ADB3). Since milestone 6 turn 231 AIQ5 (ledger 458 AIP3 (b)) the camera is James's carried to 1x (above), still unfitted.",
+      "_grid_comment": "SINCE MILESTONE 6 TURN 235 AJC5 (ledger 462 AJB4; JAMES 2026-11-25 22:57 \"yes\"): THE UTM GRID HIDDEN on this step and on 3.2.2, 3.2.3, 3.3, 3.3.1, 3.3.2 and 3.4, where the camera stands under the ground: a grid line is drawn behind the ground from beneath, so it cannot be seen there (turn 234 AJA9; page 4 the same, turn 230). The overview, 3.1, 3.1.1 and 3.2 show it as before, at the page's held 10 km interval. SINCE MILESTONE 6 TURN 286 ANTT3 (ledger 511 ANSS3; JAMES 2026-12-03 22:16 \"you can also have utms like we did contours where they are off by default but have a toggle to turn them on. and remove any restrictions that i put on them scalewise\"): these steps' grid keys are removed: the page's own key now hides it on every view of the page; the legend's \"UTM grid\" switch (scene.json's Ground group, on every view) turns it on, its interval chosen by the camera as everywhere.",
+      "_james_camera_comment": "SINCE MILESTONE 6 TURN 236 AJF6 AND AJF7 (ledger 463 AJE6, AJE7; JAMES 2026-11-26 15:07: \"I was only interested in the zoom and elevation change. The camera does not have to adjust its spot on the track\"; 15:09: \"just have it continuing on its path\"): \"keepBearing\" IS NO LONGER STATED on these seven steps, so his target, distance (41,233 m) and height (looking up 15.73 degrees) are kept and the bearing is the one the camera carries: the trip from 3.2 zooms and sinks without turning, and a Next between 3.2.1 and 3.4 is a trip of no length, the lap circling on. What is said next describes turn 235: SINCE MILESTONE 6 TURN 235 AJC3 (ledger 462 AJB2; JAMES 2026-11-25 22:25, his Browse \"Copy this camera\" on 48ef1ee: \"this should be the camera position, the focus area should take up more of the frame and the elevation should be lower than it is as of 3.2.1\"): THIS CAMERA AND THE SAME ONE ON 3.2.2, 3.2.3, 3.3, 3.3.1, 3.3.2 AND 3.4 ARE HIS, VERBATIM, at exaggeration 1. \"fit\": false, so the panels' pull-back does not move it; \"keepBearing\": false on all seven, so it is arrived at on its own bearing (21.24 degrees from its target, east-north-east) and not on the one the lap had carried. It stands 13,402.8 m under the core ground at its point, 39,689 m out level, looking up 15.73 degrees. Turn 234's camera (1 km under the ring, level, 70,186 m out on the south-west bearing) is replaced; the comments below that describe it are history.",
+      "_beneath_comment": "SINCE MILESTONE 6 TURN 234 AIZ3 (ledger 461 AIY2; JAMES 2026-11-25 19:31 \"the camera can stay beneath the surface for 3.2.1 ->\", 19:32 \"yes\"): THIS CAMERA AND EVERY ONE AFTER IT ON THE PAGE STAND BENEATH THE GROUND. The carried view above (turn 231 AIQ5) stood 2,428 m above the ground under it: z 2851 over the regional ring's 423.0 m there (the camera is 70 km out, off the core ground's grid, so the ring's own 200 m grid is the ground read). Now: its bearing (-151.78 degrees from the target) and level distance (70,186 m) kept, the target's place kept, the camera 1,000.0 m under the ring at its point, z -577, and LEVEL, the target at the same z. The project area's box is framed as before within a few pixels across, about 21 px lower at 720 px tall (holding it exactly would look 1.7 degrees down; the ruling asks level or slightly up). Held by tests/page3Beneath.test.tsx. groundCollision false: the scene does not hold the viewer's camera over the ground on this step, so it moves freely above and below it (the page key's rule, turn 230 AIN5, for one step). SUPERSEDED IN PART BY MILESTONE 6 TURN 235 AJC3 (ledger 462 AJB2): the camera described here is replaced by James's (_james_camera_comment), 13.4 km under the core ground and looking up; the ground hold stays off as said here.",
+      "fit": false,
+      "groundCollision": false,
+      "verticalExaggeration": 1,
+      "extraTripSeconds": 0.9,
+      "shapeWithCamera": true,
+      "unconstrained": 0,
+      "layers": {
+        "mt": {
+          "visible": true
+        },
+        "ground": {
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "source": [
+        {
+          "text": "GDR 1255, Utah FORGE 3D magnetotelluric resistivity model, model 17 (DOI 10.15121/1776598); Wannamaker et al., 2020.",
+          "links": [
+            {
+              "text": "Utah FORGE 3D magnetotelluric resistivity model",
+              "url": "https://doi.org/10.15121/1776598"
+            },
+            {
+              "text": "Wannamaker et al., 2020",
+              "url": "https://doi.org/10.15121/1776598"
+            }
+          ]
+        }
+      ],
+      "volumes": {
+        "mt": {
+          "display": "points",
+          "outline": true,
+          "window": [null, 100]
+        }
+      },
+      "boundingBoxes": ["mt"],
+      "spotlight": {
+        "layer": "mt",
+        "radiusM": 45700,
+        "falloffM": 15300
+      },
+      "_cropTo_comment": "MILESTONE 6 TURN 291 AOII3 (ledger 516 AOKK3; JAMES 2026-12-04 16:05: the box excluding the contours at 3.2.1, the edge falloff kept; turn 289 AOCC5's design): FROM 3.2.1 THROUGH 3.5, every step whose MT box is the project area's, the ground contours are shown only inside the MT crop box as drawn each frame, in plan (its top's sweep on 3.2.3 and 3.3.2 never cuts them), so they follow the box's ease with the camera; softened over the contours' own 2,000 m edge band (their descriptor's style.fade.band_m) inside the box's edge, as at the fade's own edge. A crop is a claim (hard rule 8): while it is in force the contours' card says so, in the words scene.json's entry states (style.crop_note). 3.1, 3.1.1, 3.2 and the page's own view unchanged. In Presentation only (src/ui/App.tsx).",
+      "_stations_comment": "SINCE MILESTONE 6 TURN 299 APRR7 (a) (ledger 524; JAMES 2026-12-08): the MT stations too, here and on every step to 3.4.1, by the same cropTo as the contours; back whole on 3.2 and earlier. Their card says so while the box is in force (scene.json, crop_note).",
+      "cropTo": { "ground-contours": "mt", "mt-stations": "mt" },
+      "crops": {
+        "mt": {
+          "box": {
+            "min": [-20309.99, -15321.39254188795, -7050.77],
+            "max": [9586.407149542187, 18861.2886252944, 1891.23]
+          }
+        }
+      }
+    },
+    {
+      "_comment": "Step 3.2.2, new (milestone 6 turn 227 AID3, ledger 454 AIC2; JAMES 2026-11-24 12:59 to 13:17, the words approved 13:16 and 13:17; AIC2 (c); JAMES 13:01 \"it ends as all surface, across, try 2 seconds, yes\"; 13:19, west to east along the model's long horizontal axis): its title and text verbatim from the committed brief. THE SAME CELLS AS A SOLID: the page's \"solid\" (the smoothed solid) at the same window, the box still drawn, AND NO CELL OUTLINE OVER IT, as James ruled of the smoothed body (2026-11-18, \"Turn it off on 3.4\"; turn 191 ADK4): the outline is the cells', and goes with them, exaggeration 1, 3.2.1's camera value for value (no trip). THE CHANGE FROM 3.2.1 IS A WIPE (volumeWipe, new this turn), not the dissolve: the layer draws its cells inside a box and its solid outside it, and the box's west face crosses the model to its east end over 2.0 s, the cells' region and their outline shrinking to nothing, ending all solid; back to 3.2.1 the sweep is reversed. THE AXIS AND THE WAY ARE STATED HERE, a site's facts: this scene's x runs east, and the model's box is 67.3 km along x against 58.6 km along y, so x is its long horizontal axis and \"towards high\" is west to east. Its sources 3.2's entry, copied whole. SINCE MILESTONE 6 TURN 229 AIK6 (ledger 456 AIJ2; JAMES 2026-11-24 21:05 to 21:15): drawn under James's crop of the FORGE project area, at exaggeration 3, from his camera, kept as authored (\"fit\": false); the camera, the exaggeration and the crop this comment gives above are superseded (3.2.1's own _project_area_comment).",
+      "id": "3.2.2",
+      "_title_comment": "SINCE MILESTONE 6 TURN 297 APII3 (ledger 522 APKK3; JAMES 2026-12-07 11:01, \"your lean is good for all of those\", to chat's lean): TITLED \"As a volume\", was \"As a solid\".",
+      "title": "As a volume",
+      "text": "A wipe across the model converts these cells into an enclosing solid.",
+      "_above_ground_comment": "SINCE MILESTONE 6 TURN 246 AKD5 (ledger 471 AKC8; JAMES 2026-11-27 12:28 \"remove the elevation constraint on the camera, just have it so that the camera cant go underground\", 13:14 \"constrain the camera so that it cant dip underground\", every page, page 4 included); JAMES 13:45 \"for 3.2.1 to 3.4 lets change the elevation of the camera to above ground\": THIS CAMERA ABOVE THE GROUND by its elevation alone, chat's lean of 25 degrees above the horizontal at the target, the target, the distance (41,233 m) and the bearing (21.24 degrees from east) kept: from [34343, 14976, -12672] (15.73 degrees below the horizontal, 13,402.8 m under the served ground) to [32181, 14136, 15930], 15,251.2 m above the ground under it. The same on 3.2.1 to 3.4. What is said here of a camera beneath the ground describes turns 234 to 245.",
+      "camera": {
+        "position": [32181, 14136, 15930],
+        "target": [-2651, 599, -1496]
+      },
+      "fit": false,
+      "_groundCollision_comment": "Since milestone 6 turn 234 AIZ3 (ledger 461 AIY2): beneath the ground, as 3.2.1's comment says; the ground hold off here. SINCE MILESTONE 6 TURN 246 AKD5 (ledger 471 AKC8; JAMES 2026-11-27 12:28 \"remove the elevation constraint on the camera, just have it so that the camera cant go underground\", 13:14 \"constrain the camera so that it cant dip underground\", every page, page 4 included): in Presentation the ground hold is on at every view, whatever this key says; it keeps its effect in Browse alone, so Browse is as it was (src/ui/App.tsx, groundHold).",
+      "groundCollision": false,
+      "_constraintLegend_comment": "SINCE MILESTONE 6 TURN 236 AJF3 (ledger 463 AJE3; JAMES 2026-11-26 14:46): BROWSE'S SWITCH IS REMOVED; in Browse the row is drawn with its slider alone, live, at the strength Presentation drew; this key still leaves the row out in Presentation. What is said next describes turn 235: SINCE MILESTONE 6 TURN 235 AJC6 (ledger 462 AJB5; JAMES 2026-11-25 22:25, of the legend's \"Beyond constraint distance 0%\" row and its switch: \"you can click this toggle off for 3.2.2 - 3.4\"; chat's reading, taken): ON THIS STEP AND ON 3.2.3, 3.3, 3.3.1, 3.3.2 AND 3.4 THE LEGEND DRAWS NO BEYOND CONSTRAINT DISTANCE ROW in Presentation (the step key, only false). The setting stays 0, so the cells and the surface beyond 2 km of a station stay hidden, as the card's own line says; Browse's legend keeps the row and its switch.",
+      "constraintLegend": false,
+      "verticalExaggeration": 1,
+      "unconstrained": 0,
+      "volumeWipe": {
+        "axis": "x",
+        "towards": "high",
+        "seconds": 2.0
+      },
+      "layers": {
+        "mt": {
+          "visible": true
+        },
+        "ground": {
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "source": [
+        {
+          "text": "GDR 1255, Utah FORGE 3D magnetotelluric resistivity model, model 17 (DOI 10.15121/1776598); Wannamaker et al., 2020.",
+          "links": [
+            {
+              "text": "Utah FORGE 3D magnetotelluric resistivity model",
+              "url": "https://doi.org/10.15121/1776598"
+            },
+            {
+              "text": "Wannamaker et al., 2020",
+              "url": "https://doi.org/10.15121/1776598"
+            }
+          ]
+        }
+      ],
+      "volumes": {
+        "mt": {
+          "display": "solid",
+          "outline": true,
+          "window": [null, 100]
+        }
+      },
+      "boundingBoxes": ["mt"],
+      "spotlight": {
+        "layer": "mt",
+        "radiusM": 45700,
+        "falloffM": 15300
+      },
+      "cropTo": { "ground-contours": "mt", "mt-stations": "mt" },
+      "crops": {
+        "mt": {
+          "box": {
+            "min": [-20309.99, -15321.39254188795, -7050.77],
+            "max": [9586.407149542187, 18861.2886252944, 1891.23]
+          }
+        }
+      }
+    },
+    {
+      "id": "3.3",
+      "title": "Resistive rock: dry granite",
+      "text": "Rock above about 100 ohm-m reads as dry, unaltered granite, forming one main connected body with smaller pieces beneath outlying stations. LBNL modelling for FORGE gives the stimulated reservoir about 190 to 300 ohm-m in most directions as fluid fills its fractures: the change a repeat survey would look for against this baseline.",
+      "_above_ground_comment": "SINCE MILESTONE 6 TURN 246 AKD5 (ledger 471 AKC8; JAMES 2026-11-27 12:28 \"remove the elevation constraint on the camera, just have it so that the camera cant go underground\", 13:14 \"constrain the camera so that it cant dip underground\", every page, page 4 included); JAMES 13:45 \"for 3.2.1 to 3.4 lets change the elevation of the camera to above ground\": THIS CAMERA ABOVE THE GROUND by its elevation alone, chat's lean of 25 degrees above the horizontal at the target, the target, the distance (41,233 m) and the bearing (21.24 degrees from east) kept: from [34343, 14976, -12672] (15.73 degrees below the horizontal, 13,402.8 m under the served ground) to [32181, 14136, 15930], 15,251.2 m above the ground under it. The same on 3.2.1 to 3.4. What is said here of a camera beneath the ground describes turns 234 to 245.",
+      "camera": {
+        "position": [32181, 14136, 15930],
+        "target": [-2651, 599, -1496]
+      },
+      "fit": false,
+      "_groundCollision_comment": "Since milestone 6 turn 234 AIZ3 (ledger 461 AIY2): beneath the ground, as 3.2.1's comment says; the ground hold off here. SINCE MILESTONE 6 TURN 246 AKD5 (ledger 471 AKC8; JAMES 2026-11-27 12:28 \"remove the elevation constraint on the camera, just have it so that the camera cant go underground\", 13:14 \"constrain the camera so that it cant dip underground\", every page, page 4 included): in Presentation the ground hold is on at every view, whatever this key says; it keeps its effect in Browse alone, so Browse is as it was (src/ui/App.tsx, groundHold).",
+      "groundCollision": false,
+      "constraintLegend": false,
+      "verticalExaggeration": 1,
+      "unconstrained": 0,
+      "layers": {
+        "mt": {
+          "visible": true
+        },
+        "ground": {
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "source": [
+        {
+          "text": "GDR 1255, Utah FORGE 3D magnetotelluric resistivity model, model 17 (DOI 10.15121/1776598); Wannamaker et al., 2020.",
+          "links": [
+            {
+              "text": "Utah FORGE 3D magnetotelluric resistivity model",
+              "url": "https://doi.org/10.15121/1776598"
+            },
+            {
+              "text": "Wannamaker et al., 2020",
+              "url": "https://doi.org/10.15121/1776598"
+            }
+          ]
+        },
+        {
+          "text": "GDR 1255, Utah FORGE 3D magnetotelluric resistivity model, model 17 (DOI 10.15121/1776598); LBNL, FORGE milestone 4.3: Um, Alumbaugh, Wilt and Nichols, 3D Modeling Studies of Energized Steel-Casing Source Electromagnetic Method for Detecting Stimulated Zone at FORGE Site.",
+          "links": [
+            {
+              "text": "Utah FORGE 3D magnetotelluric resistivity model",
+              "url": "https://doi.org/10.15121/1776598"
+            }
+          ]
+        }
+      ],
+      "volumes": {
+        "mt": {
+          "display": "points",
+          "outline": true,
+          "window": [100, null]
+        }
+      },
+      "boundingBoxes": ["mt"],
+      "spotlight": {
+        "layer": "mt",
+        "radiusM": 45700,
+        "falloffM": 15300
+      },
+      "cropTo": { "ground-contours": "mt", "mt-stations": "mt" },
+      "crops": {
+        "mt": {
+          "box": {
+            "min": [-20309.99, -15321.39254188795, -7050.77],
+            "max": [9586.407149542187, 18861.2886252944, 1891.23]
+          }
+        }
+      },
+      "volumeSeconds": 1.5,
+      "_comment": "MILESTONE 6 TURN 228 AIG2 (ledger 455 AIF2 (a); turn 227's AIC2 (d) and (e), STOPPED on \"almost all\", chat's error; JAMES 2026-11-24 16:41 approved these words): its title and text that turn's brief's, verbatim. Display as AIC2 (d) ruled it: points, the window from 100 ohm-m up, the data-range outline on, exaggeration 1, 3.2.2's camera, the crop at 3.1's box (the layer's own: nothing cropped), constraint distance 0, the box drawn as on 3.2 to 3.3. 3.2.2 to 3.3: one dissolve over 1.5 s (its volumeSeconds; the display changes, so the app dissolves rather than eases the window), as turn 227's 3.2.2 to its 3.3. ITS FACTS, held by bake/test_page3_figures.py on the solid as drawn (the full crop, within 2 km of a station, under the ground, at 100 ohm-m and above): the largest face-connected body holds 56,233 of 67,581 cells, 0.832, over one half (\"Most ... one large connected body\"); 19 of the 122 stations lie more than 2 km horizontally from every cell of that body (outlying), and 10,916 of the other bodies' 11,348 cells, 0.962, lie within 2 km of one (\"smaller pieces under the outlying stations\"); \"190 to 300\" as LBNL's report gives it (that test). ITS SOURCE: two entries, each the deck's own words: 3.2's (the model and Wannamaker et al., 2020) and the LBNL entry turn 226's 3.4 cited for this sentence (git 0404c6a2's parent), copied whole. SINCE MILESTONE 6 TURN 229 AIK6 (ledger 456 AIJ2; JAMES 2026-11-24 21:05 to 21:15): drawn under James's crop of the FORGE project area, at exaggeration 3, from his camera, kept as authored (\"fit\": false); the camera, the exaggeration and the crop this comment gives above are superseded (3.2.1's own _project_area_comment)."
+    },
+    {
+      "id": "3.3.1",
+      "_title_comment": "SINCE MILESTONE 6 TURN 297 APII3 (ledger 522 APKK3; JAMES 2026-12-07 11:01, \"your lean is good for all of those\", to chat's lean): TITLED \"As a volume\", was \"As a solid\".",
+      "title": "As a volume",
+      "text": "The same wipe converts the resistive cells into a solid.",
+      "_above_ground_comment": "SINCE MILESTONE 6 TURN 246 AKD5 (ledger 471 AKC8; JAMES 2026-11-27 12:28 \"remove the elevation constraint on the camera, just have it so that the camera cant go underground\", 13:14 \"constrain the camera so that it cant dip underground\", every page, page 4 included); JAMES 13:45 \"for 3.2.1 to 3.4 lets change the elevation of the camera to above ground\": THIS CAMERA ABOVE THE GROUND by its elevation alone, chat's lean of 25 degrees above the horizontal at the target, the target, the distance (41,233 m) and the bearing (21.24 degrees from east) kept: from [34343, 14976, -12672] (15.73 degrees below the horizontal, 13,402.8 m under the served ground) to [32181, 14136, 15930], 15,251.2 m above the ground under it. The same on 3.2.1 to 3.4. What is said here of a camera beneath the ground describes turns 234 to 245.",
+      "camera": {
+        "position": [32181, 14136, 15930],
+        "target": [-2651, 599, -1496]
+      },
+      "fit": false,
+      "_groundCollision_comment": "Since milestone 6 turn 234 AIZ3 (ledger 461 AIY2): beneath the ground, as 3.2.1's comment says; the ground hold off here. SINCE MILESTONE 6 TURN 246 AKD5 (ledger 471 AKC8; JAMES 2026-11-27 12:28 \"remove the elevation constraint on the camera, just have it so that the camera cant go underground\", 13:14 \"constrain the camera so that it cant dip underground\", every page, page 4 included): in Presentation the ground hold is on at every view, whatever this key says; it keeps its effect in Browse alone, so Browse is as it was (src/ui/App.tsx, groundHold).",
+      "groundCollision": false,
+      "constraintLegend": false,
+      "verticalExaggeration": 1,
+      "unconstrained": 0,
+      "volumeWipe": {
+        "axis": "x",
+        "towards": "high",
+        "seconds": 2.0
+      },
+      "layers": {
+        "mt": {
+          "visible": true
+        },
+        "ground": {
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "source": [
+        {
+          "text": "GDR 1255, Utah FORGE 3D magnetotelluric resistivity model, model 17 (DOI 10.15121/1776598); Wannamaker et al., 2020.",
+          "links": [
+            {
+              "text": "Utah FORGE 3D magnetotelluric resistivity model",
+              "url": "https://doi.org/10.15121/1776598"
+            },
+            {
+              "text": "Wannamaker et al., 2020",
+              "url": "https://doi.org/10.15121/1776598"
+            }
+          ]
+        }
+      ],
+      "volumes": {
+        "mt": {
+          "display": "solid",
+          "outline": true,
+          "window": [100, null]
+        }
+      },
+      "boundingBoxes": ["mt"],
+      "spotlight": {
+        "layer": "mt",
+        "radiusM": 45700,
+        "falloffM": 15300
+      },
+      "cropTo": { "ground-contours": "mt", "mt-stations": "mt" },
+      "crops": {
+        "mt": {
+          "box": {
+            "min": [-20309.99, -15321.39254188795, -7050.77],
+            "max": [9586.407149542187, 18861.2886252944, 1891.23]
+          }
+        }
+      },
+      "_comment": "MILESTONE 6 TURN 228 AIG2 (ledger 455 AIF2 (b); JAMES 2026-11-24 16:41): its title and text that turn's brief's, verbatim. Turn 227's split and wipe (3.2.2's), the resistive window: the cells inside a box and the solid outside, the box's west face crossing the model to its east end over 2.0 s, ending all solid; backward reversed; the cells' outline goes with the cells (b3ab8995); the card's Smoothed lines follow the wipe's landing (25967b20). 3.3.1 to 3.4: the same resistive solid, the text alone changes. SINCE MILESTONE 6 TURN 229 AIK6 (ledger 456 AIJ2; JAMES 2026-11-24 21:05 to 21:15): drawn under James's crop of the FORGE project area, at exaggeration 3, from his camera, kept as authored (\"fit\": false); the camera, the exaggeration and the crop this comment gives above are superseded (3.2.1's own _project_area_comment). SINCE MILESTONE 6 TURN 271 ANA8 (ledger 496 AMZ8): 3.3.2 draws this step's solid, its box's top run down, so 3.3.1 to 3.3.2 changes nothing drawn but the top. What follows describes turns 268 to 270: SINCE MILESTONE 6 TURN 268 AMR5 (ledger 493 AMQ4): 3.3.1 to 3.3.2 the dissolve from the solid to the resistive cells inside the travelling box; what follows describes turns 234 to 267. SINCE MILESTONE 6 TURN 234 AIZ5 (ledger 461 AIY3 (b), (c)): 3.3.1 to 3.3.2 the second wipe, the resistive solid to its surface; 3.3.2 to 3.4 the same surface, the text alone changes."
+    },
+    {
+      "_comment": "MILESTONE 6 TURN 272 AND10 (ledger 497 ANC11; JAMES 2026-12-01 15:42, \"3.4 is not right, its meant to show a solid of the entire range wita a boolean object wipe\"; 268 AMR5's step, which STOPPED on its words, AMS8): \"The whole range\", its title and text the brief's NEW WORDS verbatim. ITS STATED STATE IS THE END: the surface of the window from 100 ohm-m ([100, null], as 3.3.1 and 3.5 state it; [100, 31600] would draw a second shell at 31,600 and drop the cells on the model's 31,622.78 ceiling). \"fromWhole\" (VolumeWipe): arriving in Presentation from 3.3.2's solid, the window is cleared, so the solid drawn is the whole range, conductive to resistive, at this step's constraint distance (unconstrained 0: the cells within 2 km of a station, the solid closed at that line), then 3.3.1's wipe, value for value (x, towards high, 2.0 s), cuts it to the surface and the window is told. Previous runs the same wipe back to 3.3.2's solid; arriving by Previous from 3.5, under reduced motion or ?still=1, and in Browse, the end at once. Camera 3.3.2's (page 3's from 3.2.1). THE CROP: the project area's box, as 3.2.2, 3.3.1 and 3.5, not 3.3.2's end (its top at -5,846.77): a departure from the brief's lean (the record's ANE8). Words checked against it: 142,350 of the 157,169 cells within 2 km lie in the box (14,819, 9.4%, outside it); the card states the crop while it is in force (hard rule 8) and the box is drawn; 3.3.1's \"the resistive cells\", under the same box, leaves 14.9% of those within 2 km undrawn. On the menu (the record's AND10).",
+      "_turn291_comment": "SINCE MILESTONE 6 TURN 291 AOII4 (ledger 516 AOKK4; JAMES 2026-12-04 16:32, \"3.4 should be a smooth solid and 3.4 - 3.4.1 should be a wipe to reaveal solid to surface with x ray on as it is in 3.5 now\"): 3.4 IS THE WHOLE RANGE AS ONE SOLID, Solid's default form (Smoothed), no outline, no wipe, its text chat's NEW WORDS verbatim; THE WIPE THIS COMMENT GIVES ABOVE IS NOW 3.4.1's (below), value for value. Reached from 3.3.2 the window widens from 100 ohm-m to the whole range through the dissolve. Its camera, crops, box, layers, weights and source unchanged.",
+      "id": "3.4",
+      "_title_comment": "SINCE MILESTONE 6 TURN 297 APII3 (ledger 522 APKK3; JAMES 2026-12-07 11:02 on \"The whole range\": \"should be 'Meodelled surafce of Granite top' or somehting. Suggestions?\"): TITLED \"Resistivity model\", chat's lean, standing while James has not answered: the step shows the whole resistivity model, not the granite's top, which MT does not pin down (3.4.1's own text says so). Was \"The whole range\"; the text unchanged.",
+      "title": "Resistivity model",
+      "text": "All model cells within 2 km of a station, from conductive to resistive, rendered as one smoothed solid.",
+      "camera": {
+        "position": [32181, 14136, 15930],
+        "target": [-2651, 599, -1496]
+      },
+      "fit": false,
+      "groundCollision": false,
+      "constraintLegend": false,
+      "verticalExaggeration": 1,
+      "unconstrained": 0,
+      "layers": {
+        "mt": {
+          "visible": true
+        },
+        "ground": {
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "source": [
+        {
+          "text": "GDR 1255, Utah FORGE 3D magnetotelluric resistivity model, model 17 (DOI 10.15121/1776598); Wannamaker et al., 2020.",
+          "links": [
+            {
+              "text": "Utah FORGE 3D magnetotelluric resistivity model",
+              "url": "https://doi.org/10.15121/1776598"
+            },
+            {
+              "text": "Wannamaker et al., 2020",
+              "url": "https://doi.org/10.15121/1776598"
+            }
+          ]
+        }
+      ],
+      "volumes": {
+        "mt": {
+          "display": "solid",
+          "outline": true,
+          "window": [null, null]
+        }
+      },
+      "boundingBoxes": ["mt"],
+      "spotlight": {
+        "layer": "mt",
+        "radiusM": 45700,
+        "falloffM": 15300
+      },
+      "cropTo": { "ground-contours": "mt", "mt-stations": "mt" },
+      "crops": {
+        "mt": {
+          "box": {
+            "min": [-20309.99, -15321.39254188795, -7050.77],
+            "max": [9586.407149542187, 18861.2886252944, 1891.23]
+          }
+        }
+      }
+    },
+    {
+      "_comment": "Step 3.4.1, new (milestone 6 turn 291 AOII4, ledger 516 AOKK4; JAMES 2026-12-04 16:32, \"3.4 should be a smooth solid and 3.4 - 3.4.1 should be a wipe to reaveal solid to surface with x ray on as it is in 3.5 now\"): \"The resistive rock\", its title and text chat's NEW WORDS verbatim. THE WIPE 3.4 CARRIED SINCE MILESTONE 6 TURN 272 AND10, value for value (volumeWipe x, towards high, 2.0 s, fromWhole): from 3.4's whole range as one solid, a plane crosses the model west to east and leaves the rock from 100 ohm-m up as its Surface; THE X-RAY ON AT 0.5 for the MT layer, as 3.5 shows it, so the step ends as 3.5 opens. Back to 3.4 the same wipe runs reversed at the window held, the solid growing back over the surface, and the whole range is told when it lands, through the dissolve (src/ui/App.tsx; turn 291 AOJJ6). Camera, crops, box, layers, weights and source 3.4's, copied whole.",
+      "_turn297_comment": "SINCE MILESTONE 6 TURN 297 APII4 (ledger 522 APKK4; JAMES 2026-12-07 11:03 \"Could probably combine 3.5 with 3.4\", and 11:01 to chat's lean): 3.5 \"At the site\" MERGED INTO THIS STEP, which drew what 3.5 drew (the same camera, the resistive surface with the X-ray at 0.5, the same box and crops): 3.5's text after this step's own, verbatim, and 3.5's one source entry for this step's (this step's entry with the Phase 2B report, section II.1, added). 3.5's volumeSeconds (1.5) is not carried: it timed the X-ray easing on from 3.4, which this step's wipe now does, and this step's view is as it was. Where a comment written before this turn says \"3.5\", that is this step now.",
+      "id": "3.4.1",
+      "_surfaceKey307b_comment": "SINCE MILESTONE 6 TURN 307b AQUU7 (ledger 533 AQTT4, turn 307's R6; JAMES 2026-12-14 11:42, of the teal 100 ohm-m surface on 3.4.1: \"This surface never appears on the legend panel ... add it to the legend panel for 6.3 and anywhere else it apprears\"; his \"1 is fine\" to chat's first name): the legend panel draws the row \"Resistive surface, 100 ohm-m\" in the MT model's range block, under its colour bar, its swatch the colour the drawn surface takes, while this view shows the MT model drawing its surface from exactly 100 ohm-m (src/ui/surfaceKey.ts). The deck draws that surface on 3.4.1, 6.3 and 6.4 alone, each from 100 ohm-m.",
+      "surfaceKey": {
+        "layer": "mt",
+        "low": 100,
+        "text": "Resistive surface, 100 ohm-m"
+      },
+      "title": "Resistive surface",
+      "_title_comment": "SINCE MILESTONE 6 TURN 299 APRR7 (b) (ledger 524; JAMES 2026-12-08): Resistive surface, The resistive rock until then; its text unchanged.",
+      "text": "A wipe isolates rock from 100 to 31,600 ohm-m as a surface with X-ray enabled. Resistivity rises gradually with depth rather than in a sharp step: at well 58-32, the model reads about 7 ohm-m at the 968 m granite top and reaches 100 ohm-m only 1.7 to 1.9 km down. MT broadly separates valley fill from granite, while seismic and wells pin down the contact.",
+      "camera": {
+        "position": [32181, 14136, 15930],
+        "target": [-2651, 599, -1496]
+      },
+      "fit": false,
+      "groundCollision": false,
+      "constraintLegend": false,
+      "verticalExaggeration": 1,
+      "xray": true,
+      "xrayLayers": ["mt"],
+      "xrayOpacity": {
+        "mt": 0.5
+      },
+      "unconstrained": 0,
+      "volumeWipe": {
+        "axis": "x",
+        "towards": "high",
+        "seconds": 2.0,
+        "fromWhole": true
+      },
+      "layers": {
+        "mt": {
+          "visible": true
+        },
+        "ground": {
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "source": [
+        {
+          "text": "GDR 1255, Utah FORGE 3D magnetotelluric resistivity model, model 17 (DOI 10.15121/1776598); Wannamaker et al., 2020; Phase 2B report, section II.1.",
+          "links": [
+            {
+              "text": "Utah FORGE 3D magnetotelluric resistivity model",
+              "url": "https://doi.org/10.15121/1776598"
+            },
+            {
+              "text": "Wannamaker et al., 2020",
+              "url": "https://doi.org/10.15121/1776598"
+            },
+            {
+              "text": "Phase 2B report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        }
+      ],
+      "volumes": {
+        "mt": {
+          "display": "surface",
+          "outline": false,
+          "window": [100, null]
+        }
+      },
+      "boundingBoxes": ["mt"],
+      "spotlight": {
+        "layer": "mt",
+        "radiusM": 45700,
+        "falloffM": 15300
+      },
+      "cropTo": { "ground-contours": "mt", "mt-stations": "mt" },
+      "crops": {
+        "mt": {
+          "box": {
+            "min": [-20309.99, -15321.39254188795, -7050.77],
+            "max": [9586.407149542187, 18861.2886252944, 1891.23]
+          }
+        }
+      }
+    },
+    {
+      "_comment": "MILESTONE 6 TURN 310 ARDD5 (ledger 536 ARCC3; JAMES 2026-12-15, the brief's R3): A NEW STEP AFTER 3.4.1, \"Depth slices\", its words verbatim. It draws the MT depth slice and its resistivity contours, the volume (mt) off. Camera, exaggeration, fit, the ground hold, the pool and the source are 3.4.1's, value for value; so are its layers but those three, its weights and its crop. The volume's own state (display, window, outline) is 3.4.1's too, so the hidden volume does not change between them; the X-ray, the surface key and the wipe, which are the volume's, are not stated. THE BOX: the project area's (crops.mt, 3.4.1's), the slice and the contours shown only inside it (cropTo, with the ground contours and the stations as on 3.4.1), its outline drawn (boundingBoxes) as on 3.4, hung on the hidden volume's parent (SceneManager.setLayerBoxesShown). Each layer's card says so while the box is in force (scene.json's crop_note, hard rule 8). THE CYCLE: positionSweep, repeated until the view is left (\"repeat\": \"untilEndOfSlide\", PowerPoint's Repeat: Until End of Slide): both layers step together from the top level, 0 (3,452 m above sea level), to the bottom, 35 (5,242 m below sea level), 36 levels in equal steps over 4.0 s, 0.111 s a level, then from the top again; steps, not eased, since the slice is baked at those levels alone. One level of contours at a time, the current level's set; levels 0 and 1 have no lines (their sets are empty in the bake). Each level in force as it is drawn, so the slice's card names the level drawn (hard rule 2). Leaving gives both back as a sweep's are; re-entry starts at the top. Browse, reduced motion and ?still=1: no cycle, each at its control's own start, 14 (26 m below sea level).",
+      "id": "3.5",
+      "title": "Depth slices",
+      "text": "A horizontal slice steps down through the model, with resistivity contours drawn on it.",
+      "camera": {
+        "position": [
+          32181,
+          14136,
+          15930
+        ],
+        "target": [
+          -2651,
+          599,
+          -1496
+        ]
+      },
+      "fit": false,
+      "groundCollision": false,
+      "verticalExaggeration": 1,
+      "unconstrained": 0,
+      "layers": {
+        "mt": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": true
+        },
+        "mt-depth-contours": {
+          "visible": true
+        },
+        "ground": {
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "source": [
+        {
+          "text": "GDR 1255, Utah FORGE 3D magnetotelluric resistivity model, model 17 (DOI 10.15121/1776598); Wannamaker et al., 2020; Phase 2B report, section II.1.",
+          "links": [
+            {
+              "text": "Utah FORGE 3D magnetotelluric resistivity model",
+              "url": "https://doi.org/10.15121/1776598"
+            },
+            {
+              "text": "Wannamaker et al., 2020",
+              "url": "https://doi.org/10.15121/1776598"
+            },
+            {
+              "text": "Phase 2B report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        }
+      ],
+      "volumes": {
+        "mt": {
+          "display": "surface",
+          "outline": false,
+          "window": [
+            100,
+            null
+          ]
+        }
+      },
+      "boundingBoxes": [
+        "mt"
+      ],
+      "spotlight": {
+        "layer": "mt",
+        "radiusM": 45700,
+        "falloffM": 15300
+      },
+      "cropTo": {
+        "ground-contours": "mt",
+        "mt-stations": "mt",
+        "mt-depth-slice": "mt",
+        "mt-depth-contours": "mt"
+      },
+      "crops": {
+        "mt": {
+          "box": {
+            "min": [
+              -20309.99,
+              -15321.39254188795,
+              -7050.77
+            ],
+            "max": [
+              9586.407149542187,
+              18861.2886252944,
+              1891.23
+            ]
+          }
+        }
+      },
+      "positionSweep": {
+        "seconds": 4.0,
+        "repeat": "untilEndOfSlide",
+        "layers": {
+          "mt-depth-slice": [
+            0,
+            35
+          ],
+          "mt-depth-contours": [
+            0,
+            35
+          ]
+        }
+      }
+    }
+  ],
+  "_verticalExaggeration_comment": "One, on every page of this deck (the turn 118 brief). James sets others by \"Copy this view as a page\".",
+  "verticalExaggeration": 1,
+  "_unconstrained_comment": "Milestone 6 turn 169 RZ4 (ledger 396 PZ3, PZ4 (a)): BEYOND CONSTRAINT DISTANCE ON THE OVERVIEW, 0.25, the environment's unconstrainedOpacity, the strength the scene opens at: stated so that 3.3 to 3.5, which state none, take it from the page and draw as before whatever 3.1 drew. A number 0 to 1 (src/core/page.ts); a view that names none leaves it as it is. Since turn 185 ACT3 (ledger 412 ACS3): 3.3 to 3.6 state none, and take it from the page. SINCE MILESTONE 6 TURN 226 AIA4 (ledger 453 AHZ8): 0.25 is the overview's alone; 3.1 states 1 and 3.1.1, 3.2, 3.3 and 3.4 each state 0. Since milestone 6 turn 227 every step from 3.1.1 on states 0, 3.2.3 and 3.3.2 among them since turn 234.",
+  "unconstrained": 0.25,
+  "_camera_comment": "SINCE MILESTONE 6 TURN 166 IW6c (ledger 393 IV11 (a); JAMES 2026-11-13 23:27, his PDF Comments_Nov13_2: \"This is the setup for 3 ... The focus should be the geographic center and the camera should be orbiting\"; his view state from Browse, {\"camera\":{\"position\":[45997,-67814,41582],\"target\":[8365,8827,-5103]},\"verticalExaggeration\":1}): THE CAMERA BELOW IS JAMES'S VIEW STATE AS HE GAVE IT, and cameraTarget (below) RE-AIMS IT AT THE HORIZONTAL MIDDLE OF THE MT MODEL'S SHOWN EXTENT, its box as the layer publishes it, on the core ground there (its nearest node): at load the target becomes that point and the position that point plus James's offset from his own target (37632, -76641, 46685), so his distance (97,311 m), bearing and angle above the horizontal (28.7 degrees) are kept (src/core/page.ts, resolveCameraTargets). Resolved, the camera stands about 85.3 km across the ground from the site pin, and its orbit at most about 101 km, inside the camera radius R (about 143.8 km). No point is typed here but his. It circles at page 2's period (intro, below). The five steps have no camera of their own, so they keep this one and its orbit (SINCE MILESTONE 6 TURN 189, ledger 416 ADE9, NO STEP TAKES IT: 3.1 to 3.5 state 3.1's camera at 6, 3.6 3.1's at true scale, each step's _camera_comment). tests/cameraTarget.test.ts resolves it. Until this turn the camera was Code's of turn 118: position [-22531, -78291, 51554], target [13350, 8334, -2580].",
+  "_track_comment": "SINCE MILESTONE 6 TURN 175 (ledger 402 ABC3 to ABC8; JAMES 2026-11-16 05:47: \"Imagine the camera is on a circular track,. The track is completely level ... Camera travel between sections should be desided by a speed limit put on the camera, not by choosing a time for the transition to take place\"): IN PRESENTATION EVERY VIEW'S CAMERA DEFINES A LEVEL TRACK, derived and never typed (src/scene/cameraTrack.ts): centre the target's x and y, focus height the target's z, track height the position's z, radius the horizontal distance between them. The camera circles it counterclockwise seen from above at the project's one lap time, and travels between tracks under the project's speed limit (environment.json presentationCamera), so this page's orbit period, its steps' own orbits, its cameraSeconds and its cameraReturn are gone (turn 175's record lists each). The camera numbers below are kept as authored, so 'Copy this view as a page' still works; the camera's place round its track is not kept. Reduced motion and ?still=1 hold the camera still at the stated view.",
+  "camera": {
+    "position": [45997, -67814, 41582],
+    "target": [8365, 8827, -5103]
+  },
+  "_cameraTarget_comment": "Milestone 6 turn 166 IW6c (ledger 393 IV11 (a)): the layer the page's camera is aimed at the middle of, read from what loaded: the MT model's own box (the extent it shows). Never a typed point.",
+  "cameraTarget": {
+    "layer": "mt"
+  },
+  "_spotlight_comment": "Milestone 6 turn 166 IW6c (ledger 393 IV11 (b), JAMES: \"Also add a spotlight around the area\"): ONE ROUND POOL OVER THE MT MODEL'S SHOWN EXTENT, centred on the middle of its box (read from what loaded, never typed), on the page itself and on each of its five steps (each states the same pool). ITS SIZE BY A RULE: the box's half-diagonal (44,630.7 m) plus a 1,000 m margin, to the next whole 100 m: 45,700 m; the falloff a third of that, to the next whole 100 m: 15,300 m. In Presentation only, as every pool is. tests/cameraTarget.test.ts re-derives both. THESE NUMBERS ARE JAMES'S TO TUNE BY EYE. Since turn 185 ACT3 (ledger 412 ACS3): on each of its six steps.",
+  "spotlight": {
+    "layer": "mt",
+    "radiusM": 45700,
+    "falloffM": 15300
+  },
+  "_clipToSpotlight_comment": "MILESTONE 6 TURN 175 ABD9 (ledger 402 ABC15; JAMES 2026-11-16 06:46: \"actually just remove the station markers that are outside of the spotlight from the demo\"): IN PRESENTATION, on this page and every step, an MT station is drawn only if it lies within the spotlight's radiusM of its centre (the middle of the MT model's box); the falloff band counts as outside. By rule, not a list: a new radiusM moves the cut. The stations bake counts the stations outside and the MT stations card says how many and which (bake/bake_mt_stations.py, spotlight_clips). Browse draws all of them. Why the model stops short of those stations, and the north-northeast line they belong to, are PARKED by JAMES (06:24).",
+  "clipToSpotlight": ["mt-stations"],
+  "_layers_comment": "Every one of the 76 layers is named, shown or hidden, so the page states its whole composition (as the archived wells.json did). SINCE MILESTONE 6 TURN 167 MS6 (d) (ledger 394 MR6 (d); JAMES 2026-11-14 08:09: \"for 3 the terrain should not be transparent and just the stations and the utm map should be visible\"): THE OVERVIEW SHOWS the two ground layers (Surface in Browse), the MT stations and the UTM grid, and hides every other layer, the MT model and the wells among them. Each of the five steps names what it shows over this (the model and the six wells shown, the grid hidden), so every step draws what it drew before. Until then the overview showed the ground, the model, the stations and the six wells, and hid the grid. SINCE MILESTONE 6 TURN 168 LZ3d (ledger 395 BZ3 (c)): THE MT MODEL IS SHOWN ON THE OVERVIEW, cropped to nothing (crops, below), so 3.1 reveals it by its crop alone, from the top down, and 3.1 back to the overview closes it the same way: the model takes no visibility fade, so hidden here it would appear and vanish in one frame. Nothing of it is drawn on the overview: no cell's centre lies in the crop. SINCE MILESTONE 6 TURN 286 ANTT3 (ledger 511 ANSS3; JAMES 2026-12-03 22:16 \"you can also have utms like we did contours where they are off by default but have a toggle to turn them on. and remove any restrictions that i put on them scalewise\"): THE OVERVIEW HIDES THE UTM GRID (its key turned to hidden) and no step names it, so every view of this page takes the page's hidden key; the legend's \"UTM grid\" switch (scene.json's Ground group, on every view) turns it on, its interval chosen by the camera as everywhere. What is said above of the grid shown describes turns 167 to 285.",
+  "layers": {
+    "psdm-velocity-inline": {
+      "visible": false
+    },
+    "psdm-velocity-crossline": {
+      "visible": false
+    },
+    "psdm-velocity-depth": {
+      "visible": false
+    },
+    "ground": {
+      "visible": true
+    },
+    "ground-ring": {
+      "visible": true
+    },
+    "mt": {
+      "visible": true
+    },
+    "mt-stations": {
+      "visible": true
+    },
+    "58-32": {
+      "visible": false
+    },
+    "16A(78)-32": {
+      "visible": false
+    },
+    "16B(78)-32": {
+      "visible": false
+    },
+    "56-32": {
+      "visible": false
+    },
+    "78-32": {
+      "visible": false
+    },
+    "78B-32": {
+      "visible": false
+    },
+    "il-93-psdm": {
+      "visible": false
+    },
+    "xl-105-psdm": {
+      "visible": false
+    },
+    "volume-inline": {
+      "visible": false
+    },
+    "volume-crossline": {
+      "visible": false
+    },
+    "volume-depth": {
+      "visible": false
+    },
+    "utm-grid": {
+      "visible": false
+    },
+    "vp-north-south": {
+      "visible": false
+    },
+    "vp-east-west": {
+      "visible": false
+    },
+    "vp-depth": {
+      "visible": false
+    },
+    "vs-north-south": {
+      "visible": false
+    },
+    "vs-east-west": {
+      "visible": false
+    },
+    "vs-depth": {
+      "visible": false
+    },
+    "top-granitoid": {
+      "visible": false
+    },
+    "negro-mag-fault": {
+      "visible": false
+    },
+    "opal-mound-fault": {
+      "visible": false
+    },
+    "isotherm-175c": {
+      "visible": false
+    },
+    "isotherm-225c": {
+      "visible": false
+    },
+    "gravity-stations": {
+      "visible": false
+    },
+    "microseismic-2019-58-32-matched-filter": {
+      "visible": false
+    },
+    "microseismic-2019-58-32-string": {
+      "visible": false
+    },
+    "microseismic-2024-16a": {
+      "visible": false
+    },
+    "microseismic-2024-16b": {
+      "visible": false
+    },
+    "fractures-16a": {
+      "visible": false
+    },
+    "microseismic-2024-16a-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-16b-not-in-a-stage": {
+      "visible": false
+    },
+    "insar-los-20240120-20240428": {
+      "visible": false
+    },
+    "Acord 1-26": {
+      "visible": false
+    },
+    "16B(78)-32 gamma ray": {
+      "visible": false
+    },
+    "density-north-south": {
+      "visible": false
+    },
+    "density-east-west": {
+      "visible": false
+    },
+    "density-depth": {
+      "visible": false
+    },
+    "gwynn-temperature-wells": {
+      "visible": false
+    },
+    "16B(78)-32 mud temperature": {
+      "visible": false
+    },
+    "granitoid-contact-gdr1205": {
+      "visible": false
+    },
+    "ic-temperature-along-25": {
+      "visible": false
+    },
+    "ic-temperature-along-115": {
+      "visible": false
+    },
+    "ic-temperature-depth": {
+      "visible": false
+    },
+    "microseismic-2022-16a-surface-network": {
+      "visible": false
+    },
+    "microseismic-2023-16a-16b-surface-network": {
+      "visible": false
+    },
+    "microseismic-2022-16a-ges": {
+      "visible": false
+    },
+    "microseismic-2023-16a-16b-das": {
+      "visible": false
+    },
+    "vpvs-north-south": {
+      "visible": false
+    },
+    "vpvs-east-west": {
+      "visible": false
+    },
+    "vpvs-depth": {
+      "visible": false
+    },
+    "microseismic-2024-16a-das": {
+      "visible": false
+    },
+    "microseismic-2024-16a-imaging": {
+      "visible": false
+    },
+    "microseismic-2024-16a-picking": {
+      "visible": false
+    },
+    "microseismic-2024-16a-picking-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-surface-network": {
+      "visible": false
+    },
+    "microseismic-2024-surface-network-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-circulation-ges": {
+      "visible": false
+    },
+    "vp-gdr1744-north-south": {
+      "visible": false
+    },
+    "vp-gdr1744-east-west": {
+      "visible": false
+    },
+    "vp-gdr1744-depth": {
+      "visible": false
+    },
+    "vs-gdr1744-north-south": {
+      "visible": false
+    },
+    "vs-gdr1744-east-west": {
+      "visible": false
+    },
+    "vs-gdr1744-depth": {
+      "visible": false
+    },
+    "fractures-58-32": {
+      "visible": false
+    },
+    "site-marker": {
+      "visible": false
+    },
+    "points-of-interest": {
+      "visible": false
+    },
+    "line-301-psdm": {
+      "visible": false
+    },
+    "line-302-psdm": {
+      "visible": false
+    },
+    "renewable-energy-corridor": {
+      "visible": false
+    },
+    "alluvial-plain": {
+      "visible": false
+    },
+    "blundell-plant-illustrative": {
+      "visible": false
+    },
+    "roosevelt-hot-springs": {
+      "visible": false
+    },
+    "range-front": {
+      "visible": false
+    },
+    "granite-outcrop": {
+      "visible": false
+    },
+    "rhyolite-flows-domes": {
+      "visible": false
+    },
+    "seismic-source-lines": {
+      "visible": false
+    },
+    "seismic-3d-extent": {
+      "visible": false
+    },
+    "2d-seismic-lines": {
+      "visible": false
+    },
+    "edge-effect-free-area": {
+      "visible": false
+    },
+    "pick-il93-top-of-granite": {
+      "visible": false
+    },
+    "pick-xl105-top-of-granite": {
+      "visible": false
+    },
+    "pick-depth-top-of-granite": {
+      "visible": false
+    },
+    "pick-line301-top-of-granite": {
+      "visible": false
+    },
+    "pick-line302-top-of-granite": {
+      "visible": false
+    },
+    "amber-il93": {
+      "visible": false
+    },
+    "ground-contours": {
+      "_comment": "HIDDEN ON THE PAGE'S OWN VIEW SINCE MILESTONE 6 TURN 282 ANHH4 (ledger 507 ANGG4; JAMES 2026-12-03 12:37 \"i think we will always have the ground contours off by default but have the option to turn them on in the legend panel\"): no words here name them; the legend's Ground contours row turns them on, at the page's 0.20. Shown on the page and every step from milestone 6 turn 271 ANA6 to turn 281.",
+      "visible": false
+    },
+    "granite-contours": {
+      "visible": false
+    },
+    "amber-xl105": {
+      "visible": false
+    },
+    "granite-model": {
+      "visible": false
+    },
+    "basin-fill-model": {
+      "visible": false
+    },
+    "wellheads": {
+      "visible": false
+    },
+    "mt-depth-slice": {
+      "visible": false
+    },
+    "mt-depth-contours": {
+      "visible": false
+    }
+  },
+  "_weights_comment": "SINCE MILESTONE 6 TURN 167 MS6 (d) (ledger 394 MR6 (d), JAMES: \"the terrain should not be transparent\"): THE OVERVIEW DRAWS THE TERRAIN OPAQUE, both terrain layers at opacity 1.00 (item 221), every other layer neutral, so the stations draw at full weight; no X-ray (a page with steps has none at the page itself). Each step states the terrain at opacity 0.40 (C8), as the page did for them until then: the model is below the ground and shows through it. SINCE MILESTONE 6 TURN 271 ANA6 (ledger 496 AMZ6; JAMES 2026-12-01 11:48 \"contours on for 3 but opacity at 20%\"): Ground contours shown on the overview and every step at opacity 0.20, an authored weight under the viewer's 0.25 floor (src/core/displayWeights.ts), which each step takes from here, key by key; over the Surface, which every view shows, in the dark ink.",
+  "weights": {
+    "ground": {
+      "brightness": 1,
+      "opacity": 1
+    },
+    "ground-ring": {
+      "brightness": 1,
+      "opacity": 1
+    },
+    "ground-contours": {
+      "opacity": 0.2
+    }
+  },
+  "_crops_comment": "Milestone 6 turn 168 LZ3d (ledger 395 BZ3 (c); JAMES 2026-11-14 09:5x: \"I want the bounding box bottom to be at its highest position, and then drop to fully reveal by 3.1\"): THE MT MODEL'S CROP BOX ON THE OVERVIEW, ITS BOTTOM AT ITS HIGHEST POSITION: the model's whole box (its descriptor's) with its bottom one least thickness below its top, the smallest cell's 11.999996 m, to the whole centimetre the box takes (1,879.23, a box 12.00 m thick; 1,879.24 would be thinner than a cell and the scene would clamp it, which the page check refuses). THE HIGHEST CELL CENTRE IN THE MODEL IS AT 1,764.48, so the crop draws no cell. A crop is a claim (hard rule 8): the model's card discloses it while it is in force. Each step states the model's crop at rest. tests/page3Steps.test.ts re-derives the box and the highest centre from the served files.",
+  "crops": {
+    "mt": {
+      "box": {
+        "min": [-20309.99, -20972.91, 1879.23],
+        "max": [47010.01, 37641.09, 1891.23]
+      }
+    }
+  },
+  "_gridIntervals_comment": "Milestone 6 turn 167 MS6 (d) and MS4 (ledger 394 MR6 (d), MR4): THE UTM GRID IS HELD AT ITS 10 KM INTERVAL on the overview, in Presentation: the coarser of the two this camera's orbit can draw (10 km, and 5 km by turns at a 2560 px window), at every camera distance. James's to tune: change it here and publish. SINCE MILESTONE 6 TURN 286 ANTT3 (ledger 511 ANSS3; JAMES 2026-12-03 22:16 \"you can also have utms like we did contours where they are off by default but have a toggle to turn them on. and remove any restrictions that i put on them scalewise\"): THE KEY IS REMOVED, so the grid is held at no interval on this page; this comment stays as the record.",
+  "_legend_comment": "Milestone 6 turn 200 AEU6 (ledger 427 AET6 (c); JAMES 2026-11-20 12:09: \"add a legend for the station markers on 3\"; 12:1x: the row on 3 and on 3.1 to 3.5): the MT stations' row, under the scene's Survey group, its name the layer's own. Named on the page, so every step inherits it (none names a legend of its own); the row is drawn only while the stations are.",
+  "legend": [
+    {
+      "layer": "mt-stations"
+    }
+  ],
+  "_withoutLegend_comment": "Milestone 6 turn 200 AEU6 (ledger 427 AET6 (a); JAMES 2026-11-20 12:09, on page 3's overview: \"this is 3. these shouldnt be visible until 3.1\"): at the page itself, in Presentation, the legend panel leaves out the MT model's range tool and Beyond constraint distance, though the model is shown here, cropped to a 12 m slab at the top of its box (its card unchanged). The page's own: no step takes it, so from 3.1 the rows show as before. SINCE MILESTONE 6 TURN 235 AJC6 (ledger 462 AJB5): from 3.2.2 to 3.4 Beyond constraint distance is not drawn either, by those steps' own key (constraintLegend), the range tool still drawn.",
+  "withoutLegend": ["mt"]
+}

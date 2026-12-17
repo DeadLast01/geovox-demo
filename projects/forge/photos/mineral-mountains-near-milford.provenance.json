@@ -1,0 +1,37 @@
+{
+  "_comment": "THE PROVENANCE OF A STEP'S PHOTO (milestone 6 turn 161 NW3b, ledger 388 NV4; JAMES 12 Nov, his PDF, 2.1, and 13 Nov 08:18 \"ok sounds good\" to this photo). Openly licensed and credited (NV3). The block sits at the top level, not under a \"provenance\" key, which the bundle's card walk reads as a layer descriptor's. Named in projects/forge/pages/terrain.json, step 2.1, photos[0].files.provenance, so the page refuses to load the photo without it; the runtime never fetches it. The author, date, source and licence were read from the file page on 2026-11-13 (docs/m6_turn161_fetch_photo_manifest.json). The ONLY CHANGE is resizing (NV4): no crop, no colour change, the embedded sRGB profile and the photographer's own metadata kept; the JPEG re-encode at quality 85 is the compression any resized copy carries. The original is not committed or served; it is kept in the gitignored bake/raw/_scratch/photos_161/.",
+  "id": "mineral-mountains-near-milford",
+  "title": "Mineral Mountains near Milford",
+  "author": "Bill Golladay",
+  "date": "2017-10-16",
+  "source": "Own work",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Mineral_Mountains_near_Milford.jpg",
+  "licence": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "changes": "resized",
+  "original": {
+    "width": 3456,
+    "height": 2304,
+    "bytes": 2446144,
+    "sha256": "15a475ee72f4c583ec168a17278e0f31ad6f3d390e6e72d7860cd456a68272db",
+    "colour_profile": "sRGB IEC61966-2.1"
+  },
+  "derived": [
+    {
+      "file": "mineral-mountains-near-milford-1600.jpg",
+      "width": 1600,
+      "height": 1066,
+      "bytes": 673164,
+      "sha256": "f3f2c5c9560ecd6dedd09ddacadedf6ec79794d7cf9400231b628df94704d5bf",
+      "how": "sips -Z 1600 -s format jpeg -s formatOptions 85 (macOS sips-316)"
+    },
+    {
+      "file": "mineral-mountains-near-milford-320.jpg",
+      "width": 320,
+      "height": 213,
+      "bytes": 36171,
+      "sha256": "87d1aef4066bfb005109d23d7307a145dafc9f5a662f2677bb72cc5a8a744dc4",
+      "how": "sips -Z 320 -s format jpeg -s formatOptions 85 (macOS sips-316)"
+    }
+  ]
+}

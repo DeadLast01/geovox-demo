@@ -1,0 +1,2020 @@
+{
+  "_comment": "Deck page 4 of 19, milestone 6 turn 118 MK3 (ledger 345 MJ1, MJ2). THE PAGE OF THE GROUP \"Borehole / Wells\" (MJ2): its 6 layer(s) shown, with the terrain. The title and two of the three texts, the description and the source, are copied exactly from docs/m6_page_descriptions_2026-11-05.md, page 4 (approved by James 2026-11-05 12:55); tests/deck.test.ts holds them to it. The third, \"What to look at\" (the lookAt), was replaced by the steps (JAMES 2026-11-21 18:36; milestone 6 turn 209 AFY3; this comment corrected by turn 210 AGB4, ledger 437 AGA4). SINCE MILESTONE 6 TURN 306 AQOO2 (ledger 531 AQNN2; JAMES 2026-12-11 14:36 to 14:51, ruling chat's sections one by one, then \"ok yes i agree\" to the rest): this page's words, its description where it has one and every step's title and text, are the approved copy of 11 Dec 2026, docs/copy_final_2026-12-11.md, held by tests/copyTurn306.test.ts. Words quoted in this file's older comments, and any test or brief those comments name as holding the words, are superseded where they differ. Sources, views, cameras and layers are unchanged.",
+  "id": "page-wells",
+  "_layerFadeSeconds_comment": "SINCE MILESTONE 6 TURN 301 APZZ2 (ledger 526 APYY2, R5; JAMES 2026-12-09 12:19 \"just whereever we are switching from terrain to contours just make sure there is an opacity transion and it doens just switch\"): THE GROUND AND THE CONTOURS CROSS, NEVER CUT. In Presentation, where a trip arriving at any view of this page (a step, a page, a jump or Previous) shows or hides the ground, its ring or the ground contours, the one fades out from its weight to 0 and the other in from 0 to its weight over 1.0 s, from the trip's start. None under reduced motion, none on a placed arrival; Browse cuts, as before.",
+  "layerFadeSeconds": {"ground": 1, "ground-ring": 1, "ground-contours": 1},
+  "title": "Boreholes and wells",
+  "description": "Six FORGE wellheads are shown from above with the 3D seismic outline. Vertical characterization well 58-32 reached 2,297 m, penetrating 1,323 m of granite and about 200 °C at total depth, as predicted. The deviated pair, injector 16A(78)-32 and producer 16B(78)-32, forms the target EGS doublet. Wells 78-32, 78B-32 and 56-32 house monitoring geophones and fibre-optic cable for distributed acoustic sensing.",
+  "source": "Wannamaker et al., 2020 (58-32); LBNL FORGE milestone 4.3 (16A injection, 16B production); GDR 1153, End of Well Report, seismic monitoring well 78-32; well trajectories from the project's well records in the repo.",
+  "_steps_comment": "Milestone 6 turn 209 AFY3 (ledger 436 AFX3 (a) to (d); JAMES 2026-11-21 18:36, to chat's option A: \"oh ok, sure lets go with A\"): page 5's two steps, in place of its lookAt, as pages 2, 3 and 4 had theirs. Each title, text and source is that turn's brief's NEW WORDS, verbatim (the two sources amended since by milestone 6 turn 210's NEW WORDS, ledger 437 AGA3: 5.1's names GDR 1674, 5.2's gives the Phase 2B report's own title): chat's words under JAMES's delegation of 2026-11-21 13:05 (\"what ever you think\"), owed to his review; JAMES 2026-11-20 14:34 ruled the subjects. The two sentences of the lookAt that the steps did not already carry, \"each is about 3,330 m long along the hole\" and \"56-32 held a Geo-Energie Suisse geophone during the 2024 stimulation\", are in 5.1's text. Each figure checked against its source (the records of turns 207, 208 and 209). Neither step names a layer, a weight or a camera: each shows the page's six wells and its terrain at 0.40. Since milestone 6 turn 210 AGB2 (ledger 437 AGA2) both take the page's stepCamera, so the camera travels from the page to 5.1 and is held from 5.1 to 5.2, its orbit running on (src/core/page.ts, pageAt and sharesShot). 5.1's camera as first ruled (AFX4) was STOPPED alone by turn 209 (AFY4): on its level orbit it ran under the ground on 172 of 360 bearings; the stepCamera is that turn's option (ii) (AFZ3). SINCE MILESTONE 6 TURN 213 AGN5 (ledger 440 AGM5): three more steps, 5.3 to 5.5, each a deck page folded in with its own camera, layers, weights and View (each step's own comment); 5.1 and 5.2 unchanged. SINCE MILESTONE 6 TURN 218 AHC3 (ledger 445 AHB4): a step 5.3 \"Lithology\" after 5.2, in View Lithology, with a camera of its own and the page's layers and weights (its own comment); the three folded steps renumbered 5.4 to 5.6, every key but the id unchanged (each step's own comment). Step numbers earlier in this comment are as at the turn that wrote them. SINCE MILESTONE 6 TURN 250 AKP2 (ledger 475 AKO2; JAMES 2026-11-27 16:19 \"yes\"): page 5 round its wells. 5.1 stays; four steps follow it, one per well or set of wells, 5.2 58-32, 5.3 the listening wells, 5.4 16A(78)-32 and 5.5 16B(78)-32 (each its own comment); Gamma ray, Temperature and Fractures (5.4 to 5.6 until then) are 5.5.1 to 5.5.3, under 16B(78)-32's step; How they were drilled and Lithology (5.2 and 5.3) are 5.6 and 5.7, steps of no single well. A fifth, 5.6 \"The pair\", was not built: its words STOPPED (the turn's record, AKQ8). SINCE MILESTONE 6 TURN 255 ALE3 (ledger 480 ALD3): 5.6 \"The pair\" built (its own comment); How they were drilled and Lithology are 5.7 and 5.8.",
+  "steps": [
+    {
+      "_comment": "MILESTONE 6 TURN 298 APNN9 (ledger 523 APMM9; JAMES 2026-12-07 12:05 \"and 5.7 whould be \\\"Drilling Method\\\" im sure rather than how they were drilled. and should probably be moved to 5.1\" and \"and the display should be Geometry rather than gamma as it is now\"): THE STEP THAT WAS 5.7, \"How they were drilled\", MOVED TO THE FRONT AS 5.1 AND TITLED \"Drilling method\", its text and source unchanged; chat told JAMES the text is the wells' history rather than a method and suggested \"Drilling history\", and his title stands. It takes the composition of the step that was 5.1 (now 5.2, \"Well trajectories\") key for key, its camera, spotlight, ground hold, layers, weights and Geometry view, so the page opens on the wells and 5.1 to 5.2 changes only the words. The renumbering: 5.1 to 5.6 became 5.2 to 5.7, 5.5.1 to 5.5.3 became 5.6.1 to 5.6.3, 5.8 stayed; the comments on this page keep the numbers of their time. Until this turn, as 5.7: JAMES 2026-11-20 14:34 ruled this step's subject: how the wells were drilled. Its title, text and source are chat's words under JAMES's delegation of 2026-11-21 13:05 (\"what ever you think\"), owed to his review, placed by AFX3 (JAMES 2026-11-21 18:36, \"oh ok, sure lets go with A\"). Moved by milestone 6 turn 250 AKP2 (ledger 475 AKO2; JAMES 2026-11-27 16:19 \"yes\" to a step per well): 5.2 to 5.6, after the well steps, a step of no single well (5.6 \"The pair\" was not built: its words STOPPED, the record's AKQ8); every other key unchanged. Renumbered 5.6 to 5.7 by milestone 6 turn 255 ALE3 (ledger 480 ALD3), when 5.6 The pair was built before it; every other key unchanged. SINCE MILESTONE 6 TURN 272 AND8 (ledger 497 ANC8): \"colourMode\" \"value\" stated, the Gamma view it took from the page until the page became \"plain\".",
+      "id": "5.1",
+      "title": "Drilling sequence",
+      "_source_comment": "Milestone 6 turn 209 AFY3 (ledger 436 AFX3 (b)): a one-entry list of NEW WORDS' source text, its title for the Phase 2B report linked to the report's DOI, as every Sources entry citing that report is (turn 164 DW6 (c), ledger 391 DV6 (c); JAMES 2026-11-13 19:11: \"Why is the white text not a link?\"; tests/phase2bLink.test.ts). Since milestone 6 turn 210 AGB3 (ledger 437 AGA3, turn 209's AFZ6) the title is the report's own, \"Utah FORGE Phase 2B Final Topical Report\", in the text and the link alike; the DOI unchanged.",
+      "spotlight": {
+        "layer": "wellheads",
+        "radiusM": 750,
+        "falloffM": 260
+      },
+      "_groundCollision_comment": "MILESTONE 6 TURN 247 AKG4d (ledger 472 AKF12; JAMES 2026-11-27 15:43 \"5's camera should be subsurface beginning at 5.1\"): 5.1 to 5.6 state \"never\": 246's ground rule is lifted for them in both modes (src/ui/App.tsx), the viewer free above and below the ground; the overview keeps it. Each step's camera lowered to 5 degrees down (30 or 26.5 before), its target, distance and bearing kept, about 1,000 to 1,100 m under the ground (the served ground, bilinear); the ground is drawn from beneath as before, at the page's 0.4.",
+      "_colourMode_comment": "MILESTONE 6 TURN 247 AKG4e (ledger 472 AKF13; JAMES 2026-11-27 15:45 \"5.1 the well view setting should be Geometry, currently its gamma\"): 5.1 names its own View, plain (Geometry, scene.json's colourModeWords); it took the page's value (Gamma) until then. 5.2 still names none and takes the page's Gamma; 5.3 Lithology, 5.4 Gamma, 5.5 Temperature and 5.6 Gamma as before.",
+      "colourMode": "plain",
+      "groundCollision": "never",
+      "camera": {
+        "position": [
+          -1841,
+          -3843,
+          -1042
+        ],
+        "target": [
+          -178,
+          171,
+          -1422
+        ]
+      },
+      "layers": {
+        "58-32": {
+          "visible": true
+        },
+        "16A(78)-32": {
+          "visible": true
+        },
+        "16B(78)-32": {
+          "visible": true
+        },
+        "56-32": {
+          "visible": true
+        },
+        "78-32": {
+          "visible": true
+        },
+        "78B-32": {
+          "visible": true
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "ground": {
+          "_comment": "SINCE MILESTONE 6 TURN 298 APNN2 (ledger 523 APMM2; JAMES 2026-12-07 11:47 \"for 5.1 we can switch back to the light contours for the surface\"): THE SURFACE HIDDEN AND THE GROUND CONTOURS SHOWN, as page 3 shows them and as 4.1 and 4.6 do: the ground and its ring hidden, the contours drawn whole in the bare ground's light ink at page 3's 0.20, a step weight here so the page's own weights and its other views are unchanged. The wells as they were. The page's ground weights still apply here and draw nothing while the ground is hidden.",
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "ground-contours": {
+          "opacity": 0.2
+        }
+      },
+      "text": "The University of Utah's Energy & Geoscience Institute operates FORGE for the U.S. Department of Energy. Well 58-32 spudded 31 July 2017, taking 57 days to reach 2,297 m and 197 °C. In March 2019, a smaller rig drilled monitoring wells 68-32 (not shown) and 78-32 with seismic sensors and fibre-optic cable for 58-32's stimulations. Frontier Drilling's Rig 16 then drilled 16A(78)-32 (October 2020 to January 2021), deep monitoring wells 56-32 and 78B-32 (2021), and 16B(78)-32 (April to July 2023).",
+      "source": [
+        {
+          "text": "Utah FORGE Phase 2B Final Topical Report (58-32); Moore et al., 2020 (GDR 1146); GDR 1153, GDR 1295, GDR 1296, GDR 1330 and GDR 1516, end-of-well reports.",
+          "links": [
+            {
+              "text": "Utah FORGE Phase 2B Final Topical Report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "_comment": "JAMES 2026-11-20 14:34 ruled this step's subject: \"5.1 should be the camera showing the geometry of the wells\". Its title, text and source are chat's words under JAMES's delegation of 2026-11-21 13:05 (\"what ever you think\"), owed to his review, placed by AFX3 (JAMES 2026-11-21 18:36, \"oh ok, sure lets go with A\"), which carried the old lookAt's two remaining sentences into its text. SINCE MILESTONE 6 TURN 229 AIK7 (ledger 456 AIJ6; AHT10 (c)): titled \"Well trajectories\", at the overview's old camera; it no longer shares the steps' camera with 5.2.",
+      "title": "Well trajectories",
+      "_trajectories_comment": "MILESTONE 6 TURN 229 AIK7 (ledger 456 AIJ6; AHT10 (c)): the title AHT10's, verbatim; the text unchanged; the view the overview had until this turn, its camera and the layers it showed stated here (the six wells' paths, no outline and no pins), so the step looks as the page did.",
+      "spotlight": {"layer": "wellheads", "radiusM": 750, "falloffM": 260},
+      "_groundCollision_comment": "MILESTONE 6 TURN 247 AKG4d (ledger 472 AKF12; JAMES 2026-11-27 15:43 \"5's camera should be subsurface beginning at 5.1\"): 5.1 to 5.6 state \"never\": 246's ground rule is lifted for them in both modes (src/ui/App.tsx), the viewer free above and below the ground; the overview keeps it. Each step's camera lowered to 5 degrees down (30 or 26.5 before), its target, distance and bearing kept, about 1,000 to 1,100 m under the ground (the served ground, bilinear); the ground is drawn from beneath as before, at the page's 0.4.",
+      "_colourMode_comment": "MILESTONE 6 TURN 247 AKG4e (ledger 472 AKF13; JAMES 2026-11-27 15:45 \"5.1 the well view setting should be Geometry, currently its gamma\"): 5.1 names its own View, plain (Geometry, scene.json's colourModeWords); it took the page's value (Gamma) until then. 5.2 still names none and takes the page's Gamma; 5.3 Lithology, 5.4 Gamma, 5.5 Temperature and 5.6 Gamma as before.",
+      "colourMode": "plain",
+      "groundCollision": "never",
+      "camera": {
+        "position": [-1841, -3843, -1042],
+        "target": [-178, 171, -1422]
+      },
+      "text": "Six wells are shown. Four are vertical: 58-32 and monitoring wells 56-32, 78-32 and 78B-32. Deviated wells 16A(78)-32 and 16B(78)-32 drop vertically to about 1,700 to 1,800 m, then build east-southeast to 65 degrees from vertical, running parallel through the hot granite with 16B(78)-32 about 90 m above 16A(78)-32; each is about 3,330 m measured depth. Well 56-32 hosted a Geo-Energie Suisse geophone during the 2024 stimulation.",
+      "layers": {
+        "58-32": {
+          "visible": true
+        },
+        "16A(78)-32": {
+          "visible": true
+        },
+        "16B(78)-32": {
+          "visible": true
+        },
+        "56-32": {
+          "visible": true
+        },
+        "78-32": {
+          "visible": true
+        },
+        "78B-32": {
+          "visible": true
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "ground": {
+          "_comment": "SINCE MILESTONE 6 TURN 298 APNN2 (ledger 523 APMM2; JAMES 2026-12-07 11:47 \"for 5.1 we can switch back to the light contours for the surface\"): THE SURFACE HIDDEN AND THE GROUND CONTOURS SHOWN, as page 3 shows them and as 4.1 and 4.6 do: the ground and its ring hidden, the contours drawn whole in the bare ground's light ink at page 3's 0.20, a step weight here so the page's own weights and its other views are unchanged. The wells as they were. The page's ground weights still apply here and draw nothing while the ground is hidden.",
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        }
+      },
+      "weights": {
+        "ground-contours": {"opacity": 0.2}
+      },
+      "source": "GDR 1296 and GDR 1516, end-of-well reports for 16A(78)-32 and 16B(78)-32; GDR 1153, GDR 1295 and GDR 1330 for the monitoring wells; well trajectories from the project's well records in the repo; GDR 1674, Geo-Energie Suisse's monitoring of the 2024 stimulation."
+    },
+    {
+      "id": "5.3",
+      "_comment": "Milestone 6 turn 250 AKP2 (ledger 475 AKO2, AKO3; JAMES 2026-11-27 16:19 \"yes\" to chat's proposal of a step per well saying what each is for): its title and text are that turn's NEW WORDS, chat's draft under JAMES's standing word, verbatim; each claim checked against the sources on disk and chat's sources note (the turn's record, AKO3's table); its source one entry per document its figures come from, the page's form. SINCE MILESTONE 6 TURN 250 AKP3 (ledger 475 AKO4, chat's leans as the record's AKQ10 takes them): its own view. Every well shown in Geometry; 58-32 drawn at its own brightness, the other wells dimmed to brightness 0.40 (a step's weights, as page 2 dims and brightens its faults; the borehole layer publishes brightness alone, and its Geometry greys take 0.25 to 2.00); its camera from 5 degrees down (247's AKF12), from the deck's direction (5.1's bearing about its target, azimuth 202.5 degrees), aimed at the middle of its box and as far out as fits that box between the panels at 1,280 by 720 at a factor of 1, the other wells left out of the fit (fitWithout); its track under the served ground on every bearing (tests/page5Wells.test.ts holds each figure); the orbit rule; page 5's pool. SINCE MILESTONE 6 TURN 255 ALE4 (ledger 480 ALD4; 250's AKQ21): \"where the rock was 199 °C\" reads \"where the rock was close to 200 °C\", agreeing with the page description's \"about 200 °C\" and with both sources (Moore 2020's 199 °C, the Phase 2B report's 197 °C); nothing else in the step changed. SINCE MILESTONE 6 TURN 272 AND9 (ledger 497 ANC9, ANC10): THE FEATURED WELL OR WELLS AT BRIGHTNESS 1.4, every other well shown here at 0.40 (turn 250 AKP3's floor, kept), through the wells' own Display key, brightness; the wells take no opacity weight (their displayWeighting), so no opacity is stated (the record's ANE6). Here 58-32 featured. SINCE MILESTONE 6 TURN 281 ANEE2b (ledger 506 ANDD2; JAMES 2026-12-03 12:30 \"for section 5 the highlighted wells are probably ok but the wells that are supposed to go dark could be darker. the contrast between them isnt enough/obvious\"): every other well shown here at 0.15, under the Geometry floor of 0.25, as a page's weight may go (milestone 6 turn 281 ANEE2a; the viewer's slider keeps the floor); the featured at 1.4 as before.",
+      "title": "58-32, the test well",
+      "text": "Drilled in 2017 to characterize the reservoir rock first, 58-32 passed through just under 1 km of basin fill into granite, reaching about 2.3 km and nearly 200 °C. Its 2017 and 2019 stimulations confirmed the granite can host an engineered reservoir.",
+      "source": [
+        {
+          "text": "Moore et al., 2020 (GDR 1146)"
+        }
+      ],
+      "spotlight": {"layer": "wellheads", "radiusM": 750, "falloffM": 260},
+      "colourMode": "plain",
+      "groundCollision": "never",
+      "camera": {
+        "position": [-1038, -2443, -885],
+        "target": [-23, 8, -1117]
+      },
+      "fitWithout": [
+        "16A(78)-32",
+        "16B(78)-32",
+        "56-32",
+        "78-32",
+        "78B-32"
+      ],
+      "_light_comment": "SINCE MILESTONE 6 TURN 299 APRR7 (h) (ledger 524; JAMES 2026-12-08): on the light contours as 4.6, the ground and its ring hidden and the ground contours shown whole at 0.20, a step weight here; everything else as it was.",
+      "weights": {
+        "16A(78)-32": {
+          "brightness": 0.15
+        },
+        "16B(78)-32": {
+          "brightness": 0.15
+        },
+        "56-32": {
+          "brightness": 0.15
+        },
+        "78-32": {
+          "brightness": 0.15
+        },
+        "78B-32": {
+          "brightness": 0.15
+        },
+        "58-32": {
+          "brightness": 1.4
+        },
+        "ground-contours": {
+          "opacity": 0.2
+        }
+      },
+      "layers": {
+        "ground-contours": {
+          "visible": true
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": true
+        },
+        "16A(78)-32": {
+          "visible": true
+        },
+        "16B(78)-32": {
+          "visible": true
+        },
+        "56-32": {
+          "visible": true
+        },
+        "78-32": {
+          "visible": true
+        },
+        "78B-32": {
+          "visible": true
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        }
+      }
+    },
+    {
+      "id": "5.4",
+      "_comment": "Milestone 6 turn 250 AKP2 (ledger 475 AKO2, AKO3; JAMES 2026-11-27 16:19 \"yes\" to chat's proposal of a step per well saying what each is for): its title and text are that turn's NEW WORDS, chat's draft under JAMES's standing word, verbatim; each claim checked against the sources on disk and chat's sources note (the turn's record, AKO3's table); its source one entry per document its figures come from, the page's form. SINCE MILESTONE 6 TURN 250 AKP3 (ledger 475 AKO4, chat's leans as the record's AKQ10 takes them): its own view. Every well shown in Geometry; 78-32, 78B-32 and 56-32 drawn at their own brightness, the other wells dimmed to brightness 0.40 (a step's weights, as page 2 dims and brightens its faults; the borehole layer publishes brightness alone, and its Geometry greys take 0.25 to 2.00); its camera from 5 degrees down (247's AKF12), from the deck's direction (5.1's bearing about its target, azimuth 202.5 degrees), aimed at the middle of their box and as far out as fits that box between the panels at 1,280 by 720 at a factor of 1, the other wells left out of the fit (fitWithout); its track under the served ground on every bearing (tests/page5Wells.test.ts holds each figure); the orbit rule; page 5's pool. SINCE MILESTONE 6 TURN 272 AND9 (ledger 497 ANC9, ANC10): THE FEATURED WELL OR WELLS AT BRIGHTNESS 1.4, every other well shown here at 0.40 (turn 250 AKP3's floor, kept), through the wells' own Display key, brightness; the wells take no opacity weight (their displayWeighting), so no opacity is stated (the record's ANE6). Here 78-32, 78B-32 and 56-32 featured. SINCE MILESTONE 6 TURN 281 ANEE2b (ledger 506 ANDD2; JAMES 2026-12-03 12:30 \"for section 5 the highlighted wells are probably ok but the wells that are supposed to go dark could be darker. the contrast between them isnt enough/obvious\"): every other well shown here at 0.15, under the Geometry floor of 0.25, as a page's weight may go (milestone 6 turn 281 ANEE2a; the viewer's slider keeps the floor); the featured at 1.4 as before.",
+      "title": "The listening wells",
+      "text": "Three vertical monitoring wells listen for microseismicity. Well 78-32, about 1 km deep, carries fibre-optic cable and geophones and recorded over 420 microseismic events during 58-32's 2019 tests. Deep monitoring wells 78B-32 and 56-32 reach about 2.7 to 2.9 km, close to the reservoir.",
+      "source": [
+        {
+          "text": "Moore et al., 2020 (GDR 1146)"
+        },
+        {
+          "text": "GDR 1153, End of Well Report, seismic monitoring well 78-32"
+        },
+        {
+          "text": "GDR 1330, end-of-well report for 78B-32"
+        },
+        {
+          "text": "GDR 1295, end-of-well report for 56-32"
+        }
+      ],
+      "spotlight": {"layer": "wellheads", "radiusM": 750, "falloffM": 260},
+      "colourMode": "plain",
+      "groundCollision": "never",
+      "camera": {
+        "position": [-1176, -3202, -1103],
+        "target": [218, 162, -1422]
+      },
+      "fitWithout": [
+        "58-32",
+        "16A(78)-32",
+        "16B(78)-32"
+      ],
+      "_light_comment": "SINCE MILESTONE 6 TURN 299 APRR7 (h) (ledger 524; JAMES 2026-12-08): on the light contours as 4.6, the ground and its ring hidden and the ground contours shown whole at 0.20, a step weight here; everything else as it was.",
+      "weights": {
+        "58-32": {
+          "brightness": 0.15
+        },
+        "16A(78)-32": {
+          "brightness": 0.15
+        },
+        "16B(78)-32": {
+          "brightness": 0.15
+        },
+        "78-32": {
+          "brightness": 1.4
+        },
+        "78B-32": {
+          "brightness": 1.4
+        },
+        "56-32": {
+          "brightness": 1.4
+        },
+        "ground-contours": {
+          "opacity": 0.2
+        }
+      },
+      "layers": {
+        "ground-contours": {
+          "visible": true
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": true
+        },
+        "16A(78)-32": {
+          "visible": true
+        },
+        "16B(78)-32": {
+          "visible": true
+        },
+        "56-32": {
+          "visible": true
+        },
+        "78-32": {
+          "visible": true
+        },
+        "78B-32": {
+          "visible": true
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        }
+      }
+    },
+    {
+      "id": "5.5",
+      "_comment": "Milestone 6 turn 250 AKP2 (ledger 475 AKO2, AKO3; JAMES 2026-11-27 16:19 \"yes\" to chat's proposal of a step per well saying what each is for): its title and text are that turn's NEW WORDS, chat's draft under JAMES's standing word, verbatim; each claim checked against the sources on disk and chat's sources note (the turn's record, AKO3's table); its source one entry per document its figures come from, the page's form. SINCE MILESTONE 6 TURN 250 AKP3 (ledger 475 AKO4, chat's leans as the record's AKQ10 takes them): its own view. Every well shown in Geometry; 16A(78)-32 drawn at its own brightness, the other wells dimmed to brightness 0.40 (a step's weights, as page 2 dims and brightens its faults; the borehole layer publishes brightness alone, and its Geometry greys take 0.25 to 2.00); its camera from 5 degrees down (247's AKF12), from the deck's direction (5.1's bearing about its target, azimuth 202.5 degrees), aimed at the middle of its box and as far out as fits that box between the panels at 1,280 by 720 at a factor of 1, the other wells left out of the fit (fitWithout); its track under the served ground on every bearing (tests/page5Wells.test.ts holds each figure); the orbit rule; page 5's pool. SINCE MILESTONE 6 TURN 272 AND9 (ledger 497 ANC9, ANC10): THE FEATURED WELL OR WELLS AT BRIGHTNESS 1.4, every other well shown here at 0.40 (turn 250 AKP3's floor, kept), through the wells' own Display key, brightness; the wells take no opacity weight (their displayWeighting), so no opacity is stated (the record's ANE6). Here 16A(78)-32 featured. SINCE MILESTONE 6 TURN 281 ANEE2b (ledger 506 ANDD2; JAMES 2026-12-03 12:30 \"for section 5 the highlighted wells are probably ok but the wells that are supposed to go dark could be darker. the contrast between them isnt enough/obvious\"): every other well shown here at 0.15, under the Geometry floor of 0.25, as a page's weight may go (milestone 6 turn 281 ANEE2a; the viewer's slider keeps the floor); the featured at 1.4 as before.",
+      "title": "16A(78)-32, the injection well",
+      "text": "Drilled in 2020 vertically through about 1.4 km of basin fill into granite, 16A(78)-32 builds to 65 degrees from vertical at about 1.8 km. Its toe sits 2.6 km below ground along 3.3 km of borehole, with early temperatures above 228 °C. Injection here opens fractures in the hot granite.",
+      "source": [
+        {
+          "text": "GDR 1283, Utah FORGE: Well 16A(78)-32 Drilling Data (DOI 10.15121/1776602)"
+        },
+        {
+          "text": "GDR 1296, end-of-well report for 16A(78)-32"
+        },
+        {
+          "text": "University of Utah Chemical Engineering, \"Utah FORGE successfully completes stimulation and circulation tests\""
+        }
+      ],
+      "spotlight": {"layer": "wellheads", "radiusM": 750, "falloffM": 260},
+      "colourMode": "plain",
+      "groundCollision": "never",
+      "camera": {
+        "position": [-1507, -2867, -1040],
+        "target": [-216, 248, -1335]
+      },
+      "_wells_comment": "SINCE MILESTONE 6 TURN 298 APNN4 (ledger 523 APMM4; JAMES 2026-12-07 11:47 \"for 5.5 since the line is so thin its not clear what we looking at. how do we make it stand out more?\", 11:51 \"ok sounds good\" to chat's leans, 5.4 the same way): THE FOUR VERTICAL WELLS HIDDEN, 58-32, 56-32, 78-32 and 78B-32, so the step shows its well and its pair, the pair dimmed at 0.15; their weights and their places in fitWithout gone with them. The camera kept and still fitted to this well's whole box, which holds its sloped run, so that run stays in frame at every bearing.",
+      "fitWithout": [
+        "16B(78)-32"
+      ],
+      "_light_comment": "SINCE MILESTONE 6 TURN 299 APRR7 (h) (ledger 524; JAMES 2026-12-08): on the light contours as 4.6, the ground and its ring hidden and the ground contours shown whole at 0.20, a step weight here; everything else as it was.",
+      "weights": {
+        "16B(78)-32": {
+          "brightness": 0.15
+        },
+        "16A(78)-32": {
+          "brightness": 1.4
+        },
+        "ground-contours": {
+          "opacity": 0.2
+        }
+      },
+      "layers": {
+        "ground-contours": {
+          "visible": true
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": false
+        },
+        "16A(78)-32": {
+          "visible": true
+        },
+        "16B(78)-32": {
+          "visible": true
+        },
+        "56-32": {
+          "visible": false
+        },
+        "78-32": {
+          "visible": false
+        },
+        "78B-32": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        }
+      }
+    },
+    {
+      "id": "5.6",
+      "_comment": "Milestone 6 turn 250 AKP2 (ledger 475 AKO2, AKO3; JAMES 2026-11-27 16:19 \"yes\" to chat's proposal of a step per well saying what each is for): its title and text are that turn's NEW WORDS, chat's draft under JAMES's standing word, verbatim; each claim checked against the sources on disk and chat's sources note (the turn's record, AKO3's table); its source one entry per document its figures come from, the page's form. SINCE MILESTONE 6 TURN 250 AKP3 (ledger 475 AKO4, chat's leans as the record's AKQ10 takes them): its own view. Every well shown in Geometry; 16B(78)-32 drawn at its own brightness, the other wells dimmed to brightness 0.40 (a step's weights, as page 2 dims and brightens its faults; the borehole layer publishes brightness alone, and its Geometry greys take 0.25 to 2.00); its camera from 5 degrees down (247's AKF12), from the deck's direction (5.1's bearing about its target, azimuth 202.5 degrees), aimed at the middle of its box and as far out as fits that box between the panels at 1,280 by 720 at a factor of 1, the other wells left out of the fit (fitWithout); its track under the served ground on every bearing (tests/page5Wells.test.ts holds each figure); the orbit rule; page 5's pool. SINCE MILESTONE 6 TURN 272 AND9 (ledger 497 ANC9, ANC10): THE FEATURED WELL OR WELLS AT BRIGHTNESS 1.4, every other well shown here at 0.40 (turn 250 AKP3's floor, kept), through the wells' own Display key, brightness; the wells take no opacity weight (their displayWeighting), so no opacity is stated (the record's ANE6). Here 16B(78)-32 featured. SINCE MILESTONE 6 TURN 281 ANEE2b (ledger 506 ANDD2; JAMES 2026-12-03 12:30 \"for section 5 the highlighted wells are probably ok but the wells that are supposed to go dark could be darker. the contrast between them isnt enough/obvious\"): every other well shown here at 0.15, under the Geometry floor of 0.25, as a page's weight may go (milestone 6 turn 281 ANEE2a; the viewer's slider keeps the floor); the featured at 1.4 as before.",
+      "title": "16B(78)-32, the production well",
+      "text": "Drilled in 2023 about 90 m above and parallel to 16A at the same 65 degree inclination, 16B(78)-32 produces heated water back to surface after circulation through the fractured granite.",
+      "source": [
+        {
+          "text": "GDR 1516, end-of-well report for 16B(78)-32"
+        }
+      ],
+      "spotlight": {"layer": "wellheads", "radiusM": 750, "falloffM": 260},
+      "colourMode": "plain",
+      "groundCollision": "never",
+      "_camera_comment": "SINCE MILESTONE 6 TURN 298 APNN4 (ledger 523 APMM4; JAMES 2026-12-07 11:47 \"for 5.5 since the line is so thin its not clear what we looking at. how do we make it stand out more?\", 11:51 \"ok sounds good\" to chat's leans, 5.4 the same way): ACROSS 16B(78)-32'S SLOPED RUN, its survey points from 1,700 m below ground to its toe (1,628 points; x -794 to 473, y 94 to 432, z -2,582 to -1,734). The target the middle of that run's box; the camera 5 degrees down (the page's rule, ledger 472 AKF12), on 5.1's bearing, 202.5 degrees about its target (the page's rule, ledger 475 AKO4), 7.6 degrees off square to the run's own trend of 104.9 degrees, so it looks across the run, from 2,100 m: the least distance, in steps of 100 m, at which every point of the run stays between the panels at 1,512 by 861 with a 24 px margin at all 720 bearings tried (worst 0.945 of the margined half width; the Presentation lap keeps its bearing, so a step is framed for every bearing, as 297's APJJ7 was). Not pulled back to fit (fit false), so the run fills the gap; the four vertical wells hidden and 16A(78)-32 dimmed, so the fit's fitWithout is gone with them. Probe frame.py, outside tests/, a port of src/scene/viewFit.ts's camera frame.",
+      "camera": {
+        "position": [-961, -1670, -1975],
+        "target": [-160, 263, -2158]
+      },
+      "fit": false,
+      "_light_comment": "SINCE MILESTONE 6 TURN 299 APRR7 (h) (ledger 524; JAMES 2026-12-08): on the light contours as 4.6, the ground and its ring hidden and the ground contours shown whole at 0.20, a step weight here; everything else as it was.",
+      "weights": {
+        "16A(78)-32": {
+          "brightness": 0.15
+        },
+        "16B(78)-32": {
+          "brightness": 1.4
+        },
+        "ground-contours": {
+          "opacity": 0.2
+        }
+      },
+      "layers": {
+        "ground-contours": {
+          "visible": true
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": false
+        },
+        "16A(78)-32": {
+          "visible": true
+        },
+        "16B(78)-32": {
+          "visible": true
+        },
+        "56-32": {
+          "visible": false
+        },
+        "78-32": {
+          "visible": false
+        },
+        "78B-32": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        }
+      }
+    },
+    {
+      "id": "5.6.1",
+      "_comment": "Milestone 6 turn 213 AGN5 (ledger 440 AGM5; JAMES 2026-11-20 14:34, \"sounds good\", to chat's proposal that deck pages image-log fractures, 16B gamma ray and 16B fluid temperature fold into page 5 as steps and leave the deck; JAMES 2026-11-22 06:36, \"use your drafts\" (turn 212's drafts, two of whose claims that turn found contradicted by their sources); JAMES 2026-11-22 07:12, \"approved\", to chat's corrected texts, verbatim here). This step is the page archived as pages/archive/gamma-16b-gdr1531.json: its camera, its 81 layers and its weights copied value for value (the layers in its order), and its View \"value\" (Gamma), as that page names, because its gamma ray layer draws in Gamma only (style.drawnIn): hard rule 2, the card describes only what is drawn (src/core/page.ts, a step's colourMode, AGM2). Its title and text are that turn's NEW WORDS, verbatim; its source the archived page's own line, verbatim. Not carried: the archived page's title, description and lookAt (replaced by NEW WORDS), and its verticalExaggeration, 1, which page 5 states. Renumbered 5.3 to 5.4 by milestone 6 turn 218 AHC3 (ledger 445 AHB4), when step 5.3 Lithology was added before it; every other key unchanged. Step numbers earlier in this comment are as at the turn that wrote them. Moved by milestone 6 turn 250 AKP2 (ledger 475 AKO2; JAMES 2026-11-27 16:19 \"yes\" to a step per well): 5.4 to 5.5.1, a sub-step of 16B(78)-32's step, its data 16B(78)-32's gamma ray log; every other key unchanged. SINCE MILESTONE 6 TURN 272 AND9 (ledger 497 ANC9, ANC10): THE FEATURED WELL OR WELLS AT BRIGHTNESS 1.4, every other well shown here at 0.40 (turn 250 AKP3's floor, kept), through the wells' own Display key, brightness; the wells take no opacity weight (their displayWeighting), so no opacity is stated (the record's ANE6). Here NO WELL WEIGHTED: 16B(78)-32's path is hidden and its gamma ray log is featured; the five wells shown draw their gamma on the log's own GAPI ramp, one key for all six, and the wells at 0.40 with the log at 1 would draw that key twice (sharedKeys: brightness included), new words on screen, so this part STOPPED (the record's AND9).",
+      "title": "Gamma ray",
+      "_text_comment": "SINCE MILESTONE 6 TURN 298 APNN5 (ledger 523 APMM5; JAMES 2026-12-07 11:51 \"ok sounds good\" to chat's lean, 5.5.1's words fixed; chat's draft): THE STEP'S TEXT ON THE CASING. The log was run on 18 and 19 June 2023 with the 11-3/4 in casing set to 4,837 ft MD on the log's own depths (GDR 1516, the end-of-well report, PDF p30: \"Shoe at 4,837 ft\"), 4,809.3 ft, 1,466 m, below ground, the gamma layer's own sleeve; the 7 in casing went in after, in July. The median reading is 69 above the shoe and 112.8 below it, 19.6 in the 30 m above and 134.8 in the 30 m below. The cuttings pick is 4,357.4 ft, 1,328 m, below ground (Excellence Logging's photo log of cuttings samples, p16), 138 m above the shoe. Both figures rounded to tens as the page rounds (16A(78)-32's 1,378 m is \"about 1,380 m\"): 1,470 m and 140 m. The source line is unchanged (GDR 1531, the logs); the casing and the cuttings figures are the gamma layer's card's and the well record's.",
+      "text": "Gamma ray logs measure natural rock radioactivity, which varies by lithology. Above about 1,470 m, logging ran through steel casing, attenuating the signal; the sharp step there marks the casing shoe, not a lithology change. Cuttings place the granite top about 140 m higher.",
+      "source": "GDR 1531, Utah FORGE: Well 16B(78)-32 Logs from Schlumberger Technologies (May and Jones, 2023; DOI 10.15121/2001059).",
+      "colourMode": "value",
+      "spotlight": {"layer": "wellheads", "radiusM": 750, "falloffM": 260},
+      "groundCollision": "never",
+      "camera": {
+        "position": [-1835, -3839, -1041],
+        "target": [
+          -170,
+          179,
+          -1422
+        ]
+      },
+      "layers": {
+        "psdm-velocity-inline": {
+          "visible": false
+        },
+        "psdm-velocity-crossline": {
+          "visible": false
+        },
+        "psdm-velocity-depth": {
+          "visible": false
+        },
+        "ground": {
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "mt": {
+          "visible": false
+        },
+        "mt-stations": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": true
+        },
+        "16A(78)-32": {
+          "visible": true
+        },
+        "16B(78)-32": {
+          "visible": false
+        },
+        "56-32": {
+          "visible": true
+        },
+        "78-32": {
+          "visible": true
+        },
+        "78B-32": {
+          "visible": true
+        },
+        "il-93-psdm": {
+          "visible": false
+        },
+        "xl-105-psdm": {
+          "visible": false
+        },
+        "volume-inline": {
+          "visible": false
+        },
+        "volume-crossline": {
+          "visible": false
+        },
+        "volume-depth": {
+          "visible": false
+        },
+        "vp-north-south": {
+          "visible": false
+        },
+        "vp-east-west": {
+          "visible": false
+        },
+        "vp-depth": {
+          "visible": false
+        },
+        "vs-north-south": {
+          "visible": false
+        },
+        "vs-east-west": {
+          "visible": false
+        },
+        "vs-depth": {
+          "visible": false
+        },
+        "top-granitoid": {
+          "visible": false
+        },
+        "negro-mag-fault": {
+          "visible": false
+        },
+        "opal-mound-fault": {
+          "visible": false
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "isotherm-225c": {
+          "visible": false
+        },
+        "gravity-stations": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-matched-filter": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-string": {
+          "visible": false
+        },
+        "microseismic-2024-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16b": {
+          "visible": false
+        },
+        "fractures-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16a-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-16b-not-in-a-stage": {
+          "visible": false
+        },
+        "insar-los-20240120-20240428": {
+          "visible": false
+        },
+        "Acord 1-26": {
+          "visible": false
+        },
+        "16B(78)-32 gamma ray": {
+          "visible": true
+        },
+        "density-north-south": {
+          "visible": false
+        },
+        "density-east-west": {
+          "visible": false
+        },
+        "density-depth": {
+          "visible": false
+        },
+        "gwynn-temperature-wells": {
+          "visible": false
+        },
+        "16B(78)-32 mud temperature": {
+          "visible": false
+        },
+        "granitoid-contact-gdr1205": {
+          "visible": false
+        },
+        "ic-temperature-along-25": {
+          "visible": false
+        },
+        "ic-temperature-along-115": {
+          "visible": false
+        },
+        "ic-temperature-depth": {
+          "visible": false
+        },
+        "microseismic-2022-16a-surface-network": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-surface-network": {
+          "visible": false
+        },
+        "microseismic-2022-16a-ges": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-das": {
+          "visible": false
+        },
+        "vpvs-north-south": {
+          "visible": false
+        },
+        "vpvs-east-west": {
+          "visible": false
+        },
+        "vpvs-depth": {
+          "visible": false
+        },
+        "microseismic-2024-16a-das": {
+          "visible": false
+        },
+        "microseismic-2024-16a-imaging": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-circulation-ges": {
+          "visible": false
+        },
+        "vp-gdr1744-north-south": {
+          "visible": false
+        },
+        "vp-gdr1744-east-west": {
+          "visible": false
+        },
+        "vp-gdr1744-depth": {
+          "visible": false
+        },
+        "vs-gdr1744-north-south": {
+          "visible": false
+        },
+        "vs-gdr1744-east-west": {
+          "visible": false
+        },
+        "vs-gdr1744-depth": {
+          "visible": false
+        },
+        "fractures-58-32": {
+          "visible": false
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": false
+        },
+        "line-301-psdm": {
+          "visible": false
+        },
+        "line-302-psdm": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": false
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": false
+        },
+        "roosevelt-hot-springs": {
+          "visible": false
+        },
+        "range-front": {
+          "visible": false
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "rhyolite-flows-domes": {
+          "visible": false
+        },
+        "seismic-source-lines": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "2d-seismic-lines": {
+          "visible": false
+        },
+        "edge-effect-free-area": {
+          "visible": false
+        },
+        "pick-il93-top-of-granite": {
+          "visible": false
+        },
+        "pick-xl105-top-of-granite": {
+          "visible": false
+        },
+        "pick-depth-top-of-granite": {
+          "visible": false
+        },
+        "pick-line301-top-of-granite": {
+          "visible": false
+        },
+        "pick-line302-top-of-granite": {
+          "visible": false
+        },
+        "amber-il93": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        },
+        "granite-contours": {
+          "visible": false
+        },
+        "amber-xl105": {
+          "visible": false
+        },
+        "granite-model": {
+          "visible": false
+        },
+        "basin-fill-model": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": false
+        },
+        "mt-depth-contours": {
+          "visible": false
+        }
+      },
+      "_light_comment": "SINCE MILESTONE 6 TURN 299 APRR7 (h) (ledger 524; JAMES 2026-12-08): on the light contours as 4.6, the ground and its ring hidden and the ground contours shown whole at 0.20, a step weight here (the ground at 0.4 until then; its weights below stay as authored and draw nothing while it is hidden); everything else as it was.",
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-contours": {
+          "opacity": 0.2
+        }
+      }
+    },
+    {
+      "id": "5.6.2",
+      "_comment": "Milestone 6 turn 213 AGN5 (ledger 440 AGM5; JAMES 2026-11-20 14:34, \"sounds good\", to chat's proposal that deck pages image-log fractures, 16B gamma ray and 16B fluid temperature fold into page 5 as steps and leave the deck; JAMES 2026-11-22 06:36, \"use your drafts\" (turn 212's drafts, two of whose claims that turn found contradicted by their sources); JAMES 2026-11-22 07:12, \"approved\", to chat's corrected texts, verbatim here). This step is the page archived as pages/archive/mud-temperature-16b-gdr1531.json: its camera, its 81 layers and its weights copied value for value (the layers in its order), and its View \"temperature\", as that page names, because 16B's temperature layer from GDR 1531 draws in Temperature only (style.drawnIn): hard rule 2. Its title and text are that turn's NEW WORDS, verbatim; its source the archived page's own line, verbatim, as its first entry, then NEW WORDS' two citations, each an entry of its own, in the deck's list form: the Phase 2B report's title and link copied from 5.2's entry (turn 164 DW6 (c)); GDR 1330 unlinked, as every deck entry naming it is. Not carried: the archived page's title, description and lookAt (replaced by NEW WORDS), and its verticalExaggeration, 1, which page 5 states. Renumbered 5.4 to 5.5 by milestone 6 turn 218 AHC3 (ledger 445 AHB4), when step 5.3 Lithology was added before it; every other key unchanged. Step numbers earlier in this comment are as at the turn that wrote them. Moved by milestone 6 turn 250 AKP2 (ledger 475 AKO2; JAMES 2026-11-27 16:19 \"yes\" to a step per well): 5.5 to 5.5.2, a sub-step of 16B(78)-32's step, its data 16B(78)-32's mud temperature log; every other key unchanged. SINCE MILESTONE 6 TURN 272 AND9 (ledger 497 ANC9, ANC10): THE FEATURED WELL OR WELLS AT BRIGHTNESS 1.4, every other well shown here at 0.40 (turn 250 AKP3's floor, kept), through the wells' own Display key, brightness; the wells take no opacity weight (their displayWeighting), so no opacity is stated (the record's ANE6). Here NO WELL WEIGHTED: 16B(78)-32's path is hidden and its mud temperature log is featured; the five wells shown draw temperature on the log's own key, and the wells at 0.40 with the log at 1 would draw that key twice, new words on screen, so this part STOPPED (the record's AND9).",
+      "title": "Temperature",
+      "text": "The granite is hot: 197 °C at the bottom of 58-32 and 213 °C at the bottom of 78B-32. The profile along 16B(78)-32 shows drilling-fluid temperature logged 12.5 hours after circulation stopped, before thermal equilibration with the rock.",
+      "source": [
+        {
+          "text": "GDR 1531, Utah FORGE: Well 16B(78)-32 Logs from Schlumberger Technologies (May and Jones, 2023; DOI 10.15121/2001059)."
+        },
+        {
+          "text": "Utah FORGE Phase 2B Final Topical Report",
+          "links": [
+            {
+              "text": "Utah FORGE Phase 2B Final Topical Report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        },
+        {
+          "text": "GDR 1330, end-of-well report for 78B-32"
+        }
+      ],
+      "colourMode": "temperature",
+      "spotlight": {"layer": "wellheads", "radiusM": 750, "falloffM": 260},
+      "groundCollision": "never",
+      "camera": {
+        "position": [-1835, -3839, -1041],
+        "target": [
+          -170,
+          179,
+          -1422
+        ]
+      },
+      "layers": {
+        "psdm-velocity-inline": {
+          "visible": false
+        },
+        "psdm-velocity-crossline": {
+          "visible": false
+        },
+        "psdm-velocity-depth": {
+          "visible": false
+        },
+        "ground": {
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "mt": {
+          "visible": false
+        },
+        "mt-stations": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": true
+        },
+        "16A(78)-32": {
+          "visible": true
+        },
+        "16B(78)-32": {
+          "visible": false
+        },
+        "56-32": {
+          "visible": true
+        },
+        "78-32": {
+          "visible": true
+        },
+        "78B-32": {
+          "visible": true
+        },
+        "il-93-psdm": {
+          "visible": false
+        },
+        "xl-105-psdm": {
+          "visible": false
+        },
+        "volume-inline": {
+          "visible": false
+        },
+        "volume-crossline": {
+          "visible": false
+        },
+        "volume-depth": {
+          "visible": false
+        },
+        "vp-north-south": {
+          "visible": false
+        },
+        "vp-east-west": {
+          "visible": false
+        },
+        "vp-depth": {
+          "visible": false
+        },
+        "vs-north-south": {
+          "visible": false
+        },
+        "vs-east-west": {
+          "visible": false
+        },
+        "vs-depth": {
+          "visible": false
+        },
+        "top-granitoid": {
+          "visible": false
+        },
+        "negro-mag-fault": {
+          "visible": false
+        },
+        "opal-mound-fault": {
+          "visible": false
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "isotherm-225c": {
+          "visible": false
+        },
+        "gravity-stations": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-matched-filter": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-string": {
+          "visible": false
+        },
+        "microseismic-2024-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16b": {
+          "visible": false
+        },
+        "fractures-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16a-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-16b-not-in-a-stage": {
+          "visible": false
+        },
+        "insar-los-20240120-20240428": {
+          "visible": false
+        },
+        "Acord 1-26": {
+          "visible": false
+        },
+        "16B(78)-32 gamma ray": {
+          "visible": false
+        },
+        "density-north-south": {
+          "visible": false
+        },
+        "density-east-west": {
+          "visible": false
+        },
+        "density-depth": {
+          "visible": false
+        },
+        "gwynn-temperature-wells": {
+          "visible": false
+        },
+        "16B(78)-32 mud temperature": {
+          "visible": true
+        },
+        "granitoid-contact-gdr1205": {
+          "visible": false
+        },
+        "ic-temperature-along-25": {
+          "visible": false
+        },
+        "ic-temperature-along-115": {
+          "visible": false
+        },
+        "ic-temperature-depth": {
+          "visible": false
+        },
+        "microseismic-2022-16a-surface-network": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-surface-network": {
+          "visible": false
+        },
+        "microseismic-2022-16a-ges": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-das": {
+          "visible": false
+        },
+        "vpvs-north-south": {
+          "visible": false
+        },
+        "vpvs-east-west": {
+          "visible": false
+        },
+        "vpvs-depth": {
+          "visible": false
+        },
+        "microseismic-2024-16a-das": {
+          "visible": false
+        },
+        "microseismic-2024-16a-imaging": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-circulation-ges": {
+          "visible": false
+        },
+        "vp-gdr1744-north-south": {
+          "visible": false
+        },
+        "vp-gdr1744-east-west": {
+          "visible": false
+        },
+        "vp-gdr1744-depth": {
+          "visible": false
+        },
+        "vs-gdr1744-north-south": {
+          "visible": false
+        },
+        "vs-gdr1744-east-west": {
+          "visible": false
+        },
+        "vs-gdr1744-depth": {
+          "visible": false
+        },
+        "fractures-58-32": {
+          "visible": false
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": false
+        },
+        "line-301-psdm": {
+          "visible": false
+        },
+        "line-302-psdm": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": false
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": false
+        },
+        "roosevelt-hot-springs": {
+          "visible": false
+        },
+        "range-front": {
+          "visible": false
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "rhyolite-flows-domes": {
+          "visible": false
+        },
+        "seismic-source-lines": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "2d-seismic-lines": {
+          "visible": false
+        },
+        "edge-effect-free-area": {
+          "visible": false
+        },
+        "pick-il93-top-of-granite": {
+          "visible": false
+        },
+        "pick-xl105-top-of-granite": {
+          "visible": false
+        },
+        "pick-depth-top-of-granite": {
+          "visible": false
+        },
+        "pick-line301-top-of-granite": {
+          "visible": false
+        },
+        "pick-line302-top-of-granite": {
+          "visible": false
+        },
+        "amber-il93": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        },
+        "granite-contours": {
+          "visible": false
+        },
+        "amber-xl105": {
+          "visible": false
+        },
+        "granite-model": {
+          "visible": false
+        },
+        "basin-fill-model": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": false
+        },
+        "mt-depth-contours": {
+          "visible": false
+        }
+      },
+      "_light_comment": "SINCE MILESTONE 6 TURN 299 APRR7 (h) (ledger 524; JAMES 2026-12-08): on the light contours as 4.6, the ground and its ring hidden and the ground contours shown whole at 0.20, a step weight here (the ground at 0.4 until then; its weights below stay as authored and draw nothing while it is hidden); everything else as it was.",
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-contours": {
+          "opacity": 0.2
+        }
+      }
+    },
+    {
+      "id": "5.6.3",
+      "_comment": "Milestone 6 turn 213 AGN5 (ledger 440 AGM5; JAMES 2026-11-20 14:34, \"sounds good\", to chat's proposal that deck pages image-log fractures, 16B gamma ray and 16B fluid temperature fold into page 5 as steps and leave the deck; JAMES 2026-11-22 06:36, \"use your drafts\" (turn 212's drafts, two of whose claims that turn found contradicted by their sources); JAMES 2026-11-22 07:12, \"approved\", to chat's corrected texts, verbatim here). This step is the page archived as pages/archive/image-log-fractures.json: its camera, its 81 layers and its weights copied value for value (the layers in its order), and its View none, as that page names none (its layers draw in every View); superseded by milestone 6 turn 214 AGQ2, below. Its title and text are that turn's NEW WORDS, verbatim; its source the archived page's own line, verbatim, its one entry with its Phase 2B link as it is, then NEW WORDS' citation as an entry of its own: GDR 1516 unlinked, as every deck entry naming it is. Not carried: the archived page's title, description and lookAt (replaced by NEW WORDS), and its verticalExaggeration, 1, which page 5 states. Milestone 6 turn 214 AGQ2 (ledger 441 AGP2, 2026-11-22 09:4x, chat under JAMES's delegation, AR1): \"step 5.5 names \"colourMode\": \"value\", so a Next walk from 5.4 shows 5.5 and pages 6 onward in Gamma, as ff4353d did after the old fractures page. This supersedes AGM5 (a)'s \"5.5 none\".\" Its layers draw in every View, so Gamma draws every one it shows (hard rule 2). Renumbered 5.5 to 5.6 by milestone 6 turn 218 AHC3 (ledger 445 AHB4), when step 5.3 Lithology was added before it; every other key unchanged. Step numbers earlier in this comment are as at the turn that wrote them. Moved by milestone 6 turn 250 AKP2 (ledger 475 AKO2; JAMES 2026-11-27 16:19 \"yes\" to a step per well): 5.6 to 5.5.3, a sub-step of 16B(78)-32's step by the brief's lean (its data 16A(78)-32's and 58-32's image-log fractures; its words name 16A(78)-32 and 16B(78)-32), the record's AKQ9; every other key unchanged. SINCE MILESTONE 6 TURN 272 AND9 (ledger 497 ANC9, ANC10): THE FEATURED WELL OR WELLS AT BRIGHTNESS 1.4, every other well shown here at 0.40 (turn 250 AKP3's floor, kept), through the wells' own Display key, brightness; the wells take no opacity weight (their displayWeighting), so no opacity is stated (the record's ANE6). Here 16B(78)-32 featured. SINCE MILESTONE 6 TURN 272 AND9 (ledger 497 ANC10): \"colourMode\" \"plain\", the Geometry view, as 5.5. \"value\", the Gamma view, until then drew the gamma ray logs along 58-32, 16A(78)-32, 56-32 and 78-32 and along 78B-32 over 627 of its 2,890 stations, the rest as no data; 16B(78)-32's path carries no gamma reading (its gamma ray log is its own layer, hidden on this step), so it drew as no data, not as its gamma ray. The fracture layers, camera and words as before. SINCE MILESTONE 6 TURN 281 ANEE2b (ledger 506 ANDD2; JAMES 2026-12-03 12:30 \"for section 5 the highlighted wells are probably ok but the wells that are supposed to go dark could be darker. the contrast between them isnt enough/obvious\"): every other well shown here at 0.15, under the Geometry floor of 0.25, as a page's weight may go (milestone 6 turn 281 ANEE2a; the viewer's slider keeps the floor); the featured at 1.4 as before.",
+      "title": "Fractures",
+      "text": "Borehole image logs map natural fractures and the direction of greatest horizontal stress. In 16A(78)-32, cracks opened by the drilling itself strike about 15 to 20 degrees east of north, marking that direction. Both wells run east-southeast across it, one above the other, so fractures opened from 16A(78)-32 could reach 16B(78)-32.",
+      "source": [
+        {
+          "text": "GDR 1076, Well 58-32 Schlumberger FMI logs (DOI 10.15121/1464529); GDR 1595, Updated FMI Fracture Log from Well 16A(78)-32 (DOI 10.15121/2339498); Phase 2B Final Topical Report (58-32 fractures and stress).",
+          "links": [
+            {
+              "text": "Phase 2B Final Topical Report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        },
+        {
+          "text": "GDR 1516, end-of-well report for 16B(78)-32"
+        }
+      ],
+      "colourMode": "plain",
+      "spotlight": {"layer": "wellheads", "radiusM": 750, "falloffM": 260},
+      "groundCollision": "never",
+      "camera": {
+        "position": [-1844, -3844, -1042],
+        "target": [
+          -182,
+          171,
+          -1422
+        ]
+      },
+      "_classesShown_comment": "SINCE MILESTONE 6 TURN 298 APNN10 (ledger 523 APMM10; JAMES 2026-12-07 12:03 \"and how about fractures? is it worth going ino any detail about what was found? if not then say so\", 12:05 \"sure\" to chat's one finding): 16A(78)-32'S INDUCED FRACTURES DRAWN HERE, which the layer opens hidden (the class \"Induced fracture\", GDR 1595's term for a crack the drilling made); on every other view the layer's opening state. The text's new sentence: 333 picks, axial mean strike 16.4 degrees grid, 15.2 true (the bake's 1.18 degree convergence taken off), median 17.1, quartiles 8.9 and 22.0, circular standard deviation 14.0; FORGE states the maximum horizontal stress at about N25E from 58-32's FMI (Phase 2B Final Topical Report, PDF p10 and p21, already this step's source), 9.8 degrees from the picks' mean. The interpretation of 16A's log notes that induced fractures follow the wellbore's inclination, so in this 65 degree well their strike is read with that caveat (the turn's record). The dimming of 16A's other classes and of 58-32's fractures is not drawn: the glyph layers take no weight (the turn's record, STOPPED).",
+      "classesShown": {"fractures-16a": ["Induced fracture"]},
+      "layers": {
+        "psdm-velocity-inline": {
+          "visible": false
+        },
+        "psdm-velocity-crossline": {
+          "visible": false
+        },
+        "psdm-velocity-depth": {
+          "visible": false
+        },
+        "ground": {
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "mt": {
+          "visible": false
+        },
+        "mt-stations": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": true
+        },
+        "16A(78)-32": {
+          "visible": true
+        },
+        "16B(78)-32": {
+          "visible": true
+        },
+        "56-32": {
+          "visible": true
+        },
+        "78-32": {
+          "visible": true
+        },
+        "78B-32": {
+          "visible": true
+        },
+        "il-93-psdm": {
+          "visible": false
+        },
+        "xl-105-psdm": {
+          "visible": false
+        },
+        "volume-inline": {
+          "visible": false
+        },
+        "volume-crossline": {
+          "visible": false
+        },
+        "volume-depth": {
+          "visible": false
+        },
+        "vp-north-south": {
+          "visible": false
+        },
+        "vp-east-west": {
+          "visible": false
+        },
+        "vp-depth": {
+          "visible": false
+        },
+        "vs-north-south": {
+          "visible": false
+        },
+        "vs-east-west": {
+          "visible": false
+        },
+        "vs-depth": {
+          "visible": false
+        },
+        "top-granitoid": {
+          "visible": false
+        },
+        "negro-mag-fault": {
+          "visible": false
+        },
+        "opal-mound-fault": {
+          "visible": false
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "isotherm-225c": {
+          "visible": false
+        },
+        "gravity-stations": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-matched-filter": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-string": {
+          "visible": false
+        },
+        "microseismic-2024-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16b": {
+          "visible": false
+        },
+        "fractures-16a": {
+          "visible": true
+        },
+        "microseismic-2024-16a-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-16b-not-in-a-stage": {
+          "visible": false
+        },
+        "insar-los-20240120-20240428": {
+          "visible": false
+        },
+        "Acord 1-26": {
+          "visible": false
+        },
+        "16B(78)-32 gamma ray": {
+          "visible": false
+        },
+        "density-north-south": {
+          "visible": false
+        },
+        "density-east-west": {
+          "visible": false
+        },
+        "density-depth": {
+          "visible": false
+        },
+        "gwynn-temperature-wells": {
+          "visible": false
+        },
+        "16B(78)-32 mud temperature": {
+          "visible": false
+        },
+        "granitoid-contact-gdr1205": {
+          "visible": false
+        },
+        "ic-temperature-along-25": {
+          "visible": false
+        },
+        "ic-temperature-along-115": {
+          "visible": false
+        },
+        "ic-temperature-depth": {
+          "visible": false
+        },
+        "microseismic-2022-16a-surface-network": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-surface-network": {
+          "visible": false
+        },
+        "microseismic-2022-16a-ges": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-das": {
+          "visible": false
+        },
+        "vpvs-north-south": {
+          "visible": false
+        },
+        "vpvs-east-west": {
+          "visible": false
+        },
+        "vpvs-depth": {
+          "visible": false
+        },
+        "microseismic-2024-16a-das": {
+          "visible": false
+        },
+        "microseismic-2024-16a-imaging": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-circulation-ges": {
+          "visible": false
+        },
+        "vp-gdr1744-north-south": {
+          "visible": false
+        },
+        "vp-gdr1744-east-west": {
+          "visible": false
+        },
+        "vp-gdr1744-depth": {
+          "visible": false
+        },
+        "vs-gdr1744-north-south": {
+          "visible": false
+        },
+        "vs-gdr1744-east-west": {
+          "visible": false
+        },
+        "vs-gdr1744-depth": {
+          "visible": false
+        },
+        "fractures-58-32": {
+          "visible": true
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": false
+        },
+        "line-301-psdm": {
+          "visible": false
+        },
+        "line-302-psdm": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": false
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": false
+        },
+        "roosevelt-hot-springs": {
+          "visible": false
+        },
+        "range-front": {
+          "visible": false
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "rhyolite-flows-domes": {
+          "visible": false
+        },
+        "seismic-source-lines": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "2d-seismic-lines": {
+          "visible": false
+        },
+        "edge-effect-free-area": {
+          "visible": false
+        },
+        "pick-il93-top-of-granite": {
+          "visible": false
+        },
+        "pick-xl105-top-of-granite": {
+          "visible": false
+        },
+        "pick-depth-top-of-granite": {
+          "visible": false
+        },
+        "pick-line301-top-of-granite": {
+          "visible": false
+        },
+        "pick-line302-top-of-granite": {
+          "visible": false
+        },
+        "amber-il93": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        },
+        "granite-contours": {
+          "visible": false
+        },
+        "amber-xl105": {
+          "visible": false
+        },
+        "granite-model": {
+          "visible": false
+        },
+        "basin-fill-model": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": false
+        },
+        "mt-depth-contours": {
+          "visible": false
+        }
+      },
+      "_light_comment": "SINCE MILESTONE 6 TURN 299 APRR7 (h) (ledger 524; JAMES 2026-12-08): on the light contours as 4.6, the ground and its ring hidden and the ground contours shown whole at 0.20, a step weight here (the ground at 0.4 until then; its weights below stay as authored and draw nothing while it is hidden); everything else as it was.",
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "16B(78)-32": {
+          "brightness": 1.4
+        },
+        "58-32": {
+          "brightness": 0.15
+        },
+        "16A(78)-32": {
+          "brightness": 0.15
+        },
+        "56-32": {
+          "brightness": 0.15
+        },
+        "78-32": {
+          "brightness": 0.15
+        },
+        "78B-32": {
+          "brightness": 0.15
+        },
+        "ground-contours": {
+          "opacity": 0.2
+        }
+      }
+    },
+    {
+      "id": "5.7",
+      "_comment": "Milestone 6 turn 255 ALE3 (ledger 480 ALD3; turn 250's AKQ8, the step that turn STOPPED; JAMES 2026-11-27 16:19 \"yes\" to chat's proposal of a step per well saying what each is for): its title and text are that turn's NEW WORDS, verbatim: turn 250's brief's AKO3 for 5.6 with its last sentence replaced by ALD3's. Each claim checked against chat's sources note and the served April 2024 catalogues (the turn's record, ALF2: the largest magnitudes GDR 1674 1.85, GDR 1622 2.03, GDR 1744 1.92, GDR 1817 2.35, each about 2). Its source one entry per document, AKO3's form: the news item copied from 5.4's entry, the AAPG Explorer article, and the two catalogues ALD3 names, each by its descriptor's title. Its view AKO4's for 5.6, as turn 250's AKQ10 took it for the well steps: every well shown in Geometry; 16A(78)-32 and 16B(78)-32 drawn at their own brightness, the other wells dimmed to brightness 0.40 (a step's weights); its camera from 5 degrees down, from the deck's direction (azimuth 202.5 degrees), aimed at the middle of the pair's box and as far out as fits that box between the panels at 1,280 by 720 at a factor of 1, the other wells left out of the fit (fitWithout); 3,402 m out, its track at least 906 m under the served ground on every bearing (tests/page5Wells.test.ts holds each figure); the orbit rule; page 5's pool. SINCE MILESTONE 6 TURN 272 AND9 (ledger 497 ANC9, ANC10): THE FEATURED WELL OR WELLS AT BRIGHTNESS 1.4, every other well shown here at 0.40 (turn 250 AKP3's floor, kept), through the wells' own Display key, brightness; the wells take no opacity weight (their displayWeighting), so no opacity is stated (the record's ANE6). Here 16A(78)-32 and 16B(78)-32 featured. SINCE MILESTONE 6 TURN 281 ANEE2b (ledger 506 ANDD2; JAMES 2026-12-03 12:30 \"for section 5 the highlighted wells are probably ok but the wells that are supposed to go dark could be darker. the contrast between them isnt enough/obvious\"): every other well shown here at 0.15, under the Geometry floor of 0.25, as a page's weight may go (milestone 6 turn 281 ANEE2a; the viewer's slider keeps the floor); the featured at 1.4 as before.",
+      "title": "The pair",
+      "text": "In April 2024, both wells were stimulated, followed by a nine-hour circulation test: water injected into 16A flowed through fractured granite and returned up 16B, proving hydraulic connectivity and heat transfer in hot, dry granite. The largest induced event during the April 2024 stimulations was about magnitude 2, too small to feel.",
+      "source": [
+        {
+          "text": "University of Utah Chemical Engineering, \"Utah FORGE successfully completes stimulation and circulation tests\""
+        },
+        {
+          "text": "AAPG Explorer, 2024"
+        },
+        {
+          "text": "GDR 1674, Utah FORGE: GES Well 16A(78)-32 and Well 16B(78)-32 Stimulation Seismic Event Catalogs (DOI 10.15121/2455012)"
+        },
+        {
+          "text": "GDR 1622, Utah FORGE: 2024 Stimulations Microseismic Event Catalog from Seismic Surface Network"
+        }
+      ],
+      "spotlight": {"layer": "wellheads", "radiusM": 750, "falloffM": 260},
+      "colourMode": "plain",
+      "groundCollision": "never",
+      "camera": {
+        "position": [-1475, -2875, -1039],
+        "target": [-178, 256, -1335]
+      },
+      "fitWithout": [
+        "58-32",
+        "56-32",
+        "78-32",
+        "78B-32"
+      ],
+      "_light_comment": "SINCE MILESTONE 6 TURN 299 APRR7 (h) (ledger 524; JAMES 2026-12-08): on the light contours as 4.6, the ground and its ring hidden and the ground contours shown whole at 0.20, a step weight here; everything else as it was.",
+      "weights": {
+        "58-32": {
+          "brightness": 0.15
+        },
+        "56-32": {
+          "brightness": 0.15
+        },
+        "78-32": {
+          "brightness": 0.15
+        },
+        "78B-32": {
+          "brightness": 0.15
+        },
+        "16A(78)-32": {
+          "brightness": 1.4
+        },
+        "16B(78)-32": {
+          "brightness": 1.4
+        },
+        "ground-contours": {
+          "opacity": 0.2
+        }
+      },
+      "layers": {
+        "ground-contours": {
+          "visible": true
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": true
+        },
+        "16A(78)-32": {
+          "visible": true
+        },
+        "16B(78)-32": {
+          "visible": true
+        },
+        "56-32": {
+          "visible": true
+        },
+        "78-32": {
+          "visible": true
+        },
+        "78B-32": {
+          "visible": true
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        }
+      }
+    },
+    {
+      "id": "5.8",
+      "_comment": "Milestone 6 turn 218 AHC3 (ledger 445 AHB4; JAMES 2026-11-20 14:34 ruled the order 5.1 geometry, 5.2 drilling, 5.3 lithology, then gamma, temperature, fractures; JAMES 2026-11-22 14:30, \"ok approve\", to chat's revised text after turn 217's AHA1, option (a): 16B(78)-32 left out of the depths, since it draws no rock classes in Lithology). Its title and text are that turn's NEW WORDS, verbatim; each figure checked against its source, converted to metres below ground (the turn's record, AHC2). Its source: citations only, one entry per document the text's figures come from, in NEW WORDS' order: Moore et al. 2020 copied from 5.2's entry; UGS MP 169-K by the well record's name for it (projects/forge/wells.json, lithology.source_names); GDR 1295 and GDR 1296 in the form of 5.5's and 5.6's single-document entries; GDR 1153 copied from this page's own source line; GDR 1330 copied from 5.5's entry; none linked, as no deck entry links any of them. Its View \"classes\" (Lithology): hard rule 2, the card describes what is drawn, and the five wells it names draw their change from basin fill to plutonic rock there. It names no layers and no weights, so it shows the page's six wells (16B(78)-32 as its line; the two 16B logs hidden, as the page hides them) with the terrain at 0.40, as 5.1 and 5.2 do. Its camera the old 5.3's (the archived gamma page's), value for value; it clears the drawn ground round its whole track (tests/page5Camera.test.tsx). Moved by milestone 6 turn 250 AKP2 (ledger 475 AKO2; JAMES 2026-11-27 16:19 \"yes\" to a step per well): 5.3 to 5.7, after the well steps, a step of no single well; every other key unchanged. Renumbered 5.7 to 5.8 by milestone 6 turn 255 ALE3 (ledger 480 ALD3), when 5.6 The pair was built before How they were drilled; every other key unchanged.",
+      "title": "Lithology",
+      "text": "The wells penetrate basin fill into underlying granite, reaching granite at about 800 m in 78-32 and 78B-32, about 950 m in 56-32 and 58-32, and about 1,380 m in 16A(78)-32. Well 58-32 intersects a thin rhyolite band between the two.",
+      "layers": {
+        "ground-contours": {
+          "visible": true
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "ground": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": true
+        },
+        "16A(78)-32": {
+          "visible": true
+        },
+        "16B(78)-32": {
+          "visible": true
+        },
+        "56-32": {
+          "visible": true
+        },
+        "78-32": {
+          "visible": true
+        },
+        "78B-32": {
+          "visible": true
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        }
+      },
+      "_light_comment": "SINCE MILESTONE 6 TURN 299 APRR7 (h) (ledger 524; JAMES 2026-12-08): on the light contours as 4.6, the ground and its ring hidden and the ground contours shown whole at 0.20, a step weight here; everything else as it was.",
+      "weights": {
+        "ground-contours": {
+          "opacity": 0.2
+        }
+      },
+      "source": [
+        {
+          "text": "Moore et al., 2020 (GDR 1146)"
+        },
+        {
+          "text": "UGS MP 169-K"
+        },
+        {
+          "text": "GDR 1295, end-of-well report for 56-32"
+        },
+        {
+          "text": "GDR 1153, End of Well Report, seismic monitoring well 78-32"
+        },
+        {
+          "text": "GDR 1330, end-of-well report for 78B-32"
+        },
+        {
+          "text": "GDR 1296, end-of-well report for 16A(78)-32"
+        }
+      ],
+      "colourMode": "classes",
+      "spotlight": {"layer": "wellheads", "radiusM": 750, "falloffM": 260},
+      "groundCollision": "never",
+      "camera": {
+        "position": [-1835, -3839, -1041],
+        "target": [
+          -170,
+          179,
+          -1422
+        ]
+      }
+    }
+  ],
+  "_colourMode_comment": "MILESTONE 6 TURN 219 AHF4 (ledger 446 AHE4, chat under James's delegation: \"page 5 names \\\"colourMode\\\": \\\"value\\\" at page level, so 5.1, 5.2, 5.4 and 5.6 are Gamma whatever came before; 5.3 (Lithology) and 5.5 (Temperature) keep their own\"; turn 218's AHD7: Previous from 5.3 kept Lithology on 5.2, a view that named no View keeping the one in force): THE PAGE NAMES GAMMA, so the page itself and each step that names no View of its own, 5.1 and 5.2, are drawn in Gamma by pageAt however they are reached, Previous from 5.3 included; 5.3, 5.4, 5.5 and 5.6 name their own, as before. Until this turn the page named none, so Uniform was lifted to Gamma and any other View in force was kept. SINCE MILESTONE 6 TURN 250 AKP2 (ledger 475 AKO2, AKO4): the step numbers above are as at turn 219; How they were drilled (5.2 then) is 5.6 and names none (Gamma, the page's), 5.1 to 5.5 name Geometry, 5.5.1 Gamma, 5.5.2 Temperature, 5.5.3 Gamma and 5.7 Lithology. SINCE MILESTONE 6 TURN 255 ALE3 (ledger 480 ALD3): 5.6 The pair names Geometry; How they were drilled is 5.7 and names none, Lithology 5.8. SINCE MILESTONE 6 TURN 272 AND8 (ledger 497 ANC8; JAMES 2026-12-01, his figure james_notes_2026-12-01_p5_camera.png): \"plain\", the Geometry view (turn 271's ANA10 colours: steel blue cased, cyan open hole, a dark edge), on the overview; \"value\" until then. 5.7 states \"value\" so it keeps the Gamma view it took from the page; every other step states its own.",
+  "colourMode": "plain",
+  "_verticalExaggeration_comment": "One, on every page of this deck (the turn 118 brief). James sets others by \"Copy this view as a page\".",
+  "verticalExaggeration": 1,
+  "_camera_comment": "Proposed by Code (turn 118 brief): box of 6 layer(s) [-830, -99, -2884] to [473, 442, 40]; distance 4361 m; fill width 0.34, height 0.80 of the visible frame. One view direction for the deck: from the south-southwest (azimuth 202.5 degrees from the target), looking down 30 degrees; the visible frame is 893 by 738 at 1233 by 738, the dock's strip excluded. Rounded to whole metres. James adjusts with \"Copy this view as a page\". SINCE MILESTONE 6 TURN 272 AND8 (ledger 497 ANC8; JAMES 2026-12-01, his figure james_notes_2026-12-01_p5_camera.png): JAMES'S FRAMING, BY FIT (turn 271's ANB9 method): the figure's six wellhead pins and four toes (56-32, 58-32, 78B-32 and 16A(78)-32's beads) fitted at rms 1.59 CSS px over 10 points, on a canvas 1,512 by 865 with the view centred between the left panels and the card (x 703.5), field 50 degrees. The camera 3,724 m from its target, looking toward bearing 72.2 degrees (from the west-southwest), 43.0 degrees down; the target the point of the view axis nearest the six wells' box centre. \"fit\": false, so it is placed as authored. Until then [36, -1739, 8765] to [36, -194, 0], fitted.",
+  "_overview_comment": "MILESTONE 6 TURN 229 AIK7 (ledger 456 AIJ6; turn 226's AHZ9 and turn 224's AHT10 (a) to (c); JAMES 2026-11-23 15:44, 15:46 \"sounds good\"): THE OVERVIEW FROM ABOVE. The 3D seismic survey's outline (seismic-3d-extent) shown, its source lines hidden, the six wells' paths hidden, and a pin at each of the six FORGE wellheads (the wellheads layer, bake/bake_wellheads.py), each named on screen; the legend keys the extent. The camera high and near top-down, north up: due south of its target at 80 degrees above the horizontal, 8.9 km out, aimed at the middle of the box of the outline and the pins on the ground's datum, (36, -194, 0); fitted between the panels it is pulled back 1.000 times at 1,280 by 720 and at 1,920 by 1,080, the footprint and the six pins framed. Every wellhead lies inside the outline (reported; the sentence claims none). The camera the overview had until this turn is 5.1's, below, with the layers it showed. A collided pin keeps its dot (AIK7 part 1), so all six are marked. SINCE MILESTONE 6 TURN 272 AND8 (ledger 497 ANC8; JAMES 2026-12-01, his figure james_notes_2026-12-01_p5_camera.png): THE SIX PATHS SHOWN with their wellhead pins, as JAMES's figure draws them, in the Geometry view; the legend still the extent alone, so no word is added.",
+  "_spotlight_comment": "MILESTONE 6 TURN 247 AKG4b (ledger 472 AKF10; JAMES 2026-11-27 14:23 \"5 needs a spotlight\"): page 4's pool, the same key and look, on the page and its six steps, one size: centred on the box middle of the six FORGE wellheads (wellheads, GDR 1358, the layer this page shows on its overview), (-198, 194) in scene metres; radius 750 m, past every one of the six wells' served boxes in plan (the farthest corner 715 m from the middle); falloff 260 m, page 4's share of its radius (1,200 of 3,500). A step names its own pool (src/core/page.ts, pageAt), so each states it. James's eye for the size. SINCE MILESTONE 6 TURN 250 AKP2 (ledger 475 AKO2, AKO4): on the page and its ten steps, the four well steps included; \"six steps\" above is as at turn 247. SINCE MILESTONE 6 TURN 255 ALE3 (ledger 480 ALD3): eleven steps, 5.6 The pair included.",
+  "spotlight": {"layer": "wellheads", "radiusM": 750, "falloffM": 260},
+  "camera": {
+    "position": [
+      -2328,
+      -499,
+      1624
+    ],
+    "target": [
+      266,
+      332,
+      -916
+    ]
+  },
+  "fit": false,
+  "_layers_comment": "Every one of the 76 layers is named, shown or hidden, so the page states its whole composition (as the archived wells.json did). The Map grid is hidden; the site marker (turn 120) is hidden but on the overview. SINCE MILESTONE 6 TURN 286 ANTT3 (ledger 511 ANSS3; JAMES 2026-12-03 22:16 \"you can also have utms like we did contours where they are off by default but have a toggle to turn them on. and remove any restrictions that i put on them scalewise\"): the grid keys of 5.5.1 to 5.5.3 are removed, so each takes this page's hidden key; the legend's \"UTM grid\" switch (scene.json's Ground group, on every view) turns it on, its interval chosen by the camera as everywhere.",
+  "layers": {
+    "psdm-velocity-inline": {
+      "visible": false
+    },
+    "psdm-velocity-crossline": {
+      "visible": false
+    },
+    "psdm-velocity-depth": {
+      "visible": false
+    },
+    "ground": {
+      "visible": true
+    },
+    "ground-ring": {
+      "visible": true
+    },
+    "mt": {
+      "visible": false
+    },
+    "mt-stations": {
+      "visible": false
+    },
+    "58-32": {
+      "visible": true
+    },
+    "16A(78)-32": {
+      "visible": true
+    },
+    "16B(78)-32": {
+      "visible": true
+    },
+    "56-32": {
+      "visible": true
+    },
+    "78-32": {
+      "visible": true
+    },
+    "78B-32": {
+      "visible": true
+    },
+    "il-93-psdm": {
+      "visible": false
+    },
+    "xl-105-psdm": {
+      "visible": false
+    },
+    "volume-inline": {
+      "visible": false
+    },
+    "volume-crossline": {
+      "visible": false
+    },
+    "volume-depth": {
+      "visible": false
+    },
+    "utm-grid": {
+      "visible": false
+    },
+    "vp-north-south": {
+      "visible": false
+    },
+    "vp-east-west": {
+      "visible": false
+    },
+    "vp-depth": {
+      "visible": false
+    },
+    "vs-north-south": {
+      "visible": false
+    },
+    "vs-east-west": {
+      "visible": false
+    },
+    "vs-depth": {
+      "visible": false
+    },
+    "top-granitoid": {
+      "visible": false
+    },
+    "negro-mag-fault": {
+      "visible": false
+    },
+    "opal-mound-fault": {
+      "visible": false
+    },
+    "isotherm-175c": {
+      "visible": false
+    },
+    "isotherm-225c": {
+      "visible": false
+    },
+    "gravity-stations": {
+      "visible": false
+    },
+    "microseismic-2019-58-32-matched-filter": {
+      "visible": false
+    },
+    "microseismic-2019-58-32-string": {
+      "visible": false
+    },
+    "microseismic-2024-16a": {
+      "visible": false
+    },
+    "microseismic-2024-16b": {
+      "visible": false
+    },
+    "fractures-16a": {
+      "visible": false
+    },
+    "microseismic-2024-16a-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-16b-not-in-a-stage": {
+      "visible": false
+    },
+    "insar-los-20240120-20240428": {
+      "visible": false
+    },
+    "Acord 1-26": {
+      "visible": false
+    },
+    "16B(78)-32 gamma ray": {
+      "visible": false
+    },
+    "density-north-south": {
+      "visible": false
+    },
+    "density-east-west": {
+      "visible": false
+    },
+    "density-depth": {
+      "visible": false
+    },
+    "gwynn-temperature-wells": {
+      "visible": false
+    },
+    "16B(78)-32 mud temperature": {
+      "visible": false
+    },
+    "granitoid-contact-gdr1205": {
+      "visible": false
+    },
+    "ic-temperature-along-25": {
+      "visible": false
+    },
+    "ic-temperature-along-115": {
+      "visible": false
+    },
+    "ic-temperature-depth": {
+      "visible": false
+    },
+    "microseismic-2022-16a-surface-network": {
+      "visible": false
+    },
+    "microseismic-2023-16a-16b-surface-network": {
+      "visible": false
+    },
+    "microseismic-2022-16a-ges": {
+      "visible": false
+    },
+    "microseismic-2023-16a-16b-das": {
+      "visible": false
+    },
+    "vpvs-north-south": {
+      "visible": false
+    },
+    "vpvs-east-west": {
+      "visible": false
+    },
+    "vpvs-depth": {
+      "visible": false
+    },
+    "microseismic-2024-16a-das": {
+      "visible": false
+    },
+    "microseismic-2024-16a-imaging": {
+      "visible": false
+    },
+    "microseismic-2024-16a-picking": {
+      "visible": false
+    },
+    "microseismic-2024-16a-picking-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-surface-network": {
+      "visible": false
+    },
+    "microseismic-2024-surface-network-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-circulation-ges": {
+      "visible": false
+    },
+    "vp-gdr1744-north-south": {
+      "visible": false
+    },
+    "vp-gdr1744-east-west": {
+      "visible": false
+    },
+    "vp-gdr1744-depth": {
+      "visible": false
+    },
+    "vs-gdr1744-north-south": {
+      "visible": false
+    },
+    "vs-gdr1744-east-west": {
+      "visible": false
+    },
+    "vs-gdr1744-depth": {
+      "visible": false
+    },
+    "fractures-58-32": {
+      "visible": false
+    },
+    "site-marker": {
+      "visible": false
+    },
+    "points-of-interest": {
+      "visible": false
+    },
+    "line-301-psdm": {
+      "visible": false
+    },
+    "line-302-psdm": {
+      "visible": false
+    },
+    "renewable-energy-corridor": {
+      "visible": false
+    },
+    "alluvial-plain": {
+      "visible": false
+    },
+    "blundell-plant-illustrative": {
+      "visible": false
+    }
+,
+    "roosevelt-hot-springs": {
+      "visible": false
+    },
+    "range-front": {
+      "visible": false
+    },
+    "granite-outcrop": {
+      "visible": false
+    },
+    "rhyolite-flows-domes": {
+      "visible": false
+    },
+    "seismic-source-lines": {
+      "visible": false
+    },
+    "seismic-3d-extent": {
+      "visible": true
+    },
+    "2d-seismic-lines": {
+      "visible": false
+    },
+    "edge-effect-free-area": {
+      "visible": false
+    },
+    "pick-il93-top-of-granite": {
+      "visible": false
+    },
+    "pick-xl105-top-of-granite": {
+      "visible": false
+    },
+    "pick-depth-top-of-granite": {
+      "visible": false
+    },
+    "pick-line301-top-of-granite": {
+      "visible": false
+    },
+    "pick-line302-top-of-granite": {
+      "visible": false
+    },
+    "amber-il93": {
+      "visible": false
+    },
+    "ground-contours": {
+      "visible": false
+    },
+    "granite-contours": {
+      "visible": false
+    },
+    "amber-xl105": {
+      "visible": false
+    },
+    "granite-model": {
+      "visible": false
+    },
+    "basin-fill-model": {
+      "visible": false
+    },
+    "wellheads": {
+      "visible": true
+    },
+    "mt-depth-slice": {
+      "visible": false
+    },
+    "mt-depth-contours": {
+      "visible": false
+    }
+  },
+  "_legend_comment": "MILESTONE 6 TURN 229 AIK7 (ledger 456 AIJ6; AHT10 (a)): the overview keys the 3D survey's outline; the pins are named on screen and have no key. The steps draw their wells' keys as before.",
+  "legend": [
+    {
+      "layer": "seismic-3d-extent"
+    }
+  ],
+  "_weights_comment": "The terrain at opacity 0.40 (C8): this page's data is below the ground and shows through it. Both terrain layers alike (item 221). Every other layer neutral; brightness 1.00 everywhere.",
+  "weights": {
+    "ground": {
+      "brightness": 1,
+      "opacity": 0.4
+    },
+    "ground-ring": {
+      "brightness": 1,
+      "opacity": 0.4
+    }
+  }
+}

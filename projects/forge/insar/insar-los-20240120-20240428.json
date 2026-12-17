@@ -1,0 +1,257 @@
+{
+  "_comment": "Baked by bake/bake_insar.py from projects/forge/insar.json and the files it pins. Do not edit.",
+  "type": "value-drape",
+  "id": "insar-los-20240120-20240428",
+  "name": "InSAR: line-of-sight displacement, 20 January to 28 April 2024 (GDR 1619)",
+  "crs_note": "Cell edges from the grid's UTM zone 12 metres (WGS 84), shifted to scene-local metres from the origin below at bake time with no datum shift; heights the core ground's own. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -8715.8203125,
+      -6385.90869140625,
+      -197.98435974121094
+    ],
+    "max": [
+      11831.1318359375,
+      10403.1474609375,
+      1084.055419921875
+    ]
+  },
+  "mesh": {
+    "asset": "insar-los-20240120-20240428-mesh.f32",
+    "encoding": "float32le",
+    "x0": -20297.291018,
+    "y0": 37631.39026,
+    "dx": 25.397963,
+    "dy": -25.39948,
+    "col0": 456,
+    "row0": 1072,
+    "ncols": 810,
+    "nrows": 662,
+    "layout": "the core ground's own heights for its nodes col0 to col0 + ncols - 1 and row0 to row0 + nrows - 1, row-major from (col0, row0), as the ground ships them"
+  },
+  "values": {
+    "asset": "insar-los-20240120-20240428-values.f16",
+    "encoding": "float16le",
+    "width": 2502,
+    "height": 1591,
+    "extent": {
+      "min": [
+        -8698.1171091242,
+        -6381.1752819642425
+      ],
+      "max": [
+        11828.734996928019,
+        10381.767235043459
+      ]
+    },
+    "layout": "LOS displacement in mm, one half float per cell (the float32's nearest), rows south first, NaN where masked"
+  },
+  "style": {
+    "colours": [
+      "#053061",
+      "#2166ac",
+      "#4393c3",
+      "#92c5de",
+      "#d1e5f0",
+      "#f7f7f7",
+      "#fddbc7",
+      "#f4a582",
+      "#d6604d",
+      "#b2182b",
+      "#67001f"
+    ],
+    "breaks": [
+      -8.181818008422852,
+      -6.363636493682861,
+      -4.545454502105713,
+      -2.7272727489471436,
+      -0.9090909361839294,
+      0.9090909361839294,
+      2.7272727489471436,
+      4.545454502105713,
+      6.363636493682861,
+      8.181818008422852
+    ],
+    "domain": [
+      -10.0,
+      10.0
+    ]
+  },
+  "legend": {
+    "rampName": "ColorBrewer RdBu, reversed: blue away from the satellite, red toward it",
+    "units": "mm",
+    "transform": "11 classes of equal width",
+    "data": {
+      "min": -20.42,
+      "max": 23.61
+    },
+    "ticks": [
+      {
+        "at": 0.090909,
+        "label": "-8.18 mm"
+      },
+      {
+        "at": 0.181818,
+        "label": "-6.36 mm"
+      },
+      {
+        "at": 0.272727,
+        "label": "-4.55 mm"
+      },
+      {
+        "at": 0.363636,
+        "label": "-2.73 mm"
+      },
+      {
+        "at": 0.454545,
+        "label": "-0.91 mm"
+      },
+      {
+        "at": 0.545455,
+        "label": "+0.91 mm"
+      },
+      {
+        "at": 0.636364,
+        "label": "+2.73 mm"
+      },
+      {
+        "at": 0.727273,
+        "label": "+4.55 mm"
+      },
+      {
+        "at": 0.818182,
+        "label": "+6.36 mm"
+      },
+      {
+        "at": 0.909091,
+        "label": "+8.18 mm"
+      }
+    ],
+    "notes": [
+      "LOS displacement: movement toward the satellite (red) or away from it (blue), along a line of sight 24° from vertical to the west. Zero is the median cell, not a fixed point.",
+      "11 classes of 1.82 mm, one colour each and no blend, over -10 to +10 mm, the report's detection limit; cells beyond take the end colours. Each tick is the lower bound of the class to its right."
+    ],
+    "nodataColour": "#000000",
+    "nodataStatement": "Cells masked in the source are not drawn: the ground shows through."
+  },
+  "display_notes": [
+    "Data: Utah FORGE: Interferometric Synthetic Aperture Radar Data from 2023 and 2024, GDR 1619, DOI 10.15121/2404535, CC BY 4.0; Sam Batzli and Kurt Feigl (University of Wisconsin-Madison).",
+    "Drawn unshaded, so each colour is the legend's; on the ground's own facets, so it follows the terrain and its vertical exaggeration."
+  ],
+  "card_numbers": {
+    "cells": 3980682,
+    "valid": 2115264,
+    "valid_share": 0.5314,
+    "range_median_mm": -5.554,
+    "los_min_mm": -20.42,
+    "los_max_mm": 23.61,
+    "beyond_domain_share": 0.0028,
+    "cell_m": [
+      8.204,
+      10.536
+    ],
+    "size": [
+      2502,
+      1591
+    ],
+    "pairs_listed": 98,
+    "dates": [
+      "2024-01-20",
+      "2024-04-28"
+    ],
+    "days": 99,
+    "bperp_m": 1.9,
+    "wavelength_m": 0.0310666,
+    "track": "T30",
+    "orbdir": "A",
+    "lookdir": "R",
+    "unit_vectors": 112,
+    "unit_vector_mean": [
+      -0.3995,
+      -0.0786,
+      0.9133
+    ],
+    "incidence_deg": 24.0,
+    "sensor_azimuth_deg": 259,
+    "half_float_error_max_mm": 0.0078,
+    "mesh_nodes": [
+      810,
+      662
+    ],
+    "tie": {
+      "16A-78-32": {
+        "words": "Well 16A(78)-32's 8 stimulated stages",
+        "cells": 47096,
+        "valid": 39757,
+        "valid_share": 0.8442,
+        "median_mm": 0.23,
+        "p2_mm": -1.36,
+        "p98_mm": 1.78
+      },
+      "58-32": {
+        "words": "Well 58-32's open hole",
+        "cells": 37613,
+        "valid": 32321,
+        "valid_share": 0.8593,
+        "median_mm": 0.24,
+        "p2_mm": -1.15,
+        "p98_mm": 1.75
+      }
+    }
+  },
+  "provenance": [
+    {
+      "input": "interferogram",
+      "provenance": "source-derived",
+      "source": {
+        "title": "Utah FORGE: Interferometric Synthetic Aperture Radar Data from 2023 and 2024",
+        "authors": "Sam Batzli and Kurt Feigl",
+        "organization": "University of Wisconsin-Madison",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1619",
+        "doi": "10.15121/2404535",
+        "license": "CC BY 4.0",
+        "access_path": "https://gdr.openei.org/submissions/1619",
+        "file": "In20240120_20240428/drhomaskd_utm.grd in drhomaskd_utm.tgz, with PAIRSmake.txt and prm.tgz; the viewing geometry from GDR 1527 (Utah FORGE: InSAR Data Best Pairs, DOI 10.15121/1998900), mean_unit_vectors.txt; the report, GDR 1621 (Feigl and Batzli, 2024)",
+        "colour ramp": "ColorBrewer's RdBu, 11 classes (Cynthia Brewer), reversed: blue for motion away from the satellite and red toward it. Not the report's rainbow scale: Crameri, Shephard and Heron (2020), Nature Communications 11, 5444 (https://doi.org/10.1038/s41467-020-19160-7). This product includes color specifications and designs developed by Cynthia Brewer (http://colorbrewer.org/)."
+      },
+      "acquisition": {
+        "what it is": "An interferogram: the change in distance between the ground and the radar satellite between two passes, from TerraSAR-X and TanDEM-X images of the German Space Agency (DLR), processed by the submitters with GMTSAR, masked by them, and projected to UTM.",
+        "SAR data terms": "In the submission's README: \"These data were used under the terms and conditions of Research Project RES1236.\"",
+        "pair": "2024-01-20 to 2024-04-28, 99 days, spanning both April 2024 stimulations, the shortest pair in the submission that does. PAIRSmake.txt lists 98 pairs; the submission's tarball holds grids for 83 of them, this one among them.",
+        "geometry": "TerraSAR-X, track 30, ascending pass, right-looking (the image metadata: orbdir A, lookdir R), strip 004; wavelength 3.11 cm; perpendicular baseline 1.9 m. The line of sight is 24° from vertical, the satellite to the west (azimuth 259° from the ground), from the mean of 112 ground-to-sensor unit vectors for the same track in GDR 1527.",
+        "caption": "The report's Figure 2 caption calls the track descending (“in (descending) Track 30” (PDF page 12)); the image metadata and the line of sight say ascending, and this card goes by them.",
+        "quantity": "The file holds range change in metres, positive as the ground moves away from the satellite (Feigl and Thurber, 2009: 'The minus sign renders purely downward displacement (uU < 0) a positive increase in range as the ground moves away from the satellite.'). Drawn as LOS displacement in mm, minus the range change, so positive is toward the satellite, as the report's maps are: “By convention, positive values of LOS displacement correspond to motion toward the satellite.” (PDF page 5). Movement along the line of sight only: it does not separate vertical from horizontal motion.",
+        "reference": "An interferogram fixes differences, not a zero. The report refers each map to a reference pixel (“In each figure, the rate is referred a reference pixel.” (PDF page 5)); here the median of the 2,115,264 valid cells is the zero: the file's median range change, -5.554 mm, is subtracted.",
+        "masked": "2,115,264 of 3,980,682 cells carry a value (53.1 %); the rest are masked in the source, by a rule its README does not state, and are not drawn.",
+        "domain": "Coloured over -10 to +10 mm, the report's detection limit for InSAR (“These values are considerably smaller than the detection limit of 10 millimeters for InSAR.” (PDF page 7)), so a cell takes a full colour only where it reaches the limit. Drawn values run -20.42 to +23.61 mm; 0.3 % of drawn cells lie beyond the domain and take the end colours.",
+        "conclusion": "The report: “The InSAR data analyzed here do not show any measurable deformation in the area immediately surrounding the FORGE wells.” (PDF page 3); it models the largest vertical displacement of its first two cases, the July 2023 and April 2024 stimulations, at 8 and 4 micrometres (“The maximum values of vertical displacement are 8 micrometer and 4 micrometer, respectively.” (PDF page 7)). The report analysed this submission's data as time series and mean rates (“We have analyzed TSX data from 2019 through 2024.” (PDF page 4)); it shows no map of this pair alone. This layer shows the pair; it is not the report's analysis.",
+        "atmosphere": "The report puts its maps' large patterns down to the atmosphere and the orbits, not to the ground: “The large-scale patterns are probably the result of atmospheric effects that are partially correlated with topography.” (PDF page 6); “The wide-scale patterns are probably the result of unmodeled orbital effects in the satellite trajectories.” (PDF page 6).",
+        "tie check": "Drawn values within 1 km, horizontally, of Well 16A(78)-32's 8 stimulated stages: median +0.23 mm, 2nd to 98th percentile -1.36 to +1.78 mm, 84 % of 47,096 cells valid; and of Well 58-32's open hole: median +0.24 mm, 2nd to 98th percentile -1.15 to +1.75 mm, 86 % of 37,613 cells valid.",
+        "datum": "The grid is on WGS 84 (its spatial_ref), the scene on NAD83 UTM Zone 12N. PROJ, as installed for the bake, converts between the two with no shift, so each cell is placed by the origin alone: the assumption is that the two agree here. The difference is not measured by the bake; at the metre or so the two datums are commonly said to differ by, it is a tenth of a cell."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": {
+              "minM": 8.204,
+              "maxM": 10.536
+            },
+            "renderedM": {
+              "minM": 8.204,
+              "maxM": 10.536
+            }
+          }
+        ],
+        "note": "Cells of 8.204 m east by 10.536 m north, 2,502 by 1,591, each drawn as one texel with no blending, so the drawn posting is the source's; each value carried as a half float, within 0.0078 mm of its float32; laid on the ground's own 25.398 m facets, so its relief is the terrain's posting. One texture under the 8,192 px a side every texture here is held to, so no graphics card shrinks it."
+      }
+    }
+  ]
+}

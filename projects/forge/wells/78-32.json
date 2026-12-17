@@ -1,0 +1,4828 @@
+{
+  "_comment": "Baked by bake/bake_wells.py from projects/forge/wells.json and the raw files it pins. Do not edit.",
+  "type": "borehole",
+  "id": "78-32",
+  "name": "Well 78-32",
+  "crs_note": "Positions computed at bake time in EPSG:26912 (NAD83 UTM Zone 12N) and shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      276.6919860839844,
+      -99.08090591430664,
+      -979.407470703125
+    ],
+    "max": [
+      383.0097961425781,
+      7.236904144287109,
+      36.14970016479492
+    ]
+  },
+  "path": {
+    "asset": "78-32.f32",
+    "count": 989,
+    "field_order": [
+      "x",
+      "y",
+      "z",
+      "depth_m",
+      "value",
+      "radius",
+      "sleeve"
+    ],
+    "field_encoding": "float32le",
+    "bytes_per_record": 28,
+    "nodata": "NaN"
+  },
+  "style": {
+    "ramp": {
+      "stops": [
+        {
+          "at": 0,
+          "colour": "#360500"
+        },
+        {
+          "at": 0.25,
+          "colour": "#5b0f05"
+        },
+        {
+          "at": 0.5,
+          "colour": "#782b0b"
+        },
+        {
+          "at": 0.75,
+          "colour": "#91480a"
+        },
+        {
+          "at": 1,
+          "colour": "#a86706"
+        }
+      ],
+      "nodataColour": "#8a8a8a",
+      "domain": [
+        0.0,
+        300.0
+      ]
+    },
+    "lineColour": "#c8c8c8",
+    "radii": {
+      "basinFill": 10,
+      "granitoid": 16
+    },
+    "sleeve": {
+      "colour": "#c8c8c8",
+      "spacingM": 30,
+      "gapM": 3
+    },
+    "classes": {
+      "title": "Lithology: from the contact model and two named stretches",
+      "classes": [
+        {
+          "label": "basin fill",
+          "colour": "#ffcd82"
+        },
+        {
+          "label": "plutonic rock",
+          "colour": "#c8beff"
+        },
+        {
+          "label": "disagreement",
+          "colour": "#be50c3"
+        }
+      ],
+      "intervals": [
+        [
+          0.0,
+          787.6946,
+          0,
+          "contact"
+        ],
+        [
+          787.6946,
+          795.528,
+          2,
+          "contact"
+        ],
+        [
+          795.528,
+          801.624,
+          1,
+          "named"
+        ],
+        [
+          801.624,
+          807.72,
+          2,
+          "contact"
+        ],
+        [
+          807.72,
+          935.736,
+          1,
+          "contact"
+        ],
+        [
+          935.736,
+          979.3224,
+          1,
+          "named"
+        ]
+      ],
+      "displayNotes": [
+        "Coloured by lithology, from the contact model and two named stretches, not by gamma, while View is set to Lithology; the gamma rows below describe the gamma colouring. The casing hoops are not drawn.",
+        "Brightness dims these colours down to 0.50x and never brightens them past 1.00x; between the two, in normal vision, every two stay at least 36.2 apart (CIE76) and clear of the scene's other colours.",
+        "From named units: 2605.3 to 2625.3 ft, plutonic rock; 3064.3 to 3207.2 ft, plutonic rock.",
+        "From the two-unit contact model, where no row names a unit: 0 to 2579.7 ft, basin fill; 2579.7 to 2605.3 ft, disagreement; 2625.3 to 2645.2 ft, disagreement; 2645.2 to 3064.3 ft, plutonic rock.",
+        "Unit rows carried both ways are drawn at the ground level reading. Read from the kelly bushing, 5.7 ft above ground, each would sit that much shallower along the hole; the contact band carries both readings.",
+        "Two UGS log rows, 2610 to 2630 ft, name rhyolite as 5 per cent and as a trace beside granite. Each is drawn as plutonic rock, the family of the larger share; the rhyolite is not drawn.",
+        "The tube is drawn 20 m across in basin fill and 32 m in granitoid. Its width shows rock type, not the size of the hole.",
+        "Where the tube tapers, 2579.7 to 2645.2 ft below ground, the published contact depths disagree. The taper spans where the sources disagree, not a gradual contact.",
+        "At the deepest survey, 3207.2 ft below ground, the hole's bottom lies within 53.2 m horizontally of the line drawn, in a direction the record does not give; the ring, centred on the line, shows that reach.",
+        "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own."
+      ],
+      "legendNotes": [
+        "At 1.00x brightness, in every simulated colour vision these colours stay at least 25.4 apart (CIE76), and for red-green colour-blind viewers some come as near as 0.8 to the MT ramp and 7 to the seismic ramp. Dimmed to 0.50x, two of them come as close as 20.2 in a simulated colour vision."
+      ],
+      "brightness": {
+        "range": [
+          0.5,
+          1.0
+        ],
+        "note": "Brightness dims these colours down to 0.50x and never brightens them past 1.00x; between the two, in normal vision, every two stay at least 36.2 apart (CIE76) and clear of the scene's other colours."
+      }
+    },
+    "plain": {
+      "title": "Geometry: cased hole in grey, basin fill and granitoid by tube width, shaded to show form",
+      "classes": [
+        {
+          "label": "cased hole",
+          "colour": "#636363"
+        },
+        {
+          "label": "uncertainty ring: horizontal position uncertainty at the deepest survey",
+          "colour": "#a5a5a5"
+        }
+      ],
+      "ring": 1,
+      "tube": [
+        0,
+        0
+      ],
+      "stepToM": 986.6376,
+      "displayNotes": [
+        "Drawn in greys, lit by the scene's lights to show the tube's form, while View is set to Geometry; the step between the two tube widths still marks the contact. The casing hoops are not drawn.",
+        "Brightness dims these greys down to 0.25x and brightens them up to 2.00x.",
+        "Cased hole over the whole tube, which ends at 3213 ft below ground, above the deepest casing the record gives. The end-of-well report (GDR 1153), p4: \"Cemented in fiberoptic monitoring cable on outside of 5-1/2” casing to 3237’\"",
+        "Where the tube tapers, 2579.7 to 2645.2 ft below ground, the published contact depths disagree. The taper spans where the sources disagree, not a gradual contact.",
+        "At the deepest survey, 3207.2 ft below ground, the hole's bottom lies within 53.2 m horizontally of the line drawn, in a direction the record does not give; the ring, centred on the line, shows that reach.",
+        "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own."
+      ],
+      "legendNotes": [
+        "Tube width: basin fill, 20 m across; granitoid, 32 m across.",
+        "Shaded by the scene's lights, so the grey on screen is lighter or darker than this swatch."
+      ],
+      "brightness": {
+        "range": [
+          0.25,
+          2.0
+        ],
+        "note": "Brightness dims these greys down to 0.25x and brightens them up to 2.00x."
+      }
+    },
+    "temperature": {
+      "title": "Temperature: a Di Drill pressure and temperature log of 28 June 2021",
+      "rampName": "ColorBrewer RdYlBu, reversed, 0.1 to 1.0",
+      "stops": [
+        {
+          "at": 0.0,
+          "colour": "#4575b4"
+        },
+        {
+          "at": 0.0625,
+          "colour": "#5f95c4"
+        },
+        {
+          "at": 0.125,
+          "colour": "#7bb3d4"
+        },
+        {
+          "at": 0.1875,
+          "colour": "#9acbe2"
+        },
+        {
+          "at": 0.25,
+          "colour": "#b8e0ed"
+        },
+        {
+          "at": 0.3125,
+          "colour": "#d6eef5"
+        },
+        {
+          "at": 0.375,
+          "colour": "#ecf8e3"
+        },
+        {
+          "at": 0.4375,
+          "colour": "#fdfec3"
+        },
+        {
+          "at": 0.5,
+          "colour": "#fff0a8"
+        },
+        {
+          "at": 0.5625,
+          "colour": "#fedd8d"
+        },
+        {
+          "at": 0.625,
+          "colour": "#fdc173"
+        },
+        {
+          "at": 0.6875,
+          "colour": "#fba25b"
+        },
+        {
+          "at": 0.75,
+          "colour": "#f67d4b"
+        },
+        {
+          "at": 0.8125,
+          "colour": "#eb5a3a"
+        },
+        {
+          "at": 0.875,
+          "colour": "#db382b"
+        },
+        {
+          "at": 0.9375,
+          "colour": "#c11b27"
+        },
+        {
+          "at": 1.0,
+          "colour": "#a50026"
+        }
+      ],
+      "nodataColour": "#8a8a8a",
+      "nodataStatement": "drawn where the survey has no reading: above its first and below its last",
+      "units": "°F",
+      "transform": "linear",
+      "domain": [
+        50,
+        450
+      ],
+      "data": {
+        "min": 65,
+        "max": 223
+      },
+      "endLabels": [
+        "50°F (10°C)",
+        "450°F (232.2°C) and above"
+      ],
+      "ticks": [
+        {
+          "at": 0.7425,
+          "label": "347°F (175°C), GDR 1421's \"TOP of EGS reservoir T>175*C/347*F\""
+        }
+      ],
+      "notes": [
+        "At 1.00x brightness, in normal vision these colours come within 13 of the MT ramp, under the 25 the scene holds its colours to, and within 7.3 of the X-ray ghost while X-ray is on (CIE76, against the scene's own colours, the panels aside); in simulated colour vision they come as near as 0.4 (protan) to the MT ramp, 0.4 (deutan) to the MT ramp, and 0.3 (tritan) to the MT ramp.",
+        "This ramp is ColorBrewer's RdYlBu (Cynthia Brewer), reversed so blue is cool and red is hot, cut to 0.1 to 1 of its length: its 17 stops are read from the published 11-class table by straight lines in sRGB."
+      ],
+      "displayNotes": [
+        "Coloured by temperature, not by gamma, while View is set to Temperature; the gamma rows below describe the gamma colouring. The casing hoops are not drawn.",
+        "From a Di Drill pressure and temperature log of 28 June 2021, its TEMP curve, measured from ground level.",
+        "Run 831 days after the well last circulated, as GDR 1421 counts.",
+        "By daily report 14 it last circulated on 26 March 2019, 825 days before the survey.",
+        "Drawn from 12 to 3213 ft along the hole below ground, where the survey read; grey above and below, never extrapolated.",
+        "Brightness is off while View is set to Temperature: these colours are drawn at 1.00x, where they were measured.",
+        "The tube is drawn 20 m across in basin fill and 32 m in granitoid. Its width shows rock type, not the size of the hole.",
+        "Where the tube tapers, 2579.7 to 2645.2 ft below ground, the published contact depths disagree. The taper spans where the sources disagree, not a gradual contact.",
+        "At the deepest survey, 3207.2 ft below ground, the hole's bottom lies within 53.2 m horizontally of the line drawn, in a direction the record does not give; the ring, centred on the line, shows that reach.",
+        "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own."
+      ],
+      "brightness": {
+        "range": [
+          1.0,
+          1.0
+        ],
+        "note": "Brightness is off while View is set to Temperature: these colours are drawn at 1.00x, where they were measured."
+      },
+      "profile": [
+        [
+          3.6576,
+          81.4854
+        ],
+        [
+          4.0,
+          81.4805
+        ],
+        [
+          5.0,
+          81.4856
+        ],
+        [
+          6.0,
+          81.5062
+        ],
+        [
+          7.0,
+          81.5264
+        ],
+        [
+          8.0,
+          81.544
+        ],
+        [
+          9.0,
+          81.5559
+        ],
+        [
+          10.0,
+          81.5654
+        ],
+        [
+          11.0,
+          81.5722
+        ],
+        [
+          12.0,
+          81.5711
+        ],
+        [
+          13.0,
+          81.5724
+        ],
+        [
+          14.0,
+          81.5696
+        ],
+        [
+          15.0,
+          81.5629
+        ],
+        [
+          16.0,
+          81.564
+        ],
+        [
+          17.0,
+          81.5569
+        ],
+        [
+          18.0,
+          81.5035
+        ],
+        [
+          19.0,
+          71.7772
+        ],
+        [
+          20.0,
+          66.0754
+        ],
+        [
+          21.0,
+          65.6942
+        ],
+        [
+          22.0,
+          65.6102
+        ],
+        [
+          23.0,
+          65.5453
+        ],
+        [
+          24.0,
+          65.4425
+        ],
+        [
+          25.0,
+          65.3681
+        ],
+        [
+          26.0,
+          65.3542
+        ],
+        [
+          27.0,
+          65.4478
+        ],
+        [
+          28.0,
+          65.5829
+        ],
+        [
+          29.0,
+          65.7513
+        ],
+        [
+          30.0,
+          65.9819
+        ],
+        [
+          31.0,
+          66.2393
+        ],
+        [
+          32.0,
+          66.4768
+        ],
+        [
+          33.0,
+          66.7757
+        ],
+        [
+          34.0,
+          67.0485
+        ],
+        [
+          35.0,
+          67.3702
+        ],
+        [
+          36.0,
+          67.6851
+        ],
+        [
+          37.0,
+          67.9742
+        ],
+        [
+          38.0,
+          68.3014
+        ],
+        [
+          39.0,
+          68.6034
+        ],
+        [
+          40.0,
+          68.9207
+        ],
+        [
+          41.0,
+          69.1782
+        ],
+        [
+          42.0,
+          69.4449
+        ],
+        [
+          43.0,
+          69.7087
+        ],
+        [
+          44.0,
+          70.0344
+        ],
+        [
+          45.0,
+          70.3526
+        ],
+        [
+          46.0,
+          70.7075
+        ],
+        [
+          47.0,
+          70.9844
+        ],
+        [
+          48.0,
+          71.2833
+        ],
+        [
+          49.0,
+          71.641
+        ],
+        [
+          50.0,
+          71.988
+        ],
+        [
+          51.0,
+          72.3453
+        ],
+        [
+          52.0,
+          72.6886
+        ],
+        [
+          53.0,
+          73.1551
+        ],
+        [
+          54.0,
+          73.513
+        ],
+        [
+          55.0,
+          73.8439
+        ],
+        [
+          56.0,
+          74.1548
+        ],
+        [
+          57.0,
+          74.4685
+        ],
+        [
+          58.0,
+          74.7793
+        ],
+        [
+          59.0,
+          75.1154
+        ],
+        [
+          60.0,
+          75.4742
+        ],
+        [
+          61.0,
+          75.8697
+        ],
+        [
+          62.0,
+          76.2001
+        ],
+        [
+          63.0,
+          76.5854
+        ],
+        [
+          64.0,
+          76.901
+        ],
+        [
+          65.0,
+          77.1488
+        ],
+        [
+          66.0,
+          77.4331
+        ],
+        [
+          67.0,
+          77.8349
+        ],
+        [
+          68.0,
+          78.2402
+        ],
+        [
+          69.0,
+          78.53
+        ],
+        [
+          70.0,
+          78.8028
+        ],
+        [
+          71.0,
+          79.1484
+        ],
+        [
+          72.0,
+          79.4417
+        ],
+        [
+          73.0,
+          79.7269
+        ],
+        [
+          74.0,
+          80.0775
+        ],
+        [
+          75.0,
+          80.5892
+        ],
+        [
+          76.0,
+          80.9454
+        ],
+        [
+          77.0,
+          81.2819
+        ],
+        [
+          78.0,
+          81.5608
+        ],
+        [
+          79.0,
+          81.8857
+        ],
+        [
+          80.0,
+          82.2042
+        ],
+        [
+          81.0,
+          82.5355
+        ],
+        [
+          82.0,
+          82.8227
+        ],
+        [
+          83.0,
+          83.1604
+        ],
+        [
+          84.0,
+          83.4867
+        ],
+        [
+          85.0,
+          83.7636
+        ],
+        [
+          86.0,
+          84.0945
+        ],
+        [
+          87.0,
+          84.3217
+        ],
+        [
+          88.0,
+          84.6941
+        ],
+        [
+          89.0,
+          85.0048
+        ],
+        [
+          90.0,
+          85.3686
+        ],
+        [
+          91.0,
+          85.7023
+        ],
+        [
+          92.0,
+          86.1655
+        ],
+        [
+          93.0,
+          86.5749
+        ],
+        [
+          94.0,
+          86.9261
+        ],
+        [
+          95.0,
+          87.2597
+        ],
+        [
+          96.0,
+          87.5033
+        ],
+        [
+          97.0,
+          87.9007
+        ],
+        [
+          98.0,
+          88.2969
+        ],
+        [
+          99.0,
+          88.6378
+        ],
+        [
+          100.0,
+          88.9822
+        ],
+        [
+          101.0,
+          89.3778
+        ],
+        [
+          102.0,
+          89.772
+        ],
+        [
+          103.0,
+          90.1615
+        ],
+        [
+          104.0,
+          90.4893
+        ],
+        [
+          105.0,
+          90.7235
+        ],
+        [
+          106.0,
+          91.1969
+        ],
+        [
+          107.0,
+          91.7174
+        ],
+        [
+          108.0,
+          92.0535
+        ],
+        [
+          109.0,
+          92.2319
+        ],
+        [
+          110.0,
+          92.5822
+        ],
+        [
+          111.0,
+          92.8393
+        ],
+        [
+          112.0,
+          93.1546
+        ],
+        [
+          113.0,
+          93.5331
+        ],
+        [
+          114.0,
+          93.9316
+        ],
+        [
+          115.0,
+          94.233
+        ],
+        [
+          116.0,
+          94.6074
+        ],
+        [
+          117.0,
+          94.9647
+        ],
+        [
+          118.0,
+          95.2723
+        ],
+        [
+          119.0,
+          95.5348
+        ],
+        [
+          120.0,
+          95.8742
+        ],
+        [
+          121.0,
+          96.2784
+        ],
+        [
+          122.0,
+          96.6087
+        ],
+        [
+          123.0,
+          96.8573
+        ],
+        [
+          124.0,
+          97.0628
+        ],
+        [
+          125.0,
+          97.5084
+        ],
+        [
+          126.0,
+          97.7844
+        ],
+        [
+          127.0,
+          98.1037
+        ],
+        [
+          128.0,
+          98.4416
+        ],
+        [
+          129.0,
+          98.6654
+        ],
+        [
+          130.0,
+          99.0098
+        ],
+        [
+          131.0,
+          99.3361
+        ],
+        [
+          132.0,
+          99.6353
+        ],
+        [
+          133.0,
+          99.9756
+        ],
+        [
+          134.0,
+          100.3095
+        ],
+        [
+          135.0,
+          100.6198
+        ],
+        [
+          136.0,
+          100.9027
+        ],
+        [
+          137.0,
+          101.1782
+        ],
+        [
+          138.0,
+          101.5011
+        ],
+        [
+          139.0,
+          101.8824
+        ],
+        [
+          140.0,
+          102.1999
+        ],
+        [
+          141.0,
+          102.4349
+        ],
+        [
+          142.0,
+          102.7408
+        ],
+        [
+          143.0,
+          103.0817
+        ],
+        [
+          144.0,
+          103.4036
+        ],
+        [
+          145.0,
+          103.7104
+        ],
+        [
+          146.0,
+          104.0281
+        ],
+        [
+          147.0,
+          104.387
+        ],
+        [
+          148.0,
+          104.6669
+        ],
+        [
+          149.0,
+          105.0716
+        ],
+        [
+          150.0,
+          105.3768
+        ],
+        [
+          151.0,
+          105.6257
+        ],
+        [
+          152.0,
+          105.9157
+        ],
+        [
+          153.0,
+          106.2112
+        ],
+        [
+          154.0,
+          106.613
+        ],
+        [
+          155.0,
+          106.9403
+        ],
+        [
+          156.0,
+          107.2201
+        ],
+        [
+          157.0,
+          107.541
+        ],
+        [
+          158.0,
+          107.838
+        ],
+        [
+          159.0,
+          108.1294
+        ],
+        [
+          160.0,
+          108.445
+        ],
+        [
+          161.0,
+          108.7546
+        ],
+        [
+          162.0,
+          109.0699
+        ],
+        [
+          163.0,
+          109.2988
+        ],
+        [
+          164.0,
+          109.5334
+        ],
+        [
+          165.0,
+          109.806
+        ],
+        [
+          166.0,
+          110.1958
+        ],
+        [
+          167.0,
+          110.4808
+        ],
+        [
+          168.0,
+          110.7365
+        ],
+        [
+          169.0,
+          110.986
+        ],
+        [
+          170.0,
+          111.2343
+        ],
+        [
+          171.0,
+          111.4575
+        ],
+        [
+          172.0,
+          111.7275
+        ],
+        [
+          173.0,
+          111.8985
+        ],
+        [
+          174.0,
+          112.1084
+        ],
+        [
+          175.0,
+          112.3446
+        ],
+        [
+          176.0,
+          112.5971
+        ],
+        [
+          177.0,
+          112.7766
+        ],
+        [
+          178.0,
+          112.9437
+        ],
+        [
+          179.0,
+          113.1432
+        ],
+        [
+          180.0,
+          113.3332
+        ],
+        [
+          181.0,
+          113.5033
+        ],
+        [
+          182.0,
+          113.661
+        ],
+        [
+          183.0,
+          113.8318
+        ],
+        [
+          184.0,
+          114.0027
+        ],
+        [
+          185.0,
+          114.1838
+        ],
+        [
+          186.0,
+          114.3684
+        ],
+        [
+          187.0,
+          114.598
+        ],
+        [
+          188.0,
+          114.7844
+        ],
+        [
+          189.0,
+          114.9646
+        ],
+        [
+          190.0,
+          115.0643
+        ],
+        [
+          191.0,
+          115.2155
+        ],
+        [
+          192.0,
+          115.3621
+        ],
+        [
+          193.0,
+          115.5157
+        ],
+        [
+          194.0,
+          115.7069
+        ],
+        [
+          195.0,
+          115.8508
+        ],
+        [
+          196.0,
+          115.9503
+        ],
+        [
+          197.0,
+          116.1284
+        ],
+        [
+          198.0,
+          116.3137
+        ],
+        [
+          199.0,
+          116.4519
+        ],
+        [
+          200.0,
+          116.6271
+        ],
+        [
+          201.0,
+          116.7428
+        ],
+        [
+          202.0,
+          116.9175
+        ],
+        [
+          203.0,
+          117.0609
+        ],
+        [
+          204.0,
+          117.2109
+        ],
+        [
+          205.0,
+          117.3818
+        ],
+        [
+          206.0,
+          117.582
+        ],
+        [
+          207.0,
+          117.7268
+        ],
+        [
+          208.0,
+          117.8185
+        ],
+        [
+          209.0,
+          117.9696
+        ],
+        [
+          210.0,
+          118.119
+        ],
+        [
+          211.0,
+          118.2574
+        ],
+        [
+          212.0,
+          118.439
+        ],
+        [
+          213.0,
+          118.6009
+        ],
+        [
+          214.0,
+          118.7371
+        ],
+        [
+          215.0,
+          118.8573
+        ],
+        [
+          216.0,
+          119.0282
+        ],
+        [
+          217.0,
+          119.1478
+        ],
+        [
+          218.0,
+          119.2773
+        ],
+        [
+          219.0,
+          119.4271
+        ],
+        [
+          220.0,
+          119.5498
+        ],
+        [
+          221.0,
+          119.669
+        ],
+        [
+          222.0,
+          119.8122
+        ],
+        [
+          223.0,
+          119.9893
+        ],
+        [
+          224.0,
+          120.1
+        ],
+        [
+          225.0,
+          120.1768
+        ],
+        [
+          226.0,
+          120.3195
+        ],
+        [
+          227.0,
+          120.4454
+        ],
+        [
+          228.0,
+          120.5381
+        ],
+        [
+          229.0,
+          120.7053
+        ],
+        [
+          230.0,
+          120.8306
+        ],
+        [
+          231.0,
+          120.932
+        ],
+        [
+          232.0,
+          121.0361
+        ],
+        [
+          233.0,
+          121.1515
+        ],
+        [
+          234.0,
+          121.2245
+        ],
+        [
+          235.0,
+          121.3458
+        ],
+        [
+          236.0,
+          121.4854
+        ],
+        [
+          237.0,
+          121.5699
+        ],
+        [
+          238.0,
+          121.637
+        ],
+        [
+          239.0,
+          121.7407
+        ],
+        [
+          240.0,
+          121.8227
+        ],
+        [
+          241.0,
+          121.8967
+        ],
+        [
+          242.0,
+          121.9927
+        ],
+        [
+          243.0,
+          122.062
+        ],
+        [
+          244.0,
+          122.1282
+        ],
+        [
+          245.0,
+          122.2037
+        ],
+        [
+          246.0,
+          122.26
+        ],
+        [
+          247.0,
+          122.3386
+        ],
+        [
+          248.0,
+          122.3993
+        ],
+        [
+          249.0,
+          122.4798
+        ],
+        [
+          250.0,
+          122.5558
+        ],
+        [
+          251.0,
+          122.6346
+        ],
+        [
+          252.0,
+          122.681
+        ],
+        [
+          253.0,
+          122.7377
+        ],
+        [
+          254.0,
+          122.7848
+        ],
+        [
+          255.0,
+          122.837
+        ],
+        [
+          256.0,
+          122.9081
+        ],
+        [
+          257.0,
+          122.9551
+        ],
+        [
+          258.0,
+          123.0081
+        ],
+        [
+          259.0,
+          123.0651
+        ],
+        [
+          260.0,
+          123.1141
+        ],
+        [
+          261.0,
+          123.1594
+        ],
+        [
+          262.0,
+          123.2033
+        ],
+        [
+          263.0,
+          123.2466
+        ],
+        [
+          264.0,
+          123.296
+        ],
+        [
+          265.0,
+          123.3471
+        ],
+        [
+          266.0,
+          123.3996
+        ],
+        [
+          267.0,
+          123.4338
+        ],
+        [
+          268.0,
+          123.4691
+        ],
+        [
+          269.0,
+          123.5059
+        ],
+        [
+          270.0,
+          123.5415
+        ],
+        [
+          271.0,
+          123.5719
+        ],
+        [
+          272.0,
+          123.5983
+        ],
+        [
+          273.0,
+          123.6369
+        ],
+        [
+          274.0,
+          123.6722
+        ],
+        [
+          275.0,
+          123.7044
+        ],
+        [
+          276.0,
+          123.7364
+        ],
+        [
+          277.0,
+          123.7647
+        ],
+        [
+          278.0,
+          123.8023
+        ],
+        [
+          279.0,
+          123.8419
+        ],
+        [
+          280.0,
+          123.8766
+        ],
+        [
+          281.0,
+          123.9097
+        ],
+        [
+          282.0,
+          123.9461
+        ],
+        [
+          283.0,
+          123.981
+        ],
+        [
+          284.0,
+          124.0252
+        ],
+        [
+          285.0,
+          124.0567
+        ],
+        [
+          286.0,
+          124.0886
+        ],
+        [
+          287.0,
+          124.1288
+        ],
+        [
+          288.0,
+          124.1672
+        ],
+        [
+          289.0,
+          124.2086
+        ],
+        [
+          290.0,
+          124.2376
+        ],
+        [
+          291.0,
+          124.2743
+        ],
+        [
+          292.0,
+          124.2982
+        ],
+        [
+          293.0,
+          124.3296
+        ],
+        [
+          294.0,
+          124.3518
+        ],
+        [
+          295.0,
+          124.366
+        ],
+        [
+          296.0,
+          124.3944
+        ],
+        [
+          297.0,
+          124.4177
+        ],
+        [
+          298.0,
+          124.436
+        ],
+        [
+          299.0,
+          124.4539
+        ],
+        [
+          300.0,
+          124.4707
+        ],
+        [
+          301.0,
+          124.4818
+        ],
+        [
+          302.0,
+          124.497
+        ],
+        [
+          303.0,
+          124.51
+        ],
+        [
+          304.0,
+          124.5227
+        ],
+        [
+          305.0,
+          124.5308
+        ],
+        [
+          306.0,
+          124.5456
+        ],
+        [
+          307.0,
+          124.5524
+        ],
+        [
+          308.0,
+          124.5693
+        ],
+        [
+          309.0,
+          124.5819
+        ],
+        [
+          310.0,
+          124.5944
+        ],
+        [
+          311.0,
+          124.6088
+        ],
+        [
+          312.0,
+          124.6238
+        ],
+        [
+          313.0,
+          124.6406
+        ],
+        [
+          314.0,
+          124.6588
+        ],
+        [
+          315.0,
+          124.6772
+        ],
+        [
+          316.0,
+          124.7002
+        ],
+        [
+          317.0,
+          124.7221
+        ],
+        [
+          318.0,
+          124.7521
+        ],
+        [
+          319.0,
+          124.7848
+        ],
+        [
+          320.0,
+          124.8194
+        ],
+        [
+          321.0,
+          124.8611
+        ],
+        [
+          322.0,
+          124.9062
+        ],
+        [
+          323.0,
+          124.9492
+        ],
+        [
+          324.0,
+          124.9988
+        ],
+        [
+          325.0,
+          125.0485
+        ],
+        [
+          326.0,
+          125.1153
+        ],
+        [
+          327.0,
+          125.1831
+        ],
+        [
+          328.0,
+          125.2491
+        ],
+        [
+          329.0,
+          125.3337
+        ],
+        [
+          330.0,
+          125.4253
+        ],
+        [
+          331.0,
+          125.5082
+        ],
+        [
+          332.0,
+          125.5994
+        ],
+        [
+          333.0,
+          125.7015
+        ],
+        [
+          334.0,
+          125.8095
+        ],
+        [
+          335.0,
+          125.9207
+        ],
+        [
+          336.0,
+          126.0265
+        ],
+        [
+          337.0,
+          126.1592
+        ],
+        [
+          338.0,
+          126.3032
+        ],
+        [
+          339.0,
+          126.4462
+        ],
+        [
+          340.0,
+          126.595
+        ],
+        [
+          341.0,
+          126.744
+        ],
+        [
+          342.0,
+          126.8662
+        ],
+        [
+          343.0,
+          126.9937
+        ],
+        [
+          344.0,
+          127.1262
+        ],
+        [
+          345.0,
+          127.2521
+        ],
+        [
+          346.0,
+          127.3843
+        ],
+        [
+          347.0,
+          127.4809
+        ],
+        [
+          348.0,
+          127.6219
+        ],
+        [
+          349.0,
+          127.7627
+        ],
+        [
+          350.0,
+          127.8739
+        ],
+        [
+          351.0,
+          127.9737
+        ],
+        [
+          352.0,
+          128.0507
+        ],
+        [
+          353.0,
+          128.1619
+        ],
+        [
+          354.0,
+          128.2492
+        ],
+        [
+          355.0,
+          128.3674
+        ],
+        [
+          356.0,
+          128.4834
+        ],
+        [
+          357.0,
+          128.5701
+        ],
+        [
+          358.0,
+          128.6615
+        ],
+        [
+          359.0,
+          128.7542
+        ],
+        [
+          360.0,
+          128.852
+        ],
+        [
+          361.0,
+          128.9475
+        ],
+        [
+          362.0,
+          129.036
+        ],
+        [
+          363.0,
+          129.113
+        ],
+        [
+          364.0,
+          129.1995
+        ],
+        [
+          365.0,
+          129.2852
+        ],
+        [
+          366.0,
+          129.3684
+        ],
+        [
+          367.0,
+          129.4254
+        ],
+        [
+          368.0,
+          129.4952
+        ],
+        [
+          369.0,
+          129.5899
+        ],
+        [
+          370.0,
+          129.6588
+        ],
+        [
+          371.0,
+          129.7404
+        ],
+        [
+          372.0,
+          129.817
+        ],
+        [
+          373.0,
+          129.9136
+        ],
+        [
+          374.0,
+          130.0204
+        ],
+        [
+          375.0,
+          130.1315
+        ],
+        [
+          376.0,
+          130.2348
+        ],
+        [
+          377.0,
+          130.3453
+        ],
+        [
+          378.0,
+          130.4709
+        ],
+        [
+          379.0,
+          130.5828
+        ],
+        [
+          380.0,
+          130.7155
+        ],
+        [
+          381.0,
+          130.8449
+        ],
+        [
+          382.0,
+          130.9803
+        ],
+        [
+          383.0,
+          131.1392
+        ],
+        [
+          384.0,
+          131.2753
+        ],
+        [
+          385.0,
+          131.4611
+        ],
+        [
+          386.0,
+          131.6176
+        ],
+        [
+          387.0,
+          131.8306
+        ],
+        [
+          388.0,
+          132.0004
+        ],
+        [
+          389.0,
+          132.1728
+        ],
+        [
+          390.0,
+          132.3436
+        ],
+        [
+          391.0,
+          132.4974
+        ],
+        [
+          392.0,
+          132.6708
+        ],
+        [
+          393.0,
+          132.8017
+        ],
+        [
+          394.0,
+          132.9274
+        ],
+        [
+          395.0,
+          133.0658
+        ],
+        [
+          396.0,
+          133.1815
+        ],
+        [
+          397.0,
+          133.3146
+        ],
+        [
+          398.0,
+          133.4368
+        ],
+        [
+          399.0,
+          133.5709
+        ],
+        [
+          400.0,
+          133.7299
+        ],
+        [
+          401.0,
+          133.8625
+        ],
+        [
+          402.0,
+          133.9892
+        ],
+        [
+          403.0,
+          134.1079
+        ],
+        [
+          404.0,
+          134.2391
+        ],
+        [
+          405.0,
+          134.4057
+        ],
+        [
+          406.0,
+          134.5386
+        ],
+        [
+          407.0,
+          134.6805
+        ],
+        [
+          408.0,
+          134.8281
+        ],
+        [
+          409.0,
+          134.9743
+        ],
+        [
+          410.0,
+          135.103
+        ],
+        [
+          411.0,
+          135.2486
+        ],
+        [
+          412.0,
+          135.4428
+        ],
+        [
+          413.0,
+          135.6317
+        ],
+        [
+          414.0,
+          135.7884
+        ],
+        [
+          415.0,
+          135.9249
+        ],
+        [
+          416.0,
+          136.0801
+        ],
+        [
+          417.0,
+          136.2127
+        ],
+        [
+          418.0,
+          136.3722
+        ],
+        [
+          419.0,
+          136.5782
+        ],
+        [
+          420.0,
+          136.7228
+        ],
+        [
+          421.0,
+          136.9016
+        ],
+        [
+          422.0,
+          137.0794
+        ],
+        [
+          423.0,
+          137.2652
+        ],
+        [
+          424.0,
+          137.4398
+        ],
+        [
+          425.0,
+          137.6169
+        ],
+        [
+          426.0,
+          137.8365
+        ],
+        [
+          427.0,
+          138.0306
+        ],
+        [
+          428.0,
+          138.2223
+        ],
+        [
+          429.0,
+          138.4281
+        ],
+        [
+          430.0,
+          138.5761
+        ],
+        [
+          431.0,
+          138.7107
+        ],
+        [
+          432.0,
+          138.8901
+        ],
+        [
+          433.0,
+          139.1277
+        ],
+        [
+          434.0,
+          139.3218
+        ],
+        [
+          435.0,
+          139.4826
+        ],
+        [
+          436.0,
+          139.7012
+        ],
+        [
+          437.0,
+          139.8901
+        ],
+        [
+          438.0,
+          140.0503
+        ],
+        [
+          439.0,
+          140.2489
+        ],
+        [
+          440.0,
+          140.4527
+        ],
+        [
+          441.0,
+          140.6301
+        ],
+        [
+          442.0,
+          140.803
+        ],
+        [
+          443.0,
+          141.0321
+        ],
+        [
+          444.0,
+          141.2483
+        ],
+        [
+          445.0,
+          141.4767
+        ],
+        [
+          446.0,
+          141.7081
+        ],
+        [
+          447.0,
+          141.9381
+        ],
+        [
+          448.0,
+          142.121
+        ],
+        [
+          449.0,
+          142.3051
+        ],
+        [
+          450.0,
+          142.4974
+        ],
+        [
+          451.0,
+          142.6761
+        ],
+        [
+          452.0,
+          142.9045
+        ],
+        [
+          453.0,
+          143.0979
+        ],
+        [
+          454.0,
+          143.2872
+        ],
+        [
+          455.0,
+          143.4858
+        ],
+        [
+          456.0,
+          143.7216
+        ],
+        [
+          457.0,
+          143.964
+        ],
+        [
+          458.0,
+          144.1465
+        ],
+        [
+          459.0,
+          144.3424
+        ],
+        [
+          460.0,
+          144.5588
+        ],
+        [
+          461.0,
+          144.7465
+        ],
+        [
+          462.0,
+          144.9715
+        ],
+        [
+          463.0,
+          145.1669
+        ],
+        [
+          464.0,
+          145.3639
+        ],
+        [
+          465.0,
+          145.5648
+        ],
+        [
+          466.0,
+          145.8227
+        ],
+        [
+          467.0,
+          146.0174
+        ],
+        [
+          468.0,
+          146.1932
+        ],
+        [
+          469.0,
+          146.3937
+        ],
+        [
+          470.0,
+          146.5403
+        ],
+        [
+          471.0,
+          146.7519
+        ],
+        [
+          472.0,
+          146.939
+        ],
+        [
+          473.0,
+          147.1662
+        ],
+        [
+          474.0,
+          147.3297
+        ],
+        [
+          475.0,
+          147.5441
+        ],
+        [
+          476.0,
+          147.7632
+        ],
+        [
+          477.0,
+          147.9048
+        ],
+        [
+          478.0,
+          148.1008
+        ],
+        [
+          479.0,
+          148.3216
+        ],
+        [
+          480.0,
+          148.4977
+        ],
+        [
+          481.0,
+          148.7139
+        ],
+        [
+          482.0,
+          148.9073
+        ],
+        [
+          483.0,
+          149.0961
+        ],
+        [
+          484.0,
+          149.3148
+        ],
+        [
+          485.0,
+          149.5602
+        ],
+        [
+          486.0,
+          149.7494
+        ],
+        [
+          487.0,
+          149.94
+        ],
+        [
+          488.0,
+          150.062
+        ],
+        [
+          489.0,
+          150.215
+        ],
+        [
+          490.0,
+          150.4134
+        ],
+        [
+          491.0,
+          150.5913
+        ],
+        [
+          492.0,
+          150.7173
+        ],
+        [
+          493.0,
+          150.9305
+        ],
+        [
+          494.0,
+          151.1401
+        ],
+        [
+          495.0,
+          151.285
+        ],
+        [
+          496.0,
+          151.4502
+        ],
+        [
+          497.0,
+          151.6509
+        ],
+        [
+          498.0,
+          151.8389
+        ],
+        [
+          499.0,
+          152.0215
+        ],
+        [
+          500.0,
+          152.2276
+        ],
+        [
+          501.0,
+          152.4285
+        ],
+        [
+          502.0,
+          152.5668
+        ],
+        [
+          503.0,
+          152.7844
+        ],
+        [
+          504.0,
+          152.9796
+        ],
+        [
+          505.0,
+          153.1783
+        ],
+        [
+          506.0,
+          153.3443
+        ],
+        [
+          507.0,
+          153.5101
+        ],
+        [
+          508.0,
+          153.6612
+        ],
+        [
+          509.0,
+          153.7911
+        ],
+        [
+          510.0,
+          153.9448
+        ],
+        [
+          511.0,
+          154.1295
+        ],
+        [
+          512.0,
+          154.2172
+        ],
+        [
+          513.0,
+          154.3318
+        ],
+        [
+          514.0,
+          154.7308
+        ],
+        [
+          515.0,
+          154.8685
+        ],
+        [
+          516.0,
+          154.9909
+        ],
+        [
+          517.0,
+          155.1536
+        ],
+        [
+          518.0,
+          155.321
+        ],
+        [
+          519.0,
+          155.4714
+        ],
+        [
+          520.0,
+          155.6547
+        ],
+        [
+          521.0,
+          155.7941
+        ],
+        [
+          522.0,
+          155.945
+        ],
+        [
+          523.0,
+          156.2075
+        ],
+        [
+          524.0,
+          156.3684
+        ],
+        [
+          525.0,
+          156.5291
+        ],
+        [
+          526.0,
+          156.7005
+        ],
+        [
+          527.0,
+          156.8499
+        ],
+        [
+          528.0,
+          156.9927
+        ],
+        [
+          529.0,
+          157.1628
+        ],
+        [
+          530.0,
+          157.3025
+        ],
+        [
+          531.0,
+          157.441
+        ],
+        [
+          532.0,
+          157.6578
+        ],
+        [
+          533.0,
+          157.8124
+        ],
+        [
+          534.0,
+          157.9704
+        ],
+        [
+          535.0,
+          158.145
+        ],
+        [
+          536.0,
+          158.3155
+        ],
+        [
+          537.0,
+          158.4642
+        ],
+        [
+          538.0,
+          158.6671
+        ],
+        [
+          539.0,
+          158.8349
+        ],
+        [
+          540.0,
+          158.9686
+        ],
+        [
+          541.0,
+          159.184
+        ],
+        [
+          542.0,
+          159.3733
+        ],
+        [
+          543.0,
+          159.5209
+        ],
+        [
+          544.0,
+          159.6517
+        ],
+        [
+          545.0,
+          159.7888
+        ],
+        [
+          546.0,
+          159.9203
+        ],
+        [
+          547.0,
+          160.0861
+        ],
+        [
+          548.0,
+          160.2069
+        ],
+        [
+          549.0,
+          160.3958
+        ],
+        [
+          550.0,
+          160.6124
+        ],
+        [
+          551.0,
+          160.7634
+        ],
+        [
+          552.0,
+          160.9002
+        ],
+        [
+          553.0,
+          161.0733
+        ],
+        [
+          554.0,
+          161.2364
+        ],
+        [
+          555.0,
+          161.4145
+        ],
+        [
+          556.0,
+          161.5868
+        ],
+        [
+          557.0,
+          161.7077
+        ],
+        [
+          558.0,
+          161.8968
+        ],
+        [
+          559.0,
+          162.0983
+        ],
+        [
+          560.0,
+          162.2559
+        ],
+        [
+          561.0,
+          162.3983
+        ],
+        [
+          562.0,
+          162.5323
+        ],
+        [
+          563.0,
+          162.6622
+        ],
+        [
+          564.0,
+          162.8076
+        ],
+        [
+          565.0,
+          162.9609
+        ],
+        [
+          566.0,
+          163.0759
+        ],
+        [
+          567.0,
+          163.2741
+        ],
+        [
+          568.0,
+          163.4808
+        ],
+        [
+          569.0,
+          163.625
+        ],
+        [
+          570.0,
+          163.7656
+        ],
+        [
+          571.0,
+          163.9401
+        ],
+        [
+          572.0,
+          164.0887
+        ],
+        [
+          573.0,
+          164.2579
+        ],
+        [
+          574.0,
+          164.3949
+        ],
+        [
+          575.0,
+          164.5594
+        ],
+        [
+          576.0,
+          164.7192
+        ],
+        [
+          577.0,
+          164.8374
+        ],
+        [
+          578.0,
+          165.0726
+        ],
+        [
+          579.0,
+          165.2647
+        ],
+        [
+          580.0,
+          165.4079
+        ],
+        [
+          581.0,
+          165.4858
+        ],
+        [
+          582.0,
+          165.6464
+        ],
+        [
+          583.0,
+          165.8359
+        ],
+        [
+          584.0,
+          165.922
+        ],
+        [
+          585.0,
+          166.1108
+        ],
+        [
+          586.0,
+          166.2972
+        ],
+        [
+          587.0,
+          166.4544
+        ],
+        [
+          588.0,
+          166.6046
+        ],
+        [
+          589.0,
+          166.7423
+        ],
+        [
+          590.0,
+          166.9055
+        ],
+        [
+          591.0,
+          167.1
+        ],
+        [
+          592.0,
+          167.2721
+        ],
+        [
+          593.0,
+          167.392
+        ],
+        [
+          594.0,
+          167.5696
+        ],
+        [
+          595.0,
+          167.7814
+        ],
+        [
+          596.0,
+          167.933
+        ],
+        [
+          597.0,
+          168.0506
+        ],
+        [
+          598.0,
+          168.1765
+        ],
+        [
+          599.0,
+          168.3027
+        ],
+        [
+          600.0,
+          168.4605
+        ],
+        [
+          601.0,
+          168.6045
+        ],
+        [
+          602.0,
+          168.7329
+        ],
+        [
+          603.0,
+          168.9019
+        ],
+        [
+          604.0,
+          169.0959
+        ],
+        [
+          605.0,
+          169.2338
+        ],
+        [
+          606.0,
+          169.3755
+        ],
+        [
+          607.0,
+          169.5651
+        ],
+        [
+          608.0,
+          169.7033
+        ],
+        [
+          609.0,
+          169.875
+        ],
+        [
+          610.0,
+          170.0349
+        ],
+        [
+          611.0,
+          170.1523
+        ],
+        [
+          612.0,
+          170.3662
+        ],
+        [
+          613.0,
+          170.56
+        ],
+        [
+          614.0,
+          170.7102
+        ],
+        [
+          615.0,
+          170.8166
+        ],
+        [
+          616.0,
+          170.9682
+        ],
+        [
+          617.0,
+          171.1059
+        ],
+        [
+          618.0,
+          171.2642
+        ],
+        [
+          619.0,
+          171.4209
+        ],
+        [
+          620.0,
+          171.6203
+        ],
+        [
+          621.0,
+          171.7412
+        ],
+        [
+          622.0,
+          171.8659
+        ],
+        [
+          623.0,
+          172.0016
+        ],
+        [
+          624.0,
+          172.1867
+        ],
+        [
+          625.0,
+          172.3253
+        ],
+        [
+          626.0,
+          172.4533
+        ],
+        [
+          627.0,
+          172.6321
+        ],
+        [
+          628.0,
+          172.7772
+        ],
+        [
+          629.0,
+          172.9302
+        ],
+        [
+          630.0,
+          173.1028
+        ],
+        [
+          631.0,
+          173.2719
+        ],
+        [
+          632.0,
+          173.4325
+        ],
+        [
+          633.0,
+          173.4655
+        ],
+        [
+          634.0,
+          173.7382
+        ],
+        [
+          635.0,
+          173.9625
+        ],
+        [
+          636.0,
+          174.1112
+        ],
+        [
+          637.0,
+          174.2342
+        ],
+        [
+          638.0,
+          174.3759
+        ],
+        [
+          639.0,
+          174.5095
+        ],
+        [
+          640.0,
+          174.6271
+        ],
+        [
+          641.0,
+          174.765
+        ],
+        [
+          642.0,
+          174.9034
+        ],
+        [
+          643.0,
+          175.057
+        ],
+        [
+          644.0,
+          175.1633
+        ],
+        [
+          645.0,
+          175.3531
+        ],
+        [
+          646.0,
+          175.5384
+        ],
+        [
+          647.0,
+          175.6748
+        ],
+        [
+          648.0,
+          175.8631
+        ],
+        [
+          649.0,
+          175.9741
+        ],
+        [
+          650.0,
+          176.1217
+        ],
+        [
+          651.0,
+          176.235
+        ],
+        [
+          652.0,
+          176.393
+        ],
+        [
+          653.0,
+          176.553
+        ],
+        [
+          654.0,
+          176.7135
+        ],
+        [
+          655.0,
+          176.8597
+        ],
+        [
+          656.0,
+          177.0648
+        ],
+        [
+          657.0,
+          177.2279
+        ],
+        [
+          658.0,
+          177.3412
+        ],
+        [
+          659.0,
+          177.4629
+        ],
+        [
+          660.0,
+          177.6005
+        ],
+        [
+          661.0,
+          177.7609
+        ],
+        [
+          662.0,
+          177.895
+        ],
+        [
+          663.0,
+          178.0355
+        ],
+        [
+          664.0,
+          178.1802
+        ],
+        [
+          665.0,
+          178.3835
+        ],
+        [
+          666.0,
+          178.5145
+        ],
+        [
+          667.0,
+          178.6752
+        ],
+        [
+          668.0,
+          178.8137
+        ],
+        [
+          669.0,
+          178.9528
+        ],
+        [
+          670.0,
+          179.1376
+        ],
+        [
+          671.0,
+          179.2614
+        ],
+        [
+          672.0,
+          179.4395
+        ],
+        [
+          673.0,
+          179.6387
+        ],
+        [
+          674.0,
+          179.7619
+        ],
+        [
+          675.0,
+          179.8795
+        ],
+        [
+          676.0,
+          179.9839
+        ],
+        [
+          677.0,
+          180.1233
+        ],
+        [
+          678.0,
+          180.2421
+        ],
+        [
+          679.0,
+          180.3816
+        ],
+        [
+          680.0,
+          180.5634
+        ],
+        [
+          681.0,
+          180.7012
+        ],
+        [
+          682.0,
+          180.8419
+        ],
+        [
+          683.0,
+          181.0101
+        ],
+        [
+          684.0,
+          181.1564
+        ],
+        [
+          685.0,
+          181.2739
+        ],
+        [
+          686.0,
+          181.4394
+        ],
+        [
+          687.0,
+          181.6226
+        ],
+        [
+          688.0,
+          181.7813
+        ],
+        [
+          689.0,
+          181.8996
+        ],
+        [
+          690.0,
+          182.0143
+        ],
+        [
+          691.0,
+          182.1737
+        ],
+        [
+          692.0,
+          182.3011
+        ],
+        [
+          693.0,
+          182.4044
+        ],
+        [
+          694.0,
+          182.596
+        ],
+        [
+          695.0,
+          182.754
+        ],
+        [
+          696.0,
+          182.8931
+        ],
+        [
+          697.0,
+          183.0267
+        ],
+        [
+          698.0,
+          183.1767
+        ],
+        [
+          699.0,
+          183.3306
+        ],
+        [
+          700.0,
+          183.4328
+        ],
+        [
+          701.0,
+          183.618
+        ],
+        [
+          702.0,
+          183.8421
+        ],
+        [
+          703.0,
+          183.9515
+        ],
+        [
+          704.0,
+          184.0573
+        ],
+        [
+          705.0,
+          184.2106
+        ],
+        [
+          706.0,
+          184.3302
+        ],
+        [
+          707.0,
+          184.4608
+        ],
+        [
+          708.0,
+          184.5942
+        ],
+        [
+          709.0,
+          184.7843
+        ],
+        [
+          710.0,
+          184.9608
+        ],
+        [
+          711.0,
+          185.0966
+        ],
+        [
+          712.0,
+          185.2237
+        ],
+        [
+          713.0,
+          185.3706
+        ],
+        [
+          714.0,
+          185.546
+        ],
+        [
+          715.0,
+          185.6742
+        ],
+        [
+          716.0,
+          185.8142
+        ],
+        [
+          717.0,
+          186.017
+        ],
+        [
+          718.0,
+          186.1779
+        ],
+        [
+          719.0,
+          186.2843
+        ],
+        [
+          720.0,
+          186.4195
+        ],
+        [
+          721.0,
+          186.5149
+        ],
+        [
+          722.0,
+          186.6496
+        ],
+        [
+          723.0,
+          186.7872
+        ],
+        [
+          724.0,
+          186.9789
+        ],
+        [
+          725.0,
+          187.1435
+        ],
+        [
+          726.0,
+          187.2823
+        ],
+        [
+          727.0,
+          187.4315
+        ],
+        [
+          728.0,
+          187.5565
+        ],
+        [
+          729.0,
+          187.695
+        ],
+        [
+          730.0,
+          187.8752
+        ],
+        [
+          731.0,
+          188.0096
+        ],
+        [
+          732.0,
+          188.1639
+        ],
+        [
+          733.0,
+          188.3288
+        ],
+        [
+          734.0,
+          188.4651
+        ],
+        [
+          735.0,
+          188.6035
+        ],
+        [
+          736.0,
+          188.7281
+        ],
+        [
+          737.0,
+          188.8552
+        ],
+        [
+          738.0,
+          188.9976
+        ],
+        [
+          739.0,
+          189.1712
+        ],
+        [
+          740.0,
+          189.3477
+        ],
+        [
+          741.0,
+          189.4908
+        ],
+        [
+          742.0,
+          189.6599
+        ],
+        [
+          743.0,
+          189.803
+        ],
+        [
+          744.0,
+          189.9118
+        ],
+        [
+          745.0,
+          190.0614
+        ],
+        [
+          746.0,
+          190.1808
+        ],
+        [
+          747.0,
+          190.3878
+        ],
+        [
+          748.0,
+          190.5285
+        ],
+        [
+          749.0,
+          190.6456
+        ],
+        [
+          750.0,
+          190.7918
+        ],
+        [
+          751.0,
+          190.9566
+        ],
+        [
+          752.0,
+          191.076
+        ],
+        [
+          753.0,
+          191.2597
+        ],
+        [
+          754.0,
+          191.3595
+        ],
+        [
+          755.0,
+          191.5117
+        ],
+        [
+          756.0,
+          191.7046
+        ],
+        [
+          757.0,
+          191.8554
+        ],
+        [
+          758.0,
+          191.9658
+        ],
+        [
+          759.0,
+          192.0977
+        ],
+        [
+          760.0,
+          192.2048
+        ],
+        [
+          761.0,
+          192.4192
+        ],
+        [
+          762.0,
+          192.6206
+        ],
+        [
+          763.0,
+          192.7252
+        ],
+        [
+          764.0,
+          192.8482
+        ],
+        [
+          765.0,
+          192.9644
+        ],
+        [
+          766.0,
+          193.1497
+        ],
+        [
+          767.0,
+          193.2933
+        ],
+        [
+          768.0,
+          193.4285
+        ],
+        [
+          769.0,
+          193.6081
+        ],
+        [
+          770.0,
+          193.7875
+        ],
+        [
+          771.0,
+          193.9233
+        ],
+        [
+          772.0,
+          194.0342
+        ],
+        [
+          773.0,
+          194.1882
+        ],
+        [
+          774.0,
+          194.3087
+        ],
+        [
+          775.0,
+          194.4909
+        ],
+        [
+          776.0,
+          194.699
+        ],
+        [
+          777.0,
+          194.8451
+        ],
+        [
+          778.0,
+          194.942
+        ],
+        [
+          779.0,
+          195.0929
+        ],
+        [
+          780.0,
+          195.2506
+        ],
+        [
+          781.0,
+          195.4002
+        ],
+        [
+          782.0,
+          195.5542
+        ],
+        [
+          783.0,
+          195.7563
+        ],
+        [
+          784.0,
+          195.9113
+        ],
+        [
+          785.0,
+          196.0616
+        ],
+        [
+          786.0,
+          196.1839
+        ],
+        [
+          787.0,
+          196.3294
+        ],
+        [
+          787.6946,
+          196.4475
+        ],
+        [
+          788.0,
+          196.4857
+        ],
+        [
+          789.0,
+          196.6159
+        ],
+        [
+          789.432,
+          196.7135
+        ],
+        [
+          790.0,
+          196.8353
+        ],
+        [
+          791.0,
+          197.0134
+        ],
+        [
+          792.0,
+          197.1324
+        ],
+        [
+          793.0,
+          197.292
+        ],
+        [
+          793.7906,
+          197.3954
+        ],
+        [
+          794.0,
+          197.4354
+        ],
+        [
+          795.0,
+          197.6218
+        ],
+        [
+          795.3146,
+          197.6643
+        ],
+        [
+          795.528,
+          197.6938
+        ],
+        [
+          796.0,
+          197.7685
+        ],
+        [
+          797.0,
+          197.9864
+        ],
+        [
+          797.052,
+          197.9984
+        ],
+        [
+          798.0,
+          198.1869
+        ],
+        [
+          799.0,
+          198.3224
+        ],
+        [
+          800.0,
+          198.4851
+        ],
+        [
+          801.0,
+          198.6124
+        ],
+        [
+          802.0,
+          198.7641
+        ],
+        [
+          803.0,
+          198.9731
+        ],
+        [
+          804.0,
+          199.1426
+        ],
+        [
+          805.0,
+          199.36
+        ],
+        [
+          805.9826,
+          199.4791
+        ],
+        [
+          806.0,
+          199.4806
+        ],
+        [
+          807.0,
+          199.6096
+        ],
+        [
+          807.72,
+          199.7307
+        ],
+        [
+          808.0,
+          199.7956
+        ],
+        [
+          809.0,
+          199.949
+        ],
+        [
+          810.0,
+          200.0855
+        ],
+        [
+          811.0,
+          200.2754
+        ],
+        [
+          812.0,
+          200.432
+        ],
+        [
+          813.0,
+          200.5455
+        ],
+        [
+          814.0,
+          200.6902
+        ],
+        [
+          815.0,
+          200.7994
+        ],
+        [
+          816.0,
+          200.9407
+        ],
+        [
+          817.0,
+          201.0604
+        ],
+        [
+          818.0,
+          201.2235
+        ],
+        [
+          819.0,
+          201.3714
+        ],
+        [
+          820.0,
+          201.4695
+        ],
+        [
+          821.0,
+          201.621
+        ],
+        [
+          822.0,
+          201.7786
+        ],
+        [
+          823.0,
+          201.9057
+        ],
+        [
+          824.0,
+          202.0319
+        ],
+        [
+          825.0,
+          202.1992
+        ],
+        [
+          826.0,
+          202.3099
+        ],
+        [
+          827.0,
+          202.4281
+        ],
+        [
+          828.0,
+          202.5401
+        ],
+        [
+          829.0,
+          202.6822
+        ],
+        [
+          830.0,
+          202.7999
+        ],
+        [
+          831.0,
+          202.937
+        ],
+        [
+          832.0,
+          203.1014
+        ],
+        [
+          833.0,
+          203.2519
+        ],
+        [
+          834.0,
+          203.352
+        ],
+        [
+          835.0,
+          203.4405
+        ],
+        [
+          836.0,
+          203.5593
+        ],
+        [
+          837.0,
+          203.657
+        ],
+        [
+          838.0,
+          203.8223
+        ],
+        [
+          839.0,
+          203.9554
+        ],
+        [
+          840.0,
+          204.0823
+        ],
+        [
+          841.0,
+          204.209
+        ],
+        [
+          842.0,
+          204.3484
+        ],
+        [
+          843.0,
+          204.4489
+        ],
+        [
+          844.0,
+          204.6274
+        ],
+        [
+          845.0,
+          204.7676
+        ],
+        [
+          846.0,
+          204.882
+        ],
+        [
+          847.0,
+          204.9702
+        ],
+        [
+          848.0,
+          205.0526
+        ],
+        [
+          849.0,
+          205.1864
+        ],
+        [
+          850.0,
+          205.3224
+        ],
+        [
+          851.0,
+          205.4692
+        ],
+        [
+          852.0,
+          205.5914
+        ],
+        [
+          853.0,
+          205.7057
+        ],
+        [
+          854.0,
+          205.8209
+        ],
+        [
+          855.0,
+          205.9917
+        ],
+        [
+          856.0,
+          206.1231
+        ],
+        [
+          857.0,
+          206.2317
+        ],
+        [
+          858.0,
+          206.3418
+        ],
+        [
+          859.0,
+          206.4747
+        ],
+        [
+          860.0,
+          206.5753
+        ],
+        [
+          861.0,
+          206.707
+        ],
+        [
+          862.0,
+          206.8383
+        ],
+        [
+          863.0,
+          206.9583
+        ],
+        [
+          864.0,
+          207.0866
+        ],
+        [
+          865.0,
+          207.1976
+        ],
+        [
+          866.0,
+          207.3137
+        ],
+        [
+          867.0,
+          207.4332
+        ],
+        [
+          868.0,
+          207.5578
+        ],
+        [
+          869.0,
+          207.6944
+        ],
+        [
+          870.0,
+          207.7812
+        ],
+        [
+          871.0,
+          207.8983
+        ],
+        [
+          872.0,
+          208.0249
+        ],
+        [
+          873.0,
+          208.1366
+        ],
+        [
+          874.0,
+          208.2699
+        ],
+        [
+          875.0,
+          208.4028
+        ],
+        [
+          876.0,
+          208.5114
+        ],
+        [
+          877.0,
+          208.6469
+        ],
+        [
+          878.0,
+          208.7373
+        ],
+        [
+          879.0,
+          208.9028
+        ],
+        [
+          880.0,
+          209.0483
+        ],
+        [
+          881.0,
+          209.1359
+        ],
+        [
+          882.0,
+          209.2639
+        ],
+        [
+          883.0,
+          209.3948
+        ],
+        [
+          884.0,
+          209.5057
+        ],
+        [
+          885.0,
+          209.6132
+        ],
+        [
+          886.0,
+          209.7675
+        ],
+        [
+          887.0,
+          209.8967
+        ],
+        [
+          888.0,
+          210.0156
+        ],
+        [
+          889.0,
+          210.158
+        ],
+        [
+          890.0,
+          210.2698
+        ],
+        [
+          891.0,
+          210.4047
+        ],
+        [
+          892.0,
+          210.5482
+        ],
+        [
+          893.0,
+          210.6636
+        ],
+        [
+          894.0,
+          210.7583
+        ],
+        [
+          895.0,
+          210.903
+        ],
+        [
+          896.0,
+          211.0216
+        ],
+        [
+          897.0,
+          211.1813
+        ],
+        [
+          898.0,
+          211.3017
+        ],
+        [
+          899.0,
+          211.4245
+        ],
+        [
+          900.0,
+          211.5581
+        ],
+        [
+          901.0,
+          211.6895
+        ],
+        [
+          902.0,
+          211.8277
+        ],
+        [
+          903.0,
+          211.998
+        ],
+        [
+          904.0,
+          212.0988
+        ],
+        [
+          905.0,
+          212.213
+        ],
+        [
+          906.0,
+          212.3297
+        ],
+        [
+          907.0,
+          212.4773
+        ],
+        [
+          908.0,
+          212.6424
+        ],
+        [
+          909.0,
+          212.7356
+        ],
+        [
+          910.0,
+          212.8585
+        ],
+        [
+          911.0,
+          213.0011
+        ],
+        [
+          912.0,
+          213.1308
+        ],
+        [
+          913.0,
+          213.2548
+        ],
+        [
+          914.0,
+          213.382
+        ],
+        [
+          915.0,
+          213.4999
+        ],
+        [
+          916.0,
+          213.6147
+        ],
+        [
+          917.0,
+          213.7327
+        ],
+        [
+          918.0,
+          213.8728
+        ],
+        [
+          919.0,
+          214.0242
+        ],
+        [
+          920.0,
+          214.1304
+        ],
+        [
+          921.0,
+          214.2597
+        ],
+        [
+          922.0,
+          214.399
+        ],
+        [
+          923.0,
+          214.5454
+        ],
+        [
+          924.0,
+          214.682
+        ],
+        [
+          925.0,
+          214.7999
+        ],
+        [
+          926.0,
+          214.9195
+        ],
+        [
+          927.0,
+          215.0305
+        ],
+        [
+          928.0,
+          215.152
+        ],
+        [
+          929.0,
+          215.2871
+        ],
+        [
+          930.0,
+          215.4256
+        ],
+        [
+          931.0,
+          215.5592
+        ],
+        [
+          932.0,
+          215.6743
+        ],
+        [
+          933.0,
+          215.8602
+        ],
+        [
+          934.0,
+          215.9467
+        ],
+        [
+          935.0,
+          216.1012
+        ],
+        [
+          936.0,
+          216.2178
+        ],
+        [
+          937.0,
+          216.3675
+        ],
+        [
+          938.0,
+          216.5086
+        ],
+        [
+          939.0,
+          216.6655
+        ],
+        [
+          940.0,
+          216.8413
+        ],
+        [
+          941.0,
+          216.9917
+        ],
+        [
+          942.0,
+          217.1374
+        ],
+        [
+          943.0,
+          217.2906
+        ],
+        [
+          944.0,
+          217.4701
+        ],
+        [
+          945.0,
+          217.6505
+        ],
+        [
+          946.0,
+          217.8005
+        ],
+        [
+          947.0,
+          217.9482
+        ],
+        [
+          948.0,
+          218.1432
+        ],
+        [
+          949.0,
+          218.3224
+        ],
+        [
+          950.0,
+          218.4758
+        ],
+        [
+          951.0,
+          218.6625
+        ],
+        [
+          952.0,
+          218.8238
+        ],
+        [
+          953.0,
+          218.9843
+        ],
+        [
+          954.0,
+          219.1473
+        ],
+        [
+          955.0,
+          219.3571
+        ],
+        [
+          956.0,
+          219.474
+        ],
+        [
+          957.0,
+          219.611
+        ],
+        [
+          958.0,
+          219.8218
+        ],
+        [
+          959.0,
+          219.9912
+        ],
+        [
+          960.0,
+          220.1773
+        ],
+        [
+          961.0,
+          220.3047
+        ],
+        [
+          962.0,
+          220.4814
+        ],
+        [
+          963.0,
+          220.6293
+        ],
+        [
+          964.0,
+          220.8062
+        ],
+        [
+          965.0,
+          220.9957
+        ],
+        [
+          966.0,
+          221.1382
+        ],
+        [
+          967.0,
+          221.2942
+        ],
+        [
+          968.0,
+          221.4521
+        ],
+        [
+          969.0,
+          221.642
+        ],
+        [
+          970.0,
+          221.8068
+        ],
+        [
+          971.0,
+          221.9706
+        ],
+        [
+          972.0,
+          222.0928
+        ],
+        [
+          973.0,
+          222.3056
+        ],
+        [
+          974.0,
+          222.4258
+        ],
+        [
+          975.0,
+          222.5572
+        ],
+        [
+          976.0,
+          222.6714
+        ],
+        [
+          977.0,
+          222.8318
+        ],
+        [
+          978.0,
+          222.9961
+        ],
+        [
+          979.0,
+          223.1256
+        ],
+        [
+          979.3224,
+          223.1607
+        ]
+      ],
+      "source": {
+        "file": "bake/raw/temperature/gdr_fetch_2026-10-23/78-32_PT_unzipped/UOFU_78-32_PT.las",
+        "sha256": "7501e2715420732277abefc4dc6d0d7dd199e15c156dd256daf03d83a1311dbc",
+        "curve": "TEMP",
+        "curve_description": "Ext. Temp",
+        "survey": "a Di Drill pressure and temperature log",
+        "date": "28 June 2021",
+        "days": 831,
+        "anchor": "after the well last circulated",
+        "offset_ft": 0.0,
+        "reference": "ground level",
+        "measured_m": [
+          3.6576,
+          985.7232
+        ],
+        "sample_step_ft": 1.0
+      },
+      "standard": {
+        "name": "ColorBrewer's RdYlBu (Cynthia Brewer), reversed so blue is cool and red is hot",
+        "published": [
+          "#a50026",
+          "#d73027",
+          "#f46d43",
+          "#fdae61",
+          "#fee090",
+          "#ffffbf",
+          "#e0f3f8",
+          "#abd9e9",
+          "#74add1",
+          "#4575b4",
+          "#313695"
+        ],
+        "reversed": true,
+        "from": 0.1,
+        "to": 1.0
+      }
+    }
+  },
+  "ring": {
+    "centre": [
+      329.85089111328125,
+      -45.922000885009766,
+      -960.407470703125
+    ],
+    "radius_m": 53.158905029296875,
+    "colour": "#c8c8c8",
+    "at_md_ft": 3213.0
+  },
+  "legend": {
+    "rampName": "oxide",
+    "units": "GAPI",
+    "transform": "linear",
+    "data": {
+      "min": 22.5,
+      "max": 178.7
+    },
+    "notes": [
+      "grey: no gamma logged here",
+      "0 per cent of the 1 m gamma stations read above 300 GAPI and are drawn at the top colour.",
+      "The data range is of the 1 m stations. Single samples on the drawn stretch reach 204.6 GAPI.",
+      "Where the tube tapers, 2579.7 to 2645.2 ft below ground, the published contact depths disagree. The taper spans where the sources disagree, not a gradual contact."
+    ],
+    "nodataKey": "No gamma logged"
+  },
+  "display_notes": [
+    "The tube is drawn 20 m across in basin fill and 32 m in granitoid. Its width shows rock type, not the size of the hole.",
+    "Where the tube tapers, 2579.7 to 2645.2 ft below ground, the published contact depths disagree. The taper spans where the sources disagree, not a gradual contact.",
+    "Grey hoops, 9.8 to 3207.2 ft below ground: gamma logged through steel casing, which reads low.",
+    "At the deepest survey, 3207.2 ft below ground, the hole's bottom lies within 53.2 m horizontally of the line drawn, in a direction the record does not give; the ring, centred on the line, shows that reach.",
+    "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own."
+  ],
+  "card_figures": {
+    "stations_drawn": 989,
+    "drawn_to_ft": 3207.2,
+    "drawn_along_hole_ft": 3213.0,
+    "offset_m": 0.0,
+    "bbox": {
+      "min": [
+        276.6919860839844,
+        -99.08090591430664,
+        -979.407470703125
+      ],
+      "max": [
+        383.0097961425781,
+        7.236904144287109,
+        36.14970016479492
+      ]
+    },
+    "gamma_from_ft": 9.8,
+    "gamma_to_ft": 3207.2,
+    "gamma_min": 22.5,
+    "gamma_max": 178.7,
+    "gamma_stations": 986,
+    "clipped_fraction": 0.0,
+    "sleeve_from_ft": 9.8,
+    "sleeve_to_ft": 3207.2,
+    "band_top_ft": 2579.7,
+    "band_bottom_ft": 2645.2,
+    "survey_stations": 20,
+    "survey_first_md_ft": 300.0,
+    "survey_reproduced_ft": 0.01,
+    "spacing_min_m": 3.96,
+    "spacing_max_m": 199.03,
+    "posting_m": 1.0,
+    "kb_ft": 0.0,
+    "width_basin_m": 20,
+    "width_granitoid_m": 32,
+    "domain_low": 0.0,
+    "domain_high": 300.0,
+    "wellhead_source": "GDR 1358, row 78-32-WELL",
+    "files_sha256": {
+      "daily_78_190322": "e8895b10a5503c92404275346314af891f9ecbca222d42988c99177e9e6faddf",
+      "eowr_78": "7dc4d3e9ab9ba396039105c4b89475c9f34fb00525cd49fbe652317add3efa46",
+      "gdr1268": "96c0264481d96b4d52767102f3bca001b6d2b9e6b444754786862068dafc3e11",
+      "gdr1358": "7bfc9cf730b8521a71a878ab38381a772ea06821e20f07c06c7ee5e3a5351471",
+      "las_78": "92bce09bd3f0113d431fc04ee6fede6d7c32921124b03e6169b6b1890be9a2a9",
+      "moore2020": "ceb65f47f347eb6bf5dfce3d3a938362903cbfc3c41ed0729027974a1b2854c3",
+      "ugs_78": "49639c90cca648c8b67adce6989e44ee2b91716958b1690778e98b59234d5b12"
+    },
+    "other_survey_m": 1.21,
+    "other_survey_cite": "GDR 1268's final positions (ledger item 30)",
+    "ring_radius_m": 53.2,
+    "pick_a_source": "UGS lithologic log, p14: base of the last basin-fill sample (D3)",
+    "pick_a_ft": 2590,
+    "pick_a_lo_ft": 2579.7,
+    "pick_a_hi_ft": 2585.4,
+    "pick_b_source": "UGS lithologic log, p14: top of the first granite sample",
+    "pick_b_ft": 2610,
+    "pick_b_lo_ft": 2599.6,
+    "pick_b_hi_ft": 2605.3,
+    "pick_c_source": "78-32 end-of-well report, p4",
+    "pick_c_ft": 2615,
+    "pick_c_lo_ft": 2604.6,
+    "pick_c_hi_ft": 2610.3,
+    "pick_d_source": "Moore et al. 2020, p4",
+    "pick_d_ft": 2650,
+    "pick_d_lo_ft": 2639.5,
+    "pick_d_hi_ft": 2645.2,
+    "u_aa_ft": 2610,
+    "u_aa_to_ft": 2620,
+    "u_aa_page": 14,
+    "u_aa_unit": "5% rhyolite. 95%+ granite",
+    "u_ab_ft": 2620,
+    "u_ab_to_ft": 2630,
+    "u_ab_page": 14,
+    "u_ab_unit": "Tr rhyolite. 100% granite",
+    "u_ac_ft": 3070,
+    "u_ac_page": 16,
+    "u_ac_unit": "Granodiorite",
+    "u_ad_ft": 3100,
+    "u_ad_to_ft": 3280,
+    "u_ad_page": 17,
+    "u_ad_unit": "Diorite",
+    "u_ad_qual": "to the log's last sample",
+    "u_src_aa": "UGS lithologic log",
+    "n_g_ft": 2700,
+    "n_g_src_a": "the end-of-well report's daily reports",
+    "n_g_page_a": 37,
+    "n_g_src_b": "the daily report of 2019-03-22",
+    "n_g_page_b": 1,
+    "n_c_ft": 716.47,
+    "n_c_to_ft": 701.2,
+    "n_c_page": 5,
+    "n_c_diff_ft": 15.27,
+    "gamma_curve": "GR",
+    "gamma_step_m": 0.1524,
+    "gamma_samples": 6440,
+    "gamma_log_date": "17-Apr-2019",
+    "clipped_pct": 0.0,
+    "gamma_raw_max": 204.6,
+    "gamma_past_survey_ft": 17.0,
+    "cr_aa_from_ft": 0.0,
+    "cr_aa_to_ft": 2579.7,
+    "cr_aa_class": "basin fill",
+    "cr_ab_from_ft": 2579.7,
+    "cr_ab_to_ft": 2605.3,
+    "cr_ab_class": "disagreement",
+    "cr_ac_from_ft": 2605.3,
+    "cr_ac_to_ft": 2625.3,
+    "cr_ac_class": "plutonic rock",
+    "cr_ad_from_ft": 2625.3,
+    "cr_ad_to_ft": 2645.2,
+    "cr_ad_class": "disagreement",
+    "cr_ae_from_ft": 2645.2,
+    "cr_ae_to_ft": 3064.3,
+    "cr_ae_class": "plutonic rock",
+    "cr_af_from_ft": 3064.3,
+    "cr_af_to_ft": 3207.2,
+    "cr_af_class": "plutonic rock",
+    "bridge_ft": 10,
+    "mode_word": "Lithology",
+    "cls_floor": 0.5,
+    "cls_cap": 1.0,
+    "cls_least": 36.2,
+    "cls_rkb_ft": 5.7,
+    "vision_least": 25.4,
+    "vision_mt": 0.8,
+    "vision_seismic": 7.0,
+    "vision_least_range": 20.2,
+    "t_word": "Temperature",
+    "t_survey": "a Di Drill pressure and temperature log",
+    "t_date": "28 June 2021",
+    "t_days": 831,
+    "t_anchor": "after the well last circulated",
+    "t_days_by": "GDR 1421",
+    "t_reference": "ground level",
+    "t_curve": "TEMP",
+    "t_from_ft": 12.0,
+    "t_to_ft": 3213.0,
+    "t_step_ft": 1.0,
+    "t_floor": 1.0,
+    "t_cap": 1.0,
+    "t_bright_least": 13.0,
+    "t_vision_least": 13.0,
+    "t_protan": 0.4,
+    "t_deutan": 0.4,
+    "t_tritan": 0.3,
+    "t_protan_ref": "the MT ramp",
+    "t_deutan_ref": "the MT ramp",
+    "t_tritan_ref": "the MT ramp",
+    "t_threshold": 25,
+    "t_vision_ref": "the MT ramp",
+    "t_ghost": 7.3,
+    "t_days_repo": 825,
+    "t_circulated": "26 March 2019",
+    "t_circulated_by": "daily report 14",
+    "t_std_name": "ColorBrewer's RdYlBu (Cynthia Brewer), reversed so blue is cool and red is hot",
+    "t_std_from": 0.1,
+    "t_std_to": 1.0,
+    "t_std_stops": 17,
+    "t_std_classes": 11,
+    "plain_word": "Geometry",
+    "g_floor": 0.25,
+    "g_cap": 2.0,
+    "cas_to_ft": 3237.0,
+    "cas_md_ft": 3237,
+    "cas_basis": "quoted",
+    "cas_kb_ft": 0.0,
+    "cas_end_ft": 3213.0,
+    "cas_quote": "Cemented in fiberoptic monitoring cable on outside of 5-1/2” casing to 3237’",
+    "cas_source": "The end-of-well report (GDR 1153)",
+    "cas_page": 4
+  },
+  "card_text": {
+    "north": {
+      "template": "The survey gives inclinations and no azimuths, so the direction of the hole was not recorded: it is drawn as a vertical line below its wellhead (ruling R3), at the true vertical depths its inclinations give by minimum curvature.",
+      "text": "The survey gives inclinations and no azimuths, so the direction of the hole was not recorded: it is drawn as a vertical line below its wellhead (ruling R3), at the true vertical depths its inclinations give by minimum curvature."
+    },
+    "wellhead": {
+      "template": "Wellhead from {wellhead_source}. Discrepancies, reported and not used: {other_survey_cite} place it {other_survey_m} m away.",
+      "text": "Wellhead from GDR 1358, row 78-32-WELL. Discrepancies, reported and not used: GDR 1268's final positions (ledger item 30) place it 1.21 m away."
+    },
+    "depth_reference": {
+      "template": "Measured depths are from ground level. A pick's depth below ground is feet below ground level, straight down (ruling D-1a); a depth along the hole, on a log's own depths or as a source publishes it is labelled where it is given. Unit picks below are given as each source publishes them, in its own reference.",
+      "text": "Measured depths are from ground level. A pick's depth below ground is feet below ground level, straight down (ruling D-1a); a depth along the hole, on a log's own depths or as a source publishes it is labelled where it is given. Unit picks below are given as each source publishes them, in its own reference."
+    },
+    "drawn": {
+      "template": "Drawn to the deepest survey station, {drawn_to_ft} ft below ground, straight below the wellhead.",
+      "text": "Drawn to the deepest survey station, 3207.2 ft below ground, straight below the wellhead."
+    },
+    "stations": {
+      "template": "{survey_stations} survey stations, reproduced by minimum curvature, its azimuths read as zero, to within {survey_reproduced_ft} ft of the position the survey prints at its last station.",
+      "text": "20 survey stations, reproduced by minimum curvature, its azimuths read as zero, to within 0.01 ft of the position the survey prints at its last station."
+    },
+    "above_first": {
+      "template": "Nothing is surveyed above {survey_first_md_ft} ft; the hole is drawn vertical there.",
+      "text": "Nothing is surveyed above 300 ft; the hole is drawn vertical there."
+    },
+    "trajectory_note": {
+      "template": "Survey stations are {spacing_min_m} to {spacing_max_m} m apart along the hole. The path is computed at each station by minimum curvature and drawn as straight segments between points every {posting_m} m.",
+      "text": "Survey stations are 3.96 to 199.03 m apart along the hole. The path is computed at each station by minimum curvature and drawn as straight segments between points every 1 m."
+    },
+    "ring": {
+      "template": "At the deepest survey, {drawn_to_ft} ft below ground, the hole's bottom lies within {ring_radius_m} m horizontally of the line drawn, in a direction the record does not give; the ring, centred on the line, shows that reach.",
+      "text": "At the deepest survey, 3207.2 ft below ground, the hole's bottom lies within 53.2 m horizontally of the line drawn, in a direction the record does not give; the ring, centred on the line, shows that reach."
+    },
+    "picks": {
+      "template": "Two units, basin fill over granitoid, from published picks (ruling R2). {pick_a_source}: {pick_a_ft} ft as published, {pick_a_lo_ft} to {pick_a_hi_ft} ft below ground; {pick_b_source}: {pick_b_ft} ft as published, {pick_b_lo_ft} to {pick_b_hi_ft} ft below ground; {pick_c_source}: {pick_c_ft} ft as published, {pick_c_lo_ft} to {pick_c_hi_ft} ft below ground; {pick_d_source}: {pick_d_ft} ft as published, {pick_d_lo_ft} to {pick_d_hi_ft} ft below ground.",
+      "text": "Two units, basin fill over granitoid, from published picks (ruling R2). UGS lithologic log, p14: base of the last basin-fill sample (D3): 2590 ft as published, 2579.7 to 2585.4 ft below ground; UGS lithologic log, p14: top of the first granite sample: 2610 ft as published, 2599.6 to 2605.3 ft below ground; 78-32 end-of-well report, p4: 2615 ft as published, 2604.6 to 2610.3 ft below ground; Moore et al. 2020, p4: 2650 ft as published, 2639.5 to 2645.2 ft below ground."
+    },
+    "band": {
+      "template": "Where the tube tapers, {band_top_ft} to {band_bottom_ft} ft below ground, the published contact depths disagree. The taper spans where the sources disagree, not a gradual contact.",
+      "text": "Where the tube tapers, 2579.7 to 2645.2 ft below ground, the published contact depths disagree. The taper spans where the sources disagree, not a gradual contact."
+    },
+    "pick_references": {
+      "authored": true,
+      "text": "None of the four sources states its depth reference consistently (the end-of-well report says both ground level and a kelly bushing 5.70 ft above it), so each pick is carried both ways and the band holds the difference."
+    },
+    "unit_picks": {
+      "template": {
+        "lead": "Units as the sources name them, from text sources only. Each is quoted in the record. While View is set to Lithology each is drawn in its family's colour; otherwise none is drawn in the scene. Depths are as each source publishes them.",
+        "groups": [
+          {
+            "label": "{u_src_aa}:",
+            "rows": [
+              "{u_aa_unit}, {u_aa_ft} to {u_aa_to_ft} ft (p{u_aa_page})",
+              "{u_ab_unit}, {u_ab_ft} to {u_ab_to_ft} ft (p{u_ab_page})",
+              "{u_ac_unit} from {u_ac_ft} ft (p{u_ac_page})",
+              "{u_ad_unit}, {u_ad_ft} to {u_ad_to_ft} ft, {u_ad_qual} (p{u_ad_page})"
+            ]
+          }
+        ]
+      },
+      "text": {
+        "lead": "Units as the sources name them, from text sources only. Each is quoted in the record. While View is set to Lithology each is drawn in its family's colour; otherwise none is drawn in the scene. Depths are as each source publishes them.",
+        "groups": [
+          {
+            "label": "UGS lithologic log:",
+            "rows": [
+              "5% rhyolite. 95%+ granite, 2610 to 2620 ft (p14)",
+              "Tr rhyolite. 100% granite, 2620 to 2630 ft (p14)",
+              "Granodiorite from 3070 ft (p16)",
+              "Diorite, 3100 to 3280 ft, to the log's last sample (p17)"
+            ]
+          }
+        ]
+      }
+    },
+    "unit_notes": {
+      "template": "A drilling report gives \"Estimated top of granite @ {n_g_ft}'\" ({n_g_src_a}, p{n_g_page_a}; {n_g_src_b}, p{n_g_page_b}). It is a driller's estimate while drilling, below the band, and does not set it (ruling Q8). The UGS log, p{n_c_page}, gives the surface casing depth as {n_c_ft} ft and its \"true subsurface depth\" as {n_c_to_ft} ft, a difference of {n_c_diff_ft} ft that fits neither reference, so the log's depths stay carried both ways (ruling Q3).",
+      "text": "A drilling report gives \"Estimated top of granite @ 2700'\" (the end-of-well report's daily reports, p37; the daily report of 2019-03-22, p1). It is a driller's estimate while drilling, below the band, and does not set it (ruling Q8). The UGS log, p5, gives the surface casing depth as 716.47 ft and its \"true subsurface depth\" as 701.2 ft, a difference of 15.27 ft that fits neither reference, so the log's depths stay carried both ways (ruling Q3)."
+    },
+    "curve": {
+      "template": "Curve {gamma_curve}, logged {gamma_log_date}, chosen by the written selection rule: the first of GR, GR_EDTC, GR_STGC and HSGR the file carries, never HCGR.",
+      "text": "Curve GR, logged 17-Apr-2019, chosen by the written selection rule: the first of GR, GR_EDTC, GR_STGC and HSGR the file carries, never HCGR."
+    },
+    "coverage": {
+      "template": "Gamma is drawn from {gamma_from_ft} to {gamma_to_ft} ft below ground. The log continues {gamma_past_survey_ft} ft along the hole past the deepest survey station and is not drawn: there is no surveyed path to place it on. Elsewhere the tube is grey: no gamma logged here.",
+      "text": "Gamma is drawn from 9.8 to 3207.2 ft below ground. The log continues 17 ft along the hole past the deepest survey station and is not drawn: there is no surveyed path to place it on. Elsewhere the tube is grey: no gamma logged here."
+    },
+    "casing": {
+      "template": "Grey hoops, {sleeve_from_ft} to {sleeve_to_ft} ft below ground: gamma logged through steel casing, which reads low.",
+      "text": "Grey hoops, 9.8 to 3207.2 ft below ground: gamma logged through steel casing, which reads low."
+    },
+    "clipped": {
+      "template": "{clipped_pct} per cent of the {posting_m} m gamma stations read above {domain_high} GAPI and are drawn at the top colour.",
+      "text": "0 per cent of the 1 m gamma stations read above 300 GAPI and are drawn at the top colour."
+    },
+    "range": {
+      "template": "The data range is of the {posting_m} m stations. Single samples on the drawn stretch reach {gamma_raw_max} GAPI.",
+      "text": "The data range is of the 1 m stations. Single samples on the drawn stretch reach 204.6 GAPI."
+    },
+    "gamma_note": {
+      "template": "{gamma_samples} samples every {gamma_step_m} m along the hole, averaged within stations every {posting_m} m and coloured between them.",
+      "text": "6440 samples every 0.1524 m along the hole, averaged within stations every 1 m and coloured between them."
+    },
+    "widths": {
+      "template": "The tube is drawn {width_basin_m} m across in basin fill and {width_granitoid_m} m in granitoid. Its width shows rock type, not the size of the hole.",
+      "text": "The tube is drawn 20 m across in basin fill and 32 m in granitoid. Its width shows rock type, not the size of the hole."
+    },
+    "ground_tint": {
+      "template": "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own.",
+      "text": "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own."
+    },
+    "classes": {
+      "template": "Coloured by lithology, from the contact model and two named stretches, not by gamma, while View is set to {mode_word}; the gamma rows below describe the gamma colouring. The casing hoops are not drawn.",
+      "text": "Coloured by lithology, from the contact model and two named stretches, not by gamma, while View is set to Lithology; the gamma rows below describe the gamma colouring. The casing hoops are not drawn."
+    },
+    "classes_brightness": {
+      "template": "Brightness dims these colours down to {cls_floor:readout}x and never brightens them past {cls_cap:readout}x; between the two, in normal vision, every two stay at least {cls_least} apart (CIE76) and clear of the scene's other colours.",
+      "text": "Brightness dims these colours down to 0.50x and never brightens them past 1.00x; between the two, in normal vision, every two stay at least 36.2 apart (CIE76) and clear of the scene's other colours."
+    },
+    "classes_named": {
+      "template": "From named units: {cr_ac_from_ft} to {cr_ac_to_ft} ft, {cr_ac_class}; {cr_af_from_ft} to {cr_af_to_ft} ft, {cr_af_class}.",
+      "text": "From named units: 2605.3 to 2625.3 ft, plutonic rock; 3064.3 to 3207.2 ft, plutonic rock."
+    },
+    "classes_contact": {
+      "template": "From the two-unit contact model, where no row names a unit: {cr_aa_from_ft} to {cr_aa_to_ft} ft, {cr_aa_class}; {cr_ab_from_ft} to {cr_ab_to_ft} ft, {cr_ab_class}; {cr_ad_from_ft} to {cr_ad_to_ft} ft, {cr_ad_class}; {cr_ae_from_ft} to {cr_ae_to_ft} ft, {cr_ae_class}.",
+      "text": "From the two-unit contact model, where no row names a unit: 0 to 2579.7 ft, basin fill; 2579.7 to 2605.3 ft, disagreement; 2625.3 to 2645.2 ft, disagreement; 2645.2 to 3064.3 ft, plutonic rock."
+    },
+    "classes_reference": {
+      "template": "Unit rows carried both ways are drawn at the ground level reading. Read from the kelly bushing, {cls_rkb_ft} ft above ground, each would sit that much shallower along the hole; the contact band carries both readings.",
+      "text": "Unit rows carried both ways are drawn at the ground level reading. Read from the kelly bushing, 5.7 ft above ground, each would sit that much shallower along the hole; the contact band carries both readings."
+    },
+    "classes_family": {
+      "authored": true,
+      "text": "Two UGS log rows, 2610 to 2630 ft, name rhyolite as 5 per cent and as a trace beside granite. Each is drawn as plutonic rock, the family of the larger share; the rhyolite is not drawn."
+    },
+    "classes_vision": {
+      "template": "At 1.00x brightness, in every simulated colour vision these colours stay at least {vision_least} apart (CIE76), and for red-green colour-blind viewers some come as near as {vision_mt} to the MT ramp and {vision_seismic} to the seismic ramp. Dimmed to {cls_floor:readout}x, two of them come as close as {vision_least_range} in a simulated colour vision.",
+      "text": "At 1.00x brightness, in every simulated colour vision these colours stay at least 25.4 apart (CIE76), and for red-green colour-blind viewers some come as near as 0.8 to the MT ramp and 7 to the seismic ramp. Dimmed to 0.50x, two of them come as close as 20.2 in a simulated colour vision."
+    },
+    "temp_main": {
+      "template": "Coloured by temperature, not by gamma, while View is set to {t_word}; the gamma rows below describe the gamma colouring. The casing hoops are not drawn.",
+      "text": "Coloured by temperature, not by gamma, while View is set to Temperature; the gamma rows below describe the gamma colouring. The casing hoops are not drawn."
+    },
+    "temp_survey": {
+      "template": "From {t_survey} of {t_date}, its {t_curve} curve, measured from {t_reference}.",
+      "text": "From a Di Drill pressure and temperature log of 28 June 2021, its TEMP curve, measured from ground level."
+    },
+    "temp_days": {
+      "template": "Run {t_days} days {t_anchor}, as {t_days_by} counts.",
+      "text": "Run 831 days after the well last circulated, as GDR 1421 counts."
+    },
+    "temp_days_repo": {
+      "template": "By {t_circulated_by} it last circulated on {t_circulated}, {t_days_repo} days before the survey.",
+      "text": "By daily report 14 it last circulated on 26 March 2019, 825 days before the survey."
+    },
+    "temp_range": {
+      "template": "Drawn from {t_from_ft} to {t_to_ft} ft along the hole below ground, where the survey read; grey above and below, never extrapolated.",
+      "text": "Drawn from 12 to 3213 ft along the hole below ground, where the survey read; grey above and below, never extrapolated."
+    },
+    "temp_posting": {
+      "template": "The survey reads every {t_step_ft} ft; the tube is drawn at stations every {posting_m} m, with the survey read at each.",
+      "text": "The survey reads every 1 ft; the tube is drawn at stations every 1 m, with the survey read at each."
+    },
+    "temp_brightness": {
+      "template": "Brightness is off while View is set to {t_word}: these colours are drawn at 1.00x, where they were measured.",
+      "text": "Brightness is off while View is set to Temperature: these colours are drawn at 1.00x, where they were measured."
+    },
+    "temp_vision": {
+      "template": "At 1.00x brightness, in normal vision these colours come within {t_vision_least} of {t_vision_ref}, under the {t_threshold} the scene holds its colours to, and within {t_ghost} of the X-ray ghost while X-ray is on (CIE76, against the scene's own colours, the panels aside); in simulated colour vision they come as near as {t_protan} (protan) to {t_protan_ref}, {t_deutan} (deutan) to {t_deutan_ref}, and {t_tritan} (tritan) to {t_tritan_ref}.",
+      "text": "At 1.00x brightness, in normal vision these colours come within 13 of the MT ramp, under the 25 the scene holds its colours to, and within 7.3 of the X-ray ghost while X-ray is on (CIE76, against the scene's own colours, the panels aside); in simulated colour vision they come as near as 0.4 (protan) to the MT ramp, 0.4 (deutan) to the MT ramp, and 0.3 (tritan) to the MT ramp."
+    },
+    "temp_standard": {
+      "template": "This ramp is {t_std_name}, cut to {t_std_from} to {t_std_to} of its length: its {t_std_stops} stops are read from the published {t_std_classes}-class table by straight lines in sRGB.",
+      "text": "This ramp is ColorBrewer's RdYlBu (Cynthia Brewer), reversed so blue is cool and red is hot, cut to 0.1 to 1 of its length: its 17 stops are read from the published 11-class table by straight lines in sRGB."
+    },
+    "temp_nodata": {
+      "template": "drawn where the survey has no reading: above its first and below its last",
+      "text": "drawn where the survey has no reading: above its first and below its last"
+    },
+    "attribution": {
+      "authored": true,
+      "text": "This product includes color specifications and designs developed by Cynthia Brewer (http://colorbrewer.org/)."
+    },
+    "plain_brightness": {
+      "template": "Brightness dims these greys down to {g_floor:readout}x and brightens them up to {g_cap:readout}x.",
+      "text": "Brightness dims these greys down to 0.25x and brightens them up to 2.00x."
+    },
+    "plain": {
+      "template": "Drawn in greys, lit by the scene's lights to show the tube's form, while View is set to {plain_word}; the step between the two tube widths still marks the contact. The casing hoops are not drawn.",
+      "text": "Drawn in greys, lit by the scene's lights to show the tube's form, while View is set to Geometry; the step between the two tube widths still marks the contact. The casing hoops are not drawn."
+    },
+    "plain_shading": {
+      "template": "Shaded by the scene's lights, so the grey on screen is lighter or darker than this swatch.",
+      "text": "Shaded by the scene's lights, so the grey on screen is lighter or darker than this swatch."
+    },
+    "plain_widths": {
+      "template": "Tube width: basin fill, {width_basin_m} m across; granitoid, {width_granitoid_m} m across.",
+      "text": "Tube width: basin fill, 20 m across; granitoid, 32 m across."
+    },
+    "plain_casing": {
+      "template": "Cased hole over the whole tube, which ends at {cas_end_ft} ft below ground, above the deepest casing the record gives. {cas_source}, p{cas_page}: \"{cas_quote}\"",
+      "text": "Cased hole over the whole tube, which ends at 3213 ft below ground, above the deepest casing the record gives. The end-of-well report (GDR 1153), p4: \"Cemented in fiberoptic monitoring cable on outside of 5-1/2” casing to 3237’\""
+    },
+    "nodata": {
+      "authored": true,
+      "text": "grey: no gamma logged here"
+    }
+  },
+  "provenance": [
+    {
+      "input": "78-32 trajectory",
+      "provenance": "source-derived",
+      "source": {
+        "wellhead": "GDR 1358, Utah FORGE Well and Seismic Locations (GPS survey of the FORGE wells)",
+        "survey": "GDR 1153, 78-32 end-of-well report, appendix 8 (GRG survey). Used for its survey only; never for the wellhead (hard_rules)."
+      },
+      "acquisition": {
+        "method": "Minimum curvature through the survey stations, hung from the wellhead (ruling R7).",
+        "wellhead": "Wellhead from GDR 1358, row 78-32-WELL. Discrepancies, reported and not used: GDR 1268's final positions (ledger item 30) place it 1.21 m away.",
+        "stations": "20 survey stations, reproduced by minimum curvature, its azimuths read as zero, to within 0.01 ft of the position the survey prints at its last station.",
+        "north": "The survey gives inclinations and no azimuths, so the direction of the hole was not recorded: it is drawn as a vertical line below its wellhead (ruling R3), at the true vertical depths its inclinations give by minimum curvature.",
+        "depth_reference": "Measured depths are from ground level. A pick's depth below ground is feet below ground level, straight down (ruling D-1a); a depth along the hole, on a log's own depths or as a source publishes it is labelled where it is given. Unit picks below are given as each source publishes them, in its own reference.",
+        "drawn": "Drawn to the deepest survey station, 3207.2 ft below ground, straight below the wellhead.",
+        "above_first": "Nothing is surveyed above 300 ft; the hole is drawn vertical there.",
+        "ring": "At the deepest survey, 3207.2 ft below ground, the hole's bottom lies within 53.2 m horizontally of the line drawn, in a direction the record does not give; the ring, centred on the line, shows that reach."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": {
+              "minM": 3.96,
+              "maxM": 199.03
+            },
+            "renderedM": {
+              "minM": 1.0,
+              "maxM": 1.0
+            }
+          }
+        ],
+        "note": "Survey stations are 3.96 to 199.03 m apart along the hole. The path is computed at each station by minimum curvature and drawn as straight segments between points every 1 m.",
+        "note_template": "Survey stations are {spacing_min_m} to {spacing_max_m} m apart along the hole. The path is computed at each station by minimum curvature and drawn as straight segments between points every {posting_m} m."
+      }
+    },
+    {
+      "input": "78-32 gamma",
+      "provenance": "measured",
+      "source": {
+        "log": "GDR 1153, 78-32 CBL-VDL log, main pass"
+      },
+      "acquisition": {
+        "selection": "One plain total gamma curve per well (ruling R4).",
+        "curve": "Curve GR, logged 17-Apr-2019, chosen by the written selection rule: the first of GR, GR_EDTC, GR_STGC and HSGR the file carries, never HCGR.",
+        "coverage": "Gamma is drawn from 9.8 to 3207.2 ft below ground. The log continues 17 ft along the hole past the deepest survey station and is not drawn: there is no surveyed path to place it on. Elsewhere the tube is grey: no gamma logged here.",
+        "casing": "Grey hoops, 9.8 to 3207.2 ft below ground: gamma logged through steel casing, which reads low.",
+        "clipped": "0 per cent of the 1 m gamma stations read above 300 GAPI and are drawn at the top colour."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": 0.1524,
+            "renderedM": 1.0
+          }
+        ],
+        "note": "6440 samples every 0.1524 m along the hole, averaged within stations every 1 m and coloured between them.",
+        "note_template": "{gamma_samples} samples every {gamma_step_m} m along the hole, averaged within stations every {posting_m} m and coloured between them."
+      }
+    },
+    {
+      "input": "78-32 temperature",
+      "provenance": "measured",
+      "source": {
+        "log": "GDR 1326, UOFU_78-32_PT.las (Di Drill), logged 28 Jun 2021",
+        "colour ramp": "ColorBrewer's RdYlBu (Cynthia Brewer), reversed so blue is cool and red is hot. This product includes color specifications and designs developed by Cynthia Brewer (http://colorbrewer.org/)."
+      },
+      "acquisition": {
+        "selection": "One survey per well, ruled by James 2026-10-23 (ledger 270 N1); never a GTEM or CTEM curve (ledger 265 M3).",
+        "Survey": "From a Di Drill pressure and temperature log of 28 June 2021, its TEMP curve, measured from ground level.",
+        "Days since": "Run 831 days after the well last circulated, as GDR 1421 counts.",
+        "Days, by the drilling reports": "By daily report 14 it last circulated on 26 March 2019, 825 days before the survey.",
+        "Depths drawn": "Drawn from 12 to 3213 ft along the hole below ground, where the survey read; grey above and below, never extrapolated."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": 0.3048,
+            "renderedM": 1.0
+          }
+        ],
+        "note": "The survey reads every 1 ft; the tube is drawn at stations every 1 m, with the survey read at each.",
+        "note_template": "The survey reads every {t_step_ft} ft; the tube is drawn at stations every {posting_m} m, with the survey read at each."
+      }
+    },
+    {
+      "input": "78-32 lithology",
+      "provenance": "interpreted",
+      "source": {
+        "Contact picks from": "UGS lithologic log of 78-32 (GDR 1153); 78-32 end-of-well report (GDR 1153); Moore et al. 2020 (GDR 1146)",
+        "Units from": "UGS lithologic log of 78-32 (GDR 1153); 78-32 end-of-well report and its daily report of 2019-03-22 (GDR 1153)"
+      },
+      "acquisition": {
+        "Contact model": "Two units, basin fill over granitoid (ruling R2). A contact is a pick, not a measurement.",
+        "Contact picks": "Two units, basin fill over granitoid, from published picks (ruling R2). UGS lithologic log, p14: base of the last basin-fill sample (D3): 2590 ft as published, 2579.7 to 2585.4 ft below ground; UGS lithologic log, p14: top of the first granite sample: 2610 ft as published, 2599.6 to 2605.3 ft below ground; 78-32 end-of-well report, p4: 2615 ft as published, 2604.6 to 2610.3 ft below ground; Moore et al. 2020, p4: 2650 ft as published, 2639.5 to 2645.2 ft below ground.",
+        "Contact band": "Where the tube tapers, 2579.7 to 2645.2 ft below ground, the published contact depths disagree. The taper spans where the sources disagree, not a gradual contact.",
+        "Contact depth reference": "None of the four sources states its depth reference consistently (the end-of-well report says both ground level and a kelly bushing 5.70 ft above it), so each pick is carried both ways and the band holds the difference.",
+        "Units, as named": {
+          "lead": "Units as the sources name them, from text sources only. Each is quoted in the record. While View is set to Lithology each is drawn in its family's colour; otherwise none is drawn in the scene. Depths are as each source publishes them.",
+          "groups": [
+            {
+              "label": "UGS lithologic log:",
+              "rows": [
+                "5% rhyolite. 95%+ granite, 2610 to 2620 ft (p14)",
+                "Tr rhyolite. 100% granite, 2620 to 2630 ft (p14)",
+                "Granodiorite from 3070 ft (p16)",
+                "Diorite, 3100 to 3280 ft, to the log's last sample (p17)"
+              ]
+            }
+          ]
+        },
+        "Unit notes": "A drilling report gives \"Estimated top of granite @ 2700'\" (the end-of-well report's daily reports, p37; the daily report of 2019-03-22, p1). It is a driller's estimate while drilling, below the band, and does not set it (ruling Q8). The UGS log, p5, gives the surface casing depth as 716.47 ft and its \"true subsurface depth\" as 701.2 ft, a difference of 15.27 ft that fits neither reference, so the log's depths stay carried both ways (ruling Q3)."
+      }
+    }
+  ]
+}

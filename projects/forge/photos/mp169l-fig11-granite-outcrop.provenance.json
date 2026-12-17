@@ -1,0 +1,46 @@
+{
+  "_comment": "THE PROVENANCE OF A STEP'S PHOTO (milestone 6 turn 163 GW6, ledger 390 GV6; JAMES 2026-11-13 11:10: \"If photos are included with any reports for Utah FORGE consider them available for use\", \"with credit\"; 11:34 his picks; 11:36 \"Approve\" of the caption and credit). The block sits at the top level, not under a \"provenance\" key, which the bundle's card walk reads as a layer descriptor's (turn 161 NX3). Named in projects/forge/pages/terrain.json, so the page refuses to load the photo without it; the runtime never fetches it. THE SOURCE IMAGE is the PDF's own embedded JPEG, extracted by poppler's pdfimages -j (26.04.0) from the chapter's page by this turn, and byte-identical to the file chat handed over once that file's added C2PA content-credential segment (APP11, 5,771 B) is taken out (the turn's record, GX1). THE ONLY CHANGE is resizing, or none where the image is under 1600 px wide: no crop, no colour change (the source is untagged RGB, the PDF's DeviceRGB, and so are the copies). The chapter PDF and the extraction are kept in the gitignored bake/raw/_scratch/photos_163/ and the turn's scratchpad; neither is committed or served.",
+  "id": "mp169l-fig11-granite-outcrop",
+  "figure": "Figure 11",
+  "chapter": "Compilation of rock properties from FORGE well 58-32, Milford, Utah",
+  "authors": "Gwynn, M., Allis, R., Hardwick, C., Jones, C., Nielsen, P., and Hurlbut, W.",
+  "year": 2019,
+  "publication": "Utah Geological Survey Miscellaneous Publication 169-L",
+  "series": "Allis, R., and Moore, J.N., editors, 2019, Geothermal characteristics of the Roosevelt Hot Springs system and adjacent FORGE EGS site, Milford, Utah: Utah Geological Survey Miscellaneous Publication 169",
+  "doi": "10.34191/MP-169-L",
+  "source_page": "https://doi.org/10.34191/MP-169-L",
+  "pdf": {
+    "file": "mp-169-l.pdf",
+    "sha256": "19a280f0c19701d784548445d4790ca0fa7c0d312f490ed09b3fde8ce51e4481",
+    "page": 12,
+    "printed_page": "L10",
+    "image_index": 0
+  },
+  "use": "JAMES 2026-11-13 11:10: available for use with credit (photos included with reports for Utah FORGE)",
+  "changes": "resized",
+  "original": {
+    "width": 1864,
+    "height": 1398,
+    "bytes": 1193951,
+    "sha256": "dc65bf8e5469b3cc0332ec9fb40c03006a5cab6280cab90f539d68407ebaa02a",
+    "colour": "RGB, untagged (the PDF's DeviceRGB)"
+  },
+  "derived": [
+    {
+      "file": "mp169l-fig11-granite-outcrop-1600.jpg",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 1040754,
+      "sha256": "276b7f7822aeba0f5edf4d8481320d0112a8ac0f9983f4943ca00a1a6ce91141",
+      "how": "sips -Z 1600 -s format jpeg -s formatOptions 85 (macOS sips-316)"
+    },
+    {
+      "file": "mp169l-fig11-granite-outcrop-320.jpg",
+      "width": 320,
+      "height": 240,
+      "bytes": 42612,
+      "sha256": "cfdb9cbc9768c3e427155717f7a98cfcb24fe54f8e668ad57c0cfbf80af1029a",
+      "how": "sips -Z 320 -s format jpeg -s formatOptions 85 (macOS sips-316)"
+    }
+  ]
+}

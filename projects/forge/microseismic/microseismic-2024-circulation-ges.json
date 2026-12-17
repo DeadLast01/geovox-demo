@@ -1,0 +1,298 @@
+{
+  "_comment": "Baked by bake/bake_microseismic.py from projects/forge/microseismic.json and the files it pins. Do not edit.",
+  "type": "glyphs",
+  "id": "microseismic-2024-circulation-ges",
+  "name": "Microseismic events: August to October 2024 circulation of 16A(78)-32 and 16B(78)-32, GES (GDR 1746)",
+  "crs_note": "Positions computed at bake time in EPSG:26912 (NAD83 UTM Zone 12N) and shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -2972.2965030670166,
+      -2493.4187393188477,
+      -4140.824941635132
+    ],
+    "max": [
+      735.3035335540771,
+      1193.4851760864258,
+      -1.7850456237792969
+    ]
+  },
+  "shape": "sphere",
+  "records": {
+    "asset": "microseismic-2024-circulation-ges.f32",
+    "count": 10566,
+    "field_order": [
+      "x",
+      "y",
+      "z",
+      "radius",
+      "class",
+      "magnitude",
+      "row"
+    ],
+    "field_encoding": "float32le",
+    "bytes_per_record": 28,
+    "layout": "one record per event of this layer, in catalogue order; class indexes style.classes; magnitude recorded, drawn only as the radius; row the event's data row in its CSV, recorded and not drawn"
+  },
+  "style": {
+    "classes": {
+      "title": "By period of the circulation (one file each)",
+      "classes": [
+        {
+          "label": "Period 5 (8 to 14 August 2024)",
+          "colour": "#66c2a5"
+        },
+        {
+          "label": "Period 6 (14 to 16 August 2024)",
+          "colour": "#fc8d62"
+        },
+        {
+          "label": "Period 7 (16 to 23 August 2024)",
+          "colour": "#8da0cb"
+        },
+        {
+          "label": "Period 8 (23 to 30 August 2024)",
+          "colour": "#e78ac3"
+        },
+        {
+          "label": "Period 9 (30 August to 5 September 2024)",
+          "colour": "#a6d854"
+        },
+        {
+          "label": "Period 10 (5 to 22 September 2024)",
+          "colour": "#ffd92f"
+        },
+        {
+          "label": "Period 11 (22 September to 1 October 2024)",
+          "colour": "#e5c494"
+        }
+      ],
+      "notes": [
+        "Spheres sized by magnitude: radius 16 m at magnitude -1, 24 m at magnitude 0, 32 m at magnitude 1.",
+        "Coloured by ColorBrewer's Set2 (Cynthia Brewer), in period order: a new set, because no period is a stage of another catalogue's."
+      ]
+    }
+  },
+  "display_notes": [
+    "Data: Utah FORGE: GeoEnergie Suisse Microseismic Monitoring of 16A and 16B Circulation at Utah FORGE, August-September 2024, as the GDR page titles it, GDR 1746, CC BY 4.0, no DOI recorded in the repo; not named in the files (Geo-Energie Suisse (GES), as the GDR page's title names it). Code read the seven catalogue files and FileHeaders.csv; the title and the licence are the GDR page's, read by chat, not a repo file (ledger 317).",
+    "Under vertical exaggeration each sphere is stretched with the scene."
+  ],
+  "card_numbers": {
+    "period_medians_m": {
+      "5": {
+        "east": -1036.3,
+        "north": -853.4,
+        "depth": 3538.7
+      },
+      "6": {
+        "east": 786.4,
+        "north": -76.2,
+        "depth": 2485.6
+      },
+      "7": {
+        "east": 713.2,
+        "north": -701.0,
+        "depth": 2502.4
+      },
+      "8": {
+        "east": 728.5,
+        "north": -908.3,
+        "depth": 2447.5
+      },
+      "9": {
+        "east": 731.5,
+        "north": -954.0,
+        "depth": 2432.3
+      },
+      "10": {
+        "east": 780.3,
+        "north": -1200.9,
+        "depth": 2286.0
+      },
+      "11": {
+        "east": 871.7,
+        "north": -1441.7,
+        "depth": 1322.8
+      }
+    },
+    "western_cluster": {
+      "west_of_easting_m": 334400,
+      "west_of_wellhead_m": 241.2,
+      "by_period": {
+        "5": 1140,
+        "6": 7,
+        "7": 245,
+        "8": 311,
+        "9": 160,
+        "10": 56,
+        "11": 6
+      }
+    },
+    "events": 10566,
+    "rows": 11557,
+    "by_class": [
+      1522,
+      236,
+      1185,
+      2472,
+      2763,
+      2206,
+      182
+    ],
+    "tie": [
+      {
+        "class": "Period 5 (8 to 14 August 2024)",
+        "events": 1522,
+        "median_m": 2178.6,
+        "p10_m": 520.3,
+        "p90_m": 2848.2,
+        "to": "the nearer of Well 16A(78)-32 and Well 16B(78)-32"
+      },
+      {
+        "class": "Period 6 (14 to 16 August 2024)",
+        "events": 236,
+        "median_m": 436.1,
+        "p10_m": 207.7,
+        "p90_m": 711.0,
+        "to": "the nearer of Well 16A(78)-32 and Well 16B(78)-32"
+      },
+      {
+        "class": "Period 7 (16 to 23 August 2024)",
+        "events": 1185,
+        "median_m": 586.3,
+        "p10_m": 199.5,
+        "p90_m": 2597.9,
+        "to": "the nearer of Well 16A(78)-32 and Well 16B(78)-32"
+      },
+      {
+        "class": "Period 8 (23 to 30 August 2024)",
+        "events": 2472,
+        "median_m": 744.1,
+        "p10_m": 317.4,
+        "p90_m": 1994.2,
+        "to": "the nearer of Well 16A(78)-32 and Well 16B(78)-32"
+      },
+      {
+        "class": "Period 9 (30 August to 5 September 2024)",
+        "events": 2763,
+        "median_m": 783.9,
+        "p10_m": 378.4,
+        "p90_m": 1312.8,
+        "to": "the nearer of Well 16A(78)-32 and Well 16B(78)-32"
+      },
+      {
+        "class": "Period 10 (5 to 22 September 2024)",
+        "events": 2206,
+        "median_m": 1049.7,
+        "p10_m": 575.4,
+        "p90_m": 1496.9,
+        "to": "the nearer of Well 16A(78)-32 and Well 16B(78)-32"
+      },
+      {
+        "class": "Period 11 (22 September to 1 October 2024)",
+        "events": 182,
+        "median_m": 1647.9,
+        "p10_m": 858.4,
+        "p90_m": 1900.1,
+        "to": "the nearer of Well 16A(78)-32 and Well 16B(78)-32"
+      }
+    ],
+    "tie_median_m": 864.0,
+    "not_drawn_kind": {
+      "Location Unloc msmx, Status 1": 564,
+      "Location Boot msmx, Status 2": 27,
+      "Location Unloc Check, Status 5": 388,
+      "Location L2 Check, Status 4": 12
+    },
+    "outside": {},
+    "dropped": [],
+    "above_reference": [],
+    "origin_times": [
+      "2024-08-08 15:12:59.908",
+      "2024-10-02 01:52:37.294"
+    ],
+    "layer": {
+      "events": 10566,
+      "catalogue_classes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "by_class": [
+        1522,
+        236,
+        1185,
+        2472,
+        2763,
+        2206,
+        182
+      ]
+    },
+    "nn_m": [
+      3.0,
+      723.8
+    ],
+    "radius_m": [
+      16.0,
+      37.0
+    ]
+  },
+  "provenance": [
+    {
+      "input": "GES circulation catalogue",
+      "provenance": "source-derived",
+      "source": {
+        "title": "Utah FORGE: GeoEnergie Suisse Microseismic Monitoring of 16A and 16B Circulation at Utah FORGE, August-September 2024, as the GDR page titles it",
+        "authors": "not named in the files",
+        "organization": "Geo-Energie Suisse (GES), as the GDR page's title names it",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1746",
+        "access_path": "https://gdr.openei.org/submissions/1746",
+        "license": "CC BY 4.0",
+        "doi note": "no DOI recorded in the repo",
+        "data date": "the zip as served, last modified 20 June 2025 (the fetch record)",
+        "citation read": "Code read the seven catalogue files and FileHeaders.csv; the title and the licence are the GDR page's, read by chat, not a repo file (ledger 317)",
+        "paper": "none in the submission",
+        "file": "FORGE2024Circulation_GESCatalog.zip: seven Fervo...csv catalogue files and FileHeaders.csv",
+        "colour classes": "ColorBrewer's Set2, in period order (Cynthia Brewer). This product includes color specifications and designs developed by Cynthia Brewer (http://colorbrewer.org/)."
+      },
+      "acquisition": {
+        "what it is": "GES's catalogue of microseismic events during the circulation between 16A(78)-32 and 16B(78)-32, August to October 2024, one file per period.",
+        "instruments": "The headers file: magnitudes from the P or S waves at wells 56 and 78B.",
+        "events": "10,566 events drawn of the 11,557 rows in the seven files. Drawn: the rows with Location L2 msmx, Status 2, which the headers file calls “a visually checked L2 minimisation” and “a located microseismic event”. Not drawn: 564 with Location Unloc msmx, Status 1; 27 with Location Boot msmx, Status 2; 388 with Location Unloc Check, Status 5; 12 with Location L2 Check, Status 4. Origin times, UTC: 2024-08-08 15:12:59.908 to 2024-10-02 01:52:37.294. The headers file calls the times local: read as Mountain Daylight Time, UTC-6, an assumption for August to October 2024, as GDR 1674's local times fit UTC-6 against GDR 1622.",
+        "periods": "The Stage column holds one value per file, 5 to 11, which the headers file calls “The stimulation stage”; the files are weeks of the August to October 2024 circulation, not stimulation stages, so the legend calls them periods. By period: Period 5 (8 to 14 August 2024) 1,522; Period 6 (14 to 16 August 2024) 236; Period 7 (16 to 23 August 2024) 1,185; Period 8 (23 to 30 August 2024) 2,472; Period 9 (30 August to 5 September 2024) 2,763; Period 10 (5 to 22 September 2024) 2,206; Period 11 (22 September to 1 October 2024) 182. Coloured by ColorBrewer's Set2 (Cynthia Brewer) in period order, a new set: no period is a stimulation stage of GDR 1674's. For the main body (ledger 318 GN3): Spraker, Niemz and Pankow's abstract “Mapping Fracture Growth During the Utah Forge 2024 Extended Circulation” (Seismological Society of America; read by chat, not by Code) describes a “southward and upward microseismic cloud migration” after shut-in and “large planar fracture growth south of the wells”. Measured from the located rows: period 11's median lies 1,366 m south of period 6's and 1,163 m shallower. The abstract gives no distances, so the two agree in direction only. The western cluster: 1,925 of the 10,566 drawn events lie west of 334,400 mE in the scene's grid, 241 m west of Well 16A(78)-32's wellhead: period 5 1,140 (75%); period 6 7 (3%); period 7 245 (21%); period 8 311 (13%); period 9 160 (6%); period 10 56 (3%); period 11 6 (3%). Every period puts events there, period 5 most. It lies against the southward and upward migration the abstract describes, and no source explains it; it is drawn because it is in every period (ledger 319 HC3; item 290, 229).",
+        "frame": "X east and Y north in feet and Depth, “The true vertical depth beneath the origin”, in feet, “with respect to the local origin, ground level at the 16A wellhead”, the headers file says: placed from the scene's own 16A ground point, grid north and the international foot, as GDR 1674's catalogue in the same frame.",
+        "frame check": "The headers file names its files “FORGE16aApril24*.csv”, the April 2024 stimulation's, while these files are named Fervo and carry August to October 2024 dates; the frame is read as that file states it.",
+        "tie check": "Each event's distance to the nearest point of a well's whole drawn path, as the scene draws it, by class: Period 5 (8 to 14 August 2024), from the nearer of Well 16A(78)-32 and Well 16B(78)-32, median 2,178.6 m, 10th percentile 520.3 m, 90th 2,848.2 m (1,522 events); Period 6 (14 to 16 August 2024), from the nearer of Well 16A(78)-32 and Well 16B(78)-32, median 436.1 m, 10th percentile 207.7 m, 90th 711.0 m (236 events); Period 7 (16 to 23 August 2024), from the nearer of Well 16A(78)-32 and Well 16B(78)-32, median 586.3 m, 10th percentile 199.5 m, 90th 2,597.9 m (1,185 events); Period 8 (23 to 30 August 2024), from the nearer of Well 16A(78)-32 and Well 16B(78)-32, median 744.1 m, 10th percentile 317.4 m, 90th 1,994.2 m (2,472 events); Period 9 (30 August to 5 September 2024), from the nearer of Well 16A(78)-32 and Well 16B(78)-32, median 783.9 m, 10th percentile 378.4 m, 90th 1,312.8 m (2,763 events); Period 10 (5 to 22 September 2024), from the nearer of Well 16A(78)-32 and Well 16B(78)-32, median 1,049.7 m, 10th percentile 575.4 m, 90th 1,496.9 m (2,206 events); Period 11 (22 September to 1 October 2024), from the nearer of Well 16A(78)-32 and Well 16B(78)-32, median 1,647.9 m, 10th percentile 858.4 m, 90th 1,900.1 m (182 events). The whole layer lies a median 864.0 m from Well 16A(78)-32's drawn path. Each period is drawn whatever its distance from the wells (ledger 318 GN3, ledger 319 HC3): a weeks-long circulation is expected to grow away from them. Period 6 is the frame check: a median over 500 m from the nearer well would mean the frame is wrong, and the bake stops.",
+        "not shown": "Rows marked unlocated (Unloc msmx, Status 1) carry X, Y and Depth 0 and are not drawn; nor the automatic Boot msmx locations, nor the check shots (L2 Check, Unloc Check), though the headers file says “Only L2 reported here”. Error is 1000000 (“Not reported here”, the headers file says) or 0 in every drawn row: no error is drawn. PGV, P S/N, S S/N and Quality are not drawn.",
+        "magnitude": "MomMag, “Time domain magnitude. Here derived from the P or S waves at well 56 or 78B”, the headers file says: -0.69 to 1.62. 16 drawn events carry -20, read as not reported, and are drawn at the size of magnitude -1 and recorded with no magnitude. Sized within this layer only: not stated to be the scale of another catalogue's magnitude.",
+        "size": "Sphere radius 24 m plus 8 m per unit of magnitude (Geovox's rule, the same for every catalogue): 16.0 to 37.0 m here. A display size, not a source size."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": {
+              "minM": 3.0,
+              "maxM": 723.8
+            },
+            "renderedM": {
+              "minM": 3.0,
+              "maxM": 723.8
+            }
+          }
+        ],
+        "note": "An event has no posting: the figures are the distance from each event to its nearest distinct neighbour in this layer, 3.0 to 723.8 m, the same drawn as published, because every event is drawn at its own location. The files give each location to 10 ft (3.05 m), as GDR 1674's. A sphere's size is a display choice, not a resolution or a location error."
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "_comment": "THE PROVENANCE OF A STEP'S FIGURE (milestone 6 turn 238 AJL8, ledger 465 AJK9), in the pattern of Miller's Fig. 1 and Fig. 3 (turn 206 AFP5, ledger 433 AFN4): the block at the top level, not under a \"provenance\" key. Named in projects/forge/pages/seismic.json, on step 4.1.1, so the page refuses to load the figure without it; the runtime never fetches it. THE IMAGE is the PDF's own, extracted by that turn with pdfimages -all (poppler 26.04.0) from the page below, byte for byte; chat's PNG copy of the same panel in its figures folder decodes to the same pixels, largest difference 0 (the turn's record, AJM1). THE ONLY CHANGE is the thumbnail's resizing: the image is under 1,600 px wide and is served as the PDF holds it. Untagged RGB (the PDF's DeviceRGB). The PDF is kept, gitignored, at bake/raw/seismic/references/Miller_2019_GDR1141_reprocessing.pdf (docs/m6_turn176_fetch_seismic_references_manifest.json); neither it nor the extraction is committed or served.",
+  "id": "miller2019-fig8-il93-uninterpreted",
+  "figure": "Figure 8",
+  "caption": "Figure 8. Top: Uninterpreted estimated anisotropic prestack depth migration. Bottom: Interpreted version of the top. Yellow line indicates the author’s interpretation of the top of granite reflector. The horizontal amber line indicates the depth to top-of-granite at test well 58-32. This depth corresponds well with the depth of granite from logs and cuttings in well 58-32. The location of test well 58-32 is shown in blue.",
+  "paper": "2018-2019 reprocessing of the 2D and 3D multichannel seismic surveys at the FORGE Utah EGS Laboratory",
+  "authors": "Miller, J.J.",
+  "year": 2019,
+  "citation": "Miller, J.J., 2019, 2018-2019 reprocessing of the 2D and 3D multichannel seismic surveys at the FORGE Utah EGS Laboratory (GDR 1141)",
+  "_citation_comment": "As projects/forge/project.json holds it (the GDR 1141 tags of sources[seismic_sections] and sources[seismic_lines_2d], \"report\"); the PDF's own title page reads the same title, by John J. Miller.",
+  "submission": "GDR 1141, 2018-19 Reflection Processing (Utah FORGE), to which the report is attached",
+  "doi": "10.15121/1542059",
+  "source_page": "https://doi.org/10.15121/1542059",
+  "licence": "Creative Commons Attribution 4.0 (CC BY 4.0), as the submission",
+  "_licence_comment": "As the repo records GDR 1141's: projects/forge/project.json's five GDR 1141 tags, \"DOI 10.15121/1542059; CC BY 4.0\"; ledger 124 (chat's finding, GDR 1141 \"published ... under CC BY 4.0\") and ledger 130 (cards citing GDR 1141 cite \"CC BY 4.0 with DOI 10.15121/1542059\"). The report is attached to the submission (page 4's _source_comment).",
+  "pdf": {
+    "file": "Miller_2019_GDR1141_reprocessing.pdf",
+    "sha256": "341efc7ab8752b98ae0d866ca9c44b3fe7b41424c59a6aa950ed21af2ef816da",
+    "bytes": 4789784,
+    "page": 16,
+    "image_index": 0,
+    "_image_index_comment": "The page's first image, the figure's top panel (uninterpreted), as pdfimages -all -f 16 -l 16 writes it (p16-000); pdfimages -list numbers it 11 in the whole file."
+  },
+  "use": "JAMES 2026-11-13: photos in any Utah FORGE report may be used, with credit; JAMES 2026-11-26 16:19: \"you can include the figures in the description as well\" (as ledger 465 AJK5 and AJK9 give them)",
+  "changes": "none to the image; the thumbnail is resized",
+  "original": {
+    "width": 1000,
+    "height": 550,
+    "bytes": 105376,
+    "sha256": "f3bbde525f374143c47f52cc40b4616c140673daf02e807bb9155c8d444ab4c6",
+    "encoding": "the PDF's own embedded JPEG (DCT) stream, as pdfimages -all (poppler 26.04.0) writes it, byte for byte",
+    "colour": "RGB, untagged (the PDF's DeviceRGB)"
+  },
+  "derived": [
+    {
+      "file": "miller2019-fig8-il93-uninterpreted-1000.jpg",
+      "width": 1000,
+      "height": 550,
+      "bytes": 105376,
+      "sha256": "f3bbde525f374143c47f52cc40b4616c140673daf02e807bb9155c8d444ab4c6",
+      "how": "the original, byte for byte"
+    },
+    {
+      "file": "miller2019-fig8-il93-uninterpreted-320.jpg",
+      "width": 320,
+      "height": 176,
+      "bytes": 31081,
+      "sha256": "59ac6f8d838d34f225fcdad9ef9080eadc676f30d862377c9e9cbe4d08a89e6e",
+      "how": "sips -Z 320 -s format jpeg -s formatOptions 85 (macOS sips-316)"
+    }
+  ]
+}

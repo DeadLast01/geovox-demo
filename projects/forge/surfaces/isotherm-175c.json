@@ -1,0 +1,158 @@
+{
+  "_comment": "Baked by bake/bake_surfaces.py from projects/forge/surfaces.json and the files it pins. Do not edit.",
+  "type": "triangulated-surface",
+  "id": "isotherm-175c",
+  "name": "175°C isotherm (347°F)",
+  "crs_note": "Vertices given by the source in NAD83 UTM zone 12N and NAVD 88 metres, the scene's own EPSG:26912 (NAD83 UTM Zone 12N) and vertical datum, shifted to scene-local metres from the origin below at bake time. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -5784.990234375,
+      -9166.875,
+      -4290.77001953125
+    ],
+    "max": [
+      8437.9091796875,
+      6535.0732421875,
+      214.73623657226562
+    ]
+  },
+  "positions": {
+    "asset": "isotherm-175c.f32",
+    "count": 8376,
+    "encoding": "float32le",
+    "layout": "x, y, z per vertex, every source row in source order, used by a triangle or not; then the 1,056 points where the ground rule cuts a triangle"
+  },
+  "triangles": {
+    "asset": "isotherm-175c.u32",
+    "count": 13151,
+    "encoding": "uint32le",
+    "layout": "three vertex indices per triangle drawn"
+  },
+  "style": {
+    "colour": "#f7824d",
+    "opacity": 1,
+    "see_through": "blended"
+  },
+  "display_notes": [
+    "Data: Utah FORGE: Earth Model Mesh Data for Selected Surfaces, GDR 1107, DOI 10.15121/1495398, CC BY 4.0; Robert Podgorney (Idaho National Laboratory)."
+  ],
+  "card_numbers": {
+    "vertices": 7320,
+    "ground_depth_m": 10,
+    "land_check": {
+      "points": 413250,
+      "median_m": -0.18,
+      "p25_m": -1.91,
+      "p75_m": 0.9,
+      "p1_m": -9.92,
+      "p99_m": 8.76,
+      "percentiles": [
+        1,
+        99
+      ]
+    },
+    "source_top_m": 2245.7,
+    "max_edge_m": 1325.199,
+    "nn_max_m": 662.6,
+    "nn_median_m": 33.6,
+    "nn_min_m": 0.01,
+    "repeats_left_out": 2,
+    "triangles_total": 14511,
+    "triangles_drawn": 13151,
+    "not_drawn_edge": 36,
+    "not_drawn_edge_concave": 24,
+    "not_drawn_edge_inside": 12,
+    "kept_whole": 11964,
+    "cut_by_ground": 1056,
+    "not_drawn_ground": 1455,
+    "cut_points": 1056,
+    "well_check": [
+      {
+        "well": "58-32",
+        "name": "Well 58-32",
+        "reached": true,
+        "depth_m": 1954.4,
+        "elevation_m": -267.4,
+        "difference_m": -66.9
+      },
+      {
+        "well": "16A-78-32",
+        "name": "Well 16A(78)-32",
+        "reached": true,
+        "depth_m": 2041.4,
+        "elevation_m": -374.6,
+        "difference_m": 86.5
+      },
+      {
+        "well": "56-32",
+        "name": "Well 56-32",
+        "reached": true,
+        "depth_m": 1940.4,
+        "elevation_m": -277.5,
+        "difference_m": 65.4
+      },
+      {
+        "well": "78-32",
+        "name": "Well 78-32",
+        "reached": false,
+        "max_f": 223.2,
+        "deepest_m": 979.3
+      },
+      {
+        "well": "78B-32",
+        "name": "Well 78B-32",
+        "reached": true,
+        "depth_m": 1885.7,
+        "elevation_m": -179.7,
+        "difference_m": -34.8
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "input": "175 °C isotherm",
+      "provenance": "interpolated",
+      "source": {
+        "title": "Utah FORGE: Earth Model Mesh Data for Selected Surfaces",
+        "authors": "Robert Podgorney",
+        "organization": "Idaho National Laboratory",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1107",
+        "data date": "7 December 2018, updated 12 March 2020",
+        "doi": "10.15121/1495398",
+        "license": "CC BY 4.0",
+        "file": "175C_vertices.csv, vertices x, y, z, in NAD83 UTM zone 12N and NAVD 88 metres"
+      },
+      "acquisition": {
+        "what it is": "Vertices for meshed or interpolated surfaces used in the Phase 2B earth model (the submission's own description).",
+        "triangles": "GDR 1107 publishes vertices only; the triangles are Geovox's, a Delaunay triangulation in map view, 14,511 of them. A triangle with an edge longer than 1,325 m, twice the largest distance from any vertex to its nearest (662.6 m), is not drawn: 36 are not, 24 spanning a concave edge of the surface rather than the surface, and 12 inside it, where the source's vertices lie further apart than that, so the surface has holes there. 13,151 triangles are drawn. All 7,320 of the source's vertices ship at float32 (2 lie within a millimetre of another and are not triangulated); 1,056 more are Geovox's, where the ground rule cuts a triangle.",
+        "not drawn": "No corner of a drawn triangle lies less than 10 m below the scene's ground: the land check's 1st to 99th percentiles, rounded out to the whole metre. Closer than that, the model's surface could lie on either side of the scene's ground. A triangle with corners on both sides of that line is cut on it, at points found on its edges against the ground's own facets, and only the part below is drawn, so the surface's edge follows the line. 1,056 triangles are cut and 1,455 lie wholly above the line and are not drawn: around where the isotherm reaches the ground, and where the model carries it above the ground.",
+        "land check": "GDR 1107's land surface (413,250 points about 25 m apart, made from a 10 m DEM, in NAVD 88 as the scene's terrain is) against the scene's terrain beneath each point: median -0.18 m; half the points within -1.91 to +0.90 m; 98% within -9.92 to +8.76 m. A datum check: the two agree.",
+        "well check": "The drawn isotherm against each well's temperature log that reaches 347°F (175°C), at the first depth along the hole where it does, in metres, positive where the model's isotherm is shallower than the log: Well 58-32 -66.9 m at 1,954.4 m; Well 16A(78)-32 +86.5 m at 2,041.4 m; Well 56-32 +65.4 m at 1,940.4 m; Well 78B-32 -34.8 m at 1,885.7 m. Not reached by Well 78-32 (hottest 223.2°F).",
+        "colour": "Drawn in #f7824d, the wells' Temperature colour at 347°F (175°C), so it agrees with their Temperature view; lit by the scene's lights, so it reads lighter or darker than that."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": {
+              "minM": 0.01,
+              "maxM": 662.6
+            },
+            "renderedM": {
+              "minM": 0.01,
+              "maxM": 662.6
+            }
+          }
+        ],
+        "note": "A triangulated surface has no posting: the figures are the distance from each source vertex to its nearest, 0.01 to 662.6 m (median 33.6 m), the same drawn as published, because every source vertex is drawn where its triangles are. The cut points on the edge the ground rule makes are Geovox's and add no detail. The mesh is finest where the model was refined and coarse elsewhere; the triangles between vertices are flat and are Geovox's."
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "_comment": "MILESTONE 6 TURN 238 AJL7 (ledger 465 AJK8; JAMES 2026-11-26 16:19 to 16:24): AUTHORED, NOT BAKED (the brief allows no bake but the traced pick's, which stopped: the record, AJL7 (a)). WHERE THE TOP-OF-GRANITE SURFACE (top-granitoid, GDR 1107) CROSSES THE DEPTH SLICE AT POSITION 215, \"725 m above sea level\", z -959.77 (quadAt: 117.73 less 215.5 of 1,001 of the volume's 5,005 m), inside the slice's four corners as quadAt places them; computed as the crossline pick is. Its colour the median of the figure's own yellow pixels in Miller, 2019, Fig. 8 (the interpreted panel, the PDF's image), as the brief asks (\"in Miller's yellow\"; \"as Miller draws it\"). Width 3 at a pixel ratio of 2, 1.5 CSS px, whole device pixels at any ratio (the map lines' rule, turn 233); pulled 3 px toward the camera so it draws over its slice; on_ground false: its alpha is the scene's fade alone. ITS WORDS: its name is composed of AJK9's approved words alone (the brief names none; the turn's menu asks for one); its card note AJK9's; its provenance block is top-granitoid's (its source and resolution), copied verbatim; no acquisition sentence. SINCE ITS SECOND FORM (the same turn, AJL7, after the bundle refused the first): every file it reads it names under an \"asset\" key, as every descriptor names its binaries (bake/build_bundle.py follows them by that key; only types James has ruled asset-free may name none). The surface's two files in its own descriptor's form, positions and triangles each with its asset and count. SINCE MILESTONE 6 TURN 247 AKG2a (ledger 472 AKF8; JAMES 2026-11-27 13:32, the picks \"hard to see\"): all three picks drawn alike, a brighter, purer yellow #ffe600 (was #e5e279, the figure's own yellow's median) at width 6 at a pixel ratio of 2, 3 CSS px (was 3, 1.5 CSS px), with an edge (style.edge) of #0a0a0a, the panel's near black, 2 device px at a ratio of 2, 1 CSS px, each side, so the line holds against light and dark seismic alike. Drawn in front of its slice as before: pulled toward the camera from either side, depth-tested, after the slices and before the faded ground's depth (src/layers/mapLine, its header).",
+  "type": "map-line",
+  "id": "pick-depth-top-of-granite",
+  "name": "Top of granite, depth slice",
+  "bbox": {
+    "min": [
+      -2663.222,
+      -2365.127,
+      -959.77
+    ],
+    "max": [
+      2735.15,
+      1976.806,
+      -959.77
+    ]
+  },
+  "line": {
+    "crossing": {
+      "surface": {
+        "positions": {
+          "asset": "../surfaces/top-granitoid.f32",
+          "count": 103455
+        },
+        "triangles": {
+          "asset": "../surfaces/top-granitoid.u32",
+          "count": 122196
+        }
+      },
+      "plane": {
+        "level": {
+          "z": -959.77,
+          "corners": [
+            [
+              -2663.222,
+              -2272.44
+            ],
+            [
+              -2589.036,
+              1976.806
+            ],
+            [
+              2735.15,
+              1884.119
+            ],
+            [
+              2660.964,
+              -2365.127
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "style": {
+    "colour": "#ffe600",
+    "width_px": 6,
+    "pull_px": 3,
+    "on_ground": false,
+    "edge": {
+      "colour": "#0a0a0a",
+      "width_px": 2
+    }
+  },
+  "notes": [
+    "Top of granite where the top-of-granite surface crosses this slice."
+  ],
+  "provenance": [
+    {
+      "input": "top of granitoid",
+      "provenance": "interpreted",
+      "source": {
+        "title": "Utah FORGE: Earth Model Mesh Data for Selected Surfaces",
+        "authors": "Robert Podgorney",
+        "organization": "Idaho National Laboratory",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1107",
+        "data date": "7 December 2018, updated 12 March 2020",
+        "doi": "10.15121/1495398",
+        "license": "CC BY 4.0",
+        "file": "top_granitoid_vertices.csv, vertices x, y, z, in NAD83 UTM zone 12N and NAVD 88 metres"
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 50.0,
+            "renderedM": 50.0
+          }
+        ],
+        "note": "The source's grid is 50 m and every node is a vertex: nothing is resampled. The triangles between nodes are flat, so detail finer than the grid is not there to see."
+      }
+    }
+  ]
+}

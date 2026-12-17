@@ -1,0 +1,474 @@
+{
+  "type": "mt",
+  "id": "mt",
+  "name": "MT: 3D resistivity volume",
+  "crs_note": "Scene-local metres, translated from the scene origin. Horizontal frame is NAD83 UTM Zone 12N (EPSG 26912); this asset is a shift into local metres, not a reprojection. Metadata below is for display and audit only, never runtime maths.",
+  "source_archive": {
+    "submission": "GDR 1255",
+    "file": "FRG200614_mdl17_MT_corners.zip",
+    "sha256": "ea9e0eb146c00824813dd6b0949d6af7605230bc38aec1a99ff38e4e52da2c12",
+    "member": "FRG200614_Mdl17_Mesh/FRG200614_mdl17_cellcorners.dat",
+    "note": "Provenance chain: this asset was baked from the archive named here, identity fixed by SHA-256 of the raw zip."
+  },
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "geometry": {
+    "asset": "mt.f32",
+    "primitive": "hexahedron",
+    "encoding": "float32le corners+scalars, then uint16le indices",
+    "cell_count": 530903,
+    "bytes_per_cell": 110,
+    "floats_per_cell": 26,
+    "corner_order": [
+      "p000",
+      "p100",
+      "p110",
+      "p010",
+      "p001",
+      "p101",
+      "p111",
+      "p011"
+    ],
+    "corner_components": [
+      "x",
+      "y",
+      "z"
+    ],
+    "units": "scene-local metres",
+    "scalar_order": [
+      "resistivity",
+      "station_distance_m"
+    ],
+    "index_order": [
+      "ix",
+      "iy",
+      "iz"
+    ],
+    "index_encoding": "uint16le",
+    "byte_layout": "Contiguous cell records, no header and no padding. Each cell is 110 bytes. First 26 little-endian float32: 8 corners of 3 components (x, y, z) in scene-local metres, corners ordered p000, p100, p110, p010, p001, p101, p111, p011, then the scalars named in scalar_order. Then 3 little-endian uint16 (6 bytes): the mesh indices ix, iy, iz, carried because the mesh lattice sits about 20 degrees off north and slicing must work in index space. File length is cell_count * 110 bytes.",
+    "cell_order": "iz ascending, then iy, then ix",
+    "resistivity_units": "ohm-m",
+    "resistivity_nodata": "NaN",
+    "resistivity_nodata_count": 55,
+    "resistivity_range_ohmm": [
+      0.001,
+      31622.8
+    ],
+    "resistivity_at_range_min_count": 74,
+    "resistivity_at_range_max_count": 1451
+  },
+  "clip": {
+    "max_iz": 29,
+    "kept_iz": [
+      1,
+      29
+    ],
+    "cells_per_layer": {
+      "1": 18307,
+      "2": 18307,
+      "3": 18307,
+      "4": 18307,
+      "5": 18307,
+      "6": 18307,
+      "7": 18307,
+      "8": 18307,
+      "9": 18307,
+      "10": 18307,
+      "11": 18307,
+      "12": 18307,
+      "13": 18307,
+      "14": 18307,
+      "15": 18307,
+      "16": 18307,
+      "17": 18307,
+      "18": 18307,
+      "19": 18307,
+      "20": 18307,
+      "21": 18307,
+      "22": 18307,
+      "23": 18307,
+      "24": 18307,
+      "25": 18307,
+      "26": 18307,
+      "27": 18307,
+      "28": 18307,
+      "29": 18307
+    },
+    "horizontal_frame": {
+      "source": "sources[mt_resistivity].clip.display_bounds",
+      "min_easting": 315141.0,
+      "max_easting": 382471.0,
+      "min_northing": 4242060.0,
+      "max_northing": 4300682.0
+    },
+    "note": "Vertical clip to iz <= max_iz (from project.json); horizontal clip to the frame reported above, keeping only cells whose eight corners all fall inside it. Cells straddling that edge are dropped whole, never trimmed, so every cell here is a complete source cell and the volume does not extend beyond the frame. Deeper smoothed layers and boundary padding are dropped. See docs/OPEN_ITEMS.md items 10 and 12."
+  },
+  "bbox": {
+    "min": [
+      -20309.99,
+      -20972.91,
+      -7050.77
+    ],
+    "max": [
+      47010.01,
+      37641.09,
+      1891.23
+    ]
+  },
+  "constraint": {
+    "_comment": "How far each cell is from the survey, and the distance the client set as the line. This block is what the runtime reads to fade and to hide; card_figures below is what the bundle check re-derives. Neither is a resolution claim: distance to a station is a proxy, and what an inversion resolves depends on the data errors, the regularisation and the model covariance, none of which are published with this model.",
+    "scalar": "station_distance_m",
+    "measure": "horizontal distance in scene-local metres from the cell centroid to the nearest station in the survey archive named below",
+    "threshold_m": 2000.0,
+    "threshold_authority": "client-set; authored at sources[mt_resistivity].clip.constraint_threshold_m",
+    "stations": {
+      "archive": "FORGE_MT_190812_EDIs.zip",
+      "count": 122,
+      "note": "Every station in the archive, including the ones outside the frame. Stations from earlier surveys that fed the same inversion are not published with this model and are not in this distance."
+    }
+  },
+  "card_figures": {
+    "_comment": "EVERY FIGURE THE CARD SHOWS, computed by this bake from the asset beside it. Nothing here is authored. bake/card_figures.py re-derives these from the binary and refuses a bundle whose card disagrees with them or whose note carries a number none of them accounts for.",
+    "computed_by": "bake/parse_mt_corners.py",
+    "cell_count": 530903,
+    "lateral_cell_m": {
+      "minM": 11.7,
+      "maxM": 4801.49
+    },
+    "vertical_cell_m": {
+      "minM": 12.0,
+      "maxM": 1168.0
+    },
+    "resistivity_nodata_count": 55,
+    "resistivity_min_ohmm": 0.001,
+    "resistivity_max_ohmm": 31622.8,
+    "resistivity_at_min_count": 74,
+    "resistivity_at_max_count": 1451,
+    "total_volume_km3": 25368.5,
+    "ramp_domain_ohmm": {
+      "minM": 1,
+      "maxM": 3162
+    },
+    "ramp_clamped_below_count": 14055,
+    "ramp_clamped_above_count": 28377,
+    "lateral_criterion_m": 800.0,
+    "cells_breaching_lateral_criterion": 120959,
+    "fraction_breaching_lateral_criterion": 0.227836,
+    "volume_fraction_breaching_lateral_criterion": 0.531761,
+    "constraint_threshold_m": 2000.0,
+    "station_count": 122,
+    "station_count_dense": 75,
+    "station_count_regional": 47,
+    "station_block_dense": "MilfordForge",
+    "station_block_regional": "Wannamaker",
+    "station_spacing_m": {
+      "minM": 1118.0,
+      "maxM": 3224.98
+    },
+    "largest_station_gap_m": 13207.27,
+    "station_distance_m": {
+      "minM": 7.72,
+      "medianM": 4916.42,
+      "maxM": 26501.05
+    },
+    "cells_within_threshold": 157180,
+    "cells_beyond_threshold": 373723,
+    "fraction_within_threshold": 0.296062,
+    "volume_fraction_within_threshold": 0.158986,
+    "surface_step_decades": 0.2,
+    "surface_level_count": 19,
+    "surface_levels_log10": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.2,
+      2.4,
+      2.6,
+      2.8,
+      3.0,
+      3.2,
+      3.4,
+      3.499962
+    ],
+    "surface_triangles": [
+      55086,
+      79866,
+      106941,
+      133628,
+      158095,
+      179062,
+      196732,
+      204630,
+      204420,
+      206482,
+      202619,
+      196462,
+      179939,
+      153914,
+      124047,
+      94636,
+      69570,
+      45803,
+      36645
+    ],
+    "surface_vertices": [
+      28700,
+      41487,
+      55394,
+      69089,
+      81743,
+      92624,
+      101758,
+      105787,
+      105770,
+      106859,
+      104572,
+      101104,
+      92470,
+      79146,
+      63859,
+      48750,
+      35836,
+      23675,
+      18973
+    ],
+    "surface_stop_short_m": 2400.75,
+    "surface_quantisation_m": 0.69,
+    "surface_asset_sha256": "4bb1f03c04a77b9984b8f1e12c34206095bb0e1b166e9c3e03cdd6242b4ec10b"
+  },
+  "ramp": {
+    "_comment": "The scalar half of the colour ramp, authored here because a resistivity domain is a site-specific value and hard rule 5 keeps those out of src/. Copied through to mt.json unchanged by bake/parse_mt_corners.py, which constructs none of it. THE COLOURS ARE NOT HERE. They are named ramps in projects/forge/environment.json, because viridis is viridis at any site and which ramp a scene uses is a presentation choice; what stays here is only what bake/card_figures.py counts clamped cells against. Domain derived from the baked binary, see docs/turn_mt_resistivity_ramp.md.",
+    "transform": "log10",
+    "_domain_ohmm_comment": "TIGHTENED FROM 0.1 TO 10000 ON 2026-09-01, ruled by James, ledger item 71. The old domain spread the ramp over 5.00 decades while the middle half of the volume, p25 to p75, occupies 15.2 to 411 ohm-m, which is 1.43 decades: half of every cell on screen was drawn from 28.7 per cent of the ramp, and that is the weak contrast observed at the turn 7 eye check. The new domain is the 5th to 95th percentile span of the shipped bytes, rounded outwards to whole half decades, 10^0 to 10^3.5. The middle half now spans 40.9 per cent of the ramp. THE COST IS DISCLOSED AND IS THE POINT OF STATING IT HERE: 13609 cells, 2.70 per cent, fall below the domain and 27692, 5.48 per cent, rise above it, against 1923 and 10088 before. Those cells are drawn at an end colour and carry no reading beyond being outside the domain, which is what the card says and what bake/card_figures.py counts. Measured by bake/analysis/mt_resistivity_distribution.py; the alternatives considered and rejected were 0.3 to 10000 (too little contrast gained, 31.7 per cent) and 3 to 1000 (22.42 per cent of cells clamped, too much hidden for a specialist audience). THIS IS THE COLOUR MAPPING DOMAIN AND NOT THE FILTER RANGE: the range filter and the legend both run over the MEASURED range, 0.001 to 31622.8, which this does not touch.",
+    "domain_ohmm": [
+      1,
+      3162
+    ],
+    "clamp": true,
+    "_stops_removed_comment": "stops, nodata_colour and stops_note were removed on 2026-09-01, closing ledger item 67. They stopped being read on 2026-08-31, when the colours moved to environment.json as named ramps, and they were left in place that turn only because deleting them from mt.json meant a re-bake the turn was forbidden to run. What stays here is what a card figure is computed against: transform, domain_ohmm and clamp. The viridis stops themselves were not deleted, they were MOVED; they are at colourRamp.ramps.viridis in projects/forge/environment.json, with the perceptual argument that used to be in stops_note. Editing a colour here would have changed nothing on screen, which is the confusion this removal ends.",
+    "_clamped_counts_comment": "The clamped counts were authored here until 2026-08-31 and were stale by 1074 and 2157 cells against the frame actually shipped. They are now computed by the bake into card_figures and copied onto the ramp from there.",
+    "clamped_below_count": 14055,
+    "clamped_above_count": 28377
+  },
+  "provenance": [
+    {
+      "_comment": "AUTHORED HERE: the provenance value, the source citation, the axis names and the note's WORDING. COMPUTED BY THE BAKE: every figure. Until 2026-08-31 the figures were authored here too, and twice they went stale when the frame moved without anyone re-measuring them, which is ledger item 62 and the hard rule 3 defect found by milestone 6 turn 3. A figure a person types is a figure that can rot; a figure the bake computes from the asset cannot. bake/card_figures.py refuses a bundle whose card disagrees with the asset's own metadata, so this arrangement is enforced rather than merely intended.",
+      "input": "mt",
+      "provenance": "interpolated",
+      "source": {
+        "title": "Utah FORGE: 3D magnetotelluric resistivity model, model 17",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1255",
+        "doi": "10.15121/1776598",
+        "license": "CC-BY 4.0"
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": {
+              "minM": 1118.0,
+              "maxM": 3224.98
+            },
+            "renderedM": {
+              "minM": 11.7,
+              "maxM": 4801.49
+            }
+          },
+          {
+            "axis": "vertical",
+            "sourceM": "no-source-analogue",
+            "renderedM": {
+              "minM": 12.0,
+              "maxM": 1168.0
+            }
+          }
+        ],
+        "note": "Resistivity is a 3D inverse-model product, tagged interpolated rather than measured, and every figure in this note is computed by the bake from the asset it describes. WHAT THE SURVEY CONSTRAINS, AND WHERE. Each cell carries the horizontal distance from its centre to the nearest MT station, computed from the 122 stations of this survey. Those distances run from 7.72 m to 26501.05 m, a median of 4916.42 m. The client set a constraint distance of 2000 m: 157180 cells are within it and 373723 are beyond it, which is 29.61 per cent of cells and 15.90 per cent of the volume within it. Cells beyond it are drawn faded and can be hidden from the scene controls. THE DISTANCE IS A PROXY AND NOT A RESOLUTION TEST: what an inversion resolves depends on the data errors, the regularisation and the model covariance, none of which are published with this model, and the threshold is a disclosure decision rather than a measurement. PRIOR SURVEYS ARE NOT IN THE DISTANCE. This model's mesh was built for a combined dataset that reaches east of this survey, and those earlier station positions are not published with it, so the distance overstates how far the eastern part of this volume is from data and does not overstate it in the north and west. STATION SPACING IS STATED PER BLOCK AND NOT AS ONE FIGURE. The survey is two surveys: the dense MilfordForge block of 75 stations sits a median 1118 m apart and the 47 regional Wannamaker stations a median 3224.98 m, and the largest gap between neighbouring stations anywhere in the survey is 13207.27 m. The source figure above is those two medians and is not an average of them. LATERAL CELL SIZE IS NOT UNIFORM: it spans 11.7 to 4801.49 m across the volume. Vertical cell thickness spans 12 to 1168 m and is not monotonic with depth, so the thinnest cell is not the shallowest. Neither may be shown as a single size. THE FRAME REACHES BEYOND THE MODEL'S FINE INTERIOR. The frame was derived as the axis-aligned bounding box of every mesh cell whose lattice edges are at most 800 m, and because the mesh is rotated and the frame is not, the frame's corners reach past that interior: 120959 cells, 22.78 per cent of cells and 53.18 per cent of the volume, have a lattice edge longer than that criterion. They are drawn and disclosed rather than cropped. That cell size is a property of the inversion mesh rather than of data density, and this descriptor cannot establish whether resistivity is better resolved where the cells are finer. The render draws one point at each cell centre. Point size is fixed by the smallest cell in the volume and carries no information about cell size, with one stated exception: while the scene is marking the edge of what is shown, the cells at that edge are drawn larger than that fixed size, and the layer card says so for as long as it is on. Colour encodes resistivity on a log10 scale over the authored domain of 1 to 3162 ohm-m, and values outside it are clamped to the ends of the ramp; a clamped cell is drawn at the end colour and carries no reading beyond being outside the domain. 55 cells carry no resistivity and take the sentinel colour, which is outside the ramp gamut and encodes no value: they are DRAWN, not skipped, so an absence is visible rather than silently missing. THE SOURCE MODEL HAS ITS OWN BOUNDS AND CELLS SIT ON BOTH OF THEM. Resistivity in this volume runs from 0.001 to 31622.8 ohm-m. 74 cells hold exactly the low bound and 1451 hold exactly the high one. A pile of cells on a bound is the inversion reporting that it reached its own limit there rather than a resistivity it resolved, so those cells carry no reading beyond being at the limit. That is a property of the model as it was delivered and is a different thing from the ramp clamp above, which is a display choice made here. The ground under this volume is two tiers at two source resolutions, disclosed separately on the ground card.",
+        "note_template": "Resistivity is a 3D inverse-model product, tagged interpolated rather than measured, and every figure in this note is computed by the bake from the asset it describes. WHAT THE SURVEY CONSTRAINS, AND WHERE. Each cell carries the horizontal distance from its centre to the nearest MT station, computed from the {station_count} stations of this survey. Those distances run from {station_distance_m.minM} m to {station_distance_m.maxM} m, a median of {station_distance_m.medianM} m. The client set a constraint distance of {constraint_threshold_m} m: {cells_within_threshold} cells are within it and {cells_beyond_threshold} are beyond it, which is {fraction_within_threshold:pct} per cent of cells and {volume_fraction_within_threshold:pct} per cent of the volume within it. Cells beyond it are drawn faded and can be hidden from the scene controls. THE DISTANCE IS A PROXY AND NOT A RESOLUTION TEST: what an inversion resolves depends on the data errors, the regularisation and the model covariance, none of which are published with this model, and the threshold is a disclosure decision rather than a measurement. PRIOR SURVEYS ARE NOT IN THE DISTANCE. This model's mesh was built for a combined dataset that reaches east of this survey, and those earlier station positions are not published with it, so the distance overstates how far the eastern part of this volume is from data and does not overstate it in the north and west. STATION SPACING IS STATED PER BLOCK AND NOT AS ONE FIGURE. The survey is two surveys: the dense {station_block_dense} block of {station_count_dense} stations sits a median {station_spacing_m.minM} m apart and the {station_count_regional} regional {station_block_regional} stations a median {station_spacing_m.maxM} m, and the largest gap between neighbouring stations anywhere in the survey is {largest_station_gap_m} m. The source figure above is those two medians and is not an average of them. LATERAL CELL SIZE IS NOT UNIFORM: it spans {lateral_cell_m.minM} to {lateral_cell_m.maxM} m across the volume. Vertical cell thickness spans {vertical_cell_m.minM} to {vertical_cell_m.maxM} m and is not monotonic with depth, so the thinnest cell is not the shallowest. Neither may be shown as a single size. THE FRAME REACHES BEYOND THE MODEL'S FINE INTERIOR. The frame was derived as the axis-aligned bounding box of every mesh cell whose lattice edges are at most {lateral_criterion_m} m, and because the mesh is rotated and the frame is not, the frame's corners reach past that interior: {cells_breaching_lateral_criterion} cells, {fraction_breaching_lateral_criterion:pct} per cent of cells and {volume_fraction_breaching_lateral_criterion:pct} per cent of the volume, have a lattice edge longer than that criterion. They are drawn and disclosed rather than cropped. That cell size is a property of the inversion mesh rather than of data density, and this descriptor cannot establish whether resistivity is better resolved where the cells are finer. The render draws one point at each cell centre. Point size is fixed by the smallest cell in the volume and carries no information about cell size, with one stated exception: while the scene is marking the edge of what is shown, the cells at that edge are drawn larger than that fixed size, and the layer card says so for as long as it is on. Colour encodes resistivity on a log10 scale over the authored domain of {ramp_domain_ohmm.minM} to {ramp_domain_ohmm.maxM} ohm-m, and values outside it are clamped to the ends of the ramp; a clamped cell is drawn at the end colour and carries no reading beyond being outside the domain. {resistivity_nodata_count} cells carry no resistivity and take the sentinel colour, which is outside the ramp gamut and encodes no value: they are DRAWN, not skipped, so an absence is visible rather than silently missing. THE SOURCE MODEL HAS ITS OWN BOUNDS AND CELLS SIT ON BOTH OF THEM. Resistivity in this volume runs from {resistivity_min_ohmm} to {resistivity_max_ohmm} ohm-m. {resistivity_at_min_count} cells hold exactly the low bound and {resistivity_at_max_count} hold exactly the high one. A pile of cells on a bound is the inversion reporting that it reached its own limit there rather than a resistivity it resolved, so those cells carry no reading beyond being at the limit. That is a property of the model as it was delivered and is a different thing from the ramp clamp above, which is a display choice made here. The ground under this volume is two tiers at two source resolutions, disclosed separately on the ground card."
+      }
+    }
+  ],
+  "surfaces": {
+    "_comment": "Isosurfaces of this volume, baked as a stack a viewer steps through (turn 25). The step is authored in project.json; every level and every figure here is computed by this bake from the records beside it, and bake/card_figures.py rebuilds the whole stack from those records and refuses a bundle whose surfaces differ by one byte.",
+    "asset": "surfaces.bin",
+    "encoding": "e4-delta-uint16-positions-int32-indices",
+    "byte_layout": "Levels concatenated, each at its byte_offset. Per level, little-endian: vertices x 3 int16 position deltas (x, y, z interleaved, each axis a running sum modulo 65536 giving a uint16 step over the quantisation box), then vertices int16 station distance deltas the same way over 0 to distance_max_m, then triangles x 3 int32 index deltas, one running sum. A quantised value q stands for min + q / steps * (max - min).",
+    "method": "Marching cubes on the dual grid of cell centres. A voxel is eight neighbouring cells and is skipped when any of them is outside the volume or has no value. Interpolation is linear in log10 resistivity; station distance is interpolated with the same parameter.",
+    "transform": "log10",
+    "step_decades": 0.2,
+    "span_ohmm": [
+      1,
+      3162
+    ],
+    "quantisation": {
+      "steps": 65535,
+      "box_min": [
+        -20309.99,
+        -20972.91,
+        -7050.77
+      ],
+      "box_max": [
+        47010.01,
+        37641.09,
+        1891.23
+      ],
+      "distance_max_m": 26501.05
+    },
+    "levels": [
+      {
+        "log10": 0.0,
+        "vertices": 28700,
+        "triangles": 55086,
+        "byte_offset": 0,
+        "byte_length": 890632
+      },
+      {
+        "log10": 0.2,
+        "vertices": 41487,
+        "triangles": 79866,
+        "byte_offset": 890632,
+        "byte_length": 1290288
+      },
+      {
+        "log10": 0.4,
+        "vertices": 55394,
+        "triangles": 106941,
+        "byte_offset": 2180920,
+        "byte_length": 1726444
+      },
+      {
+        "log10": 0.6,
+        "vertices": 69089,
+        "triangles": 133628,
+        "byte_offset": 3907364,
+        "byte_length": 2156248
+      },
+      {
+        "log10": 0.8,
+        "vertices": 81743,
+        "triangles": 158095,
+        "byte_offset": 6063612,
+        "byte_length": 2551084
+      },
+      {
+        "log10": 1.0,
+        "vertices": 92624,
+        "triangles": 179062,
+        "byte_offset": 8614696,
+        "byte_length": 2889736
+      },
+      {
+        "log10": 1.2,
+        "vertices": 101758,
+        "triangles": 196732,
+        "byte_offset": 11504432,
+        "byte_length": 3174848
+      },
+      {
+        "log10": 1.4,
+        "vertices": 105787,
+        "triangles": 204630,
+        "byte_offset": 14679280,
+        "byte_length": 3301856
+      },
+      {
+        "log10": 1.6,
+        "vertices": 105770,
+        "triangles": 204420,
+        "byte_offset": 17981136,
+        "byte_length": 3299200
+      },
+      {
+        "log10": 1.8,
+        "vertices": 106859,
+        "triangles": 206482,
+        "byte_offset": 21280336,
+        "byte_length": 3332656
+      },
+      {
+        "log10": 2.0,
+        "vertices": 104572,
+        "triangles": 202619,
+        "byte_offset": 24612992,
+        "byte_length": 3268004
+      },
+      {
+        "log10": 2.2,
+        "vertices": 101104,
+        "triangles": 196462,
+        "byte_offset": 27880996,
+        "byte_length": 3166376
+      },
+      {
+        "log10": 2.4,
+        "vertices": 92470,
+        "triangles": 179939,
+        "byte_offset": 31047372,
+        "byte_length": 2899028
+      },
+      {
+        "log10": 2.6,
+        "vertices": 79146,
+        "triangles": 153914,
+        "byte_offset": 33946400,
+        "byte_length": 2480136
+      },
+      {
+        "log10": 2.8,
+        "vertices": 63859,
+        "triangles": 124047,
+        "byte_offset": 36426536,
+        "byte_length": 1999436
+      },
+      {
+        "log10": 3.0,
+        "vertices": 48750,
+        "triangles": 94636,
+        "byte_offset": 38425972,
+        "byte_length": 1525632
+      },
+      {
+        "log10": 3.2,
+        "vertices": 35836,
+        "triangles": 69570,
+        "byte_offset": 39951604,
+        "byte_length": 1121528
+      },
+      {
+        "log10": 3.4,
+        "vertices": 23675,
+        "triangles": 45803,
+        "byte_offset": 41073132,
+        "byte_length": 739036
+      },
+      {
+        "log10": 3.499962,
+        "vertices": 18973,
+        "triangles": 36645,
+        "byte_offset": 41812168,
+        "byte_length": 591524
+      }
+    ],
+    "sha256": "4bb1f03c04a77b9984b8f1e12c34206095bb0e1b166e9c3e03cdd6242b4ec10b"
+  },
+  "surface_defaults": {
+    "_comment": "The values a viewer entering a Surface state at full range has the range's two handles moved nearest to, in log10, among the baked levels above; authored at the source's surfaces.default_shells_nearest_ohmm and copied through by bake/parse_mt_corners.py (milestone 6 turn 179 ABQ7a). A wish, not a level.",
+    "shells_nearest_ohmm": [
+      30,
+      1000
+    ]
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "_comment": "Baked by bake/bake_seismic_lines.py from projects/forge/seismic_lines.json and the zip member it pins. Do not edit.",
+  "type": "section",
+  "id": "line-301-psdm",
+  "name": "Seismic section: Line 301, depth migrated",
+  "crs_note": "Positions computed at bake time in EPSG:26912 (NAD83 UTM Zone 12N) and shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -6177.178,
+      1348.401,
+      -5885.27
+    ],
+    "max": [
+      -2320.729,
+      2278.306,
+      115.73
+    ]
+  },
+  "raster": {
+    "asset": "line-301-psdm.u8",
+    "encoding": "uint8",
+    "columns": 321,
+    "rows": 6001,
+    "layout": "column-major, one column per trace, top row first",
+    "codes": "0 cropped and not drawn; 1 to 255 linear over the ramp domain"
+  },
+  "quad": {
+    "start": [
+      -2320.729,
+      1348.401
+    ],
+    "end": [
+      -6177.178,
+      2278.306
+    ],
+    "top_z": 115.73,
+    "bottom_z": -5885.27
+  },
+  "style": {
+    "ramp": {
+      "stops": [
+        {
+          "at": 0,
+          "colour": "#121212"
+        },
+        {
+          "at": 1,
+          "colour": "#f1f1f1"
+        }
+      ],
+      "nodataColour": "#121212",
+      "domain": [
+        -1.1557,
+        1.1557
+      ]
+    }
+  },
+  "legend": {
+    "rampName": "grey, dark negative to light positive",
+    "units": "relative amplitude, gain balanced",
+    "transform": "linear, symmetric clip",
+    "data": {
+      "min": -3.9313,
+      "max": 5.3364
+    },
+    "notes": [
+      "Grey here is reflection amplitude, dark negative and light positive. It is not the grey a well draws where no gamma was logged.",
+      "Amplitude is drawn linearly in 255 grey levels (8-bit), clipped symmetrically at 1.1557, the 99th percentile of absolute amplitude over the drawn samples. 18695 drawn samples (1.01 per cent) sit at the clip."
+    ],
+    "nodataStatement": "Cropped samples are not drawn. The declared no-value colour is the ramp's dark stop and never appears."
+  },
+  "display_notes": [
+    "Drawn from the UnEnhanced prestack depth migration of this 2D line, recorded by Paragon Geophysical in November 2017 for Utah FORGE.",
+    "The processing applied a 500 ft median scaling (the file's own header), so the grey shows reflection strength relative to its surroundings, not true relative amplitude.",
+    "Data: Utah FORGE, 2018-19 Reflection Processing, GDR submission 1141, DOI 10.15121/1542059, licensed CC BY 4.0. Processed by Land Seismic Noise Specialists for Utah FORGE."
+  ],
+  "card_figures": {
+    "columns": 321,
+    "rows": 6001,
+    "samples_drawn": 1843574,
+    "samples_cropped": 82747,
+    "cropped_traces": 321,
+    "samples_at_clip": 18695,
+    "crop_contiguous": true,
+    "bbox": {
+      "min": [
+        -6177.178,
+        1348.401,
+        -5885.27
+      ],
+      "max": [
+        -2320.729,
+        2278.306,
+        115.73
+      ]
+    },
+    "line": "301",
+    "trace_spacing_m": 12.36,
+    "placement_error_max_m": 0.52,
+    "tie_perp_m": 766.83,
+    "tie_name": "Well 58-32 wellhead",
+    "datum_m": 1800.0,
+    "sample_m": 1.0,
+    "bottom_below_sea_m": 4200.0,
+    "crop_rms": 0.0173,
+    "near_rms": 0.3549,
+    "near_m": 250,
+    "crop_zero_samples": 1,
+    "clip": 1.1557,
+    "clip_percentile": 99,
+    "clipped_pct": 1.01,
+    "levels": 255,
+    "bits": 8,
+    "amp_min": -3.9313,
+    "amp_max": 5.3364,
+    "source_lateral_m": 12.5,
+    "source_sha256": "ccca8ebd424ac49cc163a2a83392e244ea4646cc1b718cac554fed3d6f8a9c54"
+  },
+  "card_text": {
+    "placement": {
+      "template": "Line {line}: {columns} traces {trace_spacing_m} m apart, drawn on one straight line fitted through them, none more than {placement_error_max_m} m from where it is drawn. The line passes {tie_perp_m} m from the scene origin ({tie_name}).",
+      "text": "Line 301: 321 traces 12.36 m apart, drawn on one straight line fitted through them, none more than 0.52 m from where it is drawn. The line passes 766.83 m from the scene origin (Well 58-32 wellhead)."
+    },
+    "datum": {
+      "template": "Depth runs down from a datum {datum_m} m above sea level, in samples {sample_m} m apart, to {bottom_below_sea_m} m below sea level. No trace is drawn above the datum or above the ground. The source does not say which vertical datum its sea level is; the section is placed as if it were this scene's.",
+      "text": "Depth runs down from a datum 1800 m above sea level, in samples 1 m apart, to 4200 m below sea level. No trace is drawn above the datum or above the ground. The source does not say which vertical datum its sea level is; the section is placed as if it were this scene's."
+    },
+    "crop": {
+      "template": "Cropped at the ground: {samples_cropped} samples on {cropped_traces} of {columns} traces lie above the ground surface and are not drawn. Above the ground there is no rock, so they are processing fill, not recorded data. Their root mean square amplitude was {crop_rms}, against {near_rms} in the first {near_m} m below the ground; {crop_zero_samples} held exactly zero.",
+      "text": "Cropped at the ground: 82747 samples on 321 of 321 traces lie above the ground surface and are not drawn. Above the ground there is no rock, so they are processing fill, not recorded data. Their root mean square amplitude was 0.0173, against 0.3549 in the first 250 m below the ground; 1 held exactly zero."
+    },
+    "clip": {
+      "template": "Amplitude is drawn linearly in {levels} grey levels ({bits}-bit), clipped symmetrically at {clip}, the {clip_percentile}th percentile of absolute amplitude over the drawn samples. {samples_at_clip} drawn samples ({clipped_pct} per cent) sit at the clip.",
+      "text": "Amplitude is drawn linearly in 255 grey levels (8-bit), clipped symmetrically at 1.1557, the 99th percentile of absolute amplitude over the drawn samples. 18695 drawn samples (1.01 per cent) sit at the clip."
+    },
+    "product": {
+      "authored": true,
+      "text": "Drawn from the UnEnhanced prestack depth migration of this 2D line, recorded by Paragon Geophysical in November 2017 for Utah FORGE."
+    },
+    "scaling": {
+      "authored": true,
+      "text": "The processing applied a 500 ft median scaling (the file's own header), so the grey shows reflection strength relative to its surroundings, not true relative amplitude."
+    },
+    "attribution": {
+      "authored": true,
+      "text": "Data: Utah FORGE, 2018-19 Reflection Processing, GDR submission 1141, DOI 10.15121/1542059, licensed CC BY 4.0. Processed by Land Seismic Noise Specialists for Utah FORGE."
+    },
+    "legend": {
+      "authored": true,
+      "text": "Grey here is reflection amplitude, dark negative and light positive. It is not the grey a well draws where no gamma was logged."
+    },
+    "nodata": {
+      "authored": true,
+      "text": "Cropped samples are not drawn. The declared no-value colour is the ramp's dark stop and never appears."
+    }
+  },
+  "provenance": [
+    {
+      "input": "Line 301 PSDM",
+      "provenance": "source-derived",
+      "source": {
+        "data": "GDR 1141, 2018-19 Reflection Processing (Utah FORGE), Line-301_PSDM_UNEnh.segy; DOI 10.15121/1542059; CC BY 4.0",
+        "report": "Miller, J.J., 2019, 2018-2019 reprocessing of the 2D and 3D multichannel seismic surveys at the FORGE Utah EGS Laboratory (GDR 1141)"
+      },
+      "acquisition": {
+        "method": "2D line recorded November 2017 by Paragon Geophysical (Vibroseis) for Utah FORGE, its owner, processed 2018 to 2019 by Land Seismic Noise Specialists through prestack depth migration. Every trace of the line read in CDP order, each sample kept at its own trace and depth, without interpolation.",
+        "placement": "Line 301: 321 traces 12.36 m apart, drawn on one straight line fitted through them, none more than 0.52 m from where it is drawn. The line passes 766.83 m from the scene origin (Well 58-32 wellhead).",
+        "datum": "Depth runs down from a datum 1800 m above sea level, in samples 1 m apart, to 4200 m below sea level. No trace is drawn above the datum or above the ground. The source does not say which vertical datum its sea level is; the section is placed as if it were this scene's.",
+        "crop": "Cropped at the ground: 82747 samples on 321 of 321 traces lie above the ground surface and are not drawn. Above the ground there is no rock, so they are processing fill, not recorded data. Their root mean square amplitude was 0.0173, against 0.3549 in the first 250 m below the ground; 1 held exactly zero.",
+        "clip": "Amplitude is drawn linearly in 255 grey levels (8-bit), clipped symmetrically at 1.1557, the 99th percentile of absolute amplitude over the drawn samples. 18695 drawn samples (1.01 per cent) sit at the clip."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 12.5,
+            "renderedM": 12.36
+          },
+          {
+            "axis": "vertical",
+            "sourceM": "no-source-analogue",
+            "renderedM": 1.0
+          }
+        ],
+        "note": "Traces are 12.36 m apart and samples 1 m apart, each drawn as one texel without interpolation. The line is binned at 12.5 m. No vertical resolution figure is cited for this line, so detail finer than the seismic wavelength may be drawn but not resolved.",
+        "note_template": "Traces are {trace_spacing_m} m apart and samples {sample_m} m apart, each drawn as one texel without interpolation. The line is binned at {source_lateral_m} m. No vertical resolution figure is cited for this line, so detail finer than the seismic wavelength may be drawn but not resolved."
+      }
+    }
+  ]
+}

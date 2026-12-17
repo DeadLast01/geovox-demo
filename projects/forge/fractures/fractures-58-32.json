@@ -1,0 +1,185 @@
+{
+  "_comment": "Baked by bake/bake_fractures.py from projects/forge/fractures_58_32.json and the files it pins. Do not edit.",
+  "type": "glyphs",
+  "id": "fractures-58-32",
+  "name": "Image-log fractures in 58-32 (GDR 1076)",
+  "crs_note": "Positions on the scene's own 58-32 path, in EPSG:26912 (NAD83 UTM Zone 12N) shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -78.67973807130443,
+      -23.162092464385076,
+      -2263.0809400876597
+    ],
+    "max": [
+      33.47015768753167,
+      45.290623577255694,
+      -668.3208023491852
+    ]
+  },
+  "shape": "disc",
+  "records": {
+    "asset": "fractures-58-32.f32",
+    "count": 1957,
+    "field_order": [
+      "x",
+      "y",
+      "z",
+      "radius",
+      "nx",
+      "ny",
+      "nz",
+      "class",
+      "md_ft",
+      "dip",
+      "dip_direction"
+    ],
+    "field_encoding": "float32le",
+    "bytes_per_record": 44,
+    "layout": "one record per drawn pick in the file's order; class indexes style.classes; md_ft (TDEP), dip (Dip_TRU) and dip_direction (grid north) recorded, drawn only as the position and the normal"
+  },
+  "style": {
+    "classes": {
+      "title": "By type, as the file names it",
+      "classes": [
+        {
+          "label": "Conductive Part Resistive Fracture",
+          "colour": "#66c2a5"
+        },
+        {
+          "label": "Resistive Continuous Fracture",
+          "colour": "#8da0cb"
+        },
+        {
+          "label": "Conductive Continuous Fracture",
+          "colour": "#a6d854"
+        },
+        {
+          "label": "MicroFault",
+          "colour": "#e5c494"
+        },
+        {
+          "label": "Fault",
+          "colour": "#ffd92f"
+        },
+        {
+          "label": "Bed Boundary",
+          "colour": "#b3b3b3"
+        }
+      ],
+      "notes": [
+        "Every disc 60 m across, a display size. Colours from ColorBrewer's Set2 (Cynthia Brewer), 16A's colour where the class is 16A's.",
+        "Not drawn: 279 tensile induced fractures (a stress mark on the wall) and 117 picks below the deepest survey station."
+      ]
+    }
+  },
+  "display_notes": [
+    "Data: Utah FORGE: Well 58-32 Schlumberger FMI Logs DLIS and XML files, GDR 1076, DOI 10.15121/1464529, CC BY 4.0; Nash and Moore (Energy and Geoscience Institute at the University of Utah).",
+    "Under vertical exaggeration each disc is stretched with the scene, so it reads steeper."
+  ],
+  "card_numbers": {
+    "rows": 2353,
+    "picks": 1957,
+    "drawn_by_class": {
+      "Conductive_Part_Resistive_Fracture": 1767,
+      "Resistive_Continuous_Fracture": 48,
+      "Conductive_Continuous_Fracture": 31,
+      "MicroFault": 23,
+      "Fault": 17,
+      "Bed_Boundary": 71
+    },
+    "held": {
+      "Tensile_Induced_Fracture": 279,
+      "below_path": {
+        "Conductive_Part_Resistive_Fracture": 111,
+        "Resistive_Continuous_Fracture": 1,
+        "Conductive_Continuous_Fracture": 4,
+        "MicroFault": 0,
+        "Fault": 1,
+        "Bed_Boundary": 0
+      }
+    },
+    "path_end_md_ft": 7358.0,
+    "md_ft": [
+      2229.846034409202,
+      7357.30434303
+    ],
+    "depth_tie_m": 0.17,
+    "depth_tie_from_ground_m": 6.72,
+    "convergence": {
+      "applied_deg": 1.18,
+      "utm_formula_deg": -1.175
+    },
+    "north_check": {
+      "stations": 19,
+      "median_deg": -5.7,
+      "min_deg": -19.02,
+      "max_deg": 33.91
+    },
+    "above_contact": 97,
+    "quality_not_1": {
+      "rows": 3,
+      "drawn": 0
+    },
+    "centred_differs": 266,
+    "spacing_m": [
+      0.0003,
+      24.05
+    ],
+    "radius_m": 30.0
+  },
+  "provenance": [
+    {
+      "input": "58-32 FMI picks, run 1",
+      "provenance": "interpreted",
+      "source": {
+        "title": "Utah FORGE: Well 58-32 Schlumberger FMI Logs DLIS and XML files",
+        "authors": "Nash and Moore",
+        "organization": "Energy and Geoscience Institute at the University of Utah",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1076",
+        "access_path": "https://gdr.openei.org/submissions/1076",
+        "data date": "logged 15 September 2017 (the file's DATE); submitted 2017",
+        "doi": "10.15121/1464529",
+        "license": "CC BY 4.0",
+        "citation read": "from ledger 320 HG4 and the fetch manifests; the GDR page's title as chat read it from the page (ledger 322 HP4, 323 HT4), 30 October 2026",
+        "file": "University_of_Utah_MU_ESW1_FMI_HD_2226_7550ft_Dip_1stRun_Final.las, Schlumberger's run 1 dip set (LAS 3.0)",
+        "colour classes": "ColorBrewer's Set2 (Cynthia Brewer). This product includes color specifications and designs developed by Cynthia Brewer (http://colorbrewer.org/)."
+      },
+      "acquisition": {
+        "what it is": "Planar features picked on the FMI (formation microimager) log of well 58-32, run 1, each with its measured depth, its true dip and dip azimuth corrected for the hole, and its type, as the file gives them.",
+        "picks": "1,957 picks drawn of the file's 2,353: Conductive Part Resistive Fracture 1,767; Resistive Continuous Fracture 48; Conductive Continuous Fracture 31; MicroFault 23; Fault 17; Bed Boundary 71.",
+        "held": "Held, not drawn: 279 Tensile Induced Fracture, a drilling-induced tensile mark on the borehole wall, a sign of the stress around the hole, not a plane in the rock; GDR 1893 (PNNL) will give vetted picks of these (ledger 321 HL4). And 117 below the deepest survey station, 7,358.0 ft measured depth, where the well is drawn to: Conductive Part Resistive Fracture 111; Resistive Continuous Fracture 1; Conductive Continuous Fracture 4; Fault 1 (ledger 321 HL1). No stress interpretation is drawn.",
+        "depth": "Measured depth (TDEP) 2,229.8 to 7,357.3 ft as drawn, the run from 2,229.8 to 7,544.2 ft, in feet from the kelly bushing the file states, 21.5 ft above ground, placed on the scene's 58-32 path at that depth along the hole. The file also gives CenteredDepth, which differs from TDEP on 266 of the drawn picks; it is not used.",
+        "depth tie": "Tied at the granite contact: the file's first Fault, 3,176.06 ft, against the contact Moore et al. (2020) give at 3,154 ft below ground: +0.17 m read from the kelly bushing (+6.72 m read from ground). The deepest bed boundary or microfault above it is at 3,174.77 ft.",
+        "orientation": "Each disc lies in its pick's plane: Dip_TRU, the true dip the tool corrects for the hole's deviation, and the file's Azimuth, the true dip azimuth, turned to grid north by adding 1.18° (the survey report's convergence; the UTM zone 12 formula at the well gives 1.175°).",
+        "north": "The file states no north. The run 3 log header of the same tool (GDR 1076) gives \"Magnetic Dec: 11.4998\", so its azimuths are corrected from magnetic to true north; run 1's own header is not read. The 58-32 survey the scene draws is GeoGuidance's final survey report (GDR 1006's End of Well Report), which states grid north and a grid convergence of -1.18°.",
+        "north check": "The tool's own hole azimuth, turned the same way, against the scene's survey at the 19 stations deviated 3° or more: -19.0° to +33.9°, median -5.7°. No single offset; measured and unexplained.",
+        "basin fill": "97 of the drawn picks lie above the granite contact, in basin fill; the rest in granitoid.",
+        "quality": "The file's Quality is 1 on all but 3 rows, which the file does not explain; 0 of them are drawn.",
+        "disc": "Every disc is 60 m across, a display size chosen to be seen, not the size of a fracture, which an image log does not measure; the well's tube is 32 m across in granitoid and 20 m in basin fill."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": {
+              "minM": 0.0003,
+              "maxM": 24.05
+            },
+            "renderedM": {
+              "minM": 0.0003,
+              "maxM": 24.05
+            }
+          }
+        ],
+        "note": "A pick has no posting: the figures are the spacing between neighbouring drawn picks along the hole, 0.0003 to 24.05 m, the same drawn as published, because every drawn pick is drawn at its own depth. A disc's size is a display choice, not a resolution."
+      }
+    }
+  ]
+}

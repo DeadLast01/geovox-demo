@@ -1,0 +1,58 @@
+{
+  "type": "map-line",
+  "id": "pick-il93-top-of-granite",
+  "name": "Top of granite, inline 93",
+  "_comment": "Baked by bake/bake_figure_pick.py from sources[figure_pick] in projects/<id>/project.json: a line a report's section figure marks, traced from the figure's own image (the centre row of its colour in each column), placed by the figure's own depth axes, scale bar and well line on the plane of the slice the figure shows. Scene-local metres. The reading's figures are in the record of the turn that baked it.",
+  "bbox": {
+    "min": [
+      -1750.653564453125,
+      -33.43401336669922,
+      -1550.9053955078125
+    ],
+    "max": [
+      1575.267333984375,
+      24.465848922729492,
+      -449.2449951171875
+    ]
+  },
+  "line": {
+    "asset": "pick-il93-top-of-granite.f32",
+    "encoding": "float32le",
+    "strokes": [
+      643
+    ],
+    "dashed": [
+      false
+    ],
+    "layout": "x, y, z of each vertex, float32, stroke after stroke, in the order strokes lists"
+  },
+  "style": {
+    "colour": "#ffe600",
+    "width_px": 6,
+    "pull_px": 3,
+    "on_ground": false,
+    "edge": {
+      "colour": "#0a0a0a",
+      "width_px": 2
+    }
+  },
+  "notes": [
+    "Top of granite traced from Miller, 2019, Fig. 8."
+  ],
+  "provenance": [
+    {
+      "input": "top of granite",
+      "provenance": "interpreted",
+      "source": "Miller, 2019, Fig. 8.",
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 5.2,
+            "renderedM": 5.2
+          }
+        ]
+      }
+    }
+  ]
+}

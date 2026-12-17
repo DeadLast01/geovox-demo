@@ -1,0 +1,49 @@
+{
+  "_comment": "THE PROVENANCE OF A PAGE'S FIGURE (milestone 6 turn 166 IW6, ledger 393 IV6; JAMES 2026-11-13 23:21: \"include all three and ill take look\"). The block sits at the top level, not under a \"provenance\" key, as turn 163's photos' do (turn 161 NX3). Named in projects/forge/pages/mt.json, so the page refuses to load the figure without it; the runtime never fetches it. THE IMAGE is the PDF's own, extracted by this turn with pdfimages -all from the page below, compared pixel for pixel with chat's copy in bake/raw/_scratch/photos_166/ (identical for Figs. 12 and 13; for Fig. 14 see the turn's record, IX9: chat's copy named fig14 is the PDF's image 3, Fig. 15, and Fig. 14 is image 4). THE ONLY CHANGE is the thumbnail's resizing: the image is under 1,600 px wide and is served as the PDF holds it. Untagged RGB (the PDF's DeviceRGB), as are the copies. The PDF and the extraction are kept in the gitignored bake/raw/_scratch/photos_166/ and the turn's scratchpad; neither is committed or served.",
+  "id": "wannamaker2020-fig14-fe-mesh",
+  "figure": "Figure 14",
+  "caption": "Figure 14: Finite element mesh representation of earth resistivity model for the combined FORGE-SubTER-Cove Fort MT data",
+  "paper": "Geophysical Activities over the Utah FORGE Site at the Outset of Project Phase 3",
+  "authors": "Wannamaker, P.E., Simmons, S.F., Miller, J.J., Hardwick, C.L., Erickson, B.A., Bowman, S.D., Kirby, S.M., Feigl, K.L., and Moore, J.N.",
+  "year": 2020,
+  "publication": "Proceedings, 45th Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 10-12, 2020, SGP-TR-216",
+  "submission": "GDR 1255, to which the paper is attached",
+  "doi": "10.15121/1776598",
+  "source_page": "https://doi.org/10.15121/1776598",
+  "licence": "Creative Commons Attribution 4.0, as the submission (ledger 393 IV6)",
+  "pdf": {
+    "file": "Wannamaker_2020_SGP-TR-216.pdf",
+    "sha256": "521ec8d69600ebf20e9370aa76d54f4cbc1f0e5e38e3719cc1b1aec1a96814b5",
+    "bytes": 4495886,
+    "page": 11,
+    "image_index": 4
+  },
+  "use": "JAMES 2026-11-13 23:21: \"include all three and ill take look\" (ledger 393 IV6)",
+  "changes": "none to the image; the thumbnail is resized",
+  "original": {
+    "width": 1126,
+    "height": 779,
+    "bytes": 240495,
+    "sha256": "84290e4ea695010ed85f4761f91f8ad662409f5c2dbdbee5c8a1a23a4c178b43",
+    "encoding": "the PDF's own embedded JPEG (DCT) stream, as pdfimages -all (poppler 26.04.0) writes it, byte for byte",
+    "colour": "RGB, untagged (the PDF's DeviceRGB)"
+  },
+  "derived": [
+    {
+      "file": "wannamaker2020-fig14-fe-mesh-1126.jpg",
+      "width": 1126,
+      "height": 779,
+      "bytes": 240495,
+      "sha256": "84290e4ea695010ed85f4761f91f8ad662409f5c2dbdbee5c8a1a23a4c178b43",
+      "how": "the original, byte for byte"
+    },
+    {
+      "file": "wannamaker2020-fig14-fe-mesh-320.jpg",
+      "width": 320,
+      "height": 221,
+      "bytes": 24459,
+      "sha256": "6e6853c4bef18f969165ac88a05a444f40fc98dd646098aa39d8c2b5b5587787",
+      "how": "sips -Z 320 -s format jpeg -s formatOptions 85 (macOS sips-316)"
+    }
+  ]
+}

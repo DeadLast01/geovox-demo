@@ -1,0 +1,970 @@
+{
+  "_comment": "The project's UTM grid, draped on the core terrain. Scene-local metres. Written by bake/bake_map_grid.py from project.json and the core ground's baked heights; do not hand edit. UTM values are display data: the runtime draws the labels and does no arithmetic on them.",
+  "type": "map-grid",
+  "id": "utm-grid",
+  "name": "UTM grid",
+  "crs": {
+    "horizontal": "NAD83 UTM Zone 12N",
+    "epsg": 26912
+  },
+  "crs_note": "Line values are whole multiples of 1,000 m in NAD83 UTM Zone 12N (EPSG 26912), shifted to the scene origin at bake time. Recorded for display and audit only; the runtime performs no coordinate arithmetic.",
+  "bbox": {
+    "min": [
+      -20297.2890625,
+      -20965.208984375,
+      -305.8942565917969
+    ],
+    "max": [
+      47007.30859375,
+      37631.38671875,
+      1999.3638916015625
+    ]
+  },
+  "intervals_m": [
+    1000,
+    2000,
+    5000,
+    10000
+  ],
+  "min_spacing_px": 40,
+  "reference_height_m": 71.3,
+  "pull_px": 3,
+  "captions": [
+    "1 km UTM grid, zone 12N",
+    "2 km UTM grid, zone 12N",
+    "5 km UTM grid, zone 12N",
+    "10 km UTM grid, zone 12N"
+  ],
+  "lines": {
+    "asset": "utm-grid.f32",
+    "encoding": "float32le",
+    "byte_layout": "No header and no padding. For each easting line then each northing line, in the order below, its vertices as (along, z) pairs: along is y for an easting line and x for a northing line, and the constant coordinate is the line's own x or y below. Then the label anchors' z: for each easting line, at y = south_edge_y then at each northing line's y; for each northing line, at x = west_edge_x then at each easting line's x.",
+    "south_edge_y": -20965.208984375,
+    "west_edge_x": -20297.2890625,
+    "anchor_count": 7897,
+    "eastings": [
+      {
+        "value": 316000,
+        "label": "316000mE",
+        "x": -19450.98999999999,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 317000,
+        "label": "317000mE",
+        "x": -18450.98999999999,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 318000,
+        "label": "318000mE",
+        "x": -17450.98999999999,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 319000,
+        "label": "319000mE",
+        "x": -16450.98999999999,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 320000,
+        "label": "320000mE",
+        "x": -15450.98999999999,
+        "mask": 15,
+        "vertices": 4615
+      },
+      {
+        "value": 321000,
+        "label": "321000mE",
+        "x": -14450.98999999999,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 322000,
+        "label": "322000mE",
+        "x": -13450.98999999999,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 323000,
+        "label": "323000mE",
+        "x": -12450.98999999999,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 324000,
+        "label": "324000mE",
+        "x": -11450.98999999999,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 325000,
+        "label": "325000mE",
+        "x": -10450.98999999999,
+        "mask": 5,
+        "vertices": 4615
+      },
+      {
+        "value": 326000,
+        "label": "326000mE",
+        "x": -9450.98999999999,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 327000,
+        "label": "327000mE",
+        "x": -8450.98999999999,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 328000,
+        "label": "328000mE",
+        "x": -7450.989999999991,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 329000,
+        "label": "329000mE",
+        "x": -6450.989999999991,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 330000,
+        "label": "330000mE",
+        "x": -5450.989999999991,
+        "mask": 15,
+        "vertices": 4615
+      },
+      {
+        "value": 331000,
+        "label": "331000mE",
+        "x": -4450.989999999991,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 332000,
+        "label": "332000mE",
+        "x": -3450.9899999999907,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 333000,
+        "label": "333000mE",
+        "x": -2450.9899999999907,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 334000,
+        "label": "334000mE",
+        "x": -1450.9899999999907,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 335000,
+        "label": "335000mE",
+        "x": -450.9899999999907,
+        "mask": 5,
+        "vertices": 4615
+      },
+      {
+        "value": 336000,
+        "label": "336000mE",
+        "x": 549.0100000000093,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 337000,
+        "label": "337000mE",
+        "x": 1549.0100000000093,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 338000,
+        "label": "338000mE",
+        "x": 2549.0100000000093,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 339000,
+        "label": "339000mE",
+        "x": 3549.0100000000093,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 340000,
+        "label": "340000mE",
+        "x": 4549.010000000009,
+        "mask": 15,
+        "vertices": 4615
+      },
+      {
+        "value": 341000,
+        "label": "341000mE",
+        "x": 5549.010000000009,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 342000,
+        "label": "342000mE",
+        "x": 6549.010000000009,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 343000,
+        "label": "343000mE",
+        "x": 7549.010000000009,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 344000,
+        "label": "344000mE",
+        "x": 8549.01000000001,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 345000,
+        "label": "345000mE",
+        "x": 9549.01000000001,
+        "mask": 5,
+        "vertices": 4615
+      },
+      {
+        "value": 346000,
+        "label": "346000mE",
+        "x": 10549.01000000001,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 347000,
+        "label": "347000mE",
+        "x": 11549.01000000001,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 348000,
+        "label": "348000mE",
+        "x": 12549.01000000001,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 349000,
+        "label": "349000mE",
+        "x": 13549.01000000001,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 350000,
+        "label": "350000mE",
+        "x": 14549.01000000001,
+        "mask": 15,
+        "vertices": 4615
+      },
+      {
+        "value": 351000,
+        "label": "351000mE",
+        "x": 15549.01000000001,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 352000,
+        "label": "352000mE",
+        "x": 16549.01000000001,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 353000,
+        "label": "353000mE",
+        "x": 17549.01000000001,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 354000,
+        "label": "354000mE",
+        "x": 18549.01000000001,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 355000,
+        "label": "355000mE",
+        "x": 19549.01000000001,
+        "mask": 5,
+        "vertices": 4615
+      },
+      {
+        "value": 356000,
+        "label": "356000mE",
+        "x": 20549.01000000001,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 357000,
+        "label": "357000mE",
+        "x": 21549.01000000001,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 358000,
+        "label": "358000mE",
+        "x": 22549.01000000001,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 359000,
+        "label": "359000mE",
+        "x": 23549.01000000001,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 360000,
+        "label": "360000mE",
+        "x": 24549.01000000001,
+        "mask": 15,
+        "vertices": 4615
+      },
+      {
+        "value": 361000,
+        "label": "361000mE",
+        "x": 25549.01000000001,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 362000,
+        "label": "362000mE",
+        "x": 26549.01000000001,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 363000,
+        "label": "363000mE",
+        "x": 27549.01000000001,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 364000,
+        "label": "364000mE",
+        "x": 28549.01000000001,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 365000,
+        "label": "365000mE",
+        "x": 29549.01000000001,
+        "mask": 5,
+        "vertices": 4615
+      },
+      {
+        "value": 366000,
+        "label": "366000mE",
+        "x": 30549.01000000001,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 367000,
+        "label": "367000mE",
+        "x": 31549.01000000001,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 368000,
+        "label": "368000mE",
+        "x": 32549.01000000001,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 369000,
+        "label": "369000mE",
+        "x": 33549.01000000001,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 370000,
+        "label": "370000mE",
+        "x": 34549.01000000001,
+        "mask": 15,
+        "vertices": 4615
+      },
+      {
+        "value": 371000,
+        "label": "371000mE",
+        "x": 35549.01000000001,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 372000,
+        "label": "372000mE",
+        "x": 36549.01000000001,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 373000,
+        "label": "373000mE",
+        "x": 37549.01000000001,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 374000,
+        "label": "374000mE",
+        "x": 38549.01000000001,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 375000,
+        "label": "375000mE",
+        "x": 39549.01000000001,
+        "mask": 5,
+        "vertices": 4615
+      },
+      {
+        "value": 376000,
+        "label": "376000mE",
+        "x": 40549.01000000001,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 377000,
+        "label": "377000mE",
+        "x": 41549.01000000001,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 378000,
+        "label": "378000mE",
+        "x": 42549.01000000001,
+        "mask": 3,
+        "vertices": 4615
+      },
+      {
+        "value": 379000,
+        "label": "379000mE",
+        "x": 43549.01000000001,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 380000,
+        "label": "380000mE",
+        "x": 44549.01000000001,
+        "mask": 15,
+        "vertices": 4615
+      },
+      {
+        "value": 381000,
+        "label": "381000mE",
+        "x": 45549.01000000001,
+        "mask": 1,
+        "vertices": 4615
+      },
+      {
+        "value": 382000,
+        "label": "382000mE",
+        "x": 46549.01000000001,
+        "mask": 3,
+        "vertices": 4615
+      }
+    ],
+    "northings": [
+      {
+        "value": 4243000,
+        "label": "4243000mN",
+        "y": -20037.91000000015,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4244000,
+        "label": "4244000mN",
+        "y": -19037.91000000015,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4245000,
+        "label": "4245000mN",
+        "y": -18037.91000000015,
+        "mask": 5,
+        "vertices": 5301
+      },
+      {
+        "value": 4246000,
+        "label": "4246000mN",
+        "y": -17037.91000000015,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4247000,
+        "label": "4247000mN",
+        "y": -16037.910000000149,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4248000,
+        "label": "4248000mN",
+        "y": -15037.910000000149,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4249000,
+        "label": "4249000mN",
+        "y": -14037.910000000149,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4250000,
+        "label": "4250000mN",
+        "y": -13037.910000000149,
+        "mask": 15,
+        "vertices": 5301
+      },
+      {
+        "value": 4251000,
+        "label": "4251000mN",
+        "y": -12037.910000000149,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4252000,
+        "label": "4252000mN",
+        "y": -11037.910000000149,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4253000,
+        "label": "4253000mN",
+        "y": -10037.910000000149,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4254000,
+        "label": "4254000mN",
+        "y": -9037.910000000149,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4255000,
+        "label": "4255000mN",
+        "y": -8037.910000000149,
+        "mask": 5,
+        "vertices": 5301
+      },
+      {
+        "value": 4256000,
+        "label": "4256000mN",
+        "y": -7037.910000000149,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4257000,
+        "label": "4257000mN",
+        "y": -6037.910000000149,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4258000,
+        "label": "4258000mN",
+        "y": -5037.910000000149,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4259000,
+        "label": "4259000mN",
+        "y": -4037.910000000149,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4260000,
+        "label": "4260000mN",
+        "y": -3037.910000000149,
+        "mask": 15,
+        "vertices": 5301
+      },
+      {
+        "value": 4261000,
+        "label": "4261000mN",
+        "y": -2037.910000000149,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4262000,
+        "label": "4262000mN",
+        "y": -1037.910000000149,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4263000,
+        "label": "4263000mN",
+        "y": -37.91000000014901,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4264000,
+        "label": "4264000mN",
+        "y": 962.089999999851,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4265000,
+        "label": "4265000mN",
+        "y": 1962.089999999851,
+        "mask": 5,
+        "vertices": 5301
+      },
+      {
+        "value": 4266000,
+        "label": "4266000mN",
+        "y": 2962.089999999851,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4267000,
+        "label": "4267000mN",
+        "y": 3962.089999999851,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4268000,
+        "label": "4268000mN",
+        "y": 4962.089999999851,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4269000,
+        "label": "4269000mN",
+        "y": 5962.089999999851,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4270000,
+        "label": "4270000mN",
+        "y": 6962.089999999851,
+        "mask": 15,
+        "vertices": 5301
+      },
+      {
+        "value": 4271000,
+        "label": "4271000mN",
+        "y": 7962.089999999851,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4272000,
+        "label": "4272000mN",
+        "y": 8962.089999999851,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4273000,
+        "label": "4273000mN",
+        "y": 9962.089999999851,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4274000,
+        "label": "4274000mN",
+        "y": 10962.089999999851,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4275000,
+        "label": "4275000mN",
+        "y": 11962.089999999851,
+        "mask": 5,
+        "vertices": 5301
+      },
+      {
+        "value": 4276000,
+        "label": "4276000mN",
+        "y": 12962.089999999851,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4277000,
+        "label": "4277000mN",
+        "y": 13962.089999999851,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4278000,
+        "label": "4278000mN",
+        "y": 14962.089999999851,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4279000,
+        "label": "4279000mN",
+        "y": 15962.089999999851,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4280000,
+        "label": "4280000mN",
+        "y": 16962.08999999985,
+        "mask": 15,
+        "vertices": 5301
+      },
+      {
+        "value": 4281000,
+        "label": "4281000mN",
+        "y": 17962.08999999985,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4282000,
+        "label": "4282000mN",
+        "y": 18962.08999999985,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4283000,
+        "label": "4283000mN",
+        "y": 19962.08999999985,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4284000,
+        "label": "4284000mN",
+        "y": 20962.08999999985,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4285000,
+        "label": "4285000mN",
+        "y": 21962.08999999985,
+        "mask": 5,
+        "vertices": 5301
+      },
+      {
+        "value": 4286000,
+        "label": "4286000mN",
+        "y": 22962.08999999985,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4287000,
+        "label": "4287000mN",
+        "y": 23962.08999999985,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4288000,
+        "label": "4288000mN",
+        "y": 24962.08999999985,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4289000,
+        "label": "4289000mN",
+        "y": 25962.08999999985,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4290000,
+        "label": "4290000mN",
+        "y": 26962.08999999985,
+        "mask": 15,
+        "vertices": 5301
+      },
+      {
+        "value": 4291000,
+        "label": "4291000mN",
+        "y": 27962.08999999985,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4292000,
+        "label": "4292000mN",
+        "y": 28962.08999999985,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4293000,
+        "label": "4293000mN",
+        "y": 29962.08999999985,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4294000,
+        "label": "4294000mN",
+        "y": 30962.08999999985,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4295000,
+        "label": "4295000mN",
+        "y": 31962.08999999985,
+        "mask": 5,
+        "vertices": 5301
+      },
+      {
+        "value": 4296000,
+        "label": "4296000mN",
+        "y": 32962.08999999985,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4297000,
+        "label": "4297000mN",
+        "y": 33962.08999999985,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4298000,
+        "label": "4298000mN",
+        "y": 34962.08999999985,
+        "mask": 3,
+        "vertices": 5301
+      },
+      {
+        "value": 4299000,
+        "label": "4299000mN",
+        "y": 35962.08999999985,
+        "mask": 1,
+        "vertices": 5301
+      },
+      {
+        "value": 4300000,
+        "label": "4300000mN",
+        "y": 36962.08999999985,
+        "mask": 15,
+        "vertices": 5301
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "input": "grid",
+      "provenance": "source-derived",
+      "source": {
+        "what": "The Universal Transverse Mercator grid of this project's coordinate system: NAD83 UTM Zone 12N, EPSG 26912.",
+        "standard": "USGS topographic maps draw the UTM grid every 1,000 metres as full lines, label it at the map's edges and state the zone in the collar (USGS, How are UTM coordinates measured on USGS topographic maps?). Grid values are written in full with their unit and axis, such as 249000mE (Maptools, UTM on USGS maps).",
+        "interval": "1 km where lines stand at least 40 px apart on screen, measured where the view meets the ground; else the finest of 2, 5 and 10 km that does, and 10 km when none does. Chosen from the camera every frame. The interval in force is written at the bottom left of the scene, with the zone.",
+        "labels": "Eastings below the grid's south edge and northings left of its west edge, outside the grid as a map's margin values are; where an edge is out of view, or its labels would crowd, at the first line crossing in view where they read. Where neighbouring labels would overlap, every other line is labelled. Written in full with unit and axis, such as 349000mE and 4272000mN.",
+        "lines": "67 easting lines, 316000mE to 382000mE, and 58 northing lines, 4243000mN to 4300000mN, at 1 km, over the core terrain (E 315154 to 382458 m, N 4242073 to 4300669 m). None over the regional ring.",
+        "measured data": "None. Line positions are computed from the coordinate system, and the scene origin is subtracted at bake time, as for every layer."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": "no-source-analogue",
+            "renderedM": {
+              "minM": 1000,
+              "maxM": 10000
+            }
+          }
+        ],
+        "note": "A computed grid samples nothing, so it has no source figure. The rendered figure is the spacing of the lines drawn, the interval in force, chosen from the camera within this range."
+      }
+    },
+    {
+      "input": "drape",
+      "provenance": "source-derived",
+      "source": {
+        "heights": "The core terrain's own rendered heights: the ground layer, whose card names the measured DEMs they come from.",
+        "drawn": "On the ground surface, following every facet of the rendered terrain, and stretched with it by vertical exaggeration. Drawn toward the camera by the depth 3 device pixels span at its distance, so it is never hidden under the ground it lies on; a ridge shallower than that in front of a line can let the line show through it. Seen from below the ground, the labels are hidden and the lines are drawn just behind its surface, not in front of it."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 25.398,
+            "renderedM": 25.398
+          }
+        ],
+        "note": "The drape follows the terrain's 25.398 m posting exactly: a vertex at every terrain row or column a line crosses and at every facet edge between, so it adds no posting of its own."
+      }
+    }
+  ]
+}

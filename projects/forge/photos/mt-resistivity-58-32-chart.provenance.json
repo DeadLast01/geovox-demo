@@ -1,0 +1,36 @@
+{
+ "_comment": "THE PROVENANCE OF A STEP'S FIGURE (milestone 6 turn 229 AIK9, ledger 456 AIJ8; turn 227's AIC7), in the pattern of the others. Named in projects/forge/pages/where-the-methods-agree.json, on step 6.4. DRAWN BY GEOVOX FROM THE MT MODEL by bake/bake_mt_chart.py: the model's cell holding each metre of 58-32's drawn path, read as bake/test_page3_figures.py reads it, no interpolation (each cell's own value over the depths it holds), log resistivity, depth down; the granite top at 968 m (the Phase 2B report's depth) and the point where the drawn cells first reach 100 ohm-m marked. The SVG is the script's own; Geist (SIL OFL 1.1) embedded.",
+ "id": "mt-resistivity-58-32-chart",
+ "drawn_by": "Geovox, from the MT model",
+ "caption": "Resistivity with depth at well 58-32, read from the MT model. The well reached granite at 968 m; the model reaches 100 ohm-m only about 1.7 to 1.9 km down.",
+ "figures": {
+  "ohm_m_at_968_m": 7.28,
+  "first_reaches_100_ohm_m_at_m": 1880.0,
+  "its_value_ohm_m": 248.57,
+  "cells": 24,
+  "deepest_m": 2233.0
+ },
+ "inputs": {
+  "mt_descriptor": {
+   "path": "public/projects/forge/mt/mt.json",
+   "sha256": "27b1fcbc9d30aa59310843b7fcd03225fe431d6be9f57ea20fb668661ef57930"
+  },
+  "mt_cells": {
+   "path": "public/projects/forge/mt/mt.f32",
+   "sha256": "27daaf9e674cb8c7ff59dacee2d9858d157cc5b8f6a96f6cebd60bf8d327da5e"
+  },
+  "well_path": {
+   "path": "public/projects/forge/wells/58-32.f32",
+   "sha256": "29a987b7a3fab7e5c1c10b7d0bc751973e83b2b3f1df71d0f521f84f3d528dd3"
+  },
+  "ground": {
+   "path": "public/projects/forge/ground/terrain.f32",
+   "sha256": "00f97d743e24143b8a75219da29573deb07d40df4bed176af772826848982c85"
+  },
+  "font": {
+   "path": "src/ui/fonts/Geist-Regular.woff2",
+   "sha256": "d8bce822db092746889bcf3f57350b41f53708b025458fe7af30729ec4ce0df2"
+  }
+ },
+ "script": "bake/bake_mt_chart.py"
+}

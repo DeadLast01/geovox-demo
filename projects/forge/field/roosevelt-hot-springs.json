@@ -1,0 +1,237 @@
+{
+  "type": "area-fill",
+  "id": "roosevelt-hot-springs",
+  "name": "Roosevelt Hot Springs",
+  "_comment": "Baked by bake/bake_field_area.py from sources[roosevelt_hot_springs] in projects/<id>/project.json: the convex hull of the field's wells on the kept side of the bounding faults' surface traces, widened with round corners and cut at the traces, the fill fading to nothing over shape.feather_m inside the outline, on the core ground's own facets. Scene-local metres.",
+  "bbox": {
+    "min": [
+      935.4060668945312,
+      -5801.720703125,
+      53.63283157348633
+    ],
+    "max": [
+      4465.72314453125,
+      -366.2318115234375,
+      567.167236328125
+    ]
+  },
+  "mesh": {
+    "asset": "roosevelt-hot-springs-mesh.f32",
+    "encoding": "float32le",
+    "x0": -20297.291018,
+    "y0": 37631.39026,
+    "dx": 25.397963,
+    "dy": -25.39948,
+    "col0": 836,
+    "row0": 1496,
+    "ncols": 140,
+    "nrows": 215,
+    "layout": "the core ground's own heights for its nodes col0 to col0 + ncols - 1 and row0 to row0 + nrows - 1, row-major from (col0, row0), as the ground ships them"
+  },
+  "shape": {
+    "outline": [
+      [
+        971.816,
+        -5170.368
+      ],
+      [
+        955.242,
+        -5314.144
+      ],
+      [
+        980.542,
+        -5456.644
+      ],
+      [
+        1045.595,
+        -5585.928
+      ],
+      [
+        1144.951,
+        -5691.164
+      ],
+      [
+        1270.285,
+        -5763.535
+      ],
+      [
+        1411.096,
+        -5796.978
+      ],
+      [
+        1555.587,
+        -5788.69
+      ],
+      [
+        1691.651,
+        -5739.366
+      ],
+      [
+        4066.651,
+        -4463.366
+      ],
+      [
+        4121.87,
+        -4428.888
+      ],
+      [
+        4172.141,
+        -4387.528
+      ],
+      [
+        4216.614,
+        -4339.987
+      ],
+      [
+        4254.532,
+        -4287.071
+      ],
+      [
+        4285.254,
+        -4229.677
+      ],
+      [
+        4308.259,
+        -4168.779
+      ],
+      [
+        4323.157,
+        -4105.407
+      ],
+      [
+        4329.696,
+        -4040.637
+      ],
+      [
+        4441.696,
+        -883.637
+      ],
+      [
+        4435.503,
+        -785.508
+      ],
+      [
+        4410.227,
+        -690.488
+      ],
+      [
+        4406.621,
+        -683.155
+      ],
+      [
+        2959.898,
+        -382.188
+      ],
+      [
+        2954.014,
+        -384.529
+      ],
+      [
+        2920.575,
+        -400.809
+      ],
+      [
+        2888.438,
+        -419.529
+      ],
+      [
+        2446.438,
+        -699.529
+      ],
+      [
+        2412.648,
+        -722.935
+      ],
+      [
+        2380.895,
+        -749.037
+      ],
+      [
+        2351.393,
+        -777.659
+      ],
+      [
+        2325.976,
+        -806.738
+      ],
+      [
+        1040.148,
+        -4913.502
+      ]
+    ],
+    "feather_m": 250.0,
+    "_measures_comment": "Computed by the bake and re-derived by bake/test_field_area.py: the outline's area (shoelace), the wells drawn round, and the length of the outline on each trace.",
+    "area_km2": 12.469,
+    "wells": [
+      "OH-8",
+      "3-1",
+      "13-10",
+      "14-2",
+      "25-15",
+      "28-3",
+      "35-3",
+      "52-21",
+      "54-3",
+      "71-10",
+      "72-16"
+    ],
+    "on_trace_m": [
+      4303.4,
+      1477.7
+    ]
+  },
+  "fill": {
+    "colour": "#ff7f00",
+    "opacity": 0.35
+  },
+  "edge": {
+    "style": "dashed",
+    "dash_px": 8,
+    "gap_px": 8,
+    "width_px": 1.5
+  },
+  "label": {
+    "id": "roosevelt-hot-springs",
+    "name": "Roosevelt Hot Springs",
+    "point": [
+      2874.63,
+      -3076.876,
+      158.448
+    ]
+  },
+  "notes": [
+    "Roosevelt Hot Springs: the hydrothermal system east of the Opal Mound fault and south of the Negro Mag fault, the two faults that bound its reservoir (Phase 2B report, section II.1). Drawn by Geovox; not a mapped boundary.",
+    "How it is drawn: round the 11 wells of the field's own reservoir studies and operator (Faulder, 1991 and 1994; PacifiCorp) in Gwynn's temperature-well compilation that lie east of the Opal Mound fault and south of the Negro Mag fault: OH-8, 3-1, 13-10, 14-2, 25-15, 28-3, 35-3, 52-21, 54-3, 71-10, 72-16. Their convex hull is widened by 500 m, the compilation's stated worst location uncertainty, and cut at each fault's surface trace, the straight line through the vertices of GDR 1107's modelled fault within 40 m of its land surface (368 vertices, 60 m from the line, root mean square, for the Opal Mound fault; 254 and 115 m for the Negro Mag fault). The fill fades to nothing over 250 m inside the edge.",
+    "Area: 12.5 km².",
+    "Sources: Phase 2B report, section II.1; GDR 747, Gwynn's temperature-well compilation; GDR 1107, the faults' modelled surfaces."
+  ],
+  "_card_figures_comment": "Computed by the bake; re-derived by bake/card_figures.py with the bake's own rules, and independently by bake/test_field_area.py; the hook runs both.",
+  "card_figures": {
+    "wells_count": "11",
+    "wells": "OH-8, 3-1, 13-10, 14-2, 25-15, 28-3, 35-3, 52-21, 54-3, 71-10, 72-16",
+    "buffer_m": "500",
+    "within_m": "40",
+    "feather_m": "250",
+    "area_km2": "12.5",
+    "bound_0_vertices": "368",
+    "bound_0_rms_m": "60",
+    "bound_1_vertices": "254",
+    "bound_1_rms_m": "115"
+  },
+  "provenance": [
+    {
+      "input": "roosevelt-hot-springs",
+      "provenance": "interpreted",
+      "source": {
+        "description": "Utah FORGE Phase 2B Final Topical Report, DOE project DE-EE0007080, 15 March 2018, section II.1: the Opal Mound and Negro Mag faults bound the Roosevelt Hot Springs reservoir",
+        "wells": "GDR 747, Milford, Utah FORGE Temperature-Gradient Borehole and Geothermal Well Summary (Mark L. Gwynn, Utah Geological Survey), CC BY 4.0, DOI 10.15121/1406625",
+        "faults": "GDR 1107, Utah FORGE: Earth Model Mesh Data for Selected Surfaces (Robert Podgorney, Idaho National Laboratory), CC BY 4.0, DOI 10.15121/1495398",
+        "derivation": "drawn by Geovox: the convex hull of the field's wells on the kept side of both faults' surface traces, widened by the stated distance with round corners and cut at the traces; the fill fades to nothing over the feather inside the outline, so nothing is drawn beyond it"
+      },
+      "acquisition": {
+        "wells": "OH-8, 3-1, 13-10, 14-2, 25-15, 28-3, 35-3, 52-21, 54-3, 71-10, 72-16",
+        "traces": "opal-mound-fault: the line through 368 vertices, point [2004.8, -1832.6], normal [0.9543, -0.2988] (the kept side); negro-mag-fault: the line through 254 vertices, point [4084.7, -616.2], normal [-0.2037, -0.9790] (the kept side)"
+      }
+    }
+  ]
+}

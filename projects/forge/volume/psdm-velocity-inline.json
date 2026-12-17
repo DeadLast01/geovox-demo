@@ -1,0 +1,392 @@
+{
+  "_comment": "Baked by bake/bake_psdm_velocity.py from projects/forge/psdm_velocity.json and the file it pins, on volume-inline.json's lattice. Do not edit.",
+  "type": "volume-slice",
+  "id": "psdm-velocity-inline",
+  "name": "Seismic velocity: inline slice, migration model",
+  "crs_note": "Positions computed at bake time in EPSG:26912 (NAD83 UTM Zone 12N) and shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -2663.222,
+      -2365.127,
+      -4887.27
+    ],
+    "max": [
+      2735.151,
+      1976.806,
+      117.73
+    ]
+  },
+  "volume": {
+    "asset": "psdm-velocity.u8",
+    "encoding": "uint8",
+    "width": 1001,
+    "height": 213,
+    "depth": 170,
+    "layout": "x = depth sample (fastest), y = crossline, z = inline",
+    "codes": "0 not drawn (no value at its depth, or above the ground); 1 to 255 linear over the ramp domain",
+    "corners": [
+      [
+        -2663.222,
+        -2272.44
+      ],
+      [
+        -2589.036,
+        1976.806
+      ],
+      [
+        2660.964,
+        -2365.127
+      ],
+      [
+        2735.151,
+        1884.12
+      ]
+    ],
+    "corners_order": "[first inline, first crossline], [last inline, first crossline], [first inline, last crossline], [last inline, last crossline], at texel edges",
+    "top_z": 117.73,
+    "bottom_z": -4887.27,
+    "prefetch": false
+  },
+  "slice": {
+    "axis": "inline",
+    "label": "Slice position",
+    "steps": [
+      "Inline 1",
+      "Inline 2",
+      "Inline 3",
+      "Inline 4",
+      "Inline 5",
+      "Inline 6",
+      "Inline 7",
+      "Inline 8",
+      "Inline 9",
+      "Inline 10",
+      "Inline 11",
+      "Inline 12",
+      "Inline 13",
+      "Inline 14",
+      "Inline 15",
+      "Inline 16",
+      "Inline 17",
+      "Inline 18",
+      "Inline 19",
+      "Inline 20",
+      "Inline 21",
+      "Inline 22",
+      "Inline 23",
+      "Inline 24",
+      "Inline 25",
+      "Inline 26",
+      "Inline 27",
+      "Inline 28",
+      "Inline 29",
+      "Inline 30",
+      "Inline 31",
+      "Inline 32",
+      "Inline 33",
+      "Inline 34",
+      "Inline 35",
+      "Inline 36",
+      "Inline 37",
+      "Inline 38",
+      "Inline 39",
+      "Inline 40",
+      "Inline 41",
+      "Inline 42",
+      "Inline 43",
+      "Inline 44",
+      "Inline 45",
+      "Inline 46",
+      "Inline 47",
+      "Inline 48",
+      "Inline 49",
+      "Inline 50",
+      "Inline 51",
+      "Inline 52",
+      "Inline 53",
+      "Inline 54",
+      "Inline 55",
+      "Inline 56",
+      "Inline 57",
+      "Inline 58",
+      "Inline 59",
+      "Inline 60",
+      "Inline 61",
+      "Inline 62",
+      "Inline 63",
+      "Inline 64",
+      "Inline 65",
+      "Inline 66",
+      "Inline 67",
+      "Inline 68",
+      "Inline 69",
+      "Inline 70",
+      "Inline 71",
+      "Inline 72",
+      "Inline 73",
+      "Inline 74",
+      "Inline 75",
+      "Inline 76",
+      "Inline 77",
+      "Inline 78",
+      "Inline 79",
+      "Inline 80",
+      "Inline 81",
+      "Inline 82",
+      "Inline 83",
+      "Inline 84",
+      "Inline 85",
+      "Inline 86",
+      "Inline 87",
+      "Inline 88",
+      "Inline 89",
+      "Inline 90",
+      "Inline 91",
+      "Inline 92",
+      "Inline 93",
+      "Inline 94",
+      "Inline 95",
+      "Inline 96",
+      "Inline 97",
+      "Inline 98",
+      "Inline 99",
+      "Inline 100",
+      "Inline 101",
+      "Inline 102",
+      "Inline 103",
+      "Inline 104",
+      "Inline 105",
+      "Inline 106",
+      "Inline 107",
+      "Inline 108",
+      "Inline 109",
+      "Inline 110",
+      "Inline 111",
+      "Inline 112",
+      "Inline 113",
+      "Inline 114",
+      "Inline 115",
+      "Inline 116",
+      "Inline 117",
+      "Inline 118",
+      "Inline 119",
+      "Inline 120",
+      "Inline 121",
+      "Inline 122",
+      "Inline 123",
+      "Inline 124",
+      "Inline 125",
+      "Inline 126",
+      "Inline 127",
+      "Inline 128",
+      "Inline 129",
+      "Inline 130",
+      "Inline 131",
+      "Inline 132",
+      "Inline 133",
+      "Inline 134",
+      "Inline 135",
+      "Inline 136",
+      "Inline 137",
+      "Inline 138",
+      "Inline 139",
+      "Inline 140",
+      "Inline 141",
+      "Inline 142",
+      "Inline 143",
+      "Inline 144",
+      "Inline 145",
+      "Inline 146",
+      "Inline 147",
+      "Inline 148",
+      "Inline 149",
+      "Inline 150",
+      "Inline 151",
+      "Inline 152",
+      "Inline 153",
+      "Inline 154",
+      "Inline 155",
+      "Inline 156",
+      "Inline 157",
+      "Inline 158",
+      "Inline 159",
+      "Inline 160",
+      "Inline 161",
+      "Inline 162",
+      "Inline 163",
+      "Inline 164",
+      "Inline 165",
+      "Inline 166",
+      "Inline 167",
+      "Inline 168",
+      "Inline 169",
+      "Inline 170"
+    ],
+    "initial": 84,
+    "position_template": "This slice is drawn at {step}."
+  },
+  "style": {
+    "ramp": {
+      "stops": [
+        {
+          "at": 0.0,
+          "colour": "#9e0142"
+        },
+        {
+          "at": 0.1,
+          "colour": "#d53e4f"
+        },
+        {
+          "at": 0.2,
+          "colour": "#f46d43"
+        },
+        {
+          "at": 0.3,
+          "colour": "#fdae61"
+        },
+        {
+          "at": 0.4,
+          "colour": "#fee08b"
+        },
+        {
+          "at": 0.5,
+          "colour": "#ffffbf"
+        },
+        {
+          "at": 0.6,
+          "colour": "#e6f598"
+        },
+        {
+          "at": 0.7,
+          "colour": "#abdda4"
+        },
+        {
+          "at": 0.8,
+          "colour": "#66c2a5"
+        },
+        {
+          "at": 0.9,
+          "colour": "#3288bd"
+        },
+        {
+          "at": 1.0,
+          "colour": "#5e4fa2"
+        }
+      ],
+      "nodataColour": "#8a8a8a",
+      "domain": [
+        2246.0,
+        5800.0
+      ]
+    }
+  },
+  "legend": {
+    "rampName": "ColorBrewer Spectral, red slowest to blue fastest",
+    "name": "Seismic velocity, migration model",
+    "units": "m/s",
+    "transform": "linear",
+    "data": {
+      "min": 2247.5,
+      "max": 5800.0
+    },
+    "notes": [],
+    "nodataStatement": "Cells above the ground are not drawn. The declared no-value colour never appears."
+  },
+  "display_notes": [
+    "It is a model built for imaging, not a measurement of the rock.",
+    "Data: Utah FORGE, 2018-19 Reflection Processing, GDR submission 1141, DOI 10.15121/1542059, licensed CC BY 4.0. Processed by Land Seismic Noise Specialists for Utah FORGE."
+  ],
+  "card_numbers": {
+    "nodes": [
+      35,
+      45,
+      1201
+    ],
+    "node_lines": [
+      1,
+      171,
+      1,
+      221
+    ],
+    "node_spacing_m": [
+      125.02,
+      125.02
+    ],
+    "node_spacing_range_m": [
+      124.02,
+      125.04
+    ],
+    "nodes_without_coordinates": 380,
+    "lattice_miss_max_m": 0.0,
+    "surface_m": [
+      1580.43,
+      1802.76
+    ],
+    "shift_m": [
+      -2.76,
+      219.57
+    ],
+    "grid": [
+      170,
+      213,
+      1001
+    ],
+    "samples_drawn": 35442357,
+    "samples_total": 36246210,
+    "samples_above_ground": 782742,
+    "samples_in_gap": 21111,
+    "traces_surface_above_ground": 4622,
+    "surface_above_ground_max_m": 39.01,
+    "gap_max_m": 39.33,
+    "gap_max_at": {
+      "inline": 67,
+      "crossline": 213
+    },
+    "traces_with_gap": 31588,
+    "drawn_min_m_s": 2247.5,
+    "drawn_max_m_s": 5800.0,
+    "file_min_m_s": 2246.3,
+    "file_max_m_s": 5800.0,
+    "window_m_s": [
+      2246.0,
+      5800.0
+    ],
+    "level_m_s": 13.99,
+    "source_sha256": "725c75e2ece4b1b881aecceca90f1e2586438f700cadc35e301fbc2b494ef824"
+  },
+  "provenance": [
+    {
+      "input": "3D PSDM interval velocity",
+      "provenance": "interpolated",
+      "source": {
+        "data": "GDR 1141, 2018-19 Reflection Processing (Utah FORGE), Forge3d_ANI_PSDM_INT_Velocity.segy; DOI 10.15121/1542059; CC BY 4.0",
+        "report": "Miller, J.J., 2019, 2018-2019 reprocessing of the 2D and 3D multichannel seismic surveys at the FORGE Utah EGS Laboratory (GDR 1141), p. 14"
+      },
+      "acquisition": {
+        "method": "3D survey recorded 2017, processed 2018 to 2019 by Land Seismic Noise Specialists through anisotropic prestack depth migration.",
+        "datum": "Depth runs down from a datum 1800 m above sea level, in samples 5 m apart, to 3200 m below sea level. No trace is drawn above the datum or above the ground. The source does not say which vertical datum its sea level is; the volume is placed as if it were this scene's."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 125,
+            "renderedM": 25.0
+          },
+          {
+            "axis": "vertical",
+            "sourceM": 5.0,
+            "renderedM": 5.0
+          }
+        ],
+        "note": "The model has one value every 125 m across the survey and every 5 m in depth; here it is interpolated onto the seismic image's grid and depth datum."
+      }
+    }
+  ]
+}

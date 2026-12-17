@@ -1,0 +1,301 @@
+{
+  "_comment": "Baked by bake/bake_velocity.py from projects/forge/velocity_gdr1744.json and the file it pins. Do not edit.",
+  "type": "volume-slice",
+  "id": "vs-gdr1744-north-south",
+  "name": "Vs, GDR 1744's calibrated model: north-south slice",
+  "crs_note": "Positions computed at bake time from the file's easting and northing, read in the scene's EPSG:26912 (NAD83 UTM Zone 12N), and its depth below sea level, and shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -2033.909,
+      -691.845,
+      -3609.77
+    ],
+    "max": [
+      816.091,
+      1158.155,
+      140.23
+    ]
+  },
+  "volume": {
+    "asset": "vs.u8",
+    "encoding": "uint8",
+    "width": 75,
+    "height": 37,
+    "depth": 57,
+    "layout": "x = depth node (fastest), y = north node, z = east node",
+    "codes": "0 not drawn (above the ground); 1 to 255 linear over the ramp domain",
+    "corners": [
+      [
+        -2033.909,
+        -691.845
+      ],
+      [
+        816.091,
+        -691.845
+      ],
+      [
+        -2033.909,
+        1158.155
+      ],
+      [
+        816.091,
+        1158.155
+      ]
+    ],
+    "corners_order": "[first east, first north], [last east, first north], [first east, last north], [last east, last north], at texel edges",
+    "top_z": 140.23,
+    "bottom_z": -3609.77
+  },
+  "values": {
+    "asset": "vs.f32",
+    "encoding": "float32le",
+    "units": "km/s",
+    "layout": "the same nodes in the same order as the volume, every node including those not drawn; not drawn itself, it is the exact velocity each code quantises"
+  },
+  "slice": {
+    "axis": "inline",
+    "label": "Slice position",
+    "steps": [
+      "333442mE",
+      "333492mE",
+      "333542mE",
+      "333592mE",
+      "333642mE",
+      "333692mE",
+      "333742mE",
+      "333792mE",
+      "333842mE",
+      "333892mE",
+      "333942mE",
+      "333992mE",
+      "334042mE",
+      "334092mE",
+      "334142mE",
+      "334192mE",
+      "334242mE",
+      "334292mE",
+      "334342mE",
+      "334392mE",
+      "334442mE",
+      "334492mE",
+      "334542mE",
+      "334592mE",
+      "334642mE",
+      "334692mE",
+      "334742mE",
+      "334792mE",
+      "334842mE",
+      "334892mE",
+      "334942mE",
+      "334992mE",
+      "335042mE",
+      "335092mE",
+      "335142mE",
+      "335192mE",
+      "335242mE",
+      "335292mE",
+      "335342mE",
+      "335392mE",
+      "335442mE",
+      "335492mE",
+      "335542mE",
+      "335592mE",
+      "335642mE",
+      "335692mE",
+      "335742mE",
+      "335792mE",
+      "335842mE",
+      "335892mE",
+      "335942mE",
+      "335992mE",
+      "336042mE",
+      "336092mE",
+      "336142mE",
+      "336192mE",
+      "336242mE"
+    ],
+    "initial": 24,
+    "position_template": "This slice is drawn at {step}."
+  },
+  "style": {
+    "ramp": {
+      "stops": [
+        {
+          "at": 0.0,
+          "colour": "#9e0142"
+        },
+        {
+          "at": 0.1,
+          "colour": "#d53e4f"
+        },
+        {
+          "at": 0.2,
+          "colour": "#f46d43"
+        },
+        {
+          "at": 0.3,
+          "colour": "#fdae61"
+        },
+        {
+          "at": 0.4,
+          "colour": "#fee08b"
+        },
+        {
+          "at": 0.5,
+          "colour": "#ffffbf"
+        },
+        {
+          "at": 0.6,
+          "colour": "#e6f598"
+        },
+        {
+          "at": 0.7,
+          "colour": "#abdda4"
+        },
+        {
+          "at": 0.8,
+          "colour": "#66c2a5"
+        },
+        {
+          "at": 0.9,
+          "colour": "#3288bd"
+        },
+        {
+          "at": 1.0,
+          "colour": "#5e4fa2"
+        }
+      ],
+      "nodataColour": "#8a8a8a",
+      "domain": [
+        0.6,
+        3.4
+      ]
+    }
+  },
+  "legend": {
+    "rampName": "ColorBrewer Spectral, red slowest to blue fastest",
+    "units": "km/s",
+    "transform": "linear",
+    "data": {
+      "min": 0.65438,
+      "max": 3.50911
+    },
+    "notes": [
+      "In seismic tomography red colours indicate slower material and blue faster (IRIS; the address is on the card, under colour ramp). The ramp of GDR 1585's velocity slices (turn 66), not this model's authors'.",
+      "The same window as GDR 1585's Vs slices, so a colour reads as the same velocity in both: 0 drawn nodes lie below it and 30,971 above it, drawn in its end colours."
+    ],
+    "nodataStatement": "Nodes above the ground are not drawn. The declared no-value colour never appears."
+  },
+  "display_notes": [
+    "Data: the 3D velocity model in GDR 1744, “Inverted 3D velocity model used for locations” as its README lists it, GDR 1744, CC BY 4.0, no DOI on the GDR page; Ismael Vera Rodriguez (Silixa), report lead author; David Podrasky, Thomas Coleman, Carlos Maldaner, Yuanyuan Ma, Jonathan Ajo-Franklin, co-authors, as the README names them."
+  ],
+  "card_numbers": {
+    "nodes": 158175,
+    "nodes_drawn": 151150,
+    "nodes_air": 7025,
+    "nodes_air_other_reading": 76622,
+    "drawn_min_km_s": 0.65438,
+    "drawn_max_km_s": 3.50911,
+    "window_km_s": [
+      0.6,
+      3.4
+    ],
+    "level_m_s": 11.0,
+    "below_window": [],
+    "above_window": [
+      {
+        "km_s": 3.48319,
+        "nodes": 20422
+      },
+      {
+        "km_s": 3.50911,
+        "nodes": 10549
+      }
+    ],
+    "pairs": 10,
+    "pairs_most_at_one_depth": 5,
+    "slowest_base_minus_ground_m": {
+      "median": -51.6,
+      "p10": -206.8,
+      "p90": 111.5
+    },
+    "fast_unit": [
+      {
+        "well": "Well 58-32",
+        "contact_below_m": 961.3,
+        "first_fast_below_m": 984.8,
+        "last_slow_below_m": 934.8,
+        "first_fast_vp": 5918.85,
+        "last_slow_vp": 3738.93,
+        "node_east": 335442.081,
+        "node_north": 4263071.065,
+        "offset_m": 25.9
+      },
+      {
+        "well": "Well 16A(78)-32",
+        "contact_below_m": 1378.3,
+        "first_fast_below_m": 1300.0,
+        "last_slow_below_m": 1250.0,
+        "first_fast_vp": 5918.85,
+        "last_slow_vp": 4593.52,
+        "node_east": 334642.081,
+        "node_north": 4263421.065,
+        "offset_m": 20.8
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "input": "Calibrated Vs model",
+      "provenance": "interpreted",
+      "source": {
+        "title": "the 3D velocity model in GDR 1744, “Inverted 3D velocity model used for locations” as its README lists it",
+        "authors": "Ismael Vera Rodriguez (Silixa), report lead author; David Podrasky, Thomas Coleman, Carlos Maldaner, Yuanyuan Ma, Jonathan Ajo-Franklin, co-authors, as the README names them",
+        "organization": "FOGMORE (Fiber Optic MOnitoring for Reservoir Evolution), Utah FORGE R&D Project 3-2417",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1744",
+        "access_path": "https://gdr.openei.org/submissions/1744",
+        "license": "CC BY 4.0",
+        "doi note": "no DOI on the GDR page",
+        "data date": "the file as served, last modified 9 June 2025 (the fetch record); the README assembled 10 March 2025",
+        "citation read": "Code read the file, the README and the header description. The licence and the absence of a DOI are the GDR page's, read by chat, not a repo file (ledger 313)",
+        "paper": "none yet: the README says the authors are preparing a publication on the methods; not read by Code",
+        "file": "Calibrated_3DvelocityModel.csv, which the README lists as Calibrated_3D_VelocityModel.csv"
+      },
+      "acquisition": {
+        "what it is": "The velocity model the FOGMORE team used to locate the April 2024 DAS events, GDR 1744's catalogue layer in this scene; Calibrated, its file name says. Drawn: Vs; the file's Vp is drawn in its own slices.",
+        "methods": "The README: “We are in the process of preparing a publication where all the methods used for obtaining these results will be described”. How the units were chosen and calibrated is not stated.",
+        "colour ramp": "ColorBrewer's Spectral, 11 classes (Cynthia Brewer), red for the slowest and blue for the fastest, the seismic tomography convention (IRIS, https://www.iris.edu/hq/faq/answer/seismic_tomography_colors), as GDR 1585's slices. This product includes color specifications and designs developed by Cynthia Brewer (http://colorbrewer.org/).",
+        "frame": "Easting and northing as the file gives them, read in the scene's NAD83 UTM Zone 12N (EPSG 26912): the file names no zone and no datum. Its catalogue's header gives its events' coordinates as “Hypocentral coordinate in UTM system”, and GDR 1744's catalogue layer reads them the same way. Placed in the scene by subtracting the scene origin.",
+        "depth reference": "The file's “Depth (m)” is read as metres below mean sea level, negative above it, as its catalogue's header gives its events' depth: “Hypocentral depth from mean sea level”. Read so, 7,025 of the 158,175 nodes lie above the scene's ground, and in each column the slowest unit's lowest node lies a median 51.6 m below the ground (10th percentile -206.8 m, 90th +111.5 m, above the ground positive). Read as metres below the wellhead of 16A(78)-32, 76,622 would lie above it, granite speeds among them.",
+        "extent": "The whole file: 57 by 37 by 75 nodes 50 m apart (east, north, depth), E 333,442.081 to 336,242.081 m, N 4,262,371.065 to 4,264,171.065 m, depth -1800 to 1900 m.",
+        "crop": "Cropped at the ground: 7,025 of 158,175 nodes have their centre above the ground surface and are not drawn; 151,150 are drawn.",
+        "units": "A calibrated unit model of 10 velocity pairs, used to locate GDR 1744's events: every node holds one of 10 (Vp, Vs) pairs, Vp 1,161.42 to 5,918.85 m/s, Vp/Vs 1.60 to 2.16, up to 5 pairs at one depth. Velocity changes in steps between units, not smoothly, and in places falls with depth.",
+        "levels": "Vs is drawn in 255 levels (8-bit) from 0.6 to 3.4 km/s, 11.0 m/s a level: GDR 1585's Vs window and ramp, so a colour reads as the same velocity in both models. The exact float32 velocities ship beside the drawn codes.",
+        "clip": "Outside that window, drawn in its end colours: none below 0.6 km/s; above 3.4 km/s, 20,422 at 3.48319 and 10,549 at 3.50911 km/s. Drawn nodes only.",
+        "fast unit": "Where Vp first reaches 5,800 m/s, in the node column nearest each well's drawn path at its drilled granite contact (projects/forge/wells.json's pick): Well 58-32, contact 961.3 m below the wellhead (its pick, 3,154 ft below ground level, Moore et al. 2020, p4); the last slower node 934.8 m and the first at 5,800 m/s or more 984.8 m below it, +23.5 m from the contact; Well 16A(78)-32, contact 1,378.3 m below the wellhead (its pick, 4,552 ft below its depth datum, less the datum's 30 ft above ground, GDR 1296 drilling summary, p28); the last slower node 1,250.0 m and the first at 5,800 m/s or more 1,300.0 m below it, -78.3 m from the contact. A measured difference only, as for GDR 1585 (ledger 293 BD6): the model's units are its authors' calibration, not a pick."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 50,
+            "renderedM": 50
+          },
+          {
+            "axis": "vertical",
+            "sourceM": 50,
+            "renderedM": 50
+          }
+        ],
+        "note": "The model's grid is 50 m and each texel on screen is one node. A node's value is the calibrated unit it lies in, not a measurement at that point."
+      }
+    }
+  ]
+}

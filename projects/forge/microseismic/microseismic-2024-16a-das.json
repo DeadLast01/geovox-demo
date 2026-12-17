@@ -1,0 +1,401 @@
+{
+  "_comment": "Baked by bake/bake_microseismic.py from projects/forge/microseismic.json and the files it pins. Do not edit.",
+  "type": "glyphs",
+  "id": "microseismic-2024-16a-das",
+  "name": "Microseismic events: April 2024 stimulation of 16A(78)-32, DAS (GDR 1744)",
+  "crs_note": "Positions computed at bake time in EPSG:26912 (NAD83 UTM Zone 12N) and shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -262.0800018310547,
+      -354.0900058746338,
+      -2975.649980545044
+    ],
+    "max": [
+      333.66000175476074,
+      650.4099750518799,
+      -1919.5200099945068
+    ]
+  },
+  "shape": "sphere",
+  "records": {
+    "asset": "microseismic-2024-16a-das.f32",
+    "count": 8210,
+    "field_order": [
+      "x",
+      "y",
+      "z",
+      "radius",
+      "class",
+      "magnitude",
+      "row"
+    ],
+    "field_encoding": "float32le",
+    "bytes_per_record": 28,
+    "layout": "one record per event of this layer, in catalogue order; class indexes style.classes; magnitude recorded, drawn only as the radius; row the event's data row in its stage's CSV, recorded and not drawn"
+  },
+  "style": {
+    "classes": {
+      "title": "By stimulation stage",
+      "classes": [
+        {
+          "label": "Stage 3 (file 3R)",
+          "colour": "#1b9e77"
+        },
+        {
+          "label": "Stage 4",
+          "colour": "#d95f02"
+        },
+        {
+          "label": "Stage 5",
+          "colour": "#7570b3"
+        },
+        {
+          "label": "Stage 6",
+          "colour": "#e7298a"
+        },
+        {
+          "label": "Stage 7",
+          "colour": "#66a61e"
+        },
+        {
+          "label": "Stage 8",
+          "colour": "#e6ab02"
+        },
+        {
+          "label": "Stage 9",
+          "colour": "#a6761d"
+        },
+        {
+          "label": "Stage 10",
+          "colour": "#999999"
+        }
+      ],
+      "notes": [
+        "Spheres sized by magnitude: radius 16 m at magnitude -1, 24 m at magnitude 0, 32 m at magnitude 1.",
+        "Each stage in the colour the layer “Microseismic events: April 2024 stimulation of 16A(78)-32 (GDR 1674)” gives it, so a stage reads alike in the two: ColorBrewer's Dark2 (Cynthia Brewer) in order, an eighth from Set1's grey, which stands off the Grey background."
+      ]
+    }
+  },
+  "display_notes": [
+    "Data: the relocated microseismic event catalog from DAS acquisition conducted during the 16A stimulations that took place between April 3rd and April 7th, 2024, as its README describes it, GDR 1744, CC BY 4.0, no DOI on the GDR page; Ismael Vera Rodriguez (Silixa), report lead author; David Podrasky, Thomas Coleman, Carlos Maldaner, Yuanyuan Ma, Jonathan Ajo-Franklin, co-authors, as the README names them (FOGMORE (Fiber Optic MOnitoring for Reservoir Evolution), Utah FORGE R&D Project 3-2417). Code read the README, the header description and the eight stage files. The licence and the absence of a DOI are the GDR page's, read by chat, not a repo file (ledger 313).",
+    "Under vertical exaggeration each sphere is stretched with the scene."
+  ],
+  "card_numbers": {
+    "events": 8210,
+    "rows": 23835,
+    "by_class": [
+      867,
+      942,
+      1024,
+      1074,
+      1277,
+      1130,
+      1418,
+      478
+    ],
+    "rows_by_stage": {
+      "3": 1774,
+      "4": 1945,
+      "5": 2272,
+      "6": 3465,
+      "7": 4072,
+      "8": 3200,
+      "9": 5042,
+      "10": 2065
+    },
+    "unsized": [
+      "_20240403183043.369",
+      "_20240403194001.049",
+      "_20240403202355.909",
+      "_20240403220253.309",
+      "_20240403221415.269",
+      "_20240403223653.929",
+      "_20240404005238.029",
+      "_20240404013521.629",
+      "_20240404014953.149",
+      "_20240404031400.469",
+      "_20240404032330.109",
+      "_20240404053943.069",
+      "_20240404055146.969",
+      "_20240404055840.829",
+      "_20240404081646.529",
+      "_20240404082956.689",
+      "_20240404083752.249",
+      "_20240404084113.149",
+      "_20240404084902.169",
+      "_20240404085545.909",
+      "_20240404085813.089",
+      "_20240404085922.069",
+      "_20240404094950.029",
+      "_20240404100957.069",
+      "_20240404110424.589",
+      "_20240404110814.329",
+      "_20240404111658.769",
+      "_20240404122827.109",
+      "_20240404132940.109",
+      "_20240404135905.449",
+      "_20240404140416.469",
+      "_20240404142854.429",
+      "_20240404153806.449",
+      "_20240404184000.149",
+      "_20240404193446.529",
+      "_20240404204938.523",
+      "_20240404210232.463",
+      "_20240404232734.863",
+      "_20240404233859.863",
+      "_20240404234053.723",
+      "_20240405033118.603",
+      "_20240405073420.223",
+      "_20240405091105.743",
+      "_20240405093617.423",
+      "_20240405102241.443",
+      "_20240405115620.143",
+      "_20240405123523.543",
+      "_20240405124954.683",
+      "_20240405125023.103",
+      "_20240405133609.083",
+      "_20240405141750.023",
+      "_20240405145306.123",
+      "_20240405145545.863",
+      "_20240405152844.523",
+      "_20240405153506.203",
+      "_20240405163013.823",
+      "_20240405165709.903",
+      "_20240405171435.263",
+      "_20240405175816.203",
+      "_20240405212442.203",
+      "_20240405213906.303",
+      "_20240405215114.183",
+      "_20240405221040.063",
+      "_20240405221220.823",
+      "_20240405222009.543",
+      "_20240405223913.663",
+      "_20240405225552.603",
+      "_20240405225644.403",
+      "_20240405230130.363",
+      "_20240405230732.503",
+      "_20240405234723.963",
+      "_20240405234751.903",
+      "_20240405234924.323",
+      "_20240405235040.523",
+      "_20240405235223.263",
+      "_20240405235409.883",
+      "_20240406141324.863",
+      "_20240406151937.443",
+      "_20240406160039.863",
+      "_20240406160130.063",
+      "_20240406164127.283",
+      "_20240406165503.903",
+      "_20240406172451.563",
+      "_20240406172921.103",
+      "_20240406174316.863",
+      "_20240406183315.363",
+      "_20240406200458.663",
+      "_20240407063954.703",
+      "_20240407065538.703",
+      "_20240407070433.083"
+    ],
+    "origin_times": [
+      "2024-04-03 17:31:21.154",
+      "2024-04-07 08:18:37.818"
+    ],
+    "tie": [
+      {
+        "stage": 3,
+        "events": 867,
+        "median_m": 164.0,
+        "p10_m": 111.7,
+        "p90_m": 225.4
+      },
+      {
+        "stage": 4,
+        "events": 942,
+        "median_m": 184.5,
+        "p10_m": 131.5,
+        "p90_m": 251.2
+      },
+      {
+        "stage": 5,
+        "events": 1024,
+        "median_m": 204.2,
+        "p10_m": 135.3,
+        "p90_m": 266.6
+      },
+      {
+        "stage": 6,
+        "events": 1074,
+        "median_m": 235.4,
+        "p10_m": 134.0,
+        "p90_m": 325.0
+      },
+      {
+        "stage": 7,
+        "events": 1277,
+        "median_m": 201.8,
+        "p10_m": 108.6,
+        "p90_m": 335.9
+      },
+      {
+        "stage": 8,
+        "events": 1130,
+        "median_m": 183.0,
+        "p10_m": 129.3,
+        "p90_m": 325.5
+      },
+      {
+        "stage": 9,
+        "events": 1418,
+        "median_m": 373.9,
+        "p10_m": 279.2,
+        "p90_m": 453.5
+      },
+      {
+        "stage": 10,
+        "events": 478,
+        "median_m": 427.6,
+        "p10_m": 188.1,
+        "p90_m": 492.1
+      }
+    ],
+    "umax_m": [
+      11.5,
+      26.7,
+      13.8
+    ],
+    "cross_check": [
+      {
+        "stage": 3,
+        "east_m": -33.8,
+        "north_m": -105.4,
+        "deeper_m": 81.4
+      },
+      {
+        "stage": 4,
+        "east_m": -20.6,
+        "north_m": -91.1,
+        "deeper_m": 43.0
+      },
+      {
+        "stage": 5,
+        "east_m": -2.4,
+        "north_m": -121.6,
+        "deeper_m": 58.8
+      },
+      {
+        "stage": 6,
+        "east_m": -8.5,
+        "north_m": -156.4,
+        "deeper_m": 36.1
+      },
+      {
+        "stage": 7,
+        "east_m": -51.0,
+        "north_m": -224.6,
+        "deeper_m": 62.3
+      },
+      {
+        "stage": 8,
+        "east_m": 109.1,
+        "north_m": -15.5,
+        "deeper_m": 97.4
+      },
+      {
+        "stage": 9,
+        "east_m": -31.4,
+        "north_m": -64.6,
+        "deeper_m": 142.7
+      },
+      {
+        "stage": 10,
+        "east_m": -11.2,
+        "north_m": 30.1,
+        "deeper_m": 65.9
+      }
+    ],
+    "layer": {
+      "events": 8210,
+      "catalogue_classes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "by_class": [
+        867,
+        942,
+        1024,
+        1074,
+        1277,
+        1130,
+        1418,
+        478
+      ]
+    },
+    "nn_m": [
+      0.5,
+      147.2
+    ],
+    "radius_m": [
+      16.0,
+      39.4
+    ]
+  },
+  "provenance": [
+    {
+      "input": "DAS stimulation catalogue",
+      "provenance": "source-derived",
+      "source": {
+        "title": "the relocated microseismic event catalog from DAS acquisition conducted during the 16A stimulations that took place between April 3rd and April 7th, 2024, as its README describes it",
+        "authors": "Ismael Vera Rodriguez (Silixa), report lead author; David Podrasky, Thomas Coleman, Carlos Maldaner, Yuanyuan Ma, Jonathan Ajo-Franklin, co-authors, as the README names them",
+        "organization": "FOGMORE (Fiber Optic MOnitoring for Reservoir Evolution), Utah FORGE R&D Project 3-2417",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1744",
+        "access_path": "https://gdr.openei.org/submissions/1744",
+        "license": "CC BY 4.0",
+        "doi note": "no DOI on the GDR page",
+        "data date": "the files as served, last modified 9 June 2025 (the fetch record); the README assembled 10 March 2025",
+        "citation read": "Code read the README, the header description and the eight stage files. The licence and the absence of a DOI are the GDR page's, read by chat, not a repo file (ledger 313)",
+        "paper": "none yet: the README says the authors are preparing a publication on the methods; the header description's NOTE 2 cites Vera Rodriguez et al. (2025), submitted to the Bulletin of the Seismological Society of America, for the magnitudes; not read by Code",
+        "file": "FOGMORE_DAS_Stimulation2024_eventCatalogue_stg16A_3R.csv and the seven for stages 4 to 10, Header_Description.txt and README.StimulationCatalog_2024.txt",
+        "colour classes": "ColorBrewer's Dark2, the first seven of its 8 classes, and Set1's grey #999999 for the eighth stage, as GDR 1674's 16A layer gives the same stages (Cynthia Brewer). This product includes color specifications and designs developed by Cynthia Brewer (http://colorbrewer.org/)."
+      },
+      "acquisition": {
+        "what it is": "The relocated microseismic catalogue of the April 2024 stimulation of 16A(78)-32, stages 3 to 10, from distributed acoustic sensing (DAS): the three DAS datasets the README names.",
+        "instruments": "The README: “Data utilized were from the FOGMORE 16B DAS dataset (Silixa Carina), the 78B DAS dataset (Silixa iDAS v2), and Delano DAS dataset (Silixa iDAS)”.",
+        "methods": "The README: “We are in the process of preparing a publication where all the methods used for obtaining these results will be described”.",
+        "events": "8,210 events drawn of the 23,835 rows in the eight stage files: those with Confidence Index above 65, as NOTE 4 recommends, “For this dataset we recommend using location results with Confidence Index above 65”. By stage, drawn of rows: stage 3 867 of 1,774; stage 4 942 of 1,945; stage 5 1,024 of 2,272; stage 6 1,074 of 3,465; stage 7 1,277 of 4,072; stage 8 1,130 of 3,200; stage 9 1,418 of 5,042; stage 10 478 of 2,065. 90 drawn events have Nchannels S under 100, so no drawn magnitude: stage 3 6; stage 4 5; stage 5 13; stage 6 16; stage 7 14; stage 8 22; stage 9 11; stage 10 3. Origin times, by NOTE 1's “Absolute Origin Time = \"FileID (datetime info)\" + \"relative ot (s)\"”, the FileID read without its leading underscore: 2024-04-03 17:31:21.154 to 2024-04-07 08:18:37.818, on the FileID's clock, whose time zone the files do not state.",
+        "stages": "Each file's stage is the number in its name, as GDR 1674's rule reads it: stg16A_3R is stage 3. Each stage is drawn in the colour the layer “Microseismic events: April 2024 stimulation of 16A(78)-32 (GDR 1674)” gives the same stage, so a stage reads alike in the two 2024 catalogues of Well 16A(78)-32.",
+        "frame": "Easting and northing in metres, “Hypocentral coordinate in UTM system”, and depth, “Hypocentral depth from mean sea level”, the header description says. It names no UTM zone, no datum and no sea level: read as the scene's own, NAD83 UTM Zone 12N, and the scene's NAVD88 (GEOID12); elevation is minus the depth. Both readings are the bake's, not the source's; the tie check below tests the zone, not the datum.",
+        "tie check": "Each stage's drawn events against the whole of Well 16A(78)-32's drawn path, as the scene draws it, no repo file giving the 2024 stage intervals in this frame: stage 3 median 164.0 m, 10th percentile 111.7 m, 90th 225.4 m (867 events); stage 4 median 184.5 m, 10th percentile 131.5 m, 90th 251.2 m (942 events); stage 5 median 204.2 m, 10th percentile 135.3 m, 90th 266.6 m (1,024 events); stage 6 median 235.4 m, 10th percentile 134.0 m, 90th 325.0 m (1,074 events); stage 7 median 201.8 m, 10th percentile 108.6 m, 90th 335.9 m (1,277 events); stage 8 median 183.0 m, 10th percentile 129.3 m, 90th 325.5 m (1,130 events); stage 9 median 373.9 m, 10th percentile 279.2 m, 90th 453.5 m (1,418 events); stage 10 median 427.6 m, 10th percentile 188.1 m, 90th 492.1 m (478 events). Read in another UTM zone the events would lie hundreds of kilometres away; they lie among the wells. A tie cannot tell apart datums that differ by a metre or two. Measured against GDR 1674's 16A layer, stage by stage, these medians lie 36 to 143 m deeper at every stage, and south at seven of eight by 16 to 225 m: a measured difference, with no cause given in either source.",
+        "magnitude": "Mw S, “Magnitude from S-waves assuming a pure double-couple source mechanism”, the header description says, where Nchannels S is 100 or more, as NOTE 3 recommends, “We recommend using only results with at least 100 DAS channels”: -0.55 to 1.92. 90 drawn events have fewer, and are drawn at the size of magnitude -1 and recorded with no magnitude (counted by stage under Events). Mw P, from P waves, is not drawn; the catalogue has no moment tensors.",
+        "size": "Sphere radius 24 m plus 8 m per unit of magnitude (Geovox's rule, the same for every catalogue): 16.0 to 39.4 m here. A display size, not a source size."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": {
+              "minM": 0.5,
+              "maxM": 147.2
+            },
+            "renderedM": {
+              "minM": 0.5,
+              "maxM": 147.2
+            }
+          }
+        ],
+        "note": "An event has no posting: the figures are the distance from each event to its nearest distinct neighbour in this layer, 0.5 to 147.2 m, the same drawn as published, because every event is drawn at its own location. The catalogue gives each easting and northing to 0.01 m and states an uncertainty ellipsoid for each, its longest axis 11.5 to 26.7 m (median 13.8 m) for the drawn events. A sphere's size is a display choice, not a resolution or a location error."
+      }
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "type": "map-line",
+  "id": "2d-seismic-lines",
+  "name": "2D seismic lines",
+  "_comment": "Baked by bake/bake_seismic_line_paths.py from sources[seismic_line_paths] in projects/<id>/project.json and the line bake's record: each 2D line's traces at their own CMP positions, in CDP order, one stroke a line, draped on the core ground's triangles. Scene-local metres.",
+  "bbox": {
+    "min": [
+      -6171.115234375,
+      718.0900268554688,
+      -172.13246154785156
+    ],
+    "max": [
+      6081.884765625,
+      2277.090087890625,
+      374.5941467285156
+    ]
+  },
+  "line": {
+    "asset": "2d-seismic-lines.f32",
+    "encoding": "float32le",
+    "strokes": [
+      696,
+      606
+    ],
+    "dashed": [
+      false,
+      false
+    ],
+    "layout": "x, y, z of each vertex, float32, stroke after stroke, in the order strokes lists"
+  },
+  "style": {
+    "colour": "#FF7F00",
+    "width_px": 3,
+    "pull_px": 3
+  },
+  "label": {
+    "id": "2d-seismic-lines",
+    "name": "2D seismic lines",
+    "point": [
+      4189.698,
+      997.09,
+      210.37
+    ]
+  },
+  "outline": {
+    "hull": [
+      [
+        2297.573,
+        718.09
+      ],
+      [
+        2297.573,
+        859.817
+      ],
+      [
+        3262.198,
+        1001.545
+      ],
+      [
+        4226.823,
+        1143.272
+      ],
+      [
+        -2639.052,
+        1284.999
+      ],
+      [
+        -3229.86,
+        1426.726
+      ],
+      [
+        -3820.444,
+        1568.454
+      ],
+      [
+        -4405.052,
+        1710.181
+      ],
+      [
+        -4993.74,
+        1851.908
+      ],
+      [
+        -5582.427,
+        1993.635
+      ],
+      [
+        -6171.115,
+        2135.363
+      ],
+      [
+        -6171.115,
+        2277.09
+      ],
+      [
+        -5591.87,
+        2277.09
+      ],
+      [
+        -5005.059,
+        2135.363
+      ],
+      [
+        -4413.818,
+        1993.635
+      ],
+      [
+        -3828.427,
+        1851.908
+      ],
+      [
+        -3239.74,
+        1710.181
+      ],
+      [
+        -2645.707,
+        1568.454
+      ],
+      [
+        -2326.677,
+        1426.726
+      ],
+      [
+        6081.885,
+        1284.999
+      ],
+      [
+        6081.885,
+        1143.272
+      ],
+      [
+        5179.073,
+        1001.545
+      ],
+      [
+        4214.448,
+        859.817
+      ],
+      [
+        3252.142,
+        718.09
+      ]
+    ],
+    "widen_m": 100.0,
+    "_comment": "For a pool of light (map-line requires one): the westernmost and easternmost of the drawn vertices about each of 12 northings, widened; every vertex lies inside it."
+  },
+  "notes": [
+    "Where 2D seismic lines 301 and 302 run on the ground, from each line's own trace positions."
+  ],
+  "provenance": [
+    {
+      "provenance": "source-derived",
+      "input": "Line 301",
+      "source": {
+        "data": "GDR 1141, 2018-19 Reflection Processing (Utah FORGE), Line-301_PSDM_UNEnh.segy; DOI 10.15121/1542059; CC BY 4.0",
+        "report": "Miller, J.J., 2019, 2018-2019 reprocessing of the 2D and 3D multichannel seismic surveys at the FORGE Utah EGS Laboratory (GDR 1141)",
+        "sha256": "ccca8ebd424ac49cc163a2a83392e244ea4646cc1b718cac554fed3d6f8a9c54"
+      },
+      "acquisition": {
+        "positions": "each trace's CMP easting and northing from its own trace header, 321 traces in CDP order, in NAD83 UTM Zone 12N; shifted to scene metres from the origin",
+        "drawn": "a line of 696 vertices after the drape on the ground's 25.4 m posting; heights are the ground's"
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 12.36,
+            "renderedM": 25.4
+          }
+        ]
+      }
+    },
+    {
+      "provenance": "source-derived",
+      "input": "Line 302",
+      "source": {
+        "data": "GDR 1141, 2018-19 Reflection Processing (Utah FORGE), Line_302_PSDM_UNEnh.segy; DOI 10.15121/1542059; CC BY 4.0",
+        "report": "Miller, J.J., 2019, 2018-2019 reprocessing of the 2D and 3D multichannel seismic surveys at the FORGE Utah EGS Laboratory (GDR 1141)",
+        "sha256": "caf6a25bfeb42a68626016e0ba3b4b956558a4c5f707a65ecc4af04c65260608"
+      },
+      "acquisition": {
+        "positions": "each trace's CMP easting and northing from its own trace header, 307 traces in CDP order, in NAD83 UTM Zone 12N; shifted to scene metres from the origin",
+        "drawn": "a line of 606 vertices after the drape on the ground's 25.4 m posting; heights are the ground's"
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 12.51,
+            "renderedM": 25.4
+          }
+        ]
+      }
+    }
+  ]
+}

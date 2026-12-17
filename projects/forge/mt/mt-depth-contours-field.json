@@ -1,0 +1,68 @@
+{
+  "_comment": "Baked by bake/bake_mt_field.py with bake/bake_mt_slices.py's own reads: the values the contours mt-depth-contours.json draws are traced on, at each step of its slice, for a layer to trace other levels in the browser by bake/bake_contours.py's rule. Resistivity, the cell's own float32 value, whose log10 is the traced value exactly. Scene-local metres. Do not edit.",
+  "for": "mt-depth-contours",
+  "of": "resistivity",
+  "units": "ohm-m",
+  "columns": {
+    "rows": 146,
+    "cols": 142,
+    "present": 18307
+  },
+  "triangles": "two a square of four neighbouring columns: (row, col), (row, col + 1), (row + 1, col + 1) and (row, col), (row + 1, col + 1), (row + 1, col); a triangle with a node of no value is not traced",
+  "z": [
+    1767.036,
+    1518.647,
+    1270.258,
+    1021.869,
+    773.48,
+    525.091,
+    276.702,
+    28.313,
+    -220.076,
+    -468.464,
+    -716.853,
+    -965.242,
+    -1213.631,
+    -1462.02,
+    -1710.409,
+    -1958.798,
+    -2207.187,
+    -2455.576,
+    -2703.964,
+    -2952.353,
+    -3200.742,
+    -3449.131,
+    -3697.52,
+    -3945.909,
+    -4194.298,
+    -4442.687,
+    -4691.076,
+    -4939.464,
+    -5187.853,
+    -5436.242,
+    -5684.631,
+    -5933.02,
+    -6181.409,
+    -6429.798,
+    -6678.187,
+    -6926.576
+  ],
+  "asset": "mt-depth-contours-field.f32",
+  "encoding": "float32le",
+  "layout": "x of every column centre, then y of every column centre, then each step's resistivity in ohm-m at every column centre, top step first; columns row after row of the model's column grid; NaN where a column is absent or its centre has no value on the step's plane",
+  "bytes": 3151264,
+  "sha256": "b5e615f6399d66455333bd0daf70d017139673223deb181cdb281fc8834d73eb",
+  "provenance": [
+    {
+      "input": "mt",
+      "provenance": "interpolated",
+      "source": {
+        "title": "Utah FORGE: 3D magnetotelluric resistivity model, model 17",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1255",
+        "doi": "10.15121/1776598",
+        "license": "CC-BY 4.0"
+      }
+    }
+  ]
+}

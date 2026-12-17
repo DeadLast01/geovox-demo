@@ -1,0 +1,428 @@
+{
+  "_comment": "Baked by bake/bake_wells.py from projects/forge/wells.json and the raw files it pins. Do not edit.",
+  "type": "borehole",
+  "id": "16B(78)-32 gamma ray",
+  "name": "Well 16B(78)-32 gamma ray",
+  "crs_note": "Positions computed at bake time in EPSG:26912 (NAD83 UTM Zone 12N) and shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -824.21826171875,
+      78.44316864013672,
+      -2598.013671875
+    ],
+    "max": [
+      489.07183837890625,
+      458.0065612792969,
+      -18.076522827148438
+    ]
+  },
+  "path": {
+    "asset": "16B-78-32-gamma-ray.f32",
+    "count": 3330,
+    "field_order": [
+      "x",
+      "y",
+      "z",
+      "depth_m",
+      "value",
+      "radius",
+      "sleeve"
+    ],
+    "field_encoding": "float32le",
+    "bytes_per_record": 28,
+    "nodata": "NaN"
+  },
+  "style": {
+    "ramp": {
+      "stops": [
+        {
+          "at": 0,
+          "colour": "#360500"
+        },
+        {
+          "at": 0.25,
+          "colour": "#5b0f05"
+        },
+        {
+          "at": 0.5,
+          "colour": "#782b0b"
+        },
+        {
+          "at": 0.75,
+          "colour": "#91480a"
+        },
+        {
+          "at": 1,
+          "colour": "#a86706"
+        }
+      ],
+      "nodataColour": "#8a8a8a",
+      "domain": [
+        0.0,
+        300.0
+      ]
+    },
+    "lineColour": "#c8c8c8",
+    "radii": {
+      "basinFill": 10,
+      "granitoid": 16
+    },
+    "sleeve": {
+      "colour": "#c8c8c8",
+      "spacingM": 30,
+      "gapM": 3
+    },
+    "lineTakesReading": true,
+    "drawnIn": {
+      "modes": [
+        "value"
+      ],
+      "note": "Drawn while View is set to Gamma only. In Geometry, Lithology and Temperature this layer draws nothing, and 16B(78)-32 shows as its own line."
+    }
+  },
+  "ring": null,
+  "legend": {
+    "rampName": "oxide",
+    "units": "GAPI",
+    "transform": "linear",
+    "data": {
+      "min": 0.9,
+      "max": 416.7
+    },
+    "notes": [
+      "grey: no gamma logged here",
+      "0.85 per cent of the 1 m gamma stations read above 300 GAPI and are drawn at the top colour.",
+      "The data range is of the 1 m stations. Single samples on the drawn stretch reach 554 GAPI."
+    ],
+    "nodataKey": "No gamma logged"
+  },
+  "display_notes": [
+    "Above 16B(78)-32's kickoff point, 5500 ft measured depth by its survey (where its inclination, 0.43°, last stops falling above its first station at 5° or more, 6.56° at 5600 ft), this layer is drawn as a line in its own colours, as 16B(78)-32's own layer is, so it does not cover 16A(78)-32's upper hole; below it, as a tube.",
+    "Below the kickoff point, where gamma was logged, the tube is drawn 32 m across: all of it is in granitoid, below 16B(78)-32's published contact. Elsewhere the path is a line. Its width shows rock type, not the size of the hole.",
+    "Grey hoops, 0 to 4809 ft below ground: run THREE's gamma, logged through the 11.75 in steel casing and its cement, which reads low, to the casing shoe at 4837 ft on the log's own depths (its print: \"Casing Driller Size @ Depth 11.75 in @ 4837.00 ft; Casing Schlumberger 4837 ft\"). Run THREE reads a median 69 GAPI there and 112.8 below the shoe, in open hole.",
+    "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own."
+  ],
+  "card_figures": {
+    "stations_drawn": 3330,
+    "drawn_to_ft": 8359.4,
+    "drawn_along_hole_ft": 10915.0,
+    "offset_m": 1327.51,
+    "bbox": {
+      "min": [
+        -824.21826171875,
+        78.44316864013672,
+        -2598.013671875
+      ],
+      "max": [
+        489.07183837890625,
+        458.0065612792969,
+        -18.076522827148438
+      ]
+    },
+    "gamma_from_ft": 0.0,
+    "gamma_to_ft": 8330.3,
+    "gamma_min": 0.9,
+    "gamma_max": 416.7,
+    "gamma_stations": 3309,
+    "clipped_fraction": 0.0085,
+    "sleeve_from_ft": 0.0,
+    "sleeve_to_ft": 4809.0,
+    "survey_stations": 428,
+    "survey_first_md_ft": 0.0,
+    "survey_reproduced_ft": 0.003,
+    "spacing_min_m": 1.81,
+    "spacing_max_m": 28.96,
+    "posting_m": 1.0,
+    "kb_ft": 32.0,
+    "width_basin_m": 20,
+    "width_granitoid_m": 32,
+    "domain_low": 0.0,
+    "domain_high": 300.0,
+    "wellhead_source": "its own final survey report (WELL EASTING, WELL NORTHING, GL ELEV)",
+    "files_sha256": {
+      "las_16b_mechpro": "b2cdbef93e9d4dfb43523b73eb2ad13ce788666c7a641dc29b4957ff942d08c1",
+      "las_16b_qtgc": "e32563e9e38ae248aadc467d83344219d16060948a9ac752cb192f09784946b4",
+      "las_16b_tbds": "de0577529882ff3ad67237403d8ebea10d1a881a6627b157b1fe17c8c3160728",
+      "pdf_16b_qtgc": "1b1d8d7480e30c235eaa9cc1da3ef6a7e1f5c96320781e3ca12a826318b97e09",
+      "photolog_16b": "bb9940421329ec35e4641430f04911f41a4a9399ac516e65330583bc8c3712ed",
+      "survey_16b": "3fef24321a7c20918e67952e262505fbf72165425cd33645ca2fd422c2471254"
+    },
+    "pick_a_source": "Photo log of cuttings samples (Excellence Logging), p16",
+    "pick_a_ft": 4390,
+    "pick_a_lo_ft": 4357.4,
+    "pick_a_hi_ft": 4357.4,
+    "gamma_curve": "GR_TMG",
+    "gamma_step_m": 0.1524,
+    "gamma_samples": 21691,
+    "gamma_log_date": "18-Jun-2023",
+    "clipped_pct": 0.85,
+    "gamma_raw_max": 554.0,
+    "gamma_curve_unit": "gAPI",
+    "gamma_family": "Gamma Ray",
+    "gamma_srvc": "SLB",
+    "gamma_run": "TWO",
+    "gamma_bhs": "OPEN",
+    "gamma_zip": "Processed sonic.zip",
+    "gamma_crc": "CRC-32 696d1951",
+    "other_curves": "BS_RM (in), C1_24 (in), DEVI (deg), DPHI_LIM (ft3/ft3), DTCO_MF_R (us/ft), DTSH_FAST (us/ft), DTSH_SLOW (us/ft), FSA_NAZ (deg), FSA_NAZ_ERR (deg), FSA_NAZ_ERRMINUS (deg), FSA_NAZ_ERRPLUS (deg), FSA_NAZ_IN (deg), FSA_TOH (deg), FSA_TOH_ERR (deg), FSA_TOH_ERRMINUS (deg), FSA_TOH_ERRPLUS (deg), FSA_TOH_IN (deg), FSA_TOH_IN_Nistha (deg), HAZI (deg), MAXXENE_OVERALL (unitless), MINXENE_OVERALL (unitless), P1NO_SHIFT (deg), PEF (no unit), PR_FAST (unitless), RB_Orientation (deg), SENSOR_AZIM_QCI (deg), SLOANI (%), SPHI (ft3/ft3), TDIF_ALT_OVERALL (s), TDIF_ORG_OVERALL (s), TIMANI (%), TNPH (ft3/ft3), TW_B_L6 (us), TW_E_L6 (us), VPVS_FAST (unitless), XENEDIF (unitless)",
+    "above_curve": "GR",
+    "above_unit": "gAPI",
+    "above_desc": "(QTGC-B) (6in) Gamma Ray",
+    "above_date": "19-Jun-2023",
+    "above_run": "THREE",
+    "above_tool": "Gamma Ray (ECGR_STGC) QTGC-B",
+    "above_correlated": "Log correlated to UBI log dated 24-May-23",
+    "above_zip": "Wireline data.zip",
+    "above_crc": "CRC-32 5be48e31",
+    "above_others": "MTEM (degF), DEPTH (ft)",
+    "shoe_below_ft": 4809.3,
+    "gamma_run_below": "TWO",
+    "overlap_n": 9492,
+    "two_median": 144.3,
+    "three_median": 112.8,
+    "dropped_n": 5,
+    "top_interval_ft": 100,
+    "las_shift_ft": -5.0,
+    "las_shift_abs_ft": 5.0,
+    "las_kb_ft": 27.0,
+    "shoe_ft": 4837,
+    "shoe_csiz_in": 11.75,
+    "shoe_quote": "Casing Driller Size @ Depth 11.75 in @ 4837.00 ft; Casing Schlumberger 4837 ft",
+    "cased_median": 69.0,
+    "open_median": 112.8,
+    "pool_percentile": 99.5,
+    "pool_p": 286.6,
+    "pool_with_p": 299.3,
+    "pool_with_high": 300.0,
+    "tie_inc": "DEVI",
+    "tie_azi": "HAZI",
+    "tie_from_ft": 5500,
+    "tie_to_ft": 7500,
+    "tie_best_shift_ft": -85.0,
+    "tie_best_abs_ft": 85.0,
+    "tie_rms_best_deg": 0.48,
+    "tie_rms_zero_deg": 3.62,
+    "tie_rms_five_deg": 3.81,
+    "tie_conv_deg": -1.18,
+    "tie_azi_median_deg": -0.07,
+    "tie_min_inc_deg": 5,
+    "runs_best_abs_ft": 2.0,
+    "runs_best_side": "shallower",
+    "runs_r_best": 0.878,
+    "runs_n_best": 9501,
+    "runs_r_zero": 0.856,
+    "runs_r_deeper": 0.469,
+    "runs_r_shallower": 0.474,
+    "mp_inc": "DEVI",
+    "mp_tvd_a": 0.78,
+    "mp_tvd_b": 17.73,
+    "mp_at_a_ft": 5500,
+    "mp_at_b_ft": 10800,
+    "mp_best_abs_ft": 11.0,
+    "mp_best_side": "shallower",
+    "mp_rms_best_ft": 8.77,
+    "mp_rms_zero_ft": 11.25,
+    "mp_lat_med_deg": 0.13,
+    "mp_lat_lo_ft": 8000,
+    "mp_lat_hi_ft": 10800,
+    "mp_build_med_abs_deg": 3.88,
+    "mp_build_lo_ft": 6000,
+    "mp_build_hi_ft": 7000,
+    "drawn_in_words": "Gamma",
+    "drawn_out_words": "Geometry, Lithology and Temperature",
+    "layer_of": "16B(78)-32",
+    "kickoff_md_ft": 5500,
+    "kickoff_inc_deg": 0.43,
+    "kickoff_rule_inc_deg": 5,
+    "kickoff_first_md_ft": 5600,
+    "kickoff_first_inc_deg": 6.56,
+    "kickoff_beside": "16A(78)-32"
+  },
+  "card_text": {
+    "north": {
+      "template": "The survey states grid north.",
+      "text": "The survey states grid north."
+    },
+    "wellhead": {
+      "template": "Wellhead from {wellhead_source}.",
+      "text": "Wellhead from its own final survey report (WELL EASTING, WELL NORTHING, GL ELEV)."
+    },
+    "depth_reference": {
+      "template": "Measured depths are from a kelly bushing {kb_ft} ft above ground. A pick's depth below ground is feet below ground level, straight down (ruling D-1a); a depth along the hole, on a log's own depths or as a source publishes it is labelled where it is given.",
+      "text": "Measured depths are from a kelly bushing 32 ft above ground. A pick's depth below ground is feet below ground level, straight down (ruling D-1a); a depth along the hole, on a log's own depths or as a source publishes it is labelled where it is given."
+    },
+    "drawn": {
+      "template": "Drawn to the deepest survey station, {drawn_to_ft} ft below ground, {offset_m} m horizontally from the wellhead.",
+      "text": "Drawn to the deepest survey station, 8359.4 ft below ground, 1327.51 m horizontally from the wellhead."
+    },
+    "stations": {
+      "template": "{survey_stations} survey stations, reproduced by minimum curvature to within {survey_reproduced_ft} ft of the position the survey prints at its last station.",
+      "text": "428 survey stations, reproduced by minimum curvature to within 0.003 ft of the position the survey prints at its last station."
+    },
+    "trajectory_note": {
+      "template": "Survey stations are {spacing_min_m} to {spacing_max_m} m apart along the hole. The path is computed at each station by minimum curvature and drawn as straight segments between points every {posting_m} m.",
+      "text": "Survey stations are 1.81 to 28.96 m apart along the hole. The path is computed at each station by minimum curvature and drawn as straight segments between points every 1 m."
+    },
+    "picks": {
+      "template": "Two units, basin fill over granitoid, from published picks (ruling R2). {pick_a_source}: {pick_a_ft} ft as published, {pick_a_lo_ft} ft below ground.",
+      "text": "Two units, basin fill over granitoid, from published picks (ruling R2). Photo log of cuttings samples (Excellence Logging), p16: 4390 ft as published, 4357.4 ft below ground."
+    },
+    "pick_references": {
+      "authored": true,
+      "text": "The photo log states no depth reference. Its samples are the mud log's, by the same logging company, to the same total depth, 10947 ft, which is the survey's; and the mud log's second core starts at 4871 ft, where the end-of-well report's first core ends. So its depths are measured from the rig's kelly bushing, as the survey's are. The mud log's header gives \"GL: 5416.65ft\" and \"KB: 5424.65ft\", a kelly bushing 8 ft above ground, and a daily drilling report gives \"RKB Elevation (ft): 31\"; neither is used, because the depths match the survey's."
+    },
+    "curve": {
+      "template": "Curve {gamma_curve}, in {gamma_curve_unit}, named by the record: the written selection rule's curves (GR, GR_EDTC, GR_STGC, HSGR) are not in this file. Its line in the file has no description; the file's parameter block gives its family as \"{gamma_family}\". Logged {gamma_log_date} by {gamma_srvc}, run {gamma_run}, borehole status {gamma_bhs}: the ThruBit dipole sonic run, by the file's name (TBDS). The file is one member of {gamma_zip} ({gamma_crc}), fetched alone; that zip's own sha256 is not known.",
+      "text": "Curve GR_TMG, in gAPI, named by the record: the written selection rule's curves (GR, GR_EDTC, GR_STGC, HSGR) are not in this file. Its line in the file has no description; the file's parameter block gives its family as \"Gamma Ray\". Logged 18-Jun-2023 by SLB, run TWO, borehole status OPEN: the ThruBit dipole sonic run, by the file's name (TBDS). The file is one member of Processed sonic.zip (CRC-32 696d1951), fetched alone; that zip's own sha256 is not known."
+    },
+    "other_curves": {
+      "template": "Also in the file and not drawn: {other_curves}.",
+      "text": "Also in the file and not drawn: BS_RM (in), C1_24 (in), DEVI (deg), DPHI_LIM (ft3/ft3), DTCO_MF_R (us/ft), DTSH_FAST (us/ft), DTSH_SLOW (us/ft), FSA_NAZ (deg), FSA_NAZ_ERR (deg), FSA_NAZ_ERRMINUS (deg), FSA_NAZ_ERRPLUS (deg), FSA_NAZ_IN (deg), FSA_TOH (deg), FSA_TOH_ERR (deg), FSA_TOH_ERRMINUS (deg), FSA_TOH_ERRPLUS (deg), FSA_TOH_IN (deg), FSA_TOH_IN_Nistha (deg), HAZI (deg), MAXXENE_OVERALL (unitless), MINXENE_OVERALL (unitless), P1NO_SHIFT (deg), PEF (no unit), PR_FAST (unitless), RB_Orientation (deg), SENSOR_AZIM_QCI (deg), SLOANI (%), SPHI (ft3/ft3), TDIF_ALT_OVERALL (s), TDIF_ORG_OVERALL (s), TIMANI (%), TNPH (ft3/ft3), TW_B_L6 (us), TW_E_L6 (us), VPVS_FAST (unitless), XENEDIF (unitless)."
+    },
+    "curve_above": {
+      "template": "From the top of the log to the casing shoe: curve {above_curve}, in {above_unit}, \"{above_desc}\", logged {above_date} by Schlumberger, run {above_run}, by its print (\"{above_tool}\"; \"{above_correlated}\"). The file is one member of {above_zip} ({above_crc}), fetched alone; that zip's own sha256 is not known. Also in that file: {above_others}, none drawn on this layer.",
+      "text": "From the top of the log to the casing shoe: curve GR, in gAPI, \"(QTGC-B) (6in) Gamma Ray\", logged 19-Jun-2023 by Schlumberger, run THREE, by its print (\"Gamma Ray (ECGR_STGC) QTGC-B\"; \"Log correlated to UBI log dated 24-May-23\"). The file is one member of Wireline data.zip (CRC-32 5be48e31), fetched alone; that zip's own sha256 is not known. Also in that file: MTEM (degF), DEPTH (ft), none drawn on this layer."
+    },
+    "coverage": {
+      "template": "Gamma is drawn from {gamma_from_ft} to {gamma_to_ft} ft below ground: run {above_run}'s to the casing shoe, {shoe_below_ft} ft below ground, and run {gamma_run_below}'s below it, each station from one run alone. Below the shoe, where both ran, run {gamma_run_below} reads higher than run {above_run}: medians {two_median} and {three_median} GAPI over {overlap_n} samples at the same depths, so at the shoe the colour changes with the run as well as with the casing. Run {gamma_run_below}'s {dropped_n} samples at and above the shoe are not drawn. Run {above_run}'s print gives its top log interval as {top_interval_ft} ft; the file holds readings above that, up to the ground, and they are drawn. Elsewhere the path is a line: no gamma logged there.",
+      "text": "Gamma is drawn from 0 to 8330.3 ft below ground: run THREE's to the casing shoe, 4809.3 ft below ground, and run TWO's below it, each station from one run alone. Below the shoe, where both ran, run TWO reads higher than run THREE: medians 144.3 and 112.8 GAPI over 9492 samples at the same depths, so at the shoe the colour changes with the run as well as with the casing. Run TWO's 5 samples at and above the shoe are not drawn. Run THREE's print gives its top log interval as 100 ft; the file holds readings above that, up to the ground, and they are drawn. Elsewhere the path is a line: no gamma logged there."
+    },
+    "placement": {
+      "template": "Both runs' depths are measured from the same kelly bushing, {las_kb_ft} ft above ground by each file's APD, {las_shift_abs_ft} ft lower than the survey's, and are shifted by that much to place them on the path.",
+      "text": "Both runs' depths are measured from the same kelly bushing, 27 ft above ground by each file's APD, 5 ft lower than the survey's, and are shifted by that much to place them on the path."
+    },
+    "casing": {
+      "template": "Grey hoops, {sleeve_from_ft} to {sleeve_to_ft} ft below ground: run {above_run}'s gamma, logged through the {shoe_csiz_in} in steel casing and its cement, which reads low, to the casing shoe at {shoe_ft} ft on the log's own depths (its print: \"{shoe_quote}\"). Run {above_run} reads a median {cased_median} GAPI there and {open_median} below the shoe, in open hole.",
+      "text": "Grey hoops, 0 to 4809 ft below ground: run THREE's gamma, logged through the 11.75 in steel casing and its cement, which reads low, to the casing shoe at 4837 ft on the log's own depths (its print: \"Casing Driller Size @ Depth 11.75 in @ 4837.00 ft; Casing Schlumberger 4837 ft\"). Run THREE reads a median 69 GAPI there and 112.8 below the shoe, in open hole."
+    },
+    "clipped": {
+      "template": "{clipped_pct} per cent of the {posting_m} m gamma stations read above {domain_high} GAPI and are drawn at the top colour.",
+      "text": "0.85 per cent of the 1 m gamma stations read above 300 GAPI and are drawn at the top colour."
+    },
+    "pooled": {
+      "template": "Coloured on the other wells' pooled range, {domain_low} to {domain_high} GAPI: this layer's {gamma_samples} samples are not in the pool. Added, they would move its {pool_percentile}th percentile from {pool_p} to {pool_with_p} GAPI and leave the range at {domain_low} to {domain_high}, so no well's colours would change.",
+      "text": "Coloured on the other wells' pooled range, 0 to 300 GAPI: this layer's 21691 samples are not in the pool. Added, they would move its 99.5th percentile from 286.6 to 299.3 GAPI and leave the range at 0 to 300, so no well's colours would change."
+    },
+    "tie": {
+      "template": "Tie check: run {gamma_run}'s file's own hole inclination ({tie_inc}) matches the survey's best with the log's depths moved {tie_best_abs_ft} ft shallower, {tie_rms_best_deg} degrees RMS from {tie_from_ft} to {tie_to_ft} ft on its depths, against {tie_rms_zero_deg} unmoved and {tie_rms_five_deg} at the {las_shift_abs_ft} ft used here. Run {above_run}'s gamma (\"{above_correlated}\") matches run {gamma_run}'s best with its depths {runs_best_abs_ft} ft {runs_best_side}: correlation {runs_r_best} over {runs_n_best} samples, against {runs_r_zero} unmoved, and {runs_r_deeper} and {runs_r_shallower} moved {tie_best_abs_ft} ft deeper and shallower. The companion MechPro file's true vertical depth, from the same kelly bushing, compared with the survey's at the point the gamma is placed, is {mp_tvd_a} ft shallower at {mp_at_a_ft} ft and {mp_tvd_b} ft shallower at {mp_at_b_ft} ft on the log's depths, a gap that grows along the hole: moving the log {mp_best_abs_ft} ft {mp_best_side} fits best and still leaves {mp_rms_best_ft} ft RMS ({mp_rms_zero_ft} as placed). Its inclination ({mp_inc}) is within a median {mp_lat_med_deg} degrees of the survey's in the lateral, {mp_lat_lo_ft} to {mp_lat_hi_ft} ft on the log's depths, and reads a median {mp_build_med_abs_deg} degrees lower through the build, {mp_build_lo_ft} to {mp_build_hi_ft} ft on the log's depths. So the {tie_best_abs_ft} ft is read here as the logging tool's inclination differing from the survey's through the build, not as a depth offset, and the gamma is placed by the logs' own reference. Its hole azimuth ({tie_azi}), from true north, agrees with the survey's grid azimuths turned by {tie_conv_deg} degrees: median difference {tie_azi_median_deg} degrees where the hole is over {tie_min_inc_deg} degrees from vertical.",
+      "text": "Tie check: run TWO's file's own hole inclination (DEVI) matches the survey's best with the log's depths moved 85 ft shallower, 0.48 degrees RMS from 5500 to 7500 ft on its depths, against 3.62 unmoved and 3.81 at the 5 ft used here. Run THREE's gamma (\"Log correlated to UBI log dated 24-May-23\") matches run TWO's best with its depths 2 ft shallower: correlation 0.878 over 9501 samples, against 0.856 unmoved, and 0.469 and 0.474 moved 85 ft deeper and shallower. The companion MechPro file's true vertical depth, from the same kelly bushing, compared with the survey's at the point the gamma is placed, is 0.78 ft shallower at 5500 ft and 17.73 ft shallower at 10800 ft on the log's depths, a gap that grows along the hole: moving the log 11 ft shallower fits best and still leaves 8.77 ft RMS (11.25 as placed). Its inclination (DEVI) is within a median 0.13 degrees of the survey's in the lateral, 8000 to 10800 ft on the log's depths, and reads a median 3.88 degrees lower through the build, 6000 to 7000 ft on the log's depths. So the 85 ft is read here as the logging tool's inclination differing from the survey's through the build, not as a depth offset, and the gamma is placed by the logs' own reference. Its hole azimuth (HAZI), from true north, agrees with the survey's grid azimuths turned by -1.18 degrees: median difference -0.07 degrees where the hole is over 5 degrees from vertical."
+    },
+    "drawn_in": {
+      "template": "Drawn while View is set to {drawn_in_words} only. In {drawn_out_words} this layer draws nothing, and {layer_of} shows as its own line.",
+      "text": "Drawn while View is set to Gamma only. In Geometry, Lithology and Temperature this layer draws nothing, and 16B(78)-32 shows as its own line."
+    },
+    "range": {
+      "template": "The data range is of the {posting_m} m stations. Single samples on the drawn stretch reach {gamma_raw_max} GAPI.",
+      "text": "The data range is of the 1 m stations. Single samples on the drawn stretch reach 554 GAPI."
+    },
+    "gamma_note": {
+      "template": "{gamma_samples} samples every {gamma_step_m} m along the hole, averaged within stations every {posting_m} m and coloured between them.",
+      "text": "21691 samples every 0.1524 m along the hole, averaged within stations every 1 m and coloured between them."
+    },
+    "kickoff": {
+      "template": "Above {layer_of}'s kickoff point, {kickoff_md_ft} ft measured depth by its survey (where its inclination, {kickoff_inc_deg}°, last stops falling above its first station at {kickoff_rule_inc_deg}° or more, {kickoff_first_inc_deg}° at {kickoff_first_md_ft} ft), this layer is drawn as a line in its own colours, as {layer_of}'s own layer is, so it does not cover {kickoff_beside}'s upper hole; below it, as a tube.",
+      "text": "Above 16B(78)-32's kickoff point, 5500 ft measured depth by its survey (where its inclination, 0.43°, last stops falling above its first station at 5° or more, 6.56° at 5600 ft), this layer is drawn as a line in its own colours, as 16B(78)-32's own layer is, so it does not cover 16A(78)-32's upper hole; below it, as a tube."
+    },
+    "widths": {
+      "template": "Below the kickoff point, where gamma was logged, the tube is drawn {width_granitoid_m} m across: all of it is in granitoid, below {layer_of}'s published contact. Elsewhere the path is a line. Its width shows rock type, not the size of the hole.",
+      "text": "Below the kickoff point, where gamma was logged, the tube is drawn 32 m across: all of it is in granitoid, below 16B(78)-32's published contact. Elsewhere the path is a line. Its width shows rock type, not the size of the hole."
+    },
+    "ground_tint": {
+      "template": "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own.",
+      "text": "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own."
+    },
+    "nodata": {
+      "authored": true,
+      "text": "grey: no gamma logged here"
+    }
+  },
+  "provenance": [
+    {
+      "input": "16B(78)-32 gamma ray trajectory",
+      "provenance": "source-derived",
+      "source": {
+        "wellhead": "GDR 1516, 16B(78)-32 final survey report, its own WELL EASTING and WELL NORTHING (item 27 as amended: GDR 1358 has no 16B row)",
+        "survey": "GDR 1516, 16B(78)-32 final survey report (TXT)"
+      },
+      "acquisition": {
+        "method": "Minimum curvature through the survey stations, hung from the wellhead (ruling R7): the same path as 16B(78)-32's own layer.",
+        "wellhead": "Wellhead from its own final survey report (WELL EASTING, WELL NORTHING, GL ELEV).",
+        "stations": "428 survey stations, reproduced by minimum curvature to within 0.003 ft of the position the survey prints at its last station.",
+        "north": "The survey states grid north.",
+        "depth_reference": "Measured depths are from a kelly bushing 32 ft above ground. A pick's depth below ground is feet below ground level, straight down (ruling D-1a); a depth along the hole, on a log's own depths or as a source publishes it is labelled where it is given.",
+        "drawn": "Drawn to the deepest survey station, 8359.4 ft below ground, 1327.51 m horizontally from the wellhead.",
+        "kickoff": "Above 16B(78)-32's kickoff point, 5500 ft measured depth by its survey (where its inclination, 0.43°, last stops falling above its first station at 5° or more, 6.56° at 5600 ft), this layer is drawn as a line in its own colours, as 16B(78)-32's own layer is, so it does not cover 16A(78)-32's upper hole; below it, as a tube."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": {
+              "minM": 1.81,
+              "maxM": 28.96
+            },
+            "renderedM": {
+              "minM": 1.0,
+              "maxM": 1.0
+            }
+          }
+        ],
+        "note": "Survey stations are 1.81 to 28.96 m apart along the hole. The path is computed at each station by minimum curvature and drawn as straight segments between points every 1 m.",
+        "note_template": "Survey stations are {spacing_min_m} to {spacing_max_m} m apart along the hole. The path is computed at each station by minimum curvature and drawn as straight segments between points every {posting_m} m."
+      }
+    },
+    {
+      "input": "16B(78)-32 gamma ray gamma",
+      "provenance": "measured",
+      "source": {
+        "log below the casing shoe": "GDR 1531, Utah FORGE: Well 16B(78)-32 Logs from Schlumberger Technologies, Doug May and Dave Jones (Schlumberger), CC BY 4.0, DOI 10.15121/2001059: University_of_Utah_Utah_Forge_Forge_16B_78-32_9.5in_TBDS_PNS_ANISO_4835ft-10872ft_LAS.las, one member of Processed sonic.zip (CRC-32 696d1951; the zip's own sha256 is not known, as only this member was fetched)",
+        "log above the casing shoe": "GDR 1531, Utah FORGE: Well 16B(78)-32 Logs from Schlumberger Technologies, Doug May and Dave Jones (Schlumberger), CC BY 4.0, DOI 10.15121/2001059: UtahForge_Forge16B-78-32_QTGC_19Jun23_Temperature.las, one member of Wireline data.zip (CRC-32 5be48e31; the zip's own sha256 is not known, as only this member was fetched)",
+        "its print": "GDR 1531, Utah FORGE: Well 16B(78)-32 Logs from Schlumberger Technologies, Doug May and Dave Jones (Schlumberger), CC BY 4.0, DOI 10.15121/2001059: UtahForge_Forge16B-78-32_QTGC_19Jun23_Temperature.pdf, one member of Wireline data.zip (CRC-32 f2962da1; the zip's own sha256 is not known)",
+        "tie": "GDR 1531, Utah FORGE: Well 16B(78)-32 Logs from Schlumberger Technologies, Doug May and Dave Jones (Schlumberger), CC BY 4.0, DOI 10.15121/2001059: University of Utah_Utah Forge_Forge 16B_78_-32_9.5in_TBDS_MechPro_4835ft-10872ft_LAS.las, one member of Processed sonic.zip (CRC-32 3b349295; the zip's own sha256 is not known), read for its depth, true vertical depth and inclination only"
+      },
+      "acquisition": {
+        "selection": "One plain total gamma curve per well (ruling R4).",
+        "curve": "Curve GR_TMG, in gAPI, named by the record: the written selection rule's curves (GR, GR_EDTC, GR_STGC, HSGR) are not in this file. Its line in the file has no description; the file's parameter block gives its family as \"Gamma Ray\". Logged 18-Jun-2023 by SLB, run TWO, borehole status OPEN: the ThruBit dipole sonic run, by the file's name (TBDS). The file is one member of Processed sonic.zip (CRC-32 696d1951), fetched alone; that zip's own sha256 is not known.",
+        "other_curves": "Also in the file and not drawn: BS_RM (in), C1_24 (in), DEVI (deg), DPHI_LIM (ft3/ft3), DTCO_MF_R (us/ft), DTSH_FAST (us/ft), DTSH_SLOW (us/ft), FSA_NAZ (deg), FSA_NAZ_ERR (deg), FSA_NAZ_ERRMINUS (deg), FSA_NAZ_ERRPLUS (deg), FSA_NAZ_IN (deg), FSA_TOH (deg), FSA_TOH_ERR (deg), FSA_TOH_ERRMINUS (deg), FSA_TOH_ERRPLUS (deg), FSA_TOH_IN (deg), FSA_TOH_IN_Nistha (deg), HAZI (deg), MAXXENE_OVERALL (unitless), MINXENE_OVERALL (unitless), P1NO_SHIFT (deg), PEF (no unit), PR_FAST (unitless), RB_Orientation (deg), SENSOR_AZIM_QCI (deg), SLOANI (%), SPHI (ft3/ft3), TDIF_ALT_OVERALL (s), TDIF_ORG_OVERALL (s), TIMANI (%), TNPH (ft3/ft3), TW_B_L6 (us), TW_E_L6 (us), VPVS_FAST (unitless), XENEDIF (unitless).",
+        "curve_above": "From the top of the log to the casing shoe: curve GR, in gAPI, \"(QTGC-B) (6in) Gamma Ray\", logged 19-Jun-2023 by Schlumberger, run THREE, by its print (\"Gamma Ray (ECGR_STGC) QTGC-B\"; \"Log correlated to UBI log dated 24-May-23\"). The file is one member of Wireline data.zip (CRC-32 5be48e31), fetched alone; that zip's own sha256 is not known. Also in that file: MTEM (degF), DEPTH (ft), none drawn on this layer.",
+        "coverage": "Gamma is drawn from 0 to 8330.3 ft below ground: run THREE's to the casing shoe, 4809.3 ft below ground, and run TWO's below it, each station from one run alone. Below the shoe, where both ran, run TWO reads higher than run THREE: medians 144.3 and 112.8 GAPI over 9492 samples at the same depths, so at the shoe the colour changes with the run as well as with the casing. Run TWO's 5 samples at and above the shoe are not drawn. Run THREE's print gives its top log interval as 100 ft; the file holds readings above that, up to the ground, and they are drawn. Elsewhere the path is a line: no gamma logged there.",
+        "placement": "Both runs' depths are measured from the same kelly bushing, 27 ft above ground by each file's APD, 5 ft lower than the survey's, and are shifted by that much to place them on the path.",
+        "tie": "Tie check: run TWO's file's own hole inclination (DEVI) matches the survey's best with the log's depths moved 85 ft shallower, 0.48 degrees RMS from 5500 to 7500 ft on its depths, against 3.62 unmoved and 3.81 at the 5 ft used here. Run THREE's gamma (\"Log correlated to UBI log dated 24-May-23\") matches run TWO's best with its depths 2 ft shallower: correlation 0.878 over 9501 samples, against 0.856 unmoved, and 0.469 and 0.474 moved 85 ft deeper and shallower. The companion MechPro file's true vertical depth, from the same kelly bushing, compared with the survey's at the point the gamma is placed, is 0.78 ft shallower at 5500 ft and 17.73 ft shallower at 10800 ft on the log's depths, a gap that grows along the hole: moving the log 11 ft shallower fits best and still leaves 8.77 ft RMS (11.25 as placed). Its inclination (DEVI) is within a median 0.13 degrees of the survey's in the lateral, 8000 to 10800 ft on the log's depths, and reads a median 3.88 degrees lower through the build, 6000 to 7000 ft on the log's depths. So the 85 ft is read here as the logging tool's inclination differing from the survey's through the build, not as a depth offset, and the gamma is placed by the logs' own reference. Its hole azimuth (HAZI), from true north, agrees with the survey's grid azimuths turned by -1.18 degrees: median difference -0.07 degrees where the hole is over 5 degrees from vertical.",
+        "casing": "Grey hoops, 0 to 4809 ft below ground: run THREE's gamma, logged through the 11.75 in steel casing and its cement, which reads low, to the casing shoe at 4837 ft on the log's own depths (its print: \"Casing Driller Size @ Depth 11.75 in @ 4837.00 ft; Casing Schlumberger 4837 ft\"). Run THREE reads a median 69 GAPI there and 112.8 below the shoe, in open hole.",
+        "clipped": "0.85 per cent of the 1 m gamma stations read above 300 GAPI and are drawn at the top colour.",
+        "pooled": "Coloured on the other wells' pooled range, 0 to 300 GAPI: this layer's 21691 samples are not in the pool. Added, they would move its 99.5th percentile from 286.6 to 299.3 GAPI and leave the range at 0 to 300, so no well's colours would change.",
+        "drawn_in": "Drawn while View is set to Gamma only. In Geometry, Lithology and Temperature this layer draws nothing, and 16B(78)-32 shows as its own line."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": 0.1524,
+            "renderedM": 1.0
+          }
+        ],
+        "note": "21691 samples every 0.1524 m along the hole, averaged within stations every 1 m and coloured between them.",
+        "note_template": "{gamma_samples} samples every {gamma_step_m} m along the hole, averaged within stations every {posting_m} m and coloured between them."
+      }
+    },
+    {
+      "input": "16B(78)-32 gamma ray lithology",
+      "provenance": "interpreted",
+      "source": {
+        "Contact picks from": "GDR 1516, 16B(78)-32 photo log of cuttings samples, Excellence Logging",
+        "Units from": "GDR 1516, 16B(78)-32 end-of-well report, May 2024, and the same photo log"
+      },
+      "acquisition": {
+        "Contact model": "Two units, basin fill over granitoid (ruling R2), from 16B(78)-32's published pick, which sets this layer's width. A contact is a pick, not a measurement; none is read from the gamma.",
+        "Contact picks": "Two units, basin fill over granitoid, from published picks (ruling R2). Photo log of cuttings samples (Excellence Logging), p16: 4390 ft as published, 4357.4 ft below ground.",
+        "Contact depth reference": "The photo log states no depth reference. Its samples are the mud log's, by the same logging company, to the same total depth, 10947 ft, which is the survey's; and the mud log's second core starts at 4871 ft, where the end-of-well report's first core ends. So its depths are measured from the rig's kelly bushing, as the survey's are. The mud log's header gives \"GL: 5416.65ft\" and \"KB: 5424.65ft\", a kelly bushing 8 ft above ground, and a daily drilling report gives \"RKB Elevation (ft): 31\"; neither is used, because the depths match the survey's."
+      }
+    }
+  ]
+}

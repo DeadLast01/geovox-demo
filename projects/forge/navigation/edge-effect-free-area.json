@@ -1,0 +1,176 @@
+{
+  "type": "map-line",
+  "id": "edge-effect-free-area",
+  "name": "Area free of edge effects",
+  "_comment": "Baked by bake/bake_figure_area.py from sources[figure_area] in projects/<id>/project.json: a report figure's marked area, read from the figure's own image by a fit of pixel to easting and northing on its axis ticks, joined as a closed line and draped on the core ground's triangles. Scene-local metres.",
+  "bbox": {
+    "min": [
+      -1780.5992431640625,
+      -1304.9951171875,
+      -85.5669174194336
+    ],
+    "max": [
+      1227.2552490234375,
+      1283.0936279296875,
+      84.00472259521484
+    ]
+  },
+  "line": {
+    "asset": "edge-effect-free-area.f32",
+    "encoding": "float32le",
+    "strokes": [
+      883
+    ],
+    "dashed": [
+      false
+    ],
+    "layout": "x, y, z of each vertex, float32, stroke after stroke, in the order strokes lists"
+  },
+  "style": {
+    "colour": "#8E1BE8",
+    "width_px": 3,
+    "pull_px": 3
+  },
+  "label": {
+    "id": "edge-effect-free-area",
+    "name": "Area free of edge effects",
+    "point": [
+      -276.672,
+      -1304.995,
+      10.443
+    ]
+  },
+  "outline": {
+    "hull": [
+      [
+        -1780.599,
+        -1304.995
+      ],
+      [
+        -1780.599,
+        -1069.714
+      ],
+      [
+        -1780.599,
+        -834.434
+      ],
+      [
+        -1780.599,
+        -599.153
+      ],
+      [
+        -1780.599,
+        -363.872
+      ],
+      [
+        -1780.599,
+        -128.591
+      ],
+      [
+        -1780.599,
+        106.69
+      ],
+      [
+        -1780.599,
+        341.97
+      ],
+      [
+        -1780.599,
+        577.251
+      ],
+      [
+        -1780.599,
+        812.532
+      ],
+      [
+        -1780.599,
+        1047.813
+      ],
+      [
+        -1780.599,
+        1283.094
+      ],
+      [
+        1227.255,
+        1283.094
+      ],
+      [
+        1227.255,
+        1047.813
+      ],
+      [
+        1227.255,
+        812.532
+      ],
+      [
+        1227.255,
+        577.251
+      ],
+      [
+        1227.255,
+        341.97
+      ],
+      [
+        1227.255,
+        106.69
+      ],
+      [
+        1227.255,
+        -128.591
+      ],
+      [
+        1227.255,
+        -363.872
+      ],
+      [
+        1227.255,
+        -599.153
+      ],
+      [
+        1227.255,
+        -834.434
+      ],
+      [
+        1227.255,
+        -1069.714
+      ],
+      [
+        1227.255,
+        -1304.995
+      ]
+    ],
+    "widen_m": 100.0,
+    "_comment": "For a pool of light (map-line requires one): the westernmost and easternmost of the drawn vertices about each of 12 northings, widened; every vertex lies inside it."
+  },
+  "notes": [
+    "Area read from Miller, 2019, Fig. 3.",
+    "Miller gives it as an area on the map."
+  ],
+  "provenance": [
+    {
+      "input": "area",
+      "provenance": "interpreted",
+      "source": {
+        "report": "Miller, J.J., 2019, 2018-2019 reprocessing of the 2D and 3D multichannel seismic surveys at the FORGE Utah EGS Laboratory (GDR 1141)",
+        "figure": "Figure 3",
+        "file": "Miller_2019_GDR1141_reprocessing.pdf",
+        "script": "bake/bake_figure_area.py",
+        "sha256": "341efc7ab8752b98ae0d866ca9c44b3fe7b41424c59a6aa950ed21af2ef816da"
+      },
+      "acquisition": {
+        "read": "the white box's four corners read from the figure's own image, 1084 by 840 px, each pixel fitted to easting and northing on its 6 easting and 9 northing ticks, residuals at most 4.5 m",
+        "check": "the figure's 58-32 marker, read the same way, lies 18 m from the wellhead the origin records",
+        "drawn": "a closed line of 883 vertices after the drape on the ground's 25.4 m posting; heights are the ground's"
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 5.8,
+            "renderedM": 25.4
+          }
+        ]
+      }
+    }
+  ]
+}

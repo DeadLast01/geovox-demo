@@ -1,0 +1,417 @@
+{
+  "_comment": "Baked by bake/bake_wells.py from projects/forge/wells.json and the raw files it pins. Do not edit.",
+  "type": "borehole",
+  "id": "16B(78)-32",
+  "name": "Well 16B(78)-32",
+  "crs_note": "Positions computed at bake time in EPSG:26912 (NAD83 UTM Zone 12N) and shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -808.21826171875,
+      94.44316864013672,
+      -2582.013671875
+    ],
+    "max": [
+      473.07183837890625,
+      442.0065612792969,
+      -34.07652282714844
+    ]
+  },
+  "path": {
+    "asset": "16B-78-32.f32",
+    "count": 3328,
+    "field_order": [
+      "x",
+      "y",
+      "z",
+      "depth_m",
+      "value",
+      "radius",
+      "sleeve"
+    ],
+    "field_encoding": "float32le",
+    "bytes_per_record": 28,
+    "nodata": "NaN"
+  },
+  "style": {
+    "ramp": {
+      "stops": [
+        {
+          "at": 0,
+          "colour": "#360500"
+        },
+        {
+          "at": 0.25,
+          "colour": "#5b0f05"
+        },
+        {
+          "at": 0.5,
+          "colour": "#782b0b"
+        },
+        {
+          "at": 0.75,
+          "colour": "#91480a"
+        },
+        {
+          "at": 1,
+          "colour": "#a86706"
+        }
+      ],
+      "nodataColour": "#8a8a8a",
+      "domain": [
+        0.0,
+        300.0
+      ]
+    },
+    "lineColour": "#c8c8c8",
+    "radii": {
+      "basinFill": 10,
+      "granitoid": 16
+    },
+    "sleeve": {
+      "colour": "#c8c8c8",
+      "spacingM": 30,
+      "gapM": 3
+    },
+    "plain": {
+      "title": "Geometry: the well path as a line",
+      "classes": [
+        {
+          "label": "well path, drawn as a line",
+          "colour": "#bcbcbc"
+        }
+      ],
+      "line": 0,
+      "displayNotes": [
+        "Drawn as a line in one grey while View is set to Geometry; with no tube there is no form to shade.",
+        "Brightness dims this grey down to 0.25x and brightens it up to 2.00x.",
+        "No casing is drawn on 16B(78)-32: it is drawn as a line with no tube.",
+        "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own."
+      ],
+      "legendNotes": [],
+      "brightness": {
+        "range": [
+          0.25,
+          2.0
+        ],
+        "note": "Brightness dims this grey down to 0.25x and brightens it up to 2.00x."
+      }
+    }
+  },
+  "ring": null,
+  "legend": null,
+  "display_notes": [
+    "Drawn as a line with no tube: drawn as a tube, it covered most of 16A(78)-32's upper hole on page 5 (ledger item 247). Its contact, 4390 ft as published, is given on this card and not drawn.",
+    "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own."
+  ],
+  "card_figures": {
+    "stations_drawn": 3328,
+    "drawn_to_ft": 8359.4,
+    "drawn_along_hole_ft": 10915.0,
+    "offset_m": 1327.51,
+    "bbox": {
+      "min": [
+        -808.21826171875,
+        94.44316864013672,
+        -2582.013671875
+      ],
+      "max": [
+        473.07183837890625,
+        442.0065612792969,
+        -34.07652282714844
+      ]
+    },
+    "survey_stations": 428,
+    "survey_first_md_ft": 0.0,
+    "survey_reproduced_ft": 0.003,
+    "spacing_min_m": 1.81,
+    "spacing_max_m": 28.96,
+    "posting_m": 1.0,
+    "kb_ft": 32.0,
+    "width_basin_m": 20,
+    "width_granitoid_m": 32,
+    "domain_low": 0.0,
+    "domain_high": 300.0,
+    "wellhead_source": "its own final survey report (WELL EASTING, WELL NORTHING, GL ELEV)",
+    "files_sha256": {
+      "eowr_16b": "b35f25eda60fcec90a82a688c46ab4b4f30548876cc3cb0113a7cdb966f18f5d",
+      "mudlog_16b": "cb67f657dcc1521c98f4d3d917ce9e3488fa01278ff6d83c2a4e9d8913d1bd72",
+      "photolog_16b": "bb9940421329ec35e4641430f04911f41a4a9399ac516e65330583bc8c3712ed",
+      "survey_16b": "3fef24321a7c20918e67952e262505fbf72165425cd33645ca2fd422c2471254"
+    },
+    "pick_a_source": "Photo log of cuttings samples (Excellence Logging), p16",
+    "pick_a_ft": 4390,
+    "pick_a_lo_ft": 4357.4,
+    "pick_a_hi_ft": 4357.4,
+    "line_why": "drawn as a tube, it covered most of 16A(78)-32's upper hole on page 5 (ledger item 247)",
+    "bracket_source": "The photo log",
+    "bracket_ft": 4360,
+    "bracket_page": 16,
+    "bracket_unit": "GRANITE WASH",
+    "bracket_gap_ft": 30,
+    "u_aa_ft": 150,
+    "u_aa_page": 1,
+    "u_aa_unit": "ALLUVIUM",
+    "u_ab_ft": 3400,
+    "u_ab_page": 12,
+    "u_ab_unit": "ALLUVIUM",
+    "u_ac_ft": 3550,
+    "u_ac_page": 12,
+    "u_ac_unit": "GRANITE WASH",
+    "u_ad_ft": 3700,
+    "u_ad_page": 13,
+    "u_ad_unit": "GRANITE WASH",
+    "u_ae_ft": 3850,
+    "u_ae_page": 13,
+    "u_ae_unit": "ALUVIUM [sic]",
+    "u_af_ft": 3910,
+    "u_af_page": 13,
+    "u_af_unit": "ALLUVIUM",
+    "u_ag_ft": 4270,
+    "u_ag_page": 15,
+    "u_ag_unit": "ALLUVIUM",
+    "u_ah_ft": 4330,
+    "u_ah_page": 16,
+    "u_ah_unit": "GRANITE WASH",
+    "u_ai_ft": 4360,
+    "u_ai_page": 16,
+    "u_ai_unit": "GRANITE WASH",
+    "u_aj_ft": 4390,
+    "u_aj_page": 16,
+    "u_aj_unit": "GRANITE",
+    "u_ak_ft": 4450,
+    "u_ak_page": 17,
+    "u_ak_unit": "GRANITE",
+    "u_al_ft": 4330,
+    "u_al_page": 211,
+    "u_al_unit": "granite wash",
+    "u_am_ft": 10430,
+    "u_am_to_ft": 10432,
+    "u_am_page": 312,
+    "u_am_unit": "(clay ?) to granodiorite and back",
+    "u_src_ab": "Photo log (Excellence Logging)",
+    "u_src_aa": "End-of-well report (GDR 1516)",
+    "u_rows_total": 83,
+    "u_rows_shown": 6,
+    "n_l_ft": 4855,
+    "n_l_to_ft": 4871,
+    "n_l_page": 501,
+    "n_l_label": "Granite Wash",
+    "gamma_layer_id": "16B(78)-32 gamma ray",
+    "gamma_layer_words": "Gamma",
+    "earlier_gamma": "The end-of-well report (GDR 1516) also records earlier gamma runs whose data are not among the sources.",
+    "temperature_layer_name": "Well 16B(78)-32 fluid temperature",
+    "temperature_layer_words": "Temperature",
+    "plain_word": "Geometry",
+    "g_floor": 0.25,
+    "g_cap": 2.0,
+    "cas_none": "16B(78)-32"
+  },
+  "card_text": {
+    "north": {
+      "template": "The survey states grid north.",
+      "text": "The survey states grid north."
+    },
+    "wellhead": {
+      "template": "Wellhead from {wellhead_source}.",
+      "text": "Wellhead from its own final survey report (WELL EASTING, WELL NORTHING, GL ELEV)."
+    },
+    "depth_reference": {
+      "template": "Measured depths are from a kelly bushing {kb_ft} ft above ground. A pick's depth below ground is feet below ground level, straight down (ruling D-1a); a depth along the hole, on a log's own depths or as a source publishes it is labelled where it is given. Unit picks below are given as each source publishes them, in its own reference.",
+      "text": "Measured depths are from a kelly bushing 32 ft above ground. A pick's depth below ground is feet below ground level, straight down (ruling D-1a); a depth along the hole, on a log's own depths or as a source publishes it is labelled where it is given. Unit picks below are given as each source publishes them, in its own reference."
+    },
+    "drawn": {
+      "template": "Drawn to the deepest survey station, {drawn_to_ft} ft below ground, {offset_m} m horizontally from the wellhead.",
+      "text": "Drawn to the deepest survey station, 8359.4 ft below ground, 1327.51 m horizontally from the wellhead."
+    },
+    "stations": {
+      "template": "{survey_stations} survey stations, reproduced by minimum curvature to within {survey_reproduced_ft} ft of the position the survey prints at its last station.",
+      "text": "428 survey stations, reproduced by minimum curvature to within 0.003 ft of the position the survey prints at its last station."
+    },
+    "trajectory_note": {
+      "template": "Survey stations are {spacing_min_m} to {spacing_max_m} m apart along the hole. The path is computed at each station by minimum curvature and drawn as straight segments between points every {posting_m} m.",
+      "text": "Survey stations are 1.81 to 28.96 m apart along the hole. The path is computed at each station by minimum curvature and drawn as straight segments between points every 1 m."
+    },
+    "picks": {
+      "template": "Two units, basin fill over granitoid, from published picks (ruling R2). {pick_a_source}: {pick_a_ft} ft as published, {pick_a_lo_ft} ft below ground.",
+      "text": "Two units, basin fill over granitoid, from published picks (ruling R2). Photo log of cuttings samples (Excellence Logging), p16: 4390 ft as published, 4357.4 ft below ground."
+    },
+    "line": {
+      "template": "Drawn as a line with no tube: {line_why}. Its contact, {pick_a_ft} ft as published, is given on this card and not drawn.",
+      "text": "Drawn as a line with no tube: drawn as a tube, it covered most of 16A(78)-32's upper hole on page 5 (ledger item 247). Its contact, 4390 ft as published, is given on this card and not drawn."
+    },
+    "pick_references": {
+      "authored": true,
+      "text": "The photo log states no depth reference. Its samples are the mud log's, by the same logging company, to the same total depth, 10947 ft, which is the survey's; and the mud log's second core starts at 4871 ft, where the end-of-well report's first core ends. So its depths are measured from the rig's kelly bushing, as the survey's are. The mud log's header gives \"GL: 5416.65ft\" and \"KB: 5424.65ft\", a kelly bushing 8 ft above ground, and a daily drilling report gives \"RKB Elevation (ft): 31\"; neither is used, because the depths match the survey's."
+    },
+    "pick_bracket": {
+      "template": "{bracket_source} samples here are {bracket_gap_ft} ft apart. The one before the contact pick, at {bracket_ft} ft as published (p{bracket_page}), is {bracket_unit}, so the top lies between the two.",
+      "text": "The photo log samples here are 30 ft apart. The one before the contact pick, at 4360 ft as published (p16), is GRANITE WASH, so the top lies between the two."
+    },
+    "unit_picks": {
+      "template": {
+        "lead": "Units as the sources name them, from text sources only. Each is quoted in the record and none is drawn in the scene. Depths are as each source publishes them.",
+        "groups": [
+          {
+            "label": "{u_src_ab}:",
+            "rows": [
+              "{u_aa_unit}, samples from {u_aa_ft} to {u_ab_ft} ft (p{u_aa_page} to p{u_ab_page})",
+              "{u_ac_unit}, samples from {u_ac_ft} to {u_ad_ft} ft (p{u_ac_page} to p{u_ad_page})",
+              "{u_ae_unit}, sample at {u_ae_ft} ft (p{u_ae_page})",
+              "{u_af_unit}, samples from {u_af_ft} to {u_ag_ft} ft (p{u_af_page} to p{u_ag_page})",
+              "{u_ah_unit}, samples from {u_ah_ft} to {u_ai_ft} ft (p{u_ah_page})",
+              "{u_aj_unit}, samples from {u_aj_ft} to {u_ak_ft} ft (p{u_aj_page} to p{u_ak_page})",
+              "{u_src_ab} names {u_rows_total} rows to total depth, counting a run of samples with one name as one row; the first {u_rows_shown} are listed here."
+            ]
+          },
+          {
+            "label": "{u_src_aa}:",
+            "rows": [
+              "{u_al_unit} from about {u_al_ft} ft (p{u_al_page})",
+              "{u_am_unit}, {u_am_ft} to {u_am_to_ft} ft (p{u_am_page})"
+            ]
+          }
+        ]
+      },
+      "text": {
+        "lead": "Units as the sources name them, from text sources only. Each is quoted in the record and none is drawn in the scene. Depths are as each source publishes them.",
+        "groups": [
+          {
+            "label": "Photo log (Excellence Logging):",
+            "rows": [
+              "ALLUVIUM, samples from 150 to 3400 ft (p1 to p12)",
+              "GRANITE WASH, samples from 3550 to 3700 ft (p12 to p13)",
+              "ALUVIUM [sic], sample at 3850 ft (p13)",
+              "ALLUVIUM, samples from 3910 to 4270 ft (p13 to p15)",
+              "GRANITE WASH, samples from 4330 to 4360 ft (p16)",
+              "GRANITE, samples from 4390 to 4450 ft (p16 to p17)",
+              "Photo log (Excellence Logging) names 83 rows to total depth, counting a run of samples with one name as one row; the first 6 are listed here."
+            ]
+          },
+          {
+            "label": "End-of-well report (GDR 1516):",
+            "rows": [
+              "granite wash from about 4330 ft (p211)",
+              "(clay ?) to granodiorite and back, 10430 to 10432 ft (p312)"
+            ]
+          }
+        ]
+      }
+    },
+    "unit_references": {
+      "authored": true,
+      "text": "The end-of-well report states: “Unless stated specifically otherwise, MD is relative to the rig’s RT/KB.”"
+    },
+    "unit_notes": {
+      "template": "The end-of-well report, p{n_l_page}, shows the first core run, {n_l_ft} to {n_l_to_ft} ft, and beside it a photograph labelled \"{n_l_label}\" whose caption says it \"is from an unknown location\". That label is not given here as the core's unit. The mud log's last complete composite describes the same change, granite wash and then granite, at the same place in the hole. Its depths are read from where its words sit on the page, so none is taken from it.",
+      "text": "The end-of-well report, p501, shows the first core run, 4855 to 4871 ft, and beside it a photograph labelled \"Granite Wash\" whose caption says it \"is from an unknown location\". That label is not given here as the core's unit. The mud log's last complete composite describes the same change, granite wash and then granite, at the same place in the hole. Its depths are read from where its words sit on the page, so none is taken from it."
+    },
+    "gamma": {
+      "template": "Its gamma ray is drawn on its own layer, {gamma_layer_id}, hidden by default and drawn while View is set to {gamma_layer_words} only; that layer's card gives its source. {earlier_gamma}",
+      "text": "Its gamma ray is drawn on its own layer, 16B(78)-32 gamma ray, hidden by default and drawn while View is set to Gamma only; that layer's card gives its source. The end-of-well report (GDR 1516) also records earlier gamma runs whose data are not among the sources."
+    },
+    "ground_tint": {
+      "template": "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own.",
+      "text": "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own."
+    },
+    "mode": {
+      "template": "Gamma, Lithology and Temperature do not colour this well: it is drawn as a line, with no tube, and no survey of its temperature at rest is in the record. Its fluid temperature is drawn on its own layer, {temperature_layer_name}, in {temperature_layer_words} only.",
+      "text": "Gamma, Lithology and Temperature do not colour this well: it is drawn as a line, with no tube, and no survey of its temperature at rest is in the record. Its fluid temperature is drawn on its own layer, Well 16B(78)-32 fluid temperature, in Temperature only."
+    },
+    "plain_brightness": {
+      "template": "Brightness dims this grey down to {g_floor:readout}x and brightens it up to {g_cap:readout}x.",
+      "text": "Brightness dims this grey down to 0.25x and brightens it up to 2.00x."
+    },
+    "plain": {
+      "template": "Drawn as a line in one grey while View is set to {plain_word}; with no tube there is no form to shade.",
+      "text": "Drawn as a line in one grey while View is set to Geometry; with no tube there is no form to shade."
+    },
+    "plain_casing_none": {
+      "template": "No casing is drawn on {cas_none}: it is drawn as a line with no tube.",
+      "text": "No casing is drawn on 16B(78)-32: it is drawn as a line with no tube."
+    }
+  },
+  "provenance": [
+    {
+      "input": "16B(78)-32 trajectory",
+      "provenance": "source-derived",
+      "source": {
+        "wellhead": "GDR 1516, 16B(78)-32 final survey report, its own WELL EASTING and WELL NORTHING (item 27 as amended: GDR 1358 has no 16B row)",
+        "survey": "GDR 1516, 16B(78)-32 final survey report (TXT)"
+      },
+      "acquisition": {
+        "method": "Minimum curvature through the survey stations, hung from the wellhead (ruling R7).",
+        "wellhead": "Wellhead from its own final survey report (WELL EASTING, WELL NORTHING, GL ELEV).",
+        "stations": "428 survey stations, reproduced by minimum curvature to within 0.003 ft of the position the survey prints at its last station.",
+        "north": "The survey states grid north.",
+        "depth_reference": "Measured depths are from a kelly bushing 32 ft above ground. A pick's depth below ground is feet below ground level, straight down (ruling D-1a); a depth along the hole, on a log's own depths or as a source publishes it is labelled where it is given. Unit picks below are given as each source publishes them, in its own reference.",
+        "drawn": "Drawn to the deepest survey station, 8359.4 ft below ground, 1327.51 m horizontally from the wellhead.",
+        "gamma": "Its gamma ray is drawn on its own layer, 16B(78)-32 gamma ray, hidden by default and drawn while View is set to Gamma only; that layer's card gives its source. The end-of-well report (GDR 1516) also records earlier gamma runs whose data are not among the sources."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": {
+              "minM": 1.81,
+              "maxM": 28.96
+            },
+            "renderedM": {
+              "minM": 1.0,
+              "maxM": 1.0
+            }
+          }
+        ],
+        "note": "Survey stations are 1.81 to 28.96 m apart along the hole. The path is computed at each station by minimum curvature and drawn as straight segments between points every 1 m.",
+        "note_template": "Survey stations are {spacing_min_m} to {spacing_max_m} m apart along the hole. The path is computed at each station by minimum curvature and drawn as straight segments between points every {posting_m} m."
+      }
+    },
+    {
+      "input": "16B(78)-32 lithology",
+      "provenance": "interpreted",
+      "source": {
+        "Contact picks from": "GDR 1516, 16B(78)-32 photo log of cuttings samples, Excellence Logging",
+        "Units from": "GDR 1516, 16B(78)-32 end-of-well report, May 2024, and the same photo log"
+      },
+      "acquisition": {
+        "Contact model": "Two units, basin fill over granitoid (ruling R2). A contact is a pick, not a measurement.",
+        "Contact picks": "Two units, basin fill over granitoid, from published picks (ruling R2). Photo log of cuttings samples (Excellence Logging), p16: 4390 ft as published, 4357.4 ft below ground.",
+        "How drawn": "Drawn as a line with no tube: drawn as a tube, it covered most of 16A(78)-32's upper hole on page 5 (ledger item 247). Its contact, 4390 ft as published, is given on this card and not drawn.",
+        "View": "Gamma, Lithology and Temperature do not colour this well: it is drawn as a line, with no tube, and no survey of its temperature at rest is in the record. Its fluid temperature is drawn on its own layer, Well 16B(78)-32 fluid temperature, in Temperature only.",
+        "Contact sample above": "The photo log samples here are 30 ft apart. The one before the contact pick, at 4360 ft as published (p16), is GRANITE WASH, so the top lies between the two.",
+        "Contact depth reference": "The photo log states no depth reference. Its samples are the mud log's, by the same logging company, to the same total depth, 10947 ft, which is the survey's; and the mud log's second core starts at 4871 ft, where the end-of-well report's first core ends. So its depths are measured from the rig's kelly bushing, as the survey's are. The mud log's header gives \"GL: 5416.65ft\" and \"KB: 5424.65ft\", a kelly bushing 8 ft above ground, and a daily drilling report gives \"RKB Elevation (ft): 31\"; neither is used, because the depths match the survey's.",
+        "Units, as named": {
+          "lead": "Units as the sources name them, from text sources only. Each is quoted in the record and none is drawn in the scene. Depths are as each source publishes them.",
+          "groups": [
+            {
+              "label": "Photo log (Excellence Logging):",
+              "rows": [
+                "ALLUVIUM, samples from 150 to 3400 ft (p1 to p12)",
+                "GRANITE WASH, samples from 3550 to 3700 ft (p12 to p13)",
+                "ALUVIUM [sic], sample at 3850 ft (p13)",
+                "ALLUVIUM, samples from 3910 to 4270 ft (p13 to p15)",
+                "GRANITE WASH, samples from 4330 to 4360 ft (p16)",
+                "GRANITE, samples from 4390 to 4450 ft (p16 to p17)",
+                "Photo log (Excellence Logging) names 83 rows to total depth, counting a run of samples with one name as one row; the first 6 are listed here."
+              ]
+            },
+            {
+              "label": "End-of-well report (GDR 1516):",
+              "rows": [
+                "granite wash from about 4330 ft (p211)",
+                "(clay ?) to granodiorite and back, 10430 to 10432 ft (p312)"
+              ]
+            }
+          ]
+        },
+        "Unit depth reference": "The end-of-well report states: “Unless stated specifically otherwise, MD is relative to the rig’s RT/KB.”",
+        "Unit notes": "The end-of-well report, p501, shows the first core run, 4855 to 4871 ft, and beside it a photograph labelled \"Granite Wash\" whose caption says it \"is from an unknown location\". That label is not given here as the core's unit. The mud log's last complete composite describes the same change, granite wash and then granite, at the same place in the hole. Its depths are read from where its words sit on the page, so none is taken from it."
+      }
+    }
+  ]
+}

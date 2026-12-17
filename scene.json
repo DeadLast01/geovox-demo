@@ -1,0 +1,886 @@
+{
+  "_comment": "Runtime bootstrap for the served scene. Project DATA, never code. AUTHORED HERE in projects/forge/scene.json and published to public/scene.json by bake/publish_pages.py; bake/check_authored_drift.py refuses a served copy that differs (item 190, Q9 rider, 2026-10-20). It names the baked layer descriptors the browser should load and the scene environment. Descriptor paths are relative to this file; each descriptor names its own binary assets. src/ never hardcodes any of this.",
+  "project": "forge",
+  "_environment_comment": "Path to the scene style defaults, relative to this file, exactly as layer descriptor and page paths are. MANDATORY. This was an inline object carrying verticalExaggeration alone; the style values it now names were constants in src/ until 2026-08-20. Authored in projects/forge/environment.json and published here by bake/publish_pages.py, because projects/ is not served.",
+  "environment": "projects/forge/environment.json",
+  "_sceneExtent_comment": "Mandatory containment envelope for every layer, in scene-local metres. DERIVED from declared site data, not from loaded content: x and y are the project AOI (E 315141.0 to 382471.0, N 4242060.0 to 4300682.0, NAD83 UTM 12N) shifted by the scene origin (E 335450.99, N 4263037.91). The UTM-to-local shift is done here at declaration time; the runtime never sees the origin (true of this field; since milestone 6 turn 254 the coordinates block below hands the runtime the origin, for the click readout's and the ruler's figures alone). LATERAL EDGES MOVED on 2026-10-06 to rectangle C of milestone 6 turn 23, the Option C frame plus 2.5 km on every side; they still track the AOI exactly, which is the only rule this field has ever followed. z is a site JUDGEMENT, not derived: a floor of -7051 m local, the next whole metre below the deepest kept MT cell corner at -7050.77, and a ceiling of 2100 m local, the next whole hundred above the highest terrain node at 2022.27. The floor moved with the frame, because the volume now follows the ground into cells beyond the 800 m criterion; the ceiling did not need to. The Option C values this replaces (x and y from the AOI E 317641.0 to 379971.0, N 4244560.0 to 4298182.0, floor -7010) are recoverable from commit 22e01a5. If this scene is dialled back, this field is one of those that must go back with it; see docs/m6_turn23_extent_expansion.md. WIDENED 2026-10-21 in x and y to the regional ring's box (milestone 6 turn 45, item 221, T1 A): x -79000 to 87000 and y -52000 to 64000, which is sources[dem_ring].clip.horizontal_frame in project.json shifted by the scene origin. Every layer is still contained against this one box; the ring is the only layer that reaches the new edges. z is unchanged: the ring's heights fall inside it. The AOI-derived values this replaces are x -20309.99 to 47020.01 and y -20977.91 to 37644.09, recoverable from commit 7feea56. WIDENED 2026-11-05 (milestone 6 turn 120, ledger 347 NM3) to the regional disc: x and y -185400 to 185400, the outer drape's square (the disc's centre plus or minus its 185 km radius, snapped outward to 600 m by bake/bake_ring.py, which writes it in public/projects/forge/ring/imagery.json); and the ceiling to 2200 m local, the next whole hundred above the disc's highest vertex at 2149.889 (its bbox, ring.json). The floor is unchanged. The ring's box values this replaces (x -79000 to 87000, y -52000 to 64000, ceiling 2100) are recoverable from commit c1831d4. WIDENED 2026-11-12 (milestone 6 turn 157 DT5, ledger 384 DS7) to the band beyond the disc: x and y -372000 to 372000, the band's drape's square (the disc's centre plus or minus its 370 km rim, snapped outward to 2400 m by bake/bake_ring.py, which writes it in public/projects/forge/ring/imagery.json as outer2); and the ceiling to 2300 m local, the next whole hundred above the ring's highest vertex at 2273.855 (its bbox, ring.json). The floor is unchanged: the ring's lowest vertex is -1488.42. The disc's values this replaces (x and y -185400 to 185400, ceiling 2200) are recoverable from commit 782c7ea.",
+  "sceneExtent": {
+    "min": [
+      -372000.0,
+      -372000.0,
+      -7051.0
+    ],
+    "max": [
+      372000.0,
+      372000.0,
+      2300.0
+    ]
+  },
+  "groundMarginFraction": 0.02,
+  "_pages_comment": "Path to the page index, relative to this file, exactly as layer descriptor paths are. Pages are authored in projects/forge/pages/ and published here by bake/publish_pages.py, because projects/ is not served. Absent would mean a scene with no pages, which simply shows its defaults.",
+  "pages": "projects/forge/pages/index.json",
+  "_sourceLogo_comment": "MILESTONE 6 TURN 194 ADU3 (ledger 421 ADT3; JAMES 2026-11-19 12:35: \"I want this logo above these buttons on the same panel. We can assume that if the data is open source then the logo is included. if some one asks me to take it down im happy to\"; 12:52: \"I want the white forge version\"; 12:38, the hover line, approved verbatim): THE DATA SOURCE'S LOGO, drawn above the mode switch in its panel, as wide as the switch row, its height from its own ratio, in both modes. PROVENANCE: Utah FORGE's own logo, the white wordmark, from utahforge.com's media library (UtahFORGE-logo-updated2025-7015x1717-1.png, 2,880 by 705 pixels, an indexed PNG with transparency, 69,249 bytes, sha256 462d891c...), shipped byte-identical, not resampled, not recoloured. src is relative to this file, as every path in it; alt is the image's text alternative; tooltip is the one line shown while the pointer is over the logo, while it has keyboard focus or after a tap; width and height are the image's own pixels, so it takes its ratio before it loads. All of it is project data: a project that names no sourceLogo draws the switch alone.",
+  "sourceLogo": {
+    "src": "projects/forge/brand/UtahFORGE-logo-updated2025-7015x1717-1.png",
+    "alt": "Utah FORGE",
+    "tooltip": "Independent demo. Not affiliated with Utah FORGE.",
+    "width": 2880,
+    "height": 705
+  },
+  "_coordinates_comment": "MILESTONE 6 TURN 254 ALB2 (ledger 479 ALA2; JAMES 2026-11-27 22:26, his Needs Finding table v5 row 72): the grid a click in Browse is read in. DISPLAY ONLY: src/core/coordinates.ts turns a scene-local point into these figures and words, and the ruler's bearing and ground distance, and nothing drawn is placed by them. A DEPARTURE FROM CLAUDE.md, STATED: until this turn the runtime never saw the origin; ALA2 rules lat, long converted in code, so the origin and the projection are handed to it here, as ledger 172 read it (the origin's inverse is project data, never runtime maths against a named CRS). origin is project.json's (GDR 1358's 58-32 wellhead, as the scene origin; elevation the vertical datum's, NAVD88 (GEOID12)); grid, zone and datum are the words project.json's crs.horizontal and the grid's captions use; the projection is EPSG 26912's as PROJ states it (bake/.venv rasterio, CRS.from_epsg(26912).to_wkt(), read 2026-11-28 in turn 254): GRS 1980, 6378137 and 298.257222101; Transverse_Mercator, latitude_of_origin 0, central_meridian -111, scale_factor 0.9996, false_easting 500000, false_northing 0. No datum shift is applied. Absent, there is no readout and no bearing.",
+  "coordinates": {
+    "grid": "UTM",
+    "zone": "12N",
+    "datum": "NAD83",
+    "origin": [335450.99, 4263037.91, 1684.77],
+    "semiMajorAxis": 6378137,
+    "inverseFlattening": 298.257222101,
+    "centralMeridian": -111,
+    "scaleFactor": 0.9996,
+    "falseEasting": 500000,
+    "falseNorthing": 0
+  },
+  "_groups_comment": "Layers1 groups (items 170 and 190): a label and the layers listed under it, in order. A layer in no group stays in the Layers panel. Groups carry no camera: a group's Focus is the computed fit to its members (item 190, reading (i)). sceneSettings names scene-wide controls also shown under the group in Properties1, with the scene-setting caption (170 (b)). Build turn 2 of slot (b) moves every layer into a group. defaultVisible false opens a group's members hidden when no page or viewer says otherwise (item 190, Q7 A: Overview's composition).",
+  "groups": [
+    {
+      "id": "terrain",
+      "label": "Terrain",
+      "_ground_comment": "MILESTONE 6 TURN 181 ACC3a (ledger 408 ACB3; JAMES 2026-11-16 23:04 \"blur out the terrain but keep the numbers for the utms in focus\", and chat's call under his 18:57 \"make a call yourself\"): THIS GROUP IS THE GROUND AND WHAT LIES ON IT (ArcGIS Pro's scene \"Ground\" and its layers \"on the ground\"). The Presentation tilt-shift blurs its members and nothing else: every other layer, and the pin and the grid's numbers, stay sharp. src/core/groups.ts reads the key; no layer id is in src/.",
+      "ground": true,
+      "_combinedRows_comment": "MILESTONE 6 TURN 167 MS7 (a) (ledger 394 MR7 (a); JAMES 2026-11-14 08:07: \"under Terrain Ground: Terrain and Ground: Regional ring can be combined into one layer named Surface\"): ONE ROW, \"Surface\", FIRST UNDER TERRAIN, over the two ground layers: one eye, one opacity, one card holding each layer's own (its sources and provenance). The two stay two layers, as baked (no bake change).",
+      "combinedRows": [
+        {
+          "label": "Surface",
+          "layers": [
+            "ground",
+            "ground-ring"
+          ]
+        }
+      ],
+      "layers": [
+        "ground",
+        "ground-ring",
+        "utm-grid",
+        "ground-contours",
+        "site-marker",
+        "points-of-interest",
+        "renewable-energy-corridor",
+        "roosevelt-hot-springs",
+        "alluvial-plain",
+        "range-front",
+        "granite-outcrop",
+        "rhyolite-flows-domes",
+        "blundell-plant-illustrative"
+      ],
+      "_defaultHidden_comment": "MILESTONE 6 TURN 166 IW6b (c) (ledger 393 IV10 (c); JAMES 2026-11-13 23:27, his PDF Comments_Nov13_2: \"These can all be moved under Terrain and the dropdown layers above them can be deleted\"): THE SEVEN LAYERS THAT EACH HAD A GROUP OF ONE are Terrain's, after the two ground layers, in James's order, and their groups (Map grid, Site marker, Points of interest, Renewable Energy Corridor, Roosevelt Hot Springs, Alluvial plain, Blundell plant (illustrative)) are gone. Each still opens hidden, as its group's defaultVisible false made it: defaultHidden names them (src/core/groups.ts). Every page names every layer by id, so no page changes. Their groups' own comments, below until this turn, are kept here: map-grid: Hidden by default (turn 65 AS1): every page names the grid, hidden (since turn 119 NG1a every page names every layer), so no page shows it and Browse opens without it. | site-marker: Hidden by default (turn 120 NN3, ledger 347 NM4): the overview page alone shows it; every other page names it hidden. Like the Map grid it has no deck page of its own. | points-of-interest: Hidden by default (turn 129 TX5, ledger 356 TV6): page 2's six steps alone show it; every page names it hidden, page 2 itself included (turn 131 UH2, ledger 358 UG2). Like the site marker it has no deck page of its own. | renewable-energy-corridor: Hidden by default (turn 157 DT4, ledger 384 DS6 (b)): page 1's steps 1.1 to 1.5 alone show it; every page names it hidden, page 1 itself included. Like the points of interest it has no deck page of its own. | alluvial-plain: Hidden by default (turn 159 MW4, ledger 386 MV4 (b)): page 2 itself alone shows it; its six steps and every other page name it hidden. Like the corridor it has no deck page of its own. | roosevelt-hot-springs: Hidden by default (milestone 6 turn 163 GW4b, ledger 390 GV4 (c)): page 1's step 1.1 alone shows it; every page names it hidden. Like the corridor it has no deck page of its own. | blundell-plant-illustrative: Hidden by default (turn 159 MW5, ledger 386 MV5 (c)): page 2's step 2.5 alone shows it; every page names it hidden, page 2 itself included. Like the alluvial plain it has no deck page of its own. | ground-contours: HIDDEN BY DEFAULT SINCE MILESTONE 6 TURN 282 ANHH4 (ledger 507 ANGG4; JAMES 2026-12-03 12:37 \"i think we will always have the ground contours off by default but have the option to turn them on in the legend panel\"): Browse opens it hidden and Reset to Browse defaults hides it; every page hides it on every view but page 3's steps (ANHH7); the legend's Ground contours row turns it on (legendGroups, everyView). Shown by default from milestone 6 turn 240 AJR3 to turn 281.",
+      "defaultHidden": [
+        "utm-grid",
+        "site-marker",
+        "points-of-interest",
+        "renewable-energy-corridor",
+        "roosevelt-hot-springs",
+        "alluvial-plain",
+        "blundell-plant-illustrative",
+        "range-front",
+        "granite-outcrop",
+        "rhyolite-flows-domes",
+        "ground-contours"
+      ],
+      "sceneSettings": [
+        "lighting"
+      ]
+    },
+    {
+      "id": "mt",
+      "label": "MT Resistivity",
+      "layers": [
+        "mt",
+        "mt-stations",
+        "mt-depth-slice",
+        "mt-depth-contours"
+      ],
+      "_defaultHidden_comment": "MILESTONE 6 TURN 167 MS5 (ledger 394 MR5): THE MT STATIONS OPEN HIDDEN IN BROWSE, the model shown as before; a page names them where it shows them (page 3's overview since that turn, and its steps as before). MILESTONE 6 TURN 251 AKS2 (ledger 476 AKR2): THE MT DEPTH SLICE opens hidden too, and every page names it hidden, so it is Browse's alone.",
+      "defaultHidden": [
+        "mt-stations",
+        "mt-depth-slice",
+        "mt-depth-contours"
+      ],
+      "_follows_comment": "MILESTONE 6 TURN 251 AKS3 (ledger 476 AKR3; JAMES 2026-11-27 22:16): THE CONTOURS FOLLOW THE SLICE. Their step is set with the slice's, from either's control, and in Browse their switch row (the legend group below) is drawn while the slice is shown. They open hidden, as the slice does.",
+      "follows": {
+        "mt-depth-contours": "mt-depth-slice"
+      }
+    },
+    {
+      "id": "wells",
+      "label": "Borehole / Wells",
+      "_legendHeading_comment": "MILESTONE 6 TURN 182 ACF4b (ledger 409 ACE4; JAMES 2026-11-17 10:04 and chat's critique of 44bc618): in Browse, the legend draws the shown wells' keys under this one heading, each well's rows collapsible, open for the selected well only. src/core/groups.ts reads the key; no layer id or word is in src/.",
+      "legendHeading": "Wells",
+      "layers": [
+        "58-32",
+        "16A(78)-32",
+        "16B(78)-32",
+        "56-32",
+        "78-32",
+        "78B-32",
+        "16B(78)-32 gamma ray",
+        "16B(78)-32 mud temperature",
+        "Acord 1-26",
+        "gwynn-temperature-wells",
+        "wellheads"
+      ],
+      "_defaultHidden_comment": "MILESTONE 6 TURN 215 AGT3 (ledger 442 AGS3; turn 214 AGR1 option (a), JAMES 2026-11-22 10:56 \"ok go with your lean\"): 16B(78)-32's two logs from GDR 1531, its gamma ray and its fluid temperature, are members of this group, after the six wells, so the legend counts and draws their keys under the Wells heading and Browse's Layers panel lists them here. Until this turn each had a group of its own, gamma-16b-gdr1531 (\"16B gamma ray (GDR 1531)\", turn 71 BQ1, ledger 296) and mud-temperature-16b-gdr1531 (\"16B fluid temperature (GDR 1531)\", turn 74 CL2, ledger 299; renamed turn 119 NG3), each hidden by default; a group may not be empty, so both went. THEY STILL OPEN HIDDEN: every page names them (since turn 119 NG1a every page names every layer), and only the steps that show them show them; hidden is how Browse opens before a page is picked. The gamma ray draws in Gamma only and the fluid temperature in Temperature only (style.drawnIn); the colour mode and the X-ray reach them from this group's controls, as before. MILESTONE 6 TURN 216 AGW2 (ledger 443 AGV2, all wells under Wells: the rule of AGR1 (a), JAMES 2026-11-22 10:56, extended by chat; chat's FINDING 1351 on ae84c41, page 12's grey unkeyed below a closed Wells row): Acord 1-26 (GDR 747) and the Gwynn temperature wells follow, after the two logs, so page 12 keys Acord 1-26 and page 14 the Gwynn wells inside the Wells row. Until this turn each had a group of its own, older-wells-gdr747 (\"Older wells (GDR 747)\", turn 70 BM2) and temperature-wells-gwynn (\"Temperature wells (Gwynn, UGS)\", turn 73 CH2, ledger 298), each hidden by default; a group may not be empty, so both went. THEY STILL OPEN HIDDEN: every page names them, and only their own pages show them. Acord 1-26 draws in every View; the Gwynn wells draw in Temperature only (style.drawnIn).",
+      "defaultHidden": [
+        "16B(78)-32 gamma ray",
+        "16B(78)-32 mud temperature",
+        "Acord 1-26",
+        "gwynn-temperature-wells",
+        "wellheads"
+      ],
+      "_wellheads_comment": "MILESTONE 6 TURN 229 AIK7 (ledger 456 AIJ6; turn 226's AHZ9): the wellheads, a pin at each of the six FORGE wells' wellheads, last in this group and hidden by default; every page names it hidden but page 5's overview, which shows it. Its pins are named on screen; the legend draws no key for it.",
+      "sceneSettings": [
+        "xray",
+        "colourMode"
+      ],
+      "_colourModeWords_comment": "The control's buttons (turn 55, ledger 252 K8, ruled by James 2026-10-23), under the heading View (ledger 276 Y1, James 2026-10-26). Gamma, and Lithology (ledger 258, James 2026-10-23: the standard term, and the sources' own; it replaced turn 55's Rock family, and the card's legend title says per well what the colours come from). Geometry (ledger 276 Y2, James 2026-10-26; Plain in turn 56, Uniform from ledger 263 R7) draws every well in one grey with no data on it, lit by the scene's lights (ledger 276 Y4), and is the scene's opening state. Temperature (turn 59, ledger 270) draws each well's ruled survey through one ramp, grey where nothing was measured. No note under the control (ledger 276 Y3 cut 'Scene setting. It colours the well tubes only.').",
+      "colourModeWords": {
+        "plain": "Geometry",
+        "value": "Gamma",
+        "classes": "Lithology",
+        "temperature": "Temperature"
+      }
+    },
+    {
+      "id": "seismic",
+      "label": "Seismic",
+      "layers": [
+        "il-93-psdm",
+        "xl-105-psdm",
+        "volume-inline",
+        "volume-crossline",
+        "volume-depth",
+        "psdm-velocity-inline",
+        "psdm-velocity-crossline",
+        "psdm-velocity-depth",
+        "line-301-psdm",
+        "line-302-psdm",
+        "seismic-source-lines",
+        "seismic-3d-extent",
+        "2d-seismic-lines",
+        "edge-effect-free-area",
+        "pick-il93-top-of-granite",
+        "pick-xl105-top-of-granite",
+        "pick-depth-top-of-granite",
+        "pick-line301-top-of-granite",
+        "pick-line302-top-of-granite",
+        "amber-il93",
+        "amber-xl105"
+      ],
+      "defaultVisible": false
+    },
+    {
+      "id": "seismic-velocity",
+      "label": "Seismic velocity",
+      "layers": [
+        "vp-north-south",
+        "vp-east-west",
+        "vp-depth",
+        "vs-north-south",
+        "vs-east-west",
+        "vs-depth",
+        "vp-gdr1744-north-south",
+        "vp-gdr1744-east-west",
+        "vp-gdr1744-depth",
+        "vs-gdr1744-north-south",
+        "vs-gdr1744-east-west",
+        "vs-gdr1744-depth"
+      ],
+      "_defaultVisible_comment": "Hidden by default (turn 66 AW1): every page names the velocity slices (since turn 119 NG1a every page names every layer), and only their own page shows them; hidden is how Browse opens before a page is picked. Turn 94 GO2: GDR 1744's calibrated model's six slices follow GDR 1585's.",
+      "defaultVisible": false
+    },
+    {
+      "id": "vpvs",
+      "label": "Vp/Vs ratio (GDR 1723)",
+      "layers": [
+        "vpvs-north-south",
+        "vpvs-east-west",
+        "vpvs-depth"
+      ],
+      "_defaultVisible_comment": "Hidden by default (turn 84 EZ4): every page names the Vp/Vs slices (since turn 119 NG1a every page names every layer), and only their own page shows them; hidden is how Browse opens before a page is picked. A group of its own: a different model from GDR 1585's, with its own starting model.",
+      "defaultVisible": false
+    },
+    {
+      "id": "geologic-model",
+      "label": "Geologic model (GDR 1107)",
+      "layers": [
+        "top-granitoid",
+        "granite-contours",
+        "granite-model",
+        "basin-fill-model",
+        "negro-mag-fault",
+        "opal-mound-fault",
+        "isotherm-175c",
+        "isotherm-225c"
+      ],
+      "_defaultVisible_comment": "Hidden by default (turn 67 BA1): every page names the geologic model surfaces (since turn 119 NG1a every page names every layer), and only their own page shows them; hidden is how Browse opens before a page is picked.",
+      "defaultVisible": false
+    },
+    {
+      "id": "gravity",
+      "label": "Gravity (GDR 1002)",
+      "layers": [
+        "gravity-stations"
+      ],
+      "_defaultVisible_comment": "Hidden by default (turn 67 BA2): every page names the gravity stations (since turn 119 NG1a every page names every layer), and only their own page shows them; hidden is how Browse opens before a page is picked.",
+      "defaultVisible": false
+    },
+    {
+      "id": "microseismic",
+      "label": "Microseismic",
+      "layers": [
+        "microseismic-2019-58-32-matched-filter",
+        "microseismic-2019-58-32-string",
+        "microseismic-2024-16a",
+        "microseismic-2024-16b",
+        "microseismic-2024-16a-not-in-a-stage",
+        "microseismic-2024-16b-not-in-a-stage",
+        "microseismic-2022-16a-surface-network",
+        "microseismic-2023-16a-16b-surface-network",
+        "microseismic-2022-16a-ges",
+        "microseismic-2023-16a-16b-das",
+        "microseismic-2024-16a-das",
+        "microseismic-2024-16a-imaging",
+        "microseismic-2024-16a-picking",
+        "microseismic-2024-16a-picking-not-in-a-stage",
+        "microseismic-2024-surface-network",
+        "microseismic-2024-surface-network-not-in-a-stage",
+        "microseismic-2024-circulation-ges"
+      ],
+      "_defaultVisible_comment": "Hidden by default (turn 68 BE2): every page names the microseismic events (since turn 119 NG1a every page names every layer), and only their own page shows them; hidden is how Browse opens before a page is picked.",
+      "defaultVisible": false
+    },
+    {
+      "id": "image-log-fractures",
+      "label": "Image-log fractures (GDR 1595, GDR 1076)",
+      "layers": [
+        "fractures-16a",
+        "fractures-58-32"
+      ],
+      "_defaultVisible_comment": "Hidden by default (turn 68 BE3): every page names the fracture picks (since turn 119 NG1a every page names every layer), and only their own page shows them; hidden is how Browse opens before a page is picked.",
+      "defaultVisible": false
+    },
+    {
+      "id": "deformation-insar",
+      "label": "Deformation (InSAR)",
+      "layers": [
+        "insar-los-20240120-20240428"
+      ],
+      "_defaultVisible_comment": "Hidden by default (turn 69 BI2): every page names the InSAR drape (since turn 119 NG1a every page names every layer), and only its own page shows it; hidden is how Browse opens before a page is picked.",
+      "defaultVisible": false
+    },
+    {
+      "id": "density-gdr1144",
+      "label": "Density model (GDR 1144)",
+      "layers": [
+        "density-north-south",
+        "density-east-west",
+        "density-depth"
+      ],
+      "_defaultVisible_comment": "Hidden by default (turn 72 CD1, ledger 297): every page names the density slices (since turn 119 NG1a every page names every layer), and only their own page shows them; hidden is how Browse opens before a page is picked.",
+      "defaultVisible": false
+    },
+    {
+      "id": "granitoid-contact-gdr1205",
+      "label": "Granitoid contact (GDR 1205)",
+      "layers": [
+        "granitoid-contact-gdr1205"
+      ],
+      "_defaultVisible_comment": "Hidden by default (turn 75 CP1, ledger 300): every page names GDR 1205's granitoid contact (since turn 119 NG1a every page names every layer), and only its own page shows it; hidden is how Browse opens before a page is picked.",
+      "defaultVisible": false
+    },
+    {
+      "id": "initial-conditions-gdr1205",
+      "label": "Initial conditions (GDR 1205)",
+      "layers": [
+        "ic-temperature-along-25",
+        "ic-temperature-along-115",
+        "ic-temperature-depth"
+      ],
+      "_defaultVisible_comment": "Hidden by default (turn 79 EF1, ledger 304): every page names these slices (since turn 119 NG1a every page names every layer), and only their own page shows them; hidden is how Browse opens before a page is picked.",
+      "defaultVisible": false
+    }
+  ],
+  "_legendGroups_comment": "THE LEGEND'S GROUPS (milestone 6 turn 162 OW5b, ledger 389 OV6 (a); docs/MAP_FEATURES_STYLE.md sections 1 and 5, adopted by James 2026-11-13 10:48). The groups a legend's rows sit under, in the guide's fixed order (Ground, Structures, Geothermal, Land use, Places, Measurements), each with its members and the symbol they are drawn by in a legend, the guide's \"Drawn as\": area (a square in the layer's colour, its edge's style drawn round it), line (a fault). A legend draws a heading per group with something on screen, in this order, the rows in each group's own order whatever page lists them. NO PLACES SINCE MILESTONE 6 TURN 163 GW3b (ledger 390 GV3 (b); JAMES 2026-11-13: \"'Place' never needs to be included on the legend\"; the guide's section 5): pins and their labels are named by the map's own labels, so the Places group of turn 162 is removed and the loader refuses a group drawn by a dot. ONLY THE LAYERS A LEGEND LISTS ARE HERE (page 2's; since milestone 6 turn 251 AKS3, ledger 476 AKR3, also the MT depth slice's contours, whose switch row Browse draws while the slice is shown, under the MT group's own label): a group with no member is not written, and the guide's other groups join when a layer of theirs joins a legend (the corridor's Land use waits on James's hold on page 1's legend; no ramp is in a legend, so there is no bar symbol yet). The loader refuses a legend row whose layer is in no group, a layer in two groups, and a member that cannot draw its group's symbol.",
+  "legendGroups": [
+    { "_comment": "Milestone 6 turn 240 AJR5 (ledger 467 AJQ5; JAMES 2026-11-26 20:40 \"they should have the ability to toggle on and off on the legend panel\", 20:41 the names \"approve\"): the ground and granite contours after the areas, each drawn by a line in its own colour (the style guide's Ground group holds the granitoid), each row a switch: drawn while the view offers its layer, its switch the layer's visibility, the one Browse's eye sets (src/core/legendGroups.ts, switches). SINCE MILESTONE 6 TURN 270 AMX6 (ledger 495 AMW6; JAMES 2026-11-30 15:44 \"also those solids are not on the legend\"): GDR 1107's granite and basin-fill solids after the granite outcrop, granite then basin fill, each an area in its own colour at the opacity it is drawn at (the layer's swatch), each row a switch, named as Browse's Layers panel names them. SINCE MILESTONE 6 TURN 282 ANHH4 (ledger 507 ANGG4; JAMES 2026-12-03 12:37 \"i think we will always have the ground contours off by default but have the option to turn them on in the legend panel\"): THE GROUND CONTOURS' ROW ON EVERY VIEW (everyView), in Browse and Presentation, shown or not, named by the view's legend or not, so a viewer can turn them on wherever they are hidden; none over the opening's globe, where no row is drawn. Its choice clears as the view changes, each step at its own default. SINCE MILESTONE 6 TURN 286 ANTT3 (ledger 511 ANSS3; turn 284's design, its ANOO1 and ANOO3; JAMES 2026-12-03 22:16 \"you can also have utms like we did contours where they are off by default but have a toggle to turn them on. and remove any restrictions that i put on them scalewise\"): THE UTM GRID'S ROW, after the ground contours and built as theirs: a line in the grid's own line grey (the layer's swatch), a switch on every view (everyView), named as Browse's Layers panel names it. Terrain's defaultHidden already lists it, so a fresh Browse and Reset leave it off, and no page or step shows it. Its choice clears as the view changes, as the contours' does.", "label": "Ground", "symbol": "area", "layers": ["alluvial-plain", "granite-outcrop", "granite-model", "basin-fill-model", "rhyolite-flows-domes", "ground-contours", "utm-grid", "granite-contours"], "symbols": { "ground-contours": "line", "utm-grid": "line", "granite-contours": "line" }, "switches": ["granite-model", "basin-fill-model", "ground-contours", "utm-grid", "granite-contours"], "everyView": ["ground-contours", "utm-grid"] },
+    { "label": "Structures", "symbol": "line", "layers": ["opal-mound-fault", "negro-mag-fault"] },
+    { "_comment": "Milestone 6 turn 175 ABD6 (ledger 402 ABC12 (a); JAMES 2026-11-16 06:04): page 1's areas, in the style guide's fixed order (section 1: Ground, Structures, Geothermal, Land use). The 175 C isotherm joins it on 2.5, after the area, since milestone 6 turn 187 ACZ10 (ledger 414 ACY11: \"with its legend row under the style guide's Geothermal group\"), its square its own colour.", "label": "Geothermal", "symbol": "area", "layers": ["roosevelt-hot-springs", "isotherm-175c"] },
+    { "label": "Land use", "symbol": "area", "layers": ["renewable-energy-corridor"] },
+    { "_comment": "Milestone 6 turn 200 AEU6 (ledger 427 AET6 (b), (c); JAMES 2026-11-20 12:09, on page 3: \"add a legend for the station markers on 3\"; 12:1x: heading \"Survey\", row \"MT stations\"): the MT survey's stations, drawn by the legend as the map draws each marker (its square, its colour and its casing, read from the stations layer). Last, after Land use: the guide's order names no Survey group. A survey's stations are a dataset, not places, so they are keyed; places are still never listed.", "label": "Survey", "symbol": "marker", "layers": ["mt-stations", "seismic-source-lines", "seismic-3d-extent", "2d-seismic-lines", "edge-effect-free-area"], "_symbols_comment": "Milestone 6 turn 203 AFD5 (ledger 430 AFC4): the 3D seismic survey's source lines and the 3D volume's extent join the group after the stations, the source lines first, each drawn by a line in its own colour (symbols: a member's own symbol; the group's marker draws the stations). Legend text = map label: each row is its layer's name, \"Seismic source lines\" and \"3D seismic volume extent\", James's words approved at the brief's launch (21 Nov). Milestone 6 turn 228 AIG4 (ledger 455 AIF4): the 2D lines' paths join after the extent, \"2D seismic lines\", AIF4's words, a line in its own colour. Then Miller's area free of edge effects, \"Area free of edge effects\", AIF6's words, a line in its own colour.", "symbols": {"seismic-source-lines": "line", "seismic-3d-extent": "line", "2d-seismic-lines": "line", "edge-effect-free-area": "line"} },
+    {
+      "_comment": "MILESTONE 6 TURN 251 AKS3 (ledger 476 AKR3): the MT depth slice's contours as a line with a switch and the strength slider, in Browse while the slice is shown (the MT group's follows). Its heading is the MT group's own label, words already on screen.",
+      "label": "MT Resistivity",
+      "symbol": "line",
+      "layers": [
+        "mt-depth-contours"
+      ],
+      "switches": [
+        "mt-depth-contours"
+      ]
+    }
+  ],
+  "_resolutionNouns_comment": "MILESTONE 6 TURN 252 AKV6 (ledger 477 AKU6; JAMES 2026-11-27 \"What about resolution fidelity? do we offer that?\"): WHAT KIND OF SPACING EACH LAYER BUILT ON ONE HAS, by layer id: grid (a raster or a model's nodes), bins (a seismic survey's) or cells (a model's). Browse's Properties then says the layer's resolution in one row, \"Resolution\", from its provenance tag's own figures, and only where the source and the render state the same single figure (hard rule 3): where they differ, where a figure is a range, or where the layer has more than one tag, there is no row and the card states both. src/core/resolutionRow.ts reads the key. SINCE MILESTONE 6 TURN 256 ALH3 (ledger 481 ALG3; 252's AKW13): where the one tag's source and rendered figures differ, each a single figure, the row says both, the source's first, \"12.5 m bins, drawn at 12.36 m\", with no vertical step; a range or more than one tag still gives no row.",
+  "resolutionNouns": {
+    "ground": "grid",
+    "ground-ring": "grid",
+    "mt": "cells",
+    "il-93-psdm": "bins",
+    "xl-105-psdm": "bins",
+    "volume-inline": "bins",
+    "volume-crossline": "bins",
+    "volume-depth": "bins",
+    "vp-north-south": "cells",
+    "vp-east-west": "cells",
+    "vp-depth": "cells",
+    "vs-north-south": "cells",
+    "vs-east-west": "cells",
+    "vs-depth": "cells",
+    "top-granitoid": "grid",
+    "insar-los-20240120-20240428": "grid",
+    "density-north-south": "cells",
+    "density-east-west": "cells",
+    "density-depth": "cells",
+    "granitoid-contact-gdr1205": "cells",
+    "ic-temperature-along-25": "cells",
+    "ic-temperature-along-115": "cells",
+    "ic-temperature-depth": "cells",
+    "vpvs-north-south": "cells",
+    "vpvs-east-west": "cells",
+    "vpvs-depth": "cells",
+    "vp-gdr1744-north-south": "cells",
+    "vp-gdr1744-east-west": "cells",
+    "vp-gdr1744-depth": "cells",
+    "vs-gdr1744-north-south": "cells",
+    "vs-gdr1744-east-west": "cells",
+    "vs-gdr1744-depth": "cells",
+    "line-301-psdm": "bins",
+    "line-302-psdm": "bins",
+    "psdm-velocity-inline": "grid",
+    "psdm-velocity-crossline": "grid",
+    "psdm-velocity-depth": "grid",
+    "granite-model": "cells",
+    "basin-fill-model": "cells",
+    "mt-depth-slice": "cells"
+  },
+  "layers": [
+    {
+      "type": "ground",
+      "descriptor": "projects/forge/ground/ground.json",
+      "imagery": "projects/forge/ground/imagery.json"
+    },
+    {
+      "_comment": "The regional ring, milestone 6 turn 45 (items 219 and 221): a coarse ground (200 m terrain, 30 m NAIP 2021 drape) around the core, for context, with its own card. Baked by bake/bake_ring.py. context: true keeps it out of the view box, so the reveal planes and grips, the grid, Frame all and the closest orbit stay at the core's extent (T7 B); the far plane still covers it. Its descriptor offers no clip surface (publishes_surface false), so MT is never clipped against it. A DISC since milestone 6 turn 120 (ledger 347 NM3): beyond the box, a 400 m lattice and a 60 m outer drape to a circle of radius 185 km about the five FORGE wellheads' mean; still context, still one layer.",
+      "type": "ground",
+      "descriptor": "projects/forge/ring/ring.json",
+      "imagery": "projects/forge/ring/imagery.json",
+      "context": true
+    },
+    {
+      "type": "mt",
+      "descriptor": "projects/forge/mt/mt.json"
+    },
+    {
+      "_comment": "Surveyed MT station locations, draped on the terrain at bake time. Baked by bake/bake_mt_stations.py from the archive's own per-station headers. Shown by default; the terrain page hides it alongside the volume, because a page that hides the MT model should not keep its station network.",
+      "type": "stations",
+      "descriptor": "projects/forge/stations/stations.json",
+      "_style_comment": "MILESTONE 6 TURN 299 APRR7 (a) (ledger 524; JAMES 2026-12-08): shown only inside the MT box from 3.2.1 to 3.4.1, as the ground contours are (pages/mt.json's cropTo, mt-stations beside ground-contours); crop_note is the card's sentence while the box is in force (hard rule 8), the brief's words. A station is drawn only strictly inside the box's plan, so one on its edge is not drawn (none is, at the box as authored: 118 of the 122 inside).",
+      "style": { "crop_note": "Shown only inside the box from 3.2.1 on." }
+    },
+    {
+      "_comment": "Boreholes, milestone 6 turn 27: one layer per well, so each has its own card and its own row (rulings R1 to R11, ledger item 110; E-3 rulings). Baked by bake/bake_wells.py from projects/forge/wells.json.",
+      "type": "borehole",
+      "descriptor": "projects/forge/wells/58-32.json",
+      "_style_comment": "MILESTONE 6 TURN 271 ANA10 (ledger 496 AMZ12; turn 268's AMQ14 as its brief words it; JAMES 2026-12-01 11:55 \"and i done see the colour change for geometry?\"): THE GEOMETRY VIEW IN STEEL BLUE AND CYAN, laid over the descriptor's style.plain by the project loader (src/scene/projectLoader.ts, a scene entry's style): cased hole #4a8fd9 (steel blue), open hole #5ff0ff (cyan), in place of the descriptor's greys #636363 and #bcbcbc, which vanished against the greyscale seismic panels; every other key of style.plain the descriptor's, verbatim, but the colour words of the sentences that named the greys (NEW WORDS: \"steel blue\" for cased hole, \"cyan\" for open hole). The edge and the shading floor are the layer's (src/layers/borehole). The descriptor and bake/bake_wells.py keep the greys until a re-bake carries these.",
+      "style": {"plain": {"title": "Geometry: cased and open hole in steel blue and cyan, basin fill and granitoid by tube width, shaded to show form", "classes": [{"label": "cased hole", "colour": "#4a8fd9"}, {"label": "open hole", "colour": "#5ff0ff"}], "tube": [0, 1], "stepToM": 656.2344, "displayNotes": ["Drawn in steel blue and cyan, lit by the scene's lights to show the tube's form, while View is set to Geometry; the step between the two tube widths still marks the contact. The casing hoops are not drawn.", "Brightness dims these steel blue and cyan down to 0.25x and brightens them up to 2.00x.", "Cased hole from the top down to 2153 ft below ground, where the casing ends; open hole below it. The casing depth is measured from the gamma log's differential caliper, which reads exactly zero inside the casing down to 2174.5 ft as logged.", "Where the tube tapers, 3153.6 to 3154.1 ft below ground, the published contact depths disagree. The taper spans where the sources disagree, not a gradual contact.", "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own."], "legendNotes": ["Tube width: basin fill, 20 m across; granitoid, 32 m across.", "Shaded by the scene's lights, so the steel blue and cyan on screen is lighter or darker than this swatch."], "brightness": {"range": [0.25, 2.0], "note": "Brightness dims these steel blue and cyan down to 0.25x and brightens them up to 2.00x."}}}
+    },
+    {
+      "type": "borehole",
+      "descriptor": "projects/forge/wells/16A-78-32.json",
+      "_style_comment": "MILESTONE 6 TURN 271 ANA10 (ledger 496 AMZ12; turn 268's AMQ14 as its brief words it; JAMES 2026-12-01 11:55 \"and i done see the colour change for geometry?\"): THE GEOMETRY VIEW IN STEEL BLUE AND CYAN, laid over the descriptor's style.plain by the project loader (src/scene/projectLoader.ts, a scene entry's style): cased hole #4a8fd9 (steel blue), open hole #5ff0ff (cyan), in place of the descriptor's greys #636363 and #bcbcbc, which vanished against the greyscale seismic panels; every other key of style.plain the descriptor's, verbatim, but the colour words of the sentences that named the greys (NEW WORDS: \"steel blue\" for cased hole, \"cyan\" for open hole). The edge and the shading floor are the layer's (src/layers/borehole). The descriptor and bake/bake_wells.py keep the greys until a re-bake carries these.",
+      "style": {"plain": {"title": "Geometry: cased and open hole in steel blue and cyan, basin fill and granitoid by tube width, shaded to show form", "classes": [{"label": "cased hole", "colour": "#4a8fd9"}, {"label": "open hole", "colour": "#5ff0ff"}], "tube": [0, 1], "stepToM": 3278.7336, "displayNotes": ["Drawn in steel blue and cyan, lit by the scene's lights to show the tube's form, while View is set to Geometry; the step between the two tube widths still marks the contact. The casing hoops are not drawn.", "Brightness dims these steel blue and cyan down to 0.25x and brightens them up to 2.00x.", "Cased hole from the top down to 10757 ft below ground, where the casing ends; open hole below it. The drilling summary (GDR 1296), p67, gives 10787 ft and states no depth reference, so it is read from the path's, 30 ft above ground: \"Casing was run to a setting depth of 10,787\u2019.\"", "One published pick, so the tube steps at 4521.3 ft below ground; it does not taper.", "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own."], "legendNotes": ["Tube width: basin fill, 20 m across; granitoid, 32 m across.", "Shaded by the scene's lights, so the steel blue and cyan on screen is lighter or darker than this swatch."], "brightness": {"range": [0.25, 2.0], "note": "Brightness dims these steel blue and cyan down to 0.25x and brightens them up to 2.00x."}}}
+    },
+    {
+      "type": "borehole",
+      "descriptor": "projects/forge/wells/16B-78-32.json"
+    },
+    {
+      "type": "borehole",
+      "descriptor": "projects/forge/wells/56-32.json",
+      "_style_comment": "MILESTONE 6 TURN 271 ANA10 (ledger 496 AMZ12; turn 268's AMQ14 as its brief words it; JAMES 2026-12-01 11:55 \"and i done see the colour change for geometry?\"): THE GEOMETRY VIEW IN STEEL BLUE AND CYAN, laid over the descriptor's style.plain by the project loader (src/scene/projectLoader.ts, a scene entry's style): cased hole #4a8fd9 (steel blue), open hole #5ff0ff (cyan), in place of the descriptor's greys #636363 and #bcbcbc, which vanished against the greyscale seismic panels; every other key of style.plain the descriptor's, verbatim, but the colour words of the sentences that named the greys (NEW WORDS: \"steel blue\" for cased hole, \"cyan\" for open hole). The edge and the shading floor are the layer's (src/layers/borehole). The descriptor and bake/bake_wells.py keep the greys until a re-bake carries these.",
+      "style": {"plain": {"title": "Geometry: cased and open hole in steel blue and cyan, basin fill and granitoid by tube width, shaded to show form", "classes": [{"label": "cased hole", "colour": "#4a8fd9"}, {"label": "open hole", "colour": "#5ff0ff"}], "tube": [0, 1], "stepToM": 2766.06, "displayNotes": ["Drawn in steel blue and cyan, lit by the scene's lights to show the tube's form, while View is set to Geometry; the step between the two tube widths still marks the contact. The casing hoops are not drawn.", "Brightness dims these steel blue and cyan down to 0.25x and brightens them up to 2.00x.", "Cased hole from the top down to 9075 ft below ground, where the casing ends; open hole below it. The end-of-well report (GDR 1295), p8, gives 9105 ft and states no depth reference, so it is read from the path's, 30 ft above ground: \"The well was cased with 5-1/2-inch casing to a depth of 9,105 ft.\"", "One published pick, so the tube steps at 3078.6 ft below ground; it does not taper.", "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own."], "legendNotes": ["Tube width: basin fill, 20 m across; granitoid, 32 m across.", "Shaded by the scene's lights, so the steel blue and cyan on screen is lighter or darker than this swatch."], "brightness": {"range": [0.25, 2.0], "note": "Brightness dims these steel blue and cyan down to 0.25x and brightens them up to 2.00x."}}}
+    },
+    {
+      "type": "borehole",
+      "descriptor": "projects/forge/wells/78-32.json",
+      "_style_comment": "MILESTONE 6 TURN 271 ANA10 (ledger 496 AMZ12; turn 268's AMQ14 as its brief words it; JAMES 2026-12-01 11:55 \"and i done see the colour change for geometry?\"): THE GEOMETRY VIEW IN STEEL BLUE AND CYAN, laid over the descriptor's style.plain by the project loader (src/scene/projectLoader.ts, a scene entry's style): cased hole #4a8fd9 (steel blue), open hole #5ff0ff (cyan), in place of the descriptor's greys #636363 and #bcbcbc, which vanished against the greyscale seismic panels; every other key of style.plain the descriptor's, verbatim, but the colour words of the sentences that named the greys (NEW WORDS: \"steel blue\" for cased hole, \"cyan\" for open hole). The edge and the shading floor are the layer's (src/layers/borehole). The descriptor and bake/bake_wells.py keep the greys until a re-bake carries these.",
+      "style": {"plain": {"title": "Geometry: cased hole in steel blue, basin fill and granitoid by tube width, shaded to show form", "classes": [{"label": "cased hole", "colour": "#4a8fd9"}, {"label": "uncertainty ring: horizontal position uncertainty at the deepest survey", "colour": "#a5a5a5"}], "ring": 1, "tube": [0, 0], "stepToM": 986.6376, "displayNotes": ["Drawn in steel blue and grey, lit by the scene's lights to show the tube's form, while View is set to Geometry; the step between the two tube widths still marks the contact. The casing hoops are not drawn.", "Brightness dims these steel blue and grey down to 0.25x and brightens them up to 2.00x.", "Cased hole over the whole tube, which ends at 3213 ft below ground, above the deepest casing the record gives. The end-of-well report (GDR 1153), p4: \"Cemented in fiberoptic monitoring cable on outside of 5-1/2\u201d casing to 3237\u2019\"", "Where the tube tapers, 2579.7 to 2645.2 ft below ground, the published contact depths disagree. The taper spans where the sources disagree, not a gradual contact.", "At the deepest survey, 3207.2 ft below ground, the hole's bottom lies within 53.2 m horizontally of the line drawn, in a direction the record does not give; the ring, centred on the line, shows that reach.", "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own."], "legendNotes": ["Tube width: basin fill, 20 m across; granitoid, 32 m across.", "Shaded by the scene's lights, so the steel blue and grey on screen is lighter or darker than this swatch."], "brightness": {"range": [0.25, 2.0], "note": "Brightness dims these steel blue and grey down to 0.25x and brightens them up to 2.00x."}}}
+    },
+    {
+      "type": "borehole",
+      "descriptor": "projects/forge/wells/78B-32.json",
+      "_style_comment": "MILESTONE 6 TURN 271 ANA10 (ledger 496 AMZ12; turn 268's AMQ14 as its brief words it; JAMES 2026-12-01 11:55 \"and i done see the colour change for geometry?\"): THE GEOMETRY VIEW IN STEEL BLUE AND CYAN, laid over the descriptor's style.plain by the project loader (src/scene/projectLoader.ts, a scene entry's style): cased hole #4a8fd9 (steel blue), open hole #5ff0ff (cyan), in place of the descriptor's greys #636363 and #bcbcbc, which vanished against the greyscale seismic panels; every other key of style.plain the descriptor's, verbatim, but the colour words of the sentences that named the greys (NEW WORDS: \"steel blue\" for cased hole, \"cyan\" for open hole). The edge and the shading floor are the layer's (src/layers/borehole). The descriptor and bake/bake_wells.py keep the greys until a re-bake carries these.",
+      "style": {"plain": {"title": "Geometry: cased and open hole in steel blue and cyan, basin fill and granitoid by tube width, shaded to show form", "classes": [{"label": "cased hole", "colour": "#4a8fd9"}, {"label": "open hole", "colour": "#5ff0ff"}], "tube": [0, 1], "stepToM": 2584.2468, "displayNotes": ["Drawn in steel blue and cyan, lit by the scene's lights to show the tube's form, while View is set to Geometry; the step between the two tube widths still marks the contact. The casing hoops are not drawn.", "Brightness dims these steel blue and cyan down to 0.25x and brightens them up to 2.00x.", "Cased hole from the top down to 8478.5 ft below ground, where the casing ends; open hole below it. Daily drilling report 28 (GDR 1330), p75, gives 8508 ft from the kelly bushing, 29.5 ft above ground: \"Shoe set at 8,508' KB.\"", "Where the tube tapers, 2619.6 to 2639.6 ft below ground, both contact depths are from one source, 78B-32 daily drilling report 5 (01-Jul-21), p14: the taper spans that source's own change of rock, not a difference between sources.", "Both contact picks are from daily drilling report 5 (01-Jul-21), p14. It names the formation from 2,650 to 2,670 ft as 10 to 50 per cent rhyolite and 50 to 90 per cent granite, and the rock below as 100 per cent granite. In Lithology that stretch is drawn as plutonic rock, the family of the larger share; the rhyolite is not drawn.", "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own."], "legendNotes": ["Tube width: basin fill, 20 m across; granitoid, 32 m across.", "Shaded by the scene's lights, so the steel blue and cyan on screen is lighter or darker than this swatch."], "brightness": {"range": [0.25, 2.0], "note": "Brightness dims these steel blue and cyan down to 0.25x and brightens them up to 2.00x."}}}
+    },
+    {
+      "_comment": "The IL-93 depth-migrated seismic section through well 58-32, milestone 6 turn 30 (ledger items 124, 127 to 129). Baked by bake/bake_section.py from projects/forge/sections.json. Hidden on every authored page (turn 30 Q3) and shown by its own eye in Layers.",
+      "type": "section",
+      "descriptor": "projects/forge/sections/il-93-psdm.json"
+    },
+    {
+      "_comment": "The crossline 105 depth-migrated seismic section through well 58-32, milestone 6 turn 31 (ledger items 138, 139, 142 to 146). Its own layer, eye and card (item 138); with IL-93 it makes the fence through 58-32. Baked by bake/bake_section.py from projects/forge/sections.json. Hidden on every authored page (turn 30 Q3) and shown by its own eye in Layers.",
+      "type": "section",
+      "descriptor": "projects/forge/sections/xl-105-psdm.json"
+    },
+    {
+      "_comment": "The 3D PSDM volume as three movable slices, milestone 6 turn 33 (ledger items 156, 157): one layer and card per axis (R6-A), each hidden on every authored page and shown by its own eye in Layers. Baked by bake/bake_volume.py; the three name one asset, which the runtime fetches and uploads once.",
+      "type": "volume-slice",
+      "descriptor": "projects/forge/volume/volume-inline.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/volume/volume-crossline.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/volume/volume-depth.json"
+    },
+    {
+      "_comment": "The project's UTM grid, milestone 6 turn 65 (ledger 289, AS1): lines every 1,000 m of easting and northing, draped on the core terrain and labelled, the interval coarsened from the camera so lines stay at least 40 px apart. Baked by bake/bake_map_grid.py from project.json and the core ground's baked heights. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "map-grid",
+      "descriptor": "projects/forge/grid/utm-grid.json"
+    },
+    {
+      "_comment": "The composite 3D seismic velocity model (GDR 1585), milestone 6 turn 66 (ledger 291, AW1): Vp and Vs, each as a north-south, an east-west and a depth slice on the seismic volume's slice type, the central model only, cropped at the ground. Baked by bake/bake_velocity.py from projects/forge/velocity.json. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "volume-slice",
+      "descriptor": "projects/forge/velocity/vp-north-south.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/velocity/vp-east-west.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/velocity/vp-depth.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/velocity/vs-north-south.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/velocity/vs-east-west.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/velocity/vs-depth.json"
+    },
+    {
+      "_comment": "The GDR 1107 geologic model surfaces, milestone 6 turn 67 (ledger 292, BA1): the top of the granitoid, the Negro Mag and Opal Mound faults, and the 175 and 225 degree C isotherms, each a triangulated surface. GDR 1107 publishes vertices only; the triangles are Geovox's, made by bake/bake_surfaces.py from projects/forge/surfaces.json. Nothing within 10 m of the ground or above it is drawn. Hidden by default by their group. Appended last, so no other layer's order moves.",
+      "type": "triangulated-surface",
+      "descriptor": "projects/forge/surfaces/top-granitoid.json"
+    },
+    {
+      "type": "triangulated-surface",
+      "descriptor": "projects/forge/surfaces/negro-mag-fault.json"
+    },
+    {
+      "type": "triangulated-surface",
+      "descriptor": "projects/forge/surfaces/opal-mound-fault.json"
+    },
+    {
+      "type": "triangulated-surface",
+      "descriptor": "projects/forge/surfaces/isotherm-175c.json"
+    },
+    {
+      "type": "triangulated-surface",
+      "descriptor": "projects/forge/surfaces/isotherm-225c.json"
+    },
+    {
+      "_comment": "The GDR 1002 gravity stations, milestone 6 turn 67 (ledger 292, BA2): 3,735 stations from PACES and the Utah Geological Survey, each on the scene's ground at its easting and northing, coloured by complete Bouguer anomaly. Baked by bake/bake_gravity.py from projects/forge/gravity.json. context: true, as the ring's, because the stations reach over the regional ring: without it every page's framing would move. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "stations",
+      "descriptor": "projects/forge/gravity/gravity-stations.json",
+      "context": true
+    },
+    {
+      "_comment": "The microseismic catalogues, milestone 6 turn 68 (ledger 293, BE2): the 2019 stimulation of 58-32 (GDR 1385) and GES's April 2024 catalogues for 16A and 16B (GDR 1674), a sphere at each event, coloured by stage (2019: by how it was located), sized by magnitude. Baked by bake/bake_microseismic.py from projects/forge/microseismic.json. Not context: every event lies inside the view box. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2019-58-32-matched-filter.json"
+    },
+    {
+      "_comment": "Turn 69 BI1 (b), ledger 294 BH5: the 2019 catalogue as two layers in the place of turn 68's one, the matched-filter detections at their templates' locations and the events the geophone string located; the second's card opens with how its spread disagrees with Moore et al. (2020) Figure 8. Not to be shown to a client until BG11 closes (ledger 290).",
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2019-58-32-string.json"
+    },
+    {
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2024-16a.json"
+    },
+    {
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2024-16b.json"
+    },
+    {
+      "_comment": "The image-log fracture picks in 16A, milestone 6 turn 68 (ledger 293, BE3): GDR 1595's 985 picks, a disc at each on the scene's 16A path in the pick's plane, coloured by type. Baked by bake/bake_fractures.py from projects/forge/fractures.json. Not context: inside the view box. Hidden by default by its group. Appended last.",
+      "type": "glyphs",
+      "descriptor": "projects/forge/fractures/fractures-16a.json"
+    },
+    {
+      "_comment": "The 2024 microseismic events not in a stage, milestone 6 turn 69 (ledger 294, BH4; BI1 (a)): 16A's Background and Post Stim files and 16B's Background file, each its own layer in the Microseismic group, so no layer draws a stage's grey beside the light grey. Baked by bake/bake_microseismic.py with the stage layers. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2024-16a-not-in-a-stage.json"
+    },
+    {
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2024-16b-not-in-a-stage.json"
+    },
+    {
+      "_comment": "Ground deformation from InSAR, milestone 6 turn 69 (ledger 294, BI2): GDR 1619's TerraSAR-X interferogram of 20 January to 28 April 2024, line-of-sight displacement in mm, draped on a copy of the core ground's own facets. Baked by bake/bake_insar.py from projects/forge/insar.json. Not context: inside the core ground. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "value-drape",
+      "descriptor": "projects/forge/insar/insar-los-20240120-20240428.json"
+    },
+    {
+      "_comment": "Acord 1-26, milestone 6 turn 70 (ledger 295 BL6, BM2): a 1979 deep well 5.4 km west of 58-32, from the Utah Geological Survey's digitized logs (GDR 747), drawn vertical (no survey), gamma and its own logged temperatures. Baked by bake/bake_wells.py from projects/forge/wells.json. Not context: inside the core ground. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "borehole",
+      "descriptor": "projects/forge/wells/acord-1-26.json",
+      "_style_comment": "MILESTONE 6 TURN 271 ANA10 (ledger 496 AMZ12; turn 268's AMQ14 as its brief words it; JAMES 2026-12-01 11:55 \"and i done see the colour change for geometry?\"): THE GEOMETRY VIEW IN STEEL BLUE AND CYAN, laid over the descriptor's style.plain by the project loader (src/scene/projectLoader.ts, a scene entry's style): cased hole #4a8fd9 (steel blue), open hole #5ff0ff (cyan), in place of the descriptor's greys #636363 and #bcbcbc, which vanished against the greyscale seismic panels; every other key of style.plain the descriptor's, verbatim, but the colour words of the sentences that named the greys (NEW WORDS: \"steel blue\" for cased hole, \"cyan\" for open hole). The edge and the shading floor are the layer's (src/layers/borehole). The descriptor and bake/bake_wells.py keep the greys until a re-bake carries these.",
+      "style": {"plain": {"title": "Geometry: cased and open hole in steel blue and cyan, shaded to show form", "classes": [{"label": "cased hole", "colour": "#4a8fd9"}, {"label": "open hole", "colour": "#5ff0ff"}], "tube": [0, 1], "stepToM": 2401.2144, "displayNotes": ["Drawn in steel blue and cyan, lit by the scene's lights to show the tube's form, while View is set to Geometry. The casing hoops are not drawn.", "Brightness dims these steel blue and cyan down to 0.25x and brightens them up to 2.00x.", "Cased hole from the top down to 7878 ft below ground, where the casing ends; open hole below it. The headers workbook's logs 6 and 7 give 7894 ft by the logger, measured from the kelly bushing 16 ft above ground, and the driller's row the casing's size, 9.625 in: \"Log 6: Casing Logger: 7894, Casing Driller: 9.625; Log 7: Casing Logger: 7894, Casing Driller: 9.625\"", "Seen through a faded ground, this well is blended with the terrain's colours, so the colours seen there are not exactly the well's own."], "legendNotes": ["Tube width: 20 m across throughout; with no unit picks it shows no rock type.", "Shaded by the scene's lights, so the steel blue and cyan on screen is lighter or darker than this swatch."], "brightness": {"range": [0.25, 2.0], "note": "Brightness dims these steel blue and cyan down to 0.25x and brightens them up to 2.00x."}}}
+    },
+    {
+      "_comment": "16B(78)-32's gamma ray, milestone 6 turn 71 (ledger 296, BQ1): GDR 1531's ThruBit run of 18 June 2023, on 16B's own path, a tube where logged and the line elsewhere, drawn in Gamma only, its samples not pooled into the gamma domain. 16B's own layer stays a line (item 247 (3)). Baked by bake/bake_wells.py from projects/forge/wells.json. Not context: inside the core ground. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "borehole",
+      "descriptor": "projects/forge/wells/16B-78-32-gamma-ray.json"
+    },
+    {
+      "_comment": "The GDR 1144 3D density model, milestone 6 turn 72 (ledger 297, CD1): model 1 (the original top of granite), a north-south, an east-west and a depth slice, drawn on the report's 50 by 50 by 30 m base mesh with each cell the density of the octree cell it lies in, cropped at the ground. Baked by bake/bake_density.py from projects/forge/density.json; the three name one asset. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "volume-slice",
+      "descriptor": "projects/forge/density/density-north-south.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/density/density-east-west.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/density/density-depth.json"
+    },
+    {
+      "_comment": "The Gwynn temperature wells, milestone 6 turn 73 (ledger 298, CH2): 97 boreholes' temperature-depth profiles from Mark Gwynn's compilation (Utah Geological Survey, in GDR 747), one layer of 97 paths (path.breaks), each hole's latest log through the wells' temperature ramp, drawn in Temperature only. Baked by bake/bake_temperature_wells.py from projects/forge/temperature_wells.json. Not context: inside the core ground. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "borehole",
+      "descriptor": "projects/forge/temperature_wells/gwynn-temperature-wells.json"
+    },
+    {
+      "_comment": "16B(78)-32's mud temperature, milestone 6 turn 74 (ledger 299, CL2): GDR 1531's run THREE of 19 June 2023, the drilling fluid's temperature 12.5 hours after circulation stopped, not the rock's, on 16B's own path, a tube where logged and the line elsewhere, drawn in Temperature only. 16B's own layer stays a line (item 247 (3)). Baked by bake/bake_wells.py from projects/forge/wells.json. Not context: inside the core ground. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "borehole",
+      "descriptor": "projects/forge/wells/16B-78-32-mud-temperature.json"
+    },
+    {
+      "_comment": "GDR 1205's granitoid contact, milestone 6 turn 75 (ledger 300, CP1): the top of the granitoid in the 2019 block model of the FORGE site (Podgorney, INL), one flat square per 50 m column at the face between its lowest basin-fill and highest granitoid block, the model's own blocks, no risers, in GDR 1107's granite-top colour. Baked by bake/bake_block_contact.py from projects/forge/block_model.json. Not context: inside the core ground. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "triangulated-surface",
+      "descriptor": "projects/forge/blockmodel/granitoid-contact-gdr1205.json"
+    },
+    {
+      "_comment": "GDR 1205's initial temperature, milestone 6 turn 79 (ledger 304, EF1): one slice along each axis of the model's 25 degree grid and a depth slice, one texel a node, on the wells' Temperature ramp. Baked by bake/bake_initial_conditions.py from projects/forge/initial_conditions.json; the three name one asset. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "volume-slice",
+      "descriptor": "projects/forge/initial_conditions/ic-temperature-along-25.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/initial_conditions/ic-temperature-along-115.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/initial_conditions/ic-temperature-depth.json"
+    },
+    {
+      "_comment": "GDR 1584's surface-network catalogue, milestone 6 turn 83 (ledger 308, EV3): the April 2022 stimulation of 16A(78)-32 and the July 2023 circulation between 16A and 16B (Niemz et al., 2024), a sphere at each event of the final catalogue, one colour per layer, sized by M_FORK, placed from the ReadMe's reference point, the scene's own 16A wellhead. Baked by bake/bake_microseismic.py from projects/forge/microseismic.json. Not context: inside the view box. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2022-16a-surface-network.json"
+    },
+    {
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2023-16a-16b-surface-network.json"
+    },
+    {
+      "_comment": "GDR 1558, Geo-Energie Suisse's final catalogues of the April 2022 stimulation of 16A(78)-32, milestone 6 turn 84 (ledger 309, EZ2): a sphere at each visually checked event, coloured by stage, sized by MomMag, in GDR 1674's frame. Baked by bake/bake_microseismic.py from projects/forge/microseismic.json. Not context: inside the view box. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2022-16a-ges.json"
+    },
+    {
+      "_comment": "GDR 1739, the FOGMORE project's relocated DAS catalogue of the July 2023 circulation between 16A(78)-32 and 16B(78)-32, milestone 6 turn 84 (ledger 309, EZ3): a sphere at each event with Confidence Index above 35, one colour, sized by Mw (MTI), placed from UTM easting, northing and depth below sea level read as the scene's own. Baked by bake/bake_microseismic.py from projects/forge/microseismic.json. Not context: inside the view box. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2023-16a-16b-das.json"
+    },
+    {
+      "_comment": "GDR 1723's Vp/Vs model of the 2024 stimulated reservoir, milestone 6 turn 84 (ledger 309, EZ4): north-south, east-west and depth slices of Vp/Vs at 1.5 to 3.0 km on the volume-slice type, ColorBrewer BrBG in 11 classes centred on 1.73, the starting model's basement value not drawn. Baked by bake/bake_velocity.py from projects/forge/vpvs.json. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "volume-slice",
+      "descriptor": "projects/forge/vpvs/vpvs-north-south.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/vpvs/vpvs-east-west.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/vpvs/vpvs-depth.json"
+    },
+    {
+      "_comment": "GDR 1744, the FOGMORE project's relocated DAS catalogue of the April 2024 stimulation of 16A(78)-32, milestone 6 turn 88 (ledger 313, FP2): a sphere at each event with Confidence Index above 65, coloured by stage as GDR 1674's 16A layer colours the same stage, sized by Mw S where 100 or more S channels, placed from UTM easting, northing and depth below sea level read as the scene's own. Baked by bake/bake_microseismic.py from projects/forge/microseismic.json. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2024-16a-das.json"
+    },
+    {
+      "_comment": "GDR 1765, a DAS source-imaging catalogue of the April 2024 stimulation of 16A(78)-32, milestone 6 turn 92 (ledger 317, GH1): a sphere at each event, one colour and one size (the file has no time, magnitude or stage), placed from UTM x and y read as the scene's own and z read as elevation. Baked by bake/bake_microseismic.py from projects/forge/microseismic.json. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2024-16a-imaging.json"
+    },
+    {
+      "_comment": "GDR 1817, a phase-picking catalogue of the April 2024 stimulation of 16A(78)-32, milestone 6 turn 92 (ledger 317, GH2): a sphere at each event, coloured by GDR 1674's 16A stage by origin time (the rest in its not-in-a-stage grey), sized by the paper's local magnitude, placed from longitude and latitude read as WGS 84 and elevation_m. Baked by bake/bake_microseismic.py from projects/forge/microseismic.json. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2024-16a-picking.json"
+    },
+    {
+      "_comment": "GDR 1817's events not in a 16A stage (in GDR 1674's Post Stim or 16B files, or in no file's window), milestone 6 turn 92 (ledger 317, GH2): a layer of their own in GDR 1674's not-in-a-stage grey, as GDR 1674's own, so no layer holds two greys. Hidden by default by its group. Appended last.",
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2024-16a-picking-not-in-a-stage.json"
+    },
+    {
+      "_comment": "GDR 1622, the surface network's catalogue of the 2024 stimulations, milestone 6 turn 92 (ledger 317, GH3): a sphere at each event in a 16A stage of GDR 1674's by origin time, in its colour, sized by its magnitude, placed from its shifts and depth in local_16a_m from GDR 1358's 16A row. Baked by bake/bake_microseismic.py from projects/forge/microseismic.json. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2024-surface-network.json"
+    },
+    {
+      "_comment": "GDR 1622's events not in a 16A stage (in GDR 1674's Post Stim or 16B files, or in no file's window), milestone 6 turn 92 (ledger 317, GH3): a layer of their own in GDR 1674's not-in-a-stage grey. Hidden by default by its group. Appended last.",
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2024-surface-network-not-in-a-stage.json"
+    },
+    {
+      "_comment": "GDR 1746, GES's catalogue of the 16A and 16B circulation, August to October 2024, milestone 6 turn 92 (ledger 317, GH4): a sphere at each located event of periods 5 to 11 (turn 95 HD1, ledger 319 HC3; turn 94 GO1 drew periods 6 to 11, ledger 318 GN3; turn 92 drew period 6 alone, the periods within 500 m of 16A or 16B), coloured by period (ColorBrewer Set2), sized by MomMag, placed in GDR 1674's frame. Baked by bake/bake_microseismic.py from projects/forge/microseismic.json. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "glyphs",
+      "descriptor": "projects/forge/microseismic/microseismic-2024-circulation-ges.json"
+    },
+    {
+      "_comment": "GDR 1744's calibrated 3D velocity model, milestone 6 turn 94 (ledger 318 GN6, GO2): Vp and Vs, each a north-south, an east-west and a depth slice, in GDR 1585's window and ramp. Baked by bake/bake_velocity.py (bake_gdr1744) from projects/forge/velocity_gdr1744.json. Hidden by default by its group. Appended last, so no other layer's order moves.",
+      "type": "volume-slice",
+      "descriptor": "projects/forge/velocity-gdr1744/vp-gdr1744-north-south.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/velocity-gdr1744/vp-gdr1744-east-west.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/velocity-gdr1744/vp-gdr1744-depth.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/velocity-gdr1744/vs-gdr1744-north-south.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/velocity-gdr1744/vs-gdr1744-east-west.json"
+    },
+    {
+      "type": "volume-slice",
+      "descriptor": "projects/forge/velocity-gdr1744/vs-gdr1744-depth.json"
+    },
+    {
+      "_comment": "The image-log picks in 58-32, milestone 6 turn 97 (ledger 321, HM1): GDR 1076's run 1 dip set, 1,957 picks drawn as discs on the scene's 58-32 path in the pick's plane, coloured by type; tensile induced fractures and the picks below the deepest survey station held and counted on the card. Baked by bake/bake_fractures.py from projects/forge/fractures_58_32.json. Not context: inside the view box. Hidden by default by its group, 16A's. Appended last, so no other layer's order moves.",
+      "type": "glyphs",
+      "descriptor": "projects/forge/fractures/fractures-58-32.json"
+    },
+    {
+      "_comment": "The site marker, milestone 6 turn 120 (ledger 347 NM4): a pin over the mean of the five FORGE wellheads, its tip 150 m above the ground, with a leader line. Baked by bake/bake_marker.py. Hidden by default in its own group; the overview page shows it.",
+      "type": "marker",
+      "descriptor": "projects/forge/marker/site-marker.json"
+    },
+    {
+      "_comment": "The points of interest, milestone 6 turn 129 TX5 (ledger 356 TV6): six labels, each a dot and a short name drawn over the scene, never in its canvas. Baked by bake/bake_points_of_interest.py. Hidden by default in its own group; page 2's steps show it (turn 131 UH2). Appended last, so no other layer's order moves.",
+      "type": "point-labels",
+      "descriptor": "projects/forge/poi/points-of-interest.json"
+    },
+    {
+      "_comment": "Utah FORGE's own 2D seismic Line 301, milestone 6 turn 130 UB4 (ledger 357 UA5): the PSDM UnEnhanced stack, a section as IL-93 is, read in place from GDR 1141's zip. Baked by bake/bake_seismic_lines.py from projects/forge/seismic_lines.json. Browse only: in the Seismic group, hidden by default and named hidden on every page (until milestone 6 turn 223; since that turn's AHQ7 (ledger 450) page 4's step 4.6 shows Lines 301 and 302, and every other page and step still names them hidden. Corrected by turn 224 AHU6, ledger 451 AHT6). Appended last, so no other layer's order moves. SINCE MILESTONE 6 TURN 228 AIG3 (ledger 455 AIF3): page 4's steps 4.2 to 4.6 show Lines 301 and 302 (4.2, \"Beyond the 3D survey\", was 4.6 and reveals them); 4.1, the page itself and every other page name them hidden.",
+      "type": "section",
+      "descriptor": "projects/forge/seismic-lines/line-301-psdm.json"
+    },
+    {
+      "_comment": "Utah FORGE's own 2D seismic Line 302, as Line 301 (turn 130 UB4, ledger 357 UA5), placed at the readme's 2,100 m datum, not its header's 1,800 m (the turn's UD1); its card states both.",
+      "type": "section",
+      "descriptor": "projects/forge/seismic-lines/line-302-psdm.json"
+    },
+    {
+      "_comment": "The Renewable Energy Corridor, milestone 6 turn 157 DT4 (ledger 384 DS6): an area drawn by Geovox round the projects that describe it (it has no published boundary, and its card says so), a soft-edged tint on the core ground's own facets with its name as a label. Baked by bake/bake_corridor.py. Not context: inside the view box. Hidden by default in its own group; page 1's steps 1.1 to 1.5 alone show it. Appended last, so no other layer's order moves.",
+      "type": "area-fill",
+      "descriptor": "projects/forge/corridor/renewable-energy-corridor.json"
+    },
+    {
+      "_comment": "The alluvial plain, milestone 6 turn 159 MW4 (ledger 386 MV4): the ground within GDR 1107's extent where its modelled top of granitoid lies more than 15 m below its land surface, an area drawn by Geovox (not a mapped geologic unit, and its card says so), a soft-edged tint on the core ground's own facets with its name as a label. Baked by bake/bake_model_area.py. Not context: inside the view box. Hidden by default in its own group; page 2 itself alone shows it. Appended last, so no other layer's order moves.",
+      "type": "area-fill",
+      "descriptor": "projects/forge/plain/alluvial-plain.json"
+    },
+    {
+      "_comment": "The Blundell plant's stand-in, milestone 6 turn 159 MW5 (ledger 386 MV5): an illustrative low-poly model, not a survey (its card says so first), of boxes, cylinders and pipe runs read by eye from the scene's own 2021 NAIP imagery and stood on the core ground at the points of interest's Blundell plant. A triangulated surface that stands on the ground (above_ground). Baked by bake/bake_massing.py from projects/forge/massing.json. Not context: inside the view box. Hidden by default in its own group; page 2's step 2.5 alone shows it. Appended last, so no other layer's order moves.",
+      "type": "triangulated-surface",
+      "descriptor": "projects/forge/massing/blundell-plant-illustrative.json"
+    },
+    {
+      "_comment": "The Roosevelt Hot Springs area, milestone 6 turn 163 GW4b (ledger 390 GV4 (c)): an area drawn by Geovox round the field's wells in the project's temperature-well compilation, closed by the Opal Mound and Negro Mag faults' surface traces (not a mapped boundary, and its card says so), a soft-edged orange tint with a dashed edge on the core ground's own facets, with its name as a label. Baked by bake/bake_field_area.py. Not context: inside the view box. Hidden by default in its own group; page 1's step 1.1 alone shows it. Appended last, so no other layer's order moves.",
+      "type": "area-fill",
+      "descriptor": "projects/forge/field/roosevelt-hot-springs.json"
+    },
+    {
+      "_comment": "The range front, milestone 6 turn 172 AAS3 (ledger 399 AAR3): the mapped contact between the Mineral Mountains' granitic units and the Quaternary valley fill along the range's western foot, from the Utah FORGE geology map (GDR 1034), the map's own contact lines draped on the core ground, in pieces never joined, black, with its name as a label on it. Baked by bake/bake_range_front.py. Not context: inside the view box. Under Terrain, hidden by default (defaultHidden); page 2's steps 2.1 to 2.6 show it, where the place \"Range front\" was shown. Never in a legend. Appended last, so no other layer's order moves.",
+      "type": "map-line",
+      "descriptor": "projects/forge/rangefront/range-front.json"
+    },
+    {
+      "_comment": "The granite outcrop, milestone 6 turn 177 ABJ4 (ledger 404 ABI3, ABI4): the mapped outcrop of the Mineral Mountains' seven plutonic units from the Utah FORGE geology map (GDR 1034), every pixel of the imagery's own grid any polygon touches, a translucent fill on the core ground's own facets, as see-through as the ground (the X-ray included). Baked by bake/bake_map_units.py. Not context: inside the view box. Under Terrain after the range front, hidden by default (defaultHidden); page 2's steps 2.1 to 2.6 show it. In the legend's Ground group. Appended last, so no other layer's order moves.",
+      "type": "area-fill",
+      "descriptor": "projects/forge/mapunits/granite-outcrop.json"
+    },
+    {
+      "_comment": "The young rhyolite flows and domes, milestone 6 turn 177 ABJ5 (ledger 404 ABI5): twelve of the geology map's fourteen Quaternary rhyolite units, the lava flows and domes (GDR 1034), drawn as the granite outcrop is. Baked by bake/bake_map_units.py. Not context: inside the view box. Under Terrain after the granite outcrop, hidden by default (defaultHidden); page 2's step 2.6 shows it. In the legend's Ground group. Appended last, so no other layer's order moves.",
+      "type": "area-fill",
+      "descriptor": "projects/forge/mapunits/rhyolite-flows-domes.json"
+    },
+    {
+      "_comment": "The 3D seismic survey's source lines, milestone 6 turn 203 AFD5 (ledger 430 AFC3, AFC4; JAMES 2026-11-20 13:19: \"If its the 3d seismic survey lets higlight the acquistion lines\"; 13:23, option 1: \"draw THE 13 SOURCE LINES ONLY, as recorded, with the 3D survey's outline; no receiver lines (never infer the missing 23)\"): the 1,114 vibrator points of the navigation file (GDR 1015) joined in station order along each of 13 lines and draped on the core ground, white, solid. Baked by bake/bake_seismic_navigation.py. Not context: inside the view box. In the Seismic group, hidden by default (the group's defaultVisible); every page names it hidden but page 4's overview, which shows it. In the Survey legend group, as a line. Appended last, so no other layer's order moves.",
+      "type": "map-line",
+      "descriptor": "projects/forge/navigation/seismic-source-lines.json"
+    },
+    {
+      "_comment": "The 3D seismic volume's extent, milestone 6 turn 203 AFD5 (ledger 430 AFC3, AFC4): the four corners of the depth-migrated 3D volume (GDR 1141) as its own bake left them, joined as a closed line and draped on the core ground, black, solid (mapped from a source). Baked by bake/bake_seismic_navigation.py. Not context. In the Seismic group, hidden by default; every page names it hidden but page 4's overview, which shows it. In the Survey legend group, as a line, after the source lines. Appended last.",
+      "type": "map-line",
+      "descriptor": "projects/forge/navigation/seismic-3d-extent.json"
+    },
+    {
+      "_comment": "Where the 2D seismic lines 301 and 302 run on the ground, milestone 6 turn 228 AIG4 (ledger 455 AIF4; JAMES 2026-11-24 14:13, 14:14): each line's traces at their own CMP positions, in CDP order, draped on the core ground, the brand palette's magenta, solid. Baked by bake/bake_seismic_line_paths.py. Not context. In the Seismic group, hidden by default; every page names it hidden but page 4's overview, which shows it. In the Survey legend group, as a line, after the extent. Appended last.",
+      "type": "map-line",
+      "descriptor": "projects/forge/navigation/2d-seismic-lines.json",
+      "_style_comment": "MILESTONE 6 TURN 268 AMR10 (ledger 493 AMQ12; JAMES 2026-11-30 14:46 \"they are also not very visible, can we put a label on each of them and make them brighter or something?\"): THE TRACKS BRIGHTER, over the descriptor's own style: the picks' treatment (turn 247 AKG2a), 6 device pixels, 3 CSS px, with a 2 device pixel near-black edge each side, in the tracks' own orange at full strength (#FF7F00, unchanged), and off the ground's opacity (on_ground false), so on page 4, where the terrain is drawn at 0.40, they are drawn whole and not at 0.40, and read from beneath the ground too. Solid, as a mapped line is. Against its own edge the orange has a contrast of 7.8:1, whatever the ground under it.",
+      "style": {"width_px": 6, "on_ground": false, "edge": {"colour": "#0a0a0a", "width_px": 2}},
+      "_places_comment": "MILESTONE 6 TURN 268 AMR10 (ledger 493 AMQ12): EACH LINE NAMED ON THE GROUND, \"Line 301\" and \"Line 302\" (Miller, 2019, p. 4 and Fig. 1, as 4.5's text names them), in the place labels' style, at each track's outer end, the end beyond the 3D survey's edge, where the line is its own and no slice or source line is drawn: its last trace in CDP order, the vertex as served (stroke 0 is Line 301, its box Line 301's section's; stroke 1 Line 302). Drawn wherever the layer is drawn, hidden with it, in no legend; and, since milestone 6 turn 271 ANA9 (ledger 496 AMZ10), on a view that hides the layer but keeps its labels (a step's labelsOnly: 4.1 to 4.4.1).",
+      "places": [{"id": "line-301-track-name", "name": "Line 301", "point": [-6171.115, 2277.09, -172.132]}, {"id": "line-302-track-name", "name": "Line 302", "point": [6081.885, 1275.09, 374.594]}]
+    },
+    {
+      "_comment": "Miller, 2019, Fig. 3's area free of edge effects, milestone 6 turn 228 AIG6 (ledger 455 AIF6; JAMES 2026-11-24 14:16 \"sure\"): the figure's white box, its corners read from the figure's own image by a fit of pixel to easting and northing on its axis ticks, joined as a closed line and draped on the core ground, white, solid. Interpreted: read from a figure. Baked by bake/bake_figure_area.py. Not context. In the Seismic group, hidden by default; every page names it hidden but page 4's overview and 4.3, which show it. In the Survey legend group, as a line, after the 2D lines' paths. Appended last.",
+      "type": "map-line",
+      "descriptor": "projects/forge/navigation/edge-effect-free-area.json"
+    },
+    {
+      "_comment": "Milestone 6 turn 238 AJL7 (ledger 465 AJK8): where the top-of-granite surface (GDR 1107) crosses crossline 105, computed when first shown; in the Seismic group, hidden by default; every page names it hidden but page 4's steps that show it (4.1.1, 4.2.1, 4.3.1). Appended after Miller's area.",
+      "type": "map-line",
+      "descriptor": "projects/forge/picks/pick-xl105-top-of-granite.json"
+    },
+    {
+      "_comment": "Milestone 6 turn 238 AJL7 (ledger 465 AJK8): where the top-of-granite surface (GDR 1107) crosses the depth slice at 725 m above sea level, computed when first shown; in the Seismic group, hidden by default; every page names it hidden but page 4's steps that show it (4.1.1, 4.2.1, 4.3.1). Appended after Miller's area.",
+      "type": "map-line",
+      "descriptor": "projects/forge/picks/pick-depth-top-of-granite.json"
+    },
+    {
+      "_comment": "Milestone 6 turn 269 AMU2 (ledger 494 AMT2 to AMT4): where the top-of-granite surface (GDR 1107) crosses Line 301's section, computed when first shown, as the crossline and depth picks; in the Seismic group after them, hidden by default; every page names it hidden but page 4's steps that show both 2D sections (4.5 to 4.10), held on 4.5 and 4.7 until their reveal has ended.",
+      "type": "map-line",
+      "descriptor": "projects/forge/picks/pick-line301-top-of-granite.json"
+    },
+    {
+      "_comment": "Milestone 6 turn 269 AMU2 (ledger 494 AMT2 to AMT4): where the top-of-granite surface (GDR 1107) crosses Line 302's section, computed when first shown, as the crossline and depth picks; in the Seismic group after them, hidden by default; every page names it hidden but page 4's steps that show both 2D sections (4.5 to 4.10), held on 4.5 and 4.7 until their reveal has ended.",
+      "type": "map-line",
+      "descriptor": "projects/forge/picks/pick-line302-top-of-granite.json"
+    },
+    {
+      "_comment": "Milestone 6 turn 238 AJL7 (ledger 465 AJK8): 58-32's top of granite as an amber line across the well on inline 93; in the Seismic group, hidden by default; every page names it hidden but page 4's steps that show it (4.1.1, 4.2.1, 4.3.1). Appended after Miller's area.",
+      "type": "map-line",
+      "descriptor": "projects/forge/picks/amber-il93.json"
+    },
+    {
+      "_comment": "Milestone 6 turn 238 AJL7 (ledger 465 AJK8): 58-32's top of granite as an amber line across the well on crossline 105; in the Seismic group, hidden by default; every page names it hidden but page 4's steps that show it (4.1.1, 4.2.1, 4.3.1). Appended after Miller's area.",
+      "type": "map-line",
+      "descriptor": "projects/forge/picks/amber-xl105.json"
+    },
+    {
+      "_comment": "The six FORGE wellheads as pins, milestone 6 turn 229 AIK7 (ledger 456 AIJ6; turn 226's AHZ9 as turn 227's AIC5 rules it): a label at the top of each well's served path, named as the well is less \"Well \", each with its well's own provenance, drawn over the scene, never in its canvas. Baked by bake/bake_wellheads.py. In the Wells group, hidden by default; page 5's overview alone shows it. Appended last, so no other layer's order moves.",
+      "type": "point-labels",
+      "descriptor": "projects/forge/poi/wellheads.json"
+    },
+    {
+      "_comment": "The ground contours, milestone 6 turn 240 AJR3 (ledger 467 AJQ3; JAMES 2026-11-26 20:39 to 20:41: \"actually on by default\"): lines of equal elevation above sea level every 100 m on the core ground (where GDR 1084's LiDAR supplies it until milestone 6 turn 247 AKG4f; every node of the served core ground since, both its measured tiers), every 500 m an index contour, heavier and labelled with its elevation, on the ground's own triangles. Baked by bake/bake_contours.py from projects/forge/contours.json. Not context: inside the view box. Under Terrain, after the map grid, and not in defaultHidden, so Browse opens it shown; pages 1 and 2 show it on every step. Appended last, so no other layer's order moves. SINCE MILESTONE 6 TURN 282 ANHH4 (ledger 507 ANGG4): in Terrain's defaultHidden, so Browse opens it hidden; hidden on every view but page 3's steps (ANHH7), with a legend row on every view to turn it on.",
+      "type": "map-line",
+      "descriptor": "projects/forge/contours/ground-contours.json",
+      "_places_comment": "MILESTONE 6 TURN 297 APII2 (ledger 522 APKK2; JAMES 2026-12-07 11:01 \"your lean is good for all of those\", to chat's lean: (b) of turn 291's menu 1, a few index values drawn as screen labels at a fixed size on 3.1 alone): FOUR INDEX VALUES AS SCREEN LABELS, on 3.1 alone. Each is a served vertex of its own index stroke, at the place in 3.1's frame (1,512 by 861, James's camera, exaggeration 6) where that line runs clearest of every other line and at least 2,000 m inside the contours' fade, so it is drawn at full strength: 1,500 m (38.2 px clear), 2,000 m (14.4), 2,500 m (4.3), 3,000 m (6.2). 3,500 m is left out: its loops are on the peaks, 1.6 px from their neighbours at best. Each name is the text the baked index labels print. NAMED ONLY (a runtime key, where chat leaned to data alone: no data-only means keeps them to 3.1, the layer being shown on every step of page 3 and on pages that list no labels): drawn only in Presentation on a view whose labels list names it (3.1 names the four); Browse and every other view never draw them. The point is the stroke's height above the scene's datum, so the dot sits on the line it names.",
+      "places": [{"id": "ground-contour-1500", "name": "1,500 m", "point": [24047.553, 34250.125, -184.77], "named_only": true}, {"id": "ground-contour-2000", "name": "2,000 m", "point": [23646.541, -9916.437, 315.23], "named_only": true}, {"id": "ground-contour-2500", "name": "2,500 m", "point": [8808.774, -7735.295, 815.23], "named_only": true}, {"id": "ground-contour-3000", "name": "3,000 m", "point": [41591.359, -17307.686, 1315.23], "named_only": true}],
+      "_style_comment": "TWO INKS SINCE MILESTONE 6 TURN 267 AMO3 (ledger 492 AMN3; JAMES 2026-11-30 14:03, with his figure james_notes_2026-11-30_contour_colours.png: \"by default the should be these colours where the thins lines are the dark and the lines with elevations on them are the red. The contours should be grey/white when on a dark bg as they are now\"): laid over the descriptor's style by the project loader (src/scene/projectLoader.ts), as the descriptor's own keys. SINCE MILESTONE 6 TURN 271 ANA2 (ledger 496 AMZ2; JAMES 2026-12-01 11:44 \"I dont like the red now that i see it so just go with all the darker colour\", 11:45 \"2 is white countours and it should be the darker ones\"): OVER THE SURFACE every line and value #1c1913, the index lines heavier as before (6 device px against 3), the values' halo #ffffff (a light mask behind dark type, as printed maps set it); turn 267's red for the index lines and values is gone. OVER THE BARE GROUND as before: white, the halo #0a0a0a. Which applies is the scene's (SceneManager's surface tone): the dark ink wherever the Surface is shown at an opacity above 0, white only where it is hidden or at 0; one switch for the layer, eased over layerFadeSeconds. Until turn 271 the switch counted the X-ray, a spotlight's dim and the Lighting, bright from 0.5, so every spotlit view of pages 1 and 2 drew white. SINCE MILESTONE 6 TURN 282 ANHH3 (ledger 507 ANGG3; JAMES 2026-12-03 12:37 \"also change the large elevation stroke lines back to red\"): OVER THE SURFACE the index lines and their values #930f0f again, turn 267's red (read from git at turn 271's parent, c9aa4be4), so the legend's swatch is that red; the intermediate lines #1c1913 and the halo #ffffff as turn 271 left them. OVER THE BARE GROUND every line and value white as before, the halo #0a0a0a: the red is not drawn with the Surface off. A departure from the USGS topographic map's practice (index contours in the intermediate contours' colour, heavier), by James's word. Widths, values and lines otherwise the descriptor's.",
+      "_crop_note_comment": "MILESTONE 6 TURN 291 AOII3 (ledger 516 AOKK3; hard rule 8): the card's sentence while page 3's steps 3.2.1 to 3.5 show the contours only inside the MT crop box (their cropTo), chat's NEW WORDS verbatim; laid over the descriptor's style by the project loader, as the inks are, and read by the layer (src/layers/mapLine), which takes a box only where its style states such a sentence.",
+      "_ink_strength_comment": "MILESTONE 6 TURN 299 APRR7 (g) (ledger 524; JAMES 2026-12-08): the opacity the contours open at by ink, 0.50 over the Surface (bright) and 0.70, the descriptor's strength, over the bare ground (dark); the opening follows the surface's tone, one switch eased over layerFadeSeconds (src/scene/SceneManager.ts stepSurfaceTone), and a view applies its own tone's. Every weight a page or step states, and a viewer's Opacity slider, stays as set: 2.3 and 2.4's 0.10 (bright), page 3's 0.20 (bright on its own view, dark on its steps), 4.1, 4.6 to 4.8, page 5's steps, page 6 and 6.1 to 6.4, page 7 and 7.1 to 7.3 at 0.20 (dark). Brightness stays 1.00x.",
+      "_value_cap_px_comment": "MILESTONE 6 TURN 271 ANA5 (ledger 496 AMZ5; JAMES 2026-12-01 11:47, his figure james_notes_2026-12-01_contour_label_22.png: \"the elevation number should never be as large as it is here\"): no value drawn larger on screen than text of this many CSS px, the legend panel's body text in Presentation (12 px), so its digits at most 12 x 0.726 = 8.7 px tall; each value scaled about its own centre in its gap, never growing as the camera comes closer, shrinking with distance and handing over by its tiers as before (src/layers/mapLine). SINCE MILESTONE 6 TURN 282 ANHH2 (ledger 507 ANGG2; JAMES 2026-12-03 12:37 \"i cant see the elevations at all for the ground contours. so make them larger\"): 18 CSS px, so its digits at most 18 x 0.726 = 13.068 px tall; halo and inks unchanged. No value is thinned at run time: the cap only shrinks a value about its own centre, never past its baked size.",
+      "_value_floor_comment": "MILESTONE 6 TURN 309 ARAA3 (ledger 535; JAMES 2026-12-15 14:08 \"I dont see elevation numbers at all on the ground contours. I think i may have over explained so go with whatever you thiink would look best\"): value_min_px 10, a value whose text stands under 10 px on screen is not drawn (AKU3's scene-label floor, \"10pt equivalent\" read as 10 CSS px, as its 12pt is read as 12); value_gain 4.5, the values' strength the step's opacity weight times 4.5, at most 1, so at the deck's 0.20 the values draw at 0.90 over lines at 0.20, and at 0.50 or 0.70 (Browse's opening) at 1. The cap measured on screen since this turn (the layer's header).",
+      "style": {
+        "value_cap_px": 18,
+        "value_min_px": 10,
+        "value_gain": 4.5,
+        "crop_note": "Shown only inside the box from 3.2.1 on.",
+        "inks": {
+          "bright": { "colour": "#1c1913", "index_colour": "#930f0f", "halo": "#ffffff", "strength": 0.5 },
+          "dark": { "colour": "#ffffff", "index_colour": "#ffffff", "halo": "#0a0a0a", "strength": 0.7 }
+        }
+      }
+    },
+    {
+      "_comment": "The granite contours, milestone 6 turn 240 AJR4 (ledger 467 AJQ4; JAMES 2026-11-26 20:39 to 20:41: \"lines of equal depth on the top-of-granite surface\"): lines of equal depth of the top of granitoid (GDR 1107) below the ground every 100 m, every 500 m an index contour, heavier and labelled with its depth, drawn on the surface itself in its colour (page 4's cameras are beneath the ground, where a line on the ground is drawn at the ground's far side). Baked by bake/bake_contours.py from projects/forge/contours.json. Not context: inside the view box. In the Geologic model group after the surface, which opens hidden; page 4's steps 4.4 to 4.8 show it. Appended last, so no other layer's order moves.",
+      "type": "map-line",
+      "descriptor": "projects/forge/contours/granite-contours.json"
+    },
+    {
+      "_comment": "The 3D survey's PSDM interval velocity model on the seismic volume's grid, milestone 6 turn 243 AKA3 (ledger 470 AJZ3; JAMES 2026-11-27 12:2x, chat's lean): each node of GDR 1141's Forge3d_ANI_PSDM_INT_Velocity.segy hung from its own CMP bin elevation (trace header byte 53) and interpolated onto the stack's inlines, crosslines and depths, as three movable slices of the seismic volume's type, one asset. Baked by bake/bake_psdm_velocity.py from projects/forge/psdm_velocity.json. In the Seismic group after the seismic volume's own three slices, hidden by default by its group; no page shows it (AJZ4's step 4.4.1 STOPPED by its own clause, turn 243's record). Appended last, so no other layer's order moves.",
+      "type": "volume-slice",
+      "descriptor": "projects/forge/volume/psdm-velocity-inline.json"
+    },
+    {
+      "_comment": "The velocity model's crossline slice, the inline slice's comment above.",
+      "type": "volume-slice",
+      "descriptor": "projects/forge/volume/psdm-velocity-crossline.json"
+    },
+    {
+      "_comment": "The velocity model's depth slice, the inline slice's comment above.",
+      "type": "volume-slice",
+      "descriptor": "projects/forge/volume/psdm-velocity-depth.json"
+    },
+    {
+      "_comment": "Milestone 6 turn 247 AKG2 (ledger 472 AKF2; JAMES 2026-11-27 13:22): Miller, 2019, Fig. 8's yellow top of granite, traced from the figure and placed on inline 93's plane by bake/bake_figure_pick.py; in the Seismic group, first of the picks, hidden by default; every page names it hidden but 4.1.1, 4.2.1 and 4.3.1, which show it with inline 93. Appended last, so no other layer's order moves.",
+      "type": "map-line",
+      "descriptor": "projects/forge/picks/pick-il93-top-of-granite.json"
+    },
+    {
+      "_comment": "Milestone 6 turn 249 AKM2 (ledger 474 AKL2; JAMES 2026-11-27 14:22 and 14:2x): the granite as a solid, everything below the top-of-granitoid surface (GDR 1107) over the 3D survey's lattice down to its last sample, baked by bake/bake_lattice_solids.py from projects/forge/solids.json; in the Geologic model group after the granite contours, hidden by default; every page names it hidden but 4.5, which shows it (its reveal). Appended last, so no other layer's order moves. SUPERSEDED IN PART (milestone 6 turn 275 ANM4, ledger 500 ANL4; turn 274's ANK9): \"every page names it hidden but 4.5\" no longer holds. 4.5 is now \"The 2D lines\" and names nothing of it; the solid is shown on 4.6 (its click-staged reveal), 4.7, and 4.8 at half opacity (its fillOpacity), and every other page names it hidden.",
+      "type": "lattice-solid",
+      "descriptor": "projects/forge/model/granite-model.json"
+    },
+    {
+      "_comment": "Milestone 6 turn 249 AKM2 (ledger 474 AKL2): the basin fill as a solid, the space between the ground and the top-of-granitoid surface over the same lattice, drawn about half see-through; the granite solid's comment above.",
+      "type": "lattice-solid",
+      "descriptor": "projects/forge/model/basin-fill-model.json"
+    },
+    {
+      "_comment": "The MT model's depth slice, milestone 6 turn 251 AKS2 (ledger 476 AKR2; JAMES 2026-11-27 22:16): a level plane through the model at each of its steps, each texel the value of the cell containing it, on the volume slice's Slice position control and in the scene's colour ramp in force. Baked by bake/bake_mt_slices.py from projects/forge/mt_slices.json and the served model. In the MT group, hidden by default; every page names it hidden. Appended last, so no other layer's order moves.",
+      "type": "volume-slice",
+      "descriptor": "projects/forge/mt/mt-depth-slice.json",
+      "_style_comment": "MILESTONE 6 TURN 310 ARDD5 (ledger 536 ARCC3; the brief of 15 Dec 2026, R3: \"The project-area crop clips both, with nothing drawn outside it\"): shown only inside the MT box on 3.5 (pages/mt.json's cropTo), as the ground contours and the stations are from 3.2.1; crop_note is the card's sentence while the box is in force (hard rule 8), the approved sentence those two already carry, true of this layer too: it is shown on no step before 3.5, and on 3.5 only inside the box. Nothing is drawn outside the box's plan, its edge a hard one.",
+      "style": {"crop_note": "Shown only inside the box from 3.2.1 on."}
+    },
+    {
+      "_comment": "The MT depth slice's resistivity contours, milestone 6 turn 251 AKS3 (ledger 476 AKR3; JAMES 2026-11-27 22:16): white lines of equal resistivity every 0.2 of a decade on each step of the slice, the whole decades heavier and labelled with their values in the plane, traced on the values of the cells at the model's column centres. Baked by bake/bake_mt_slices.py with bake/bake_contours.py's tracer and label tiers. In the MT group, hidden by default, following the slice; every page names it hidden. Appended last, so no other layer's order moves.",
+      "type": "map-line",
+      "descriptor": "projects/forge/mt/mt-depth-contours.json",
+      "_style_comment": "MILESTONE 6 TURN 310 ARDD5 (ledger 536 ARCC3): shown only inside the MT box on 3.5, as the slice it is drawn on; crop_note as the slice's (hard rule 8). A map-line offers the box only beside a fade, whose band softens the box's edge: fade.inside is the layer's own plan extent (its descriptor's bbox) widened by the band on every side, so its own edge never fades and Browse draws it as before; band_m 100, one slice texel, so the lines soften over the box's last 100 m.",
+      "style": {"crop_note": "Shown only inside the box from 3.2.1 on.", "fade": {"inside": [-19710.341796875, -20566.6484375, 46426.859375, 37216.7109375], "band_m": 100}}
+    }
+  ]
+}

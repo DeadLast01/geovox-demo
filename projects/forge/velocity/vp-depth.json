@@ -1,0 +1,285 @@
+{
+  "_comment": "Baked by bake/bake_velocity.py from projects/forge/velocity.json and the file it pins. Do not edit.",
+  "type": "volume-slice",
+  "id": "vp-depth",
+  "name": "Vp: depth slice",
+  "crs_note": "Positions computed at bake time from the authors' frame in UTM Zone N12 NAD83(2011), EPSG:6341, tied to the scene's EPSG:26912 (NAD83 UTM Zone 12N) at the reference wellhead, and shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -1145.801,
+      -1247.217,
+      -3159.745
+    ],
+    "max": [
+      2154.199,
+      2002.783,
+      190.255
+    ]
+  },
+  "volume": {
+    "asset": "vp.u8",
+    "encoding": "uint8",
+    "width": 67,
+    "height": 65,
+    "depth": 66,
+    "layout": "x = depth node (fastest), y = north node, z = east node",
+    "codes": "0 not drawn (above the ground); 1 to 255 linear over the ramp domain; 255 the fixed basement, drawn outside the ramp (style.ramp.outside)",
+    "corners": [
+      [
+        -1145.801,
+        -1247.217
+      ],
+      [
+        2154.199,
+        -1247.217
+      ],
+      [
+        -1145.801,
+        2002.783
+      ],
+      [
+        2154.199,
+        2002.783
+      ]
+    ],
+    "corners_order": "[first east, first north], [last east, first north], [first east, last north], [last east, last north], at texel edges",
+    "top_z": 190.255,
+    "bottom_z": -3159.745
+  },
+  "values": {
+    "asset": "vp.f32",
+    "encoding": "float32le",
+    "units": "km/s",
+    "layout": "the same nodes in the same order as the volume, every node including those not drawn; not drawn itself, it is the exact velocity each code quantises"
+  },
+  "slice": {
+    "axis": "depth",
+    "label": "Slice position",
+    "steps": [
+      "1850 m above sea level",
+      "1800 m above sea level",
+      "1750 m above sea level",
+      "1700 m above sea level",
+      "1650 m above sea level",
+      "1600 m above sea level",
+      "1550 m above sea level",
+      "1500 m above sea level",
+      "1450 m above sea level",
+      "1400 m above sea level",
+      "1350 m above sea level",
+      "1300 m above sea level",
+      "1250 m above sea level",
+      "1200 m above sea level",
+      "1150 m above sea level",
+      "1100 m above sea level",
+      "1050 m above sea level",
+      "1000 m above sea level",
+      "950 m above sea level",
+      "900 m above sea level",
+      "850 m above sea level",
+      "800 m above sea level",
+      "750 m above sea level",
+      "700 m above sea level",
+      "650 m above sea level",
+      "600 m above sea level",
+      "550 m above sea level",
+      "500 m above sea level",
+      "450 m above sea level",
+      "400 m above sea level",
+      "350 m above sea level",
+      "300 m above sea level",
+      "250 m above sea level",
+      "200 m above sea level",
+      "150 m above sea level",
+      "100 m above sea level",
+      "50 m above sea level",
+      "Sea level",
+      "50 m below sea level",
+      "100 m below sea level",
+      "150 m below sea level",
+      "200 m below sea level",
+      "250 m below sea level",
+      "300 m below sea level",
+      "350 m below sea level",
+      "400 m below sea level",
+      "450 m below sea level",
+      "500 m below sea level",
+      "550 m below sea level",
+      "600 m below sea level",
+      "650 m below sea level",
+      "700 m below sea level",
+      "750 m below sea level",
+      "800 m below sea level",
+      "850 m below sea level",
+      "900 m below sea level",
+      "950 m below sea level",
+      "1000 m below sea level",
+      "1050 m below sea level",
+      "1100 m below sea level",
+      "1150 m below sea level",
+      "1200 m below sea level",
+      "1250 m below sea level",
+      "1300 m below sea level",
+      "1350 m below sea level",
+      "1400 m below sea level",
+      "1450 m below sea level"
+    ],
+    "initial": 33,
+    "position_template": "This slice is drawn at {step}."
+  },
+  "style": {
+    "ramp": {
+      "stops": [
+        {
+          "at": 0.0,
+          "colour": "#9e0142"
+        },
+        {
+          "at": 0.1,
+          "colour": "#d53e4f"
+        },
+        {
+          "at": 0.2,
+          "colour": "#f46d43"
+        },
+        {
+          "at": 0.3,
+          "colour": "#fdae61"
+        },
+        {
+          "at": 0.4,
+          "colour": "#fee08b"
+        },
+        {
+          "at": 0.5,
+          "colour": "#ffffbf"
+        },
+        {
+          "at": 0.6,
+          "colour": "#e6f598"
+        },
+        {
+          "at": 0.7,
+          "colour": "#abdda4"
+        },
+        {
+          "at": 0.8,
+          "colour": "#66c2a5"
+        },
+        {
+          "at": 0.9,
+          "colour": "#3288bd"
+        },
+        {
+          "at": 1.0,
+          "colour": "#5e4fa2"
+        }
+      ],
+      "nodataColour": "#8a8a8a",
+      "domain": [
+        1.2,
+        5.8
+      ],
+      "outside": {
+        "code": 255,
+        "colour": "#747474",
+        "label": "fixed basement (not modelled)"
+      }
+    }
+  },
+  "legend": {
+    "rampName": "ColorBrewer Spectral, red slowest to blue fastest",
+    "units": "km/s",
+    "transform": "linear",
+    "data": {
+      "min": 1.2752,
+      "max": 5.0015
+    },
+    "notes": [
+      "In seismic tomography red colours indicate slower material and blue faster (IRIS; the address is on the card, under colour ramp). Not viridis, the authors' own choice, because the scene draws resistivity in viridis and two volumes in one ramp would read as one quantity.",
+      "Drawn in #747474, outside the ramp: the fixed basement (not modelled). A cell is basement where it holds exactly 5.8 km/s, the Vp the authors set below the sediment-basement boundary; 204780 drawn cells do, and the fastest cell above the basement is 5.0015 km/s. The data range is the modelled cells', the basement left out."
+    ],
+    "nodataStatement": "Cells above the ground are not drawn. The declared no-value colour never appears."
+  },
+  "display_notes": [
+    "Data: Utah FORGE: Composite 3D Seismic Velocity Model, GDR 1585, DOI 10.15121/2305384, CC BY 4.0; C. Finger, P. Niemz, L. Ermert, F. Lanza."
+  ],
+  "card_numbers": {
+    "cells": 287430,
+    "cells_drawn": 272891,
+    "cells_air": 14539,
+    "drawn_min_km_s": 1.2752,
+    "drawn_max_km_s": 5.8,
+    "window_km_s": [
+      1.2,
+      5.8
+    ],
+    "fixed_km_s": 5.8,
+    "cells_at_fixed": 204780,
+    "fastest_above_basement_km_s": 5.0015,
+    "slowest_above_basement_km_s": 1.2752,
+    "level_m_s": 18.1,
+    "tie_m": [
+      0.0156,
+      0.0222,
+      0.0001
+    ],
+    "scene_reference": [
+      334641.1735,
+      4263443.7152,
+      1650.025
+    ]
+  },
+  "provenance": [
+    {
+      "input": "Vp model",
+      "provenance": "interpolated",
+      "source": {
+        "title": "Utah FORGE: Composite 3D Seismic Velocity Model",
+        "authors": "C. Finger, P. Niemz, L. Ermert, F. Lanza",
+        "organization": "University of Utah Seismograph Stations",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1585",
+        "data date": "9 February 2024",
+        "doi": "10.15121/2305384",
+        "license": "CC BY 4.0",
+        "paper": "Niemz et al. (2024), Circulation experiments at Utah FORGE: Near-surface seismic monitoring reveals fracture growth after shut-in, Geothermics, DOI 10.1016/j.geothermics.2024.102947",
+        "file": "FORGE_3Dv3_5_large.P.mod.buf, a NonLinLoc slowness grid, in Utah_FORGE_3D_seismic_velocity_model.zip"
+      },
+      "acquisition": {
+        "built from": "61 S-wave velocity depth profiles from spatial autocorrelation (SPAC; Zhang and Pankow, 2021), with Vp/Vs ratios from well 78-32 (Lellouch et al., 2021), near-surface velocity from Zhang et al. (2019), the sediment-basement boundary from the reflection survey (Miller et al., 2019; Podgorney, 2018) and basement velocities from downhole monitoring (B. Dyer, pers. comm.). Interpolated linearly between the profiles onto a regular 50 m grid.",
+        "basement": "Below the sediment-basement boundary the velocities are fixed at Vp 5800 m/s and Vs 3400 m/s, estimated from the travel times of perforation shots to downhole geophones in the 2022 stimulation and rounded to the closest 100 m/s. Every cell there holds that constant; it is not a measurement of the cell.",
+        "near surface": "The upper approximately 30 m of the SPAC model are not well resolved, so they are replaced with an approximate Vs30 of 400 m/s (Zhang et al., 2019).",
+        "smoothing": "Smoothed with a Gaussian filter of standard deviation 5 grid points (250 m), the width that best fitted manual travel-time picks, after which the basement velocities were reset to the fixed values.",
+        "calibration": "Calibrated against P and S arrivals of microseismic events induced in stage 3 of the 2022 stimulation, with dominant frequencies of 20 to 40 Hz: most arrivals agree within 10 per cent. The authors note the model may not suit signals of other frequency content.",
+        "colour ramp": "ColorBrewer's Spectral, 11 classes (Cynthia Brewer), red for the slowest and blue for the fastest, the seismic tomography convention (IRIS, https://www.iris.edu/hq/faq/answer/seismic_tomography_colors). This product includes color specifications and designs developed by Cynthia Brewer (http://colorbrewer.org/).",
+        "frame": "The authors' local frame: metres east, north and depth from the wellhead of injection well 16A(78)-32 at E 334641.1891, N 4263443.693 (UTM Zone N12 NAD83(2011), EPSG:6341, as the authors state it) and 1650.0249 m elevation, depth positive down. Placed in the scene by subtracting the scene origin.",
+        "tie check": "The scene's own record of that wellhead is E 334641.1735, N 4263443.7152, 1650.025 m: 0.0156 m, 0.0222 m and 0.0001 m from the model's reference, so the authors' frame and the scene's NAD83 UTM Zone 12N (EPSG 26912) agree here to within 2.2 cm.",
+        "extent": "Drawn: the central model only, the part the compiled studies constrain: 66 by 65 by 67 nodes 50 m apart, E -311 to 2939 m, N -1628 to 1572 m and depth -200 to 3100 m from the reference. The documentation states E -312 to 2938 m and N -1623 to 1577 m; the figures here are the file's own nodes. Not drawn: the extension to -1811, -2128 m, which repeats the model's edge to reach distant stations and is not data.",
+        "crop": "Cropped at the ground: 14539 of 287430 cells have their centre above the ground surface and are not drawn; 272891 are drawn.",
+        "levels": "Vp is drawn in 255 levels (8-bit) from 1.2 to 5.8 km/s, 18.1 m/s a level; the exact float32 velocities ship beside the drawn codes. Drawn in #747474, outside the ramp: the fixed basement (not modelled). A cell is basement where it holds exactly 5.8 km/s, the Vp the authors set below the sediment-basement boundary; 204780 drawn cells do, and the fastest cell above the basement is 5.0015 km/s."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": 50,
+            "renderedM": 50
+          },
+          {
+            "axis": "vertical",
+            "sourceM": 50,
+            "renderedM": 50
+          }
+        ],
+        "note": "The model's grid is 50 m and each texel on screen is one node. The authors smoothed the model with a Gaussian of standard deviation 5 grid points (250 m), so neighbouring nodes are not independent."
+      }
+    }
+  ]
+}

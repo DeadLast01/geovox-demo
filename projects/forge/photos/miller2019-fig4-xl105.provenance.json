@@ -1,0 +1,52 @@
+{
+  "_comment": "THE PROVENANCE OF A STEP'S FIGURE (milestone 6 turn 238 AJL8, ledger 465 AJK9), in the pattern of Miller's Fig. 1 and Fig. 3 (turn 206 AFP5, ledger 433 AFN4): the block at the top level, not under a \"provenance\" key. Named in projects/forge/pages/seismic.json, on step 4.2.1, so the page refuses to load the figure without it; the runtime never fetches it. THE IMAGE is the PDF's own, extracted by that turn with pdfimages -all (poppler 26.04.0) from the page below, byte for byte; chat's PNG copy of the same panel in its figures folder decodes to the same pixels, largest difference 0 (the turn's record, AJM1). THE ONLY CHANGE is the thumbnail's resizing: the image is under 1,600 px wide and is served as the PDF holds it. Untagged RGB (the PDF's DeviceRGB). The PDF is kept, gitignored, at bake/raw/seismic/references/Miller_2019_GDR1141_reprocessing.pdf (docs/m6_turn176_fetch_seismic_references_manifest.json); neither it nor the extraction is committed or served.",
+  "id": "miller2019-fig4-xl105",
+  "figure": "Figure 4",
+  "caption": "Figure 4. North-south crossline 105 (XL-105) intersecting test well 58-32 indicating the 3D “edge effect” at the southern end of the line. This effect arises from the low fold and the migration process (migration artifact) and should not be considered valid information.",
+  "paper": "2018-2019 reprocessing of the 2D and 3D multichannel seismic surveys at the FORGE Utah EGS Laboratory",
+  "authors": "Miller, J.J.",
+  "year": 2019,
+  "citation": "Miller, J.J., 2019, 2018-2019 reprocessing of the 2D and 3D multichannel seismic surveys at the FORGE Utah EGS Laboratory (GDR 1141)",
+  "_citation_comment": "As projects/forge/project.json holds it (the GDR 1141 tags of sources[seismic_sections] and sources[seismic_lines_2d], \"report\"); the PDF's own title page reads the same title, by John J. Miller.",
+  "submission": "GDR 1141, 2018-19 Reflection Processing (Utah FORGE), to which the report is attached",
+  "doi": "10.15121/1542059",
+  "source_page": "https://doi.org/10.15121/1542059",
+  "licence": "Creative Commons Attribution 4.0 (CC BY 4.0), as the submission",
+  "_licence_comment": "As the repo records GDR 1141's: projects/forge/project.json's five GDR 1141 tags, \"DOI 10.15121/1542059; CC BY 4.0\"; ledger 124 (chat's finding, GDR 1141 \"published ... under CC BY 4.0\") and ledger 130 (cards citing GDR 1141 cite \"CC BY 4.0 with DOI 10.15121/1542059\"). The report is attached to the submission (page 4's _source_comment).",
+  "pdf": {
+    "file": "Miller_2019_GDR1141_reprocessing.pdf",
+    "sha256": "341efc7ab8752b98ae0d866ca9c44b3fe7b41424c59a6aa950ed21af2ef816da",
+    "bytes": 4789784,
+    "page": 8,
+    "image_index": 0,
+    "_image_index_comment": "The page's first image, as pdfimages -all -f 8 -l 8 writes it (p8-000); pdfimages -list numbers it 4 in the whole file."
+  },
+  "use": "JAMES 2026-11-13: photos in any Utah FORGE report may be used, with credit; JAMES 2026-11-26 16:19: \"you can include the figures in the description as well\" (as ledger 465 AJK5 and AJK9 give them)",
+  "changes": "none to the image; the thumbnail is resized",
+  "original": {
+    "width": 591,
+    "height": 761,
+    "bytes": 77433,
+    "sha256": "0ef4fde658b5aa3e1acf3372bca8274c390b03ee84770c90d4771f9434df54df",
+    "encoding": "the PDF's own embedded JPEG (DCT) stream, as pdfimages -all (poppler 26.04.0) writes it, byte for byte",
+    "colour": "RGB, untagged (the PDF's DeviceRGB)"
+  },
+  "derived": [
+    {
+      "file": "miller2019-fig4-xl105-591.jpg",
+      "width": 591,
+      "height": 761,
+      "bytes": 77433,
+      "sha256": "0ef4fde658b5aa3e1acf3372bca8274c390b03ee84770c90d4771f9434df54df",
+      "how": "the original, byte for byte"
+    },
+    {
+      "file": "miller2019-fig4-xl105-320.jpg",
+      "width": 320,
+      "height": 412,
+      "bytes": 58523,
+      "sha256": "a63ffe1ea706e8bcf18e6a8a08ffe73170eca1a86a5579005f5b159a64e2d82b",
+      "how": "sips --resampleWidth 320 -s format jpeg -s formatOptions 85 (macOS sips-316)"
+    }
+  ]
+}

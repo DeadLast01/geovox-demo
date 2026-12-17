@@ -1,0 +1,49 @@
+{
+  "_comment": "THE PROVENANCE OF A PAGE'S FIGURE (milestone 6 turn 166 IW6, ledger 393 IV6; JAMES 2026-11-13 23:21: \"include all three and ill take look\"). The block sits at the top level, not under a \"provenance\" key, as turn 163's photos' do (turn 161 NX3). Named in projects/forge/pages/mt.json, so the page refuses to load the figure without it; the runtime never fetches it. THE IMAGE is the PDF's own, extracted by this turn with pdfimages -all from the page below, compared pixel for pixel with chat's copy in bake/raw/_scratch/photos_166/ (identical for Figs. 12 and 13; for Fig. 14 see the turn's record, IX9: chat's copy named fig14 is the PDF's image 3, Fig. 15, and Fig. 14 is image 4). THE ONLY CHANGE is the thumbnail's resizing: the image is under 1,600 px wide and is served as the PDF holds it. Untagged RGB (the PDF's DeviceRGB), as are the copies. The PDF and the extraction are kept in the gitignored bake/raw/_scratch/photos_166/ and the turn's scratchpad; neither is committed or served.",
+  "id": "wannamaker2020-fig13a-sounding",
+  "figure": "Figure 13",
+  "caption": "Figure 13: Two example sounding curves from the recently completed FORGE MT survey that straddle well 58-32 by 1-2 km.",
+  "paper": "Geophysical Activities over the Utah FORGE Site at the Outset of Project Phase 3",
+  "authors": "Wannamaker, P.E., Simmons, S.F., Miller, J.J., Hardwick, C.L., Erickson, B.A., Bowman, S.D., Kirby, S.M., Feigl, K.L., and Moore, J.N.",
+  "year": 2020,
+  "publication": "Proceedings, 45th Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 10-12, 2020, SGP-TR-216",
+  "submission": "GDR 1255, to which the paper is attached",
+  "doi": "10.15121/1776598",
+  "source_page": "https://doi.org/10.15121/1776598",
+  "licence": "Creative Commons Attribution 4.0, as the submission (ledger 393 IV6)",
+  "pdf": {
+    "file": "Wannamaker_2020_SGP-TR-216.pdf",
+    "sha256": "521ec8d69600ebf20e9370aa76d54f4cbc1f0e5e38e3719cc1b1aec1a96814b5",
+    "bytes": 4495886,
+    "page": 10,
+    "image_index": 1
+  },
+  "use": "JAMES 2026-11-13 23:21: \"include all three and ill take look\" (ledger 393 IV6)",
+  "changes": "none to the image; the thumbnail is resized",
+  "original": {
+    "width": 1286,
+    "height": 921,
+    "bytes": 130149,
+    "sha256": "ae02add8085f4d95ae8fbd45f1535e131e65329141aa72d9564d7b26e829cd5b",
+    "encoding": "the PDF's own Flate image, as pdfimages -all (poppler 26.04.0) writes it: a PNG, pixel for pixel (the first of the figure's two soundings, on the left)",
+    "colour": "RGB, untagged (the PDF's DeviceRGB)"
+  },
+  "derived": [
+    {
+      "file": "wannamaker2020-fig13a-sounding-1286.png",
+      "width": 1286,
+      "height": 921,
+      "bytes": 130149,
+      "sha256": "ae02add8085f4d95ae8fbd45f1535e131e65329141aa72d9564d7b26e829cd5b",
+      "how": "the original, byte for byte"
+    },
+    {
+      "file": "wannamaker2020-fig13a-sounding-320.png",
+      "width": 320,
+      "height": 229,
+      "bytes": 57669,
+      "sha256": "e9f85c792a06cde98c63581dd80585284dd16d547301a7754f5c659708a8d4e5",
+      "how": "sips -Z 320 -s format png (macOS sips-316)"
+    }
+  ]
+}

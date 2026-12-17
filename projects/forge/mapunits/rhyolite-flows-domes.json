@@ -1,0 +1,84 @@
+{
+  "type": "area-fill",
+  "id": "rhyolite-flows-domes",
+  "name": "Rhyolite flows and domes",
+  "_comment": "Baked by bake/bake_map_units.py from sources[rhyolite_flows_domes] in projects/<id>/project.json: the map's named units, clipped to the core ground, every cell of the imagery's own pixel grid any polygon touches lit in the mask, drawn on the core ground's own facets. Scene-local metres.",
+  "bbox": {
+    "min": [
+      3068.8349609375,
+      -11389.6064453125,
+      129.45985412597656
+    ],
+    "max": [
+      10154.8662109375,
+      1868.92236328125,
+      1084.055419921875
+    ]
+  },
+  "mesh": {
+    "asset": "rhyolite-flows-domes-mesh.f32",
+    "encoding": "float32le",
+    "x0": -20297.291018,
+    "y0": 37631.39026,
+    "dx": 25.397963,
+    "dy": -25.39948,
+    "col0": 920,
+    "row0": 1408,
+    "ncols": 280,
+    "nrows": 523,
+    "layout": "the core ground's own heights for its nodes col0 to col0 + ncols - 1 and row0 to row0 + nrows - 1, row-major from (col0, row0), as the ground ships them"
+  },
+  "shape": {
+    "mask": {
+      "asset": "rhyolite-flows-domes.png",
+      "x0": 3081.7647419497116,
+      "y0": 1843.624501975879,
+      "dx": 5.940008822232024,
+      "dy": -5.940014185834431,
+      "width": 1190,
+      "height": 2225,
+      "bytes": 13092,
+      "_comment": "A window of the imagery's own pixel grid (its north-west corner, its posting, its size in pixels): 255 where a polygon of the named units touches the pixel, 0 elsewhere; rows north first."
+    }
+  },
+  "fill": {
+    "colour": "#d4a017",
+    "opacity": 0.45
+  },
+  "notes": [
+    "The young rhyolite lava flows and domes of the Mineral Mountains on the Utah FORGE geology map (Kirby and others, 2018, GDR 1034): 16.4 km² of 17 polygons, drawn as one. The units, by the map's codes and names: Qrbcc, Rhyolite of Big Cedar Cove; Qrbm, Rhyolite of Bearskin Mountain; Qrbr, Rhyolite of Baileys Ridge; Qrd, Rhyolite undifferentiated; Qrlbm, Rhyolite of Little Bearskin Mountain; Qrnd, Rhyolite of North Dome; Qrntd, Rhyolite of North Twin Dome; Qrrcd, Rhyolite of Ranch Canyon Dome; Qrstd, Rhyolite of South Twin Dome; Qrwcf, Rhyolite and Tuff of Wildhorse Canyon; Qrwdn, Rhyolite of North Wildhorse Canyon Dome; Qrwds, Rhyolite of South Wildhorse Canyon Dome.",
+    "Drawn from the map's own polygons, a vector map, on the aerial photo's 5.9 m pixel grid: each 5.9 m cell any polygon touches is drawn, 470,872 cells (16.6 km²), so no polygon is lost however narrow and none is simplified beyond one cell; an edge is placed to within one cell.",
+    "The map's other two Quaternary rhyolite units are left out, not being lava flows or domes: Qra, Tuff of the Eastern Mineral Mountains (the map describes it as tuff, bedded pumiceous and fine-grained ash); Qrc, Tuff and Rhyolite of Ranch Canyon (the map describes it as consisting primarily of bedded pumiceous tuff, with occasional small rhyolite flows).",
+    "Source: Kirby, S.M., Knudsen, T.R., Kleber, E., and Hiscock, A., 2018, Utah FORGE: Geology Map and GIS Data, Geothermal Data Repository submission 1034 (DOI 10.15121/1452761), licensed CC BY 4.0."
+  ],
+  "_card_figures_comment": "Computed by the bake; re-derived by bake/card_figures.py with the bake's own rules, and independently by bake/test_map_units.py; the hook runs both.",
+  "card_figures": {
+    "units": "Qrbcc, Rhyolite of Big Cedar Cove; Qrbm, Rhyolite of Bearskin Mountain; Qrbr, Rhyolite of Baileys Ridge; Qrd, Rhyolite undifferentiated; Qrlbm, Rhyolite of Little Bearskin Mountain; Qrnd, Rhyolite of North Dome; Qrntd, Rhyolite of North Twin Dome; Qrrcd, Rhyolite of Ranch Canyon Dome; Qrstd, Rhyolite of South Twin Dome; Qrwcf, Rhyolite and Tuff of Wildhorse Canyon; Qrwdn, Rhyolite of North Wildhorse Canyon Dome; Qrwds, Rhyolite of South Wildhorse Canyon Dome",
+    "polygons": "17",
+    "area_km2": "16.4",
+    "posting_m": "5.9",
+    "cells": "470,872",
+    "cells_km2": "16.6",
+    "left_out": "Qra, Tuff of the Eastern Mineral Mountains (the map describes it as tuff, bedded pumiceous and fine-grained ash); Qrc, Tuff and Rhyolite of Ranch Canyon (the map describes it as consisting primarily of bedded pumiceous tuff, with occasional small rhyolite flows)"
+  },
+  "provenance": [
+    {
+      "input": "rhyolite-flows-domes",
+      "provenance": "source-derived",
+      "source": {
+        "title": "Utah FORGE: Geology Map and GIS Data",
+        "authors": "Kirby, S.M., Knudsen, T.R., Kleber, E., and Hiscock, A.",
+        "year": 2018,
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1034",
+        "doi": "10.15121/1452761",
+        "license": "CC BY 4.0",
+        "layers": "Forge_GeologicUnits",
+        "derivation": "the map's polygons of the named units, shifted into scene metres from the project's origin (the same frame, NAD83 / UTM zone 12N), clipped to the core ground, and drawn on the imagery's own pixel grid, every pixel any polygon touches"
+      },
+      "acquisition": {
+        "drawn": "16.4 km² of 17 polygons, as 470,872 cells of the imagery's 5.9 m posting"
+      }
+    }
+  ]
+}

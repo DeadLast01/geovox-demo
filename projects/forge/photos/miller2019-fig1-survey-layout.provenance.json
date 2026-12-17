@@ -1,0 +1,52 @@
+{
+  "_comment": "THE PROVENANCE OF A PAGE'S FIGURE (milestone 6 turn 206 AFP5, ledger 433 AFN4), in the pattern of the Wannamaker figures' (turn 166 IW6, ledger 393 IV6): the block at the top level, not under a \"provenance\" key. Named in projects/forge/pages/seismic.json, on page 4's own overview, so the page refuses to load the figure without it; the runtime never fetches it. THE IMAGE is the PDF's own, extracted by that turn with pdfimages -all from the page below, the same bytes as the hash the brief gives. Chat's copy beside the PDF in bake/raw/_scratch/photos_206/ is that stream with one APP11 segment of 5,771 B added (a C2PA content-credentials box, from its way through claude.ai); without it, byte for byte the same (the turn's record, AFQ1). THE ONLY CHANGE is the thumbnail's resizing: the image is under 1,600 px wide and is served as the PDF holds it. The thumbnail is 320 px wide by sips --resampleWidth (the figure stands taller than wide, so the Wannamaker figures' sips -Z 320 would make it 309 wide and its name would not give its width). Untagged RGB (the PDF's DeviceRGB). The PDF is kept, gitignored, at bake/raw/seismic/references/Miller_2019_GDR1141_reprocessing.pdf (docs/m6_turn176_fetch_seismic_references_manifest.json); neither it nor the extraction is committed or served.",
+  "id": "miller2019-fig1-survey-layout",
+  "figure": "Figure 1",
+  "caption": "Figure 1: Seismic survey profile locations. The 3D survey area comprises 13 red source lines (vibrator point locations 50 m apart), and 27 gray geophone lines geophone locations (oriented N-S, geophone interval 50 m). Red lines 301 and 302 are new 2D seismic lines; heavy black lines labeled 5 and 11 are legacy 2D lines licensed from Seismic Exchange, Inc. After Miller et al. (2019). Green lines are 3D inlines (IL) and crosslines (XL) discussed in this report.",
+  "paper": "2018-2019 reprocessing of the 2D and 3D multichannel seismic surveys at the FORGE Utah EGS Laboratory",
+  "authors": "Miller, J.J.",
+  "year": 2019,
+  "citation": "Miller, J.J., 2019, 2018-2019 reprocessing of the 2D and 3D multichannel seismic surveys at the FORGE Utah EGS Laboratory (GDR 1141)",
+  "_citation_comment": "As projects/forge/project.json holds it (the GDR 1141 tags of sources[seismic_sections] and sources[seismic_lines_2d], \"report\"); the PDF's own title page reads the same title, by John J. Miller.",
+  "submission": "GDR 1141, 2018-19 Reflection Processing (Utah FORGE), to which the report is attached",
+  "doi": "10.15121/1542059",
+  "source_page": "https://doi.org/10.15121/1542059",
+  "licence": "Creative Commons Attribution 4.0 (CC BY 4.0), as the submission",
+  "_licence_comment": "As the repo records GDR 1141's: projects/forge/project.json's five GDR 1141 tags, \"DOI 10.15121/1542059; CC BY 4.0\"; ledger 124 (chat's finding, GDR 1141 \"published ... under CC BY 4.0\") and ledger 130 (cards citing GDR 1141 cite \"CC BY 4.0 with DOI 10.15121/1542059\"). The report is attached to the submission (page 4's _source_comment).",
+  "pdf": {
+    "file": "Miller_2019_GDR1141_reprocessing.pdf",
+    "sha256": "341efc7ab8752b98ae0d866ca9c44b3fe7b41424c59a6aa950ed21af2ef816da",
+    "bytes": 4789784,
+    "page": 3,
+    "image_index": 0,
+    "_image_index_comment": "The page's first image, as pdfimages -all -f 3 -l 3 writes it (p3-000); pdfimages -list numbers it 0 in the whole file."
+  },
+  "use": "JAMES 2026-11-13: photos in any Utah FORGE report may be used, with credit; JAMES 2026-11-20 13:19: \"There should any available photos of the actual survey or survey equipment added to the bottom of the copy with he hover effect of them getting bigger\" (as ledger 433 AFN4 gives them)",
+  "changes": "none to the image; the thumbnail is resized",
+  "original": {
+    "width": 1084,
+    "height": 1124,
+    "bytes": 114299,
+    "sha256": "acf2de00392c6cbba4200119b7ebc1d858c66c70d811b643b33a7611c6f13fa6",
+    "encoding": "the PDF's own embedded JPEG (DCT) stream, as pdfimages -all (poppler 26.04.0) writes it, byte for byte",
+    "colour": "RGB, untagged (the PDF's DeviceRGB)"
+  },
+  "derived": [
+    {
+      "file": "miller2019-fig1-survey-layout-1084.jpg",
+      "width": 1084,
+      "height": 1124,
+      "bytes": 114299,
+      "sha256": "acf2de00392c6cbba4200119b7ebc1d858c66c70d811b643b33a7611c6f13fa6",
+      "how": "the original, byte for byte"
+    },
+    {
+      "file": "miller2019-fig1-survey-layout-320.jpg",
+      "width": 320,
+      "height": 332,
+      "bytes": 37720,
+      "sha256": "331ee7a59cf8708368eb30b0a9b2bf142abbba4816e0c1e304e74e1d4d9fea91",
+      "how": "sips --resampleWidth 320 -s format jpeg -s formatOptions 85 (macOS sips-316)"
+    }
+  ]
+}

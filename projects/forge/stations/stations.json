@@ -1,0 +1,1059 @@
+{
+  "_comment": "Surveyed point locations, baked from the archive's own per-station headers. Scene-local metres. Written by bake/bake_mt_stations.py; do not hand edit. Positions are the EDI headers of record, corroborated against the survey sidecars, and draped onto the baked terrain.",
+  "type": "stations",
+  "id": "mt-stations",
+  "name": "MT stations",
+  "style": {
+    "colour": "#e0d8b3"
+  },
+  "crs_note": "Source positions are geographic on NAD83  (4m) North America - all Canada and USA subunits, reprojected EPSG:4269 to EPSG:26912 and shifted to the scene origin at bake time. Recorded for audit and display only; the runtime performs no datum arithmetic.",
+  "bbox": {
+    "min": [
+      -18837.013671875,
+      -16388.96875,
+      -196.2989959716797
+    ],
+    "max": [
+      54213.49609375,
+      69836.2265625,
+      798.4180297851562
+    ]
+  },
+  "points": {
+    "_comment": "The per-station numbers. Named under 'asset' because every descriptor names its binary that way and the bundle's reachability check refuses one that does not; see ledger item 63. Record i belongs to stations[i]: the two orders are the same order and record_order below says so.",
+    "asset": "stations.f32",
+    "count": 122,
+    "field_order": [
+      "x",
+      "y",
+      "z",
+      "z_source_m",
+      "z_source_local_m",
+      "z_delta_m",
+      "sidecar_horizontal_m",
+      "sidecar_vertical_m",
+      "variant_horizontal_m",
+      "variant_vertical_m"
+    ],
+    "field_encoding": "float32le",
+    "bytes_per_record": 40,
+    "record_order": "the order of the stations array in this descriptor",
+    "nodata": "NaN",
+    "byte_layout": "Contiguous records, no header and no padding. Each record is 40 bytes: 10 little-endian float32, one per name in field_order, in that order. A field that has no value for a station is NaN, which says the station exists and this figure does not, a different fact from zero. File length is count * 40 bytes."
+  },
+  "cropped_by_frame": [],
+  "on_regional_terrain": [
+    {
+      "posting_m": 200.0,
+      "id": "FRG19003",
+      "beyond_edge_km": 4.044,
+      "edges": "north",
+      "block": "Wannamaker"
+    },
+    {
+      "posting_m": 200.0,
+      "id": "FRG19002",
+      "beyond_edge_km": 10.117,
+      "edges": "east+north",
+      "block": "Wannamaker"
+    },
+    {
+      "posting_m": 200.0,
+      "id": "FRG19001",
+      "beyond_edge_km": 19.836,
+      "edges": "east+north",
+      "block": "Wannamaker"
+    },
+    {
+      "posting_m": 400.0,
+      "id": "FRG19015",
+      "beyond_edge_km": 33.001,
+      "edges": "east+north",
+      "block": "Wannamaker"
+    }
+  ],
+  "variant_rule": {
+    "tolerance_m": 4.0,
+    "basis": "the source datum's own stated accuracy",
+    "_deltas_comment": "The disagreements themselves are per-station numbers and are in the binary, under variant_horizontal_m and variant_vertical_m. What stays here is which files a station shipped as, which is identity rather than measurement.",
+    "stations_with_recorded_delta": {
+      "FRG19020": {
+        "variants": [
+          "bvv",
+          "plain"
+        ]
+      }
+    }
+  },
+  "corroboration": {
+    "FRG19001": {
+      "status": "corroborated"
+    },
+    "FRG19002": {
+      "status": "corroborated"
+    },
+    "FRG19003": {
+      "status": "corroborated"
+    },
+    "FRG19004": {
+      "status": "corroborated"
+    },
+    "FRG19005": {
+      "status": "uncorroborated",
+      "note": "sidecar disagrees with itself by 341700 m: UTM 4287893,379690,1958 against grid 4287893,37990,1959"
+    },
+    "FRG19006": {
+      "status": "corroborated"
+    },
+    "FRG19007": {
+      "status": "corroborated"
+    },
+    "FRG19008": {
+      "status": "corroborated"
+    },
+    "FRG19009": {
+      "status": "corroborated"
+    },
+    "FRG19010": {
+      "status": "corroborated"
+    },
+    "FRG19011": {
+      "status": "corroborated"
+    },
+    "FRG19012": {
+      "status": "corroborated"
+    },
+    "FRG19013": {
+      "status": "corroborated"
+    },
+    "FRG19014": {
+      "status": "corroborated"
+    },
+    "FRG19015": {
+      "status": "corroborated"
+    },
+    "FRG19016": {
+      "status": "corroborated"
+    },
+    "FRG19017": {
+      "status": "corroborated"
+    },
+    "FRG19018": {
+      "status": "corroborated"
+    },
+    "FRG19019": {
+      "status": "corroborated"
+    },
+    "FRG19020": {
+      "status": "corroborated"
+    },
+    "FRG19021": {
+      "status": "corroborated"
+    },
+    "FRG19022": {
+      "status": "corroborated"
+    },
+    "FRG19023": {
+      "status": "corroborated"
+    },
+    "FRG19024": {
+      "status": "corroborated"
+    },
+    "FRG19025": {
+      "status": "corroborated"
+    },
+    "FRG19026": {
+      "status": "corroborated"
+    },
+    "FRG19027": {
+      "status": "corroborated"
+    },
+    "FRG19028R": {
+      "status": "absent",
+      "note": "no survey sidecar joins this id"
+    },
+    "FRG19029R": {
+      "status": "absent",
+      "note": "no survey sidecar joins this id"
+    },
+    "FRG19030": {
+      "status": "corroborated"
+    },
+    "FRG19031": {
+      "status": "corroborated"
+    },
+    "FRG19032": {
+      "status": "corroborated"
+    },
+    "FRG19033": {
+      "status": "corroborated"
+    },
+    "FRG19034": {
+      "status": "corroborated"
+    },
+    "FRG19035": {
+      "status": "corroborated"
+    },
+    "FRG19036": {
+      "status": "corroborated"
+    },
+    "FRG19037": {
+      "status": "corroborated"
+    },
+    "FRG19038": {
+      "status": "corroborated"
+    },
+    "FRG19039": {
+      "status": "corroborated"
+    },
+    "FRG19040": {
+      "status": "corroborated"
+    },
+    "FRG19041": {
+      "status": "corroborated"
+    },
+    "FRG19042R": {
+      "status": "absent",
+      "note": "no survey sidecar joins this id"
+    },
+    "FRG19043": {
+      "status": "corroborated"
+    },
+    "FRG19044": {
+      "status": "corroborated"
+    },
+    "FRG19045": {
+      "status": "corroborated"
+    },
+    "FRG19046R": {
+      "status": "absent",
+      "note": "no survey sidecar joins this id"
+    },
+    "FRG19047": {
+      "status": "corroborated"
+    },
+    "FRG19048": {
+      "status": "corroborated"
+    },
+    "FRG19049": {
+      "status": "corroborated"
+    },
+    "FRG19050": {
+      "status": "corroborated"
+    },
+    "FRG19051": {
+      "status": "corroborated"
+    },
+    "FRG19052": {
+      "status": "corroborated"
+    },
+    "FRG19053": {
+      "status": "corroborated"
+    },
+    "FRG19054": {
+      "status": "corroborated"
+    },
+    "FRG19055": {
+      "status": "corroborated"
+    },
+    "FRG19056": {
+      "status": "corroborated"
+    },
+    "FRG19057": {
+      "status": "corroborated"
+    },
+    "FRG19058": {
+      "status": "corroborated"
+    },
+    "FRG19059": {
+      "status": "corroborated"
+    },
+    "FRG19060": {
+      "status": "corroborated"
+    },
+    "FRG19061": {
+      "status": "corroborated"
+    },
+    "FRG19062": {
+      "status": "corroborated"
+    },
+    "FRG19063": {
+      "status": "corroborated"
+    },
+    "FRG19064": {
+      "status": "corroborated"
+    },
+    "FRG19065": {
+      "status": "corroborated"
+    },
+    "FRG19066": {
+      "status": "corroborated"
+    },
+    "FRG19067": {
+      "status": "corroborated"
+    },
+    "FRG19068": {
+      "status": "corroborated"
+    },
+    "FRG19069": {
+      "status": "corroborated"
+    },
+    "FRG19070": {
+      "status": "corroborated"
+    },
+    "FRG19071": {
+      "status": "corroborated"
+    },
+    "FRG19072": {
+      "status": "corroborated"
+    },
+    "FRG19073": {
+      "status": "corroborated"
+    },
+    "FRG19074": {
+      "status": "corroborated"
+    },
+    "FRG19075": {
+      "status": "corroborated"
+    },
+    "FRG19076": {
+      "status": "corroborated"
+    },
+    "FRG19077": {
+      "status": "corroborated"
+    },
+    "FRG19078": {
+      "status": "corroborated"
+    },
+    "FRG19079": {
+      "status": "corroborated"
+    },
+    "FRG19080": {
+      "status": "corroborated"
+    },
+    "FRG19081": {
+      "status": "corroborated"
+    },
+    "FRG19082": {
+      "status": "corroborated"
+    },
+    "FRG19083": {
+      "status": "corroborated"
+    },
+    "FRG19084": {
+      "status": "corroborated"
+    },
+    "FRG19085": {
+      "status": "corroborated"
+    },
+    "FRG19086": {
+      "status": "corroborated"
+    },
+    "FRG19087": {
+      "status": "corroborated"
+    },
+    "FRG19088": {
+      "status": "corroborated"
+    },
+    "FRG19089": {
+      "status": "corroborated"
+    },
+    "FRG19090": {
+      "status": "corroborated"
+    },
+    "FRG19091": {
+      "status": "corroborated"
+    },
+    "FRG19092": {
+      "status": "corroborated"
+    },
+    "FRG19093": {
+      "status": "corroborated"
+    },
+    "FRG19094": {
+      "status": "corroborated"
+    },
+    "FRG19095": {
+      "status": "corroborated"
+    },
+    "FRG19096": {
+      "status": "corroborated"
+    },
+    "FRG19097": {
+      "status": "corroborated"
+    },
+    "FRG19098": {
+      "status": "corroborated"
+    },
+    "FRG19099": {
+      "status": "corroborated"
+    },
+    "FRG19100": {
+      "status": "corroborated"
+    },
+    "FRG19101": {
+      "status": "corroborated"
+    },
+    "FRG19102RR": {
+      "status": "absent",
+      "note": "no survey sidecar joins this id"
+    },
+    "FRG19103": {
+      "status": "corroborated"
+    },
+    "FRG19104": {
+      "status": "corroborated"
+    },
+    "FRG19105": {
+      "status": "corroborated"
+    },
+    "FRG19106": {
+      "status": "corroborated"
+    },
+    "FRG19107": {
+      "status": "corroborated"
+    },
+    "FRG19108": {
+      "status": "corroborated"
+    },
+    "FRG19109": {
+      "status": "corroborated"
+    },
+    "FRG19110": {
+      "status": "corroborated"
+    },
+    "FRG19111": {
+      "status": "corroborated"
+    },
+    "FRG19112": {
+      "status": "corroborated"
+    },
+    "FRG19113": {
+      "status": "corroborated"
+    },
+    "FRG19114": {
+      "status": "corroborated"
+    },
+    "FRG19115": {
+      "status": "corroborated"
+    },
+    "FRG19116": {
+      "status": "corroborated"
+    },
+    "FRG19117": {
+      "status": "corroborated"
+    },
+    "FRG19118": {
+      "status": "corroborated"
+    },
+    "FRG19119": {
+      "status": "corroborated"
+    },
+    "FRG19120": {
+      "status": "corroborated"
+    },
+    "FRG19121": {
+      "status": "corroborated"
+    },
+    "FRG19122": {
+      "status": "corroborated"
+    }
+  },
+  "_corroboration_comment": "Status and note only. The horizontal and vertical disagreements they used to carry are per-station numbers and are in the binary, under sidecar_horizontal_m and sidecar_vertical_m, NaN where a station has no usable sidecar.",
+  "card_figures": {
+    "_comment": "EVERY FIGURE THE CARD SHOWS, computed by this bake. The ones the binary can answer for are read back out of it after it is written; the source spacing and the crop distances describe stations the binary does not hold and are marked as such in bake/card_figures.py, which refuses a bundle whose card disagrees with this block or whose note carries a number none of it accounts for.",
+    "computed_by": "bake/bake_mt_stations.py",
+    "station_count_source": 122,
+    "station_count_cropped": 0,
+    "datum_accuracy_m": 4.0,
+    "spacing_source_m": {
+      "minM": 443.1,
+      "maxM": 13207.3
+    },
+    "extent_source_km": {
+      "east_west": 73,
+      "north_south": 86
+    },
+    "crop_sentence": "Every station in the archive is shown. The 4 stations beyond the core terrain's frame are drawn on the regional ring's terrain, the ground drawn there: FRG19003 4.04 km beyond the north edge (200 m posting), FRG19002 10.12 km beyond the east+north edge (200 m posting), FRG19001 19.84 km beyond the east+north edge (200 m posting), FRG19015 33.00 km beyond the east+north edge (400 m posting).",
+    "uncorroborated_sentence": "6 of the stations shown have no usable survey sidecar to corroborate them and rest on the EDI header alone: FRG19005, FRG19028R, FRG19029R, FRG19042R, FRG19046R, FRG19102RR.",
+    "variant_sentence": "Each station ships as two files. FRG19020 differs between them by 1.85 m horizontally and 2.00 m vertically, within the datum accuracy, and the first file was taken.",
+    "station_count_shown": 122,
+    "bbox": {
+      "min": [
+        -18837.013671875,
+        -16388.96875,
+        -196.2989959716797
+      ],
+      "max": [
+        54213.49609375,
+        69836.2265625,
+        798.4180297851562
+      ]
+    },
+    "spacing_shown_m": {
+      "minM": 443.1,
+      "maxM": 13207.3
+    },
+    "drape_delta_median_m": 1.2,
+    "drape_delta_max_m": 7.8,
+    "station_count_uncorroborated": 6,
+    "station_count_with_variant_delta": 1,
+    "sidecar_median_horizontal_m": 1.73,
+    "outside_spotlight": [
+      {
+        "page": 3,
+        "title": "Resistivity beneath FORGE",
+        "radius_m": 45700,
+        "centre_layer": "mt",
+        "count": 4,
+        "of": 122,
+        "ids": [
+          "FRG19003",
+          "FRG19002",
+          "FRG19001",
+          "FRG19015"
+        ],
+        "distances_km": [
+          47.1,
+          53.1,
+          61.4,
+          73.8
+        ]
+      }
+    ]
+  },
+  "stations": [
+    {
+      "id": "FRG19001",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19002",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19003",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19004",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19005",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19006",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19007",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19008",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19009",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19010",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19011",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19012",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19013",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19014",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19015",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19016",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19017",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19018",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19019",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19020",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19021",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19022",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19023",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19024",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19025",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19026",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19027",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19028R",
+      "block": null
+    },
+    {
+      "id": "FRG19029R",
+      "block": null
+    },
+    {
+      "id": "FRG19030",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19031",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19032",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19033",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19034",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19035",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19036",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19037",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19038",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19039",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19040",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19041",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19042R",
+      "block": null
+    },
+    {
+      "id": "FRG19043",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19044",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19045",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19046R",
+      "block": null
+    },
+    {
+      "id": "FRG19047",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19048",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19049",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19050",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19051",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19052",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19053",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19054",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19055",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19056",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19057",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19058",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19059",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19060",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19061",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19062",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19063",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19064",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19065",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19066",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19067",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19068",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19069",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19070",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19071",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19072",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19073",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19074",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19075",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19076",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19077",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19078",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19079",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19080",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19081",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19082",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19083",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19084",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19085",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19086",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19087",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19088",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19089",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19090",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19091",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19092",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19093",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19094",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19095",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19096",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19097",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19098",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19099",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19100",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19101",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19102RR",
+      "block": null
+    },
+    {
+      "id": "FRG19103",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19104",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19105",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19106",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19107",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19108",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19109",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19110",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19111",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19112",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19113",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19114",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19115",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19116",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19117",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19118",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19119",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19120",
+      "block": "MilfordForge"
+    },
+    {
+      "id": "FRG19121",
+      "block": "Wannamaker"
+    },
+    {
+      "id": "FRG19122",
+      "block": "MilfordForge"
+    }
+  ],
+  "_stations_comment": "IDENTITY ONLY, in record order. The positions and the drape deltas these entries used to carry are in the binary named under points above, one record per entry here, in this order.",
+  "display_notes": [
+    "A station is a sensor site recording the Earth's natural electric and magnetic fields; the resistivity model is computed from what they recorded.",
+    "122 stations, recorded in 2019 by Quantec Geoscience for the University of Utah's Energy and Geoscience Institute (EGI).",
+    "Data: GDR 1255, Utah FORGE 3D magnetotelluric resistivity model (DOI 10.15121/1776598); Wannamaker et al., 2020.",
+    "On page 3, Resistivity beneath FORGE, and its steps, 4 of the 122 stations lie outside the area shown and are not drawn: FRG19003, FRG19002, FRG19001, FRG19015."
+  ],
+  "provenance": [
+    {
+      "input": "stations",
+      "provenance": "measured",
+      "source": {
+        "title": "Utah FORGE: Phase 3 magnetotelluric station locations",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1255",
+        "doi": "10.15121/1776598",
+        "archive": "FORGE_MT_190812_EDIs.zip",
+        "reference": "Wannamaker et al. 2020"
+      },
+      "acquisition": {
+        "method": "tensor MT including vertical magnetic field",
+        "referencing": "ultra-remote referencing",
+        "reference_site": "western Nevada",
+        "datum": "NAD83  (4m) North America - all Canada and USA subunits"
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": {
+              "minM": 443.1,
+              "maxM": 13207.3
+            },
+            "renderedM": {
+              "minM": 443.1,
+              "maxM": 13207.3
+            }
+          }
+        ],
+        "note": "122 of 122 station locations are shown. Every station in the archive is shown. The 4 stations beyond the core terrain's frame are drawn on the regional ring's terrain, the ground drawn there: FRG19003 4.04 km beyond the north edge (200 m posting), FRG19002 10.12 km beyond the east+north edge (200 m posting), FRG19001 19.84 km beyond the east+north edge (200 m posting), FRG19015 33.00 km beyond the east+north edge (400 m posting). A point has no posting, so the figure quoted on both sides is nearest-neighbour spacing, which is how densely the ground was sampled: the source figure covers every station in the survey and the rendered figure covers only those shown, so any difference between them is the effect of a crop and not of any resampling. Marker size on screen is a presentation choice in pixels and is not a resolution. Markers are drawn at the terrain elevation sampled beneath each station, not at the elevation the station reports: the two differ by a median 1.2 m and at most 7.8 m, and both are recorded per station in the binary this descriptor names. Station elevations in the source are whole metres and no finer figure is available. Positions are the EDI headers of record; the survey sidecars shipped beside them give a second answer differing by a median 1.73 m horizontally, inside the 4 m accuracy the datum itself states. Each station ships as two files. FRG19020 differs between them by 1.85 m horizontally and 2.00 m vertically, within the datum accuracy, and the first file was taken. 6 of the stations shown have no usable survey sidecar to corroborate them and rest on the EDI header alone: FRG19005, FRG19028R, FRG19029R, FRG19042R, FRG19046R, FRG19102RR.",
+        "note_template": "{station_count_shown} of {station_count_source} station locations are shown. {crop_sentence} A point has no posting, so the figure quoted on both sides is nearest-neighbour spacing, which is how densely the ground was sampled: the source figure covers every station in the survey and the rendered figure covers only those shown, so any difference between them is the effect of a crop and not of any resampling. Marker size on screen is a presentation choice in pixels and is not a resolution. Markers are drawn at the terrain elevation sampled beneath each station, not at the elevation the station reports: the two differ by a median {drape_delta_median_m} m and at most {drape_delta_max_m} m, and both are recorded per station in the binary this descriptor names. Station elevations in the source are whole metres and no finer figure is available. Positions are the EDI headers of record; the survey sidecars shipped beside them give a second answer differing by a median {sidecar_median_horizontal_m} m horizontally, inside the {datum_accuracy_m} m accuracy the datum itself states. {variant_sentence} {uncorroborated_sentence}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "_comment": "Baked by bake/bake_microseismic.py from projects/forge/microseismic.json and the files it pins. Do not edit.",
+  "type": "glyphs",
+  "id": "microseismic-2023-16a-16b-das",
+  "name": "Microseismic events: July 2023 circulation between 16A(78)-32 and 16B(78)-32, DAS (GDR 1739)",
+  "crs_note": "Positions computed at bake time in EPSG:26912 (NAD83 UTM Zone 12N) and shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -57.279998779296875,
+      -175.16000175476074,
+      -2585.950019836426
+    ],
+    "max": [
+      392.9299945831299,
+      419.87000846862793,
+      -2298.350107192993
+    ]
+  },
+  "shape": "sphere",
+  "records": {
+    "asset": "microseismic-2023-16a-16b-das.f32",
+    "count": 256,
+    "field_order": [
+      "x",
+      "y",
+      "z",
+      "radius",
+      "class",
+      "magnitude",
+      "row"
+    ],
+    "field_encoding": "float32le",
+    "bytes_per_record": 28,
+    "layout": "one record per event of this layer, in catalogue order; class indexes style.classes; magnitude recorded, drawn only as the radius; row the event's data row in the catalogue's CSV, recorded and not drawn"
+  },
+  "style": {
+    "classes": {
+      "title": "Campaign (the catalogue has no stage column)",
+      "classes": [
+        {
+          "label": "July 2023 circulation between 16A(78)-32 and 16B(78)-32, located by DAS",
+          "colour": "#66a61e"
+        }
+      ],
+      "notes": [
+        "Spheres sized by magnitude: radius 16 m at magnitude -1, 24 m at magnitude 0, 32 m at magnitude 1.",
+        "One colour for the layer, ColorBrewer's Dark2 (Cynthia Brewer), its fifth: the catalogue has no stage column."
+      ]
+    }
+  },
+  "display_notes": [
+    "Data: the relocated microseismic event catalog from DAS acquisition conducted during the 16A-16B circulation tests that took place in July 2023, as its README describes it, GDR 1739, CC BY 4.0, no DOI on the GDR page; Ismael Vera Rodriguez (Silixa), report lead author; David Podrasky, Thomas Coleman, Carlos Maldaner, Yuanyuan Ma, Jonathan Ajo-Franklin, co-authors, as the README names them (FOGMORE (Fiber Optic MOnitoring for Reservoir Evolution), Utah FORGE R&D Project 3-2417). Code read the README, the header description and the CSV. The licence, the absence of a DOI and the update of GDR 1613 are the GDR page's, read by chat, not a repo file (ledger 309).",
+    "Under vertical exaggeration each sphere is stretched with the scene."
+  ],
+  "card_numbers": {
+    "events": 256,
+    "rows": 257,
+    "by_class": [
+      256
+    ],
+    "left_out": [
+      {
+        "file": "20230720_140416.920",
+        "confidence": 19.0
+      }
+    ],
+    "no_magnitude": [
+      "20230720_144510.080",
+      "20230720_160528.760"
+    ],
+    "origin_times": [
+      "2023-07-19 01:47:00.658",
+      "2023-07-20 16:28:57.828"
+    ],
+    "tie": [
+      {
+        "well": "16A-78-32",
+        "median_m": 188.5,
+        "p10_m": 156.6,
+        "p90_m": 245.0
+      },
+      {
+        "well": "16B-78-32",
+        "median_m": 145.2,
+        "p10_m": 106.3,
+        "p90_m": 223.5
+      }
+    ],
+    "umax_m": [
+      24.2,
+      49.3,
+      27.6
+    ],
+    "layer": {
+      "events": 256,
+      "catalogue_classes": [
+        0
+      ],
+      "by_class": [
+        256
+      ]
+    },
+    "nn_m": [
+      1.7,
+      127.7
+    ],
+    "radius_m": [
+      16.0,
+      39.2
+    ]
+  },
+  "provenance": [
+    {
+      "input": "DAS circulation catalogue",
+      "provenance": "source-derived",
+      "source": {
+        "title": "the relocated microseismic event catalog from DAS acquisition conducted during the 16A-16B circulation tests that took place in July 2023, as its README describes it",
+        "authors": "Ismael Vera Rodriguez (Silixa), report lead author; David Podrasky, Thomas Coleman, Carlos Maldaner, Yuanyuan Ma, Jonathan Ajo-Franklin, co-authors, as the README names them",
+        "organization": "FOGMORE (Fiber Optic MOnitoring for Reservoir Evolution), Utah FORGE R&D Project 3-2417",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1739",
+        "access_path": "https://gdr.openei.org/submissions/1739",
+        "license": "CC BY 4.0",
+        "doi note": "no DOI on the GDR page",
+        "data date": "the files as served, last modified 19 May 2025 (the fetch record); the README assembled 5 May 2025",
+        "earlier version": "it updates GDR 1613's preliminary catalogue",
+        "citation read": "Code read the README, the header description and the CSV. The licence, the absence of a DOI and the update of GDR 1613 are the GDR page's, read by chat, not a repo file (ledger 309)",
+        "paper": "Vera Rodriguez et al. (2025), prepared for the 2025 Stanford Geothermal Workshop, VeraRodriguez_etal_SGW2025.pdf in the submission, which the README names for the methods; not read by Code",
+        "file": "FOGMORE_DAS_event_catalogue_circulation2023.csv, Header_Description.txt and README_CirculationCatalog_2023.txt",
+        "colour classes": "ColorBrewer's Dark2, its fifth of 8 classes, one for the layer (Cynthia Brewer). This product includes color specifications and designs developed by Cynthia Brewer (http://colorbrewer.org/)."
+      },
+      "acquisition": {
+        "what it is": "The relocated microseismic catalogue of the July 2023 circulation between 16A(78)-32 and 16B(78)-32, from distributed acoustic sensing (DAS) on fibre in two wells.",
+        "instruments": "The README: “Data utilized were from the FOGMORE 16B DAS dataset (Silixa Carina) and the 78B DAS dataset (Silixa iDAS v2)”.",
+        "events": "256 events drawn of the catalogue's 257 rows: those with Confidence Index above 35, as NOTE 4 recommends, “For this dataset we recommend using location results with Confidence Index above 35”. Not drawn: the row 20230720_140416.920 (Confidence Index 19). No Mw (MTI) for 20230720_144510.080 and 20230720_160528.760. Origin times, by NOTE 1's “Absolute Origin Time = \"FileID (datetime info)\" + \"relative ot (s)\"”: 2023-07-19 01:47:00.658 to 2023-07-20 16:28:57.828, on the FileID's clock, whose time zone the files do not state.",
+        "frame": "Easting and northing in metres, “Hypocentral coordinate in UTM system”, and depth, “Hypocentral depth from mean sea level”, the header description says. It names no UTM zone, no datum and no sea level: read as the scene's own, NAD83 UTM Zone 12N, and the scene's NAVD88 (GEOID12); elevation is minus the depth. Both readings are the bake's, not the source's; the tie check below tests the zone, not the datum.",
+        "tie check": "Each event's distance to the nearest point of a well's whole drawn path, as the scene draws it: from Well 16A(78)-32, median 188.5 m, 10th percentile 156.6 m, 90th 245.0 m; from Well 16B(78)-32, median 145.2 m, 10th percentile 106.3 m, 90th 223.5 m. Read in another UTM zone the events would lie hundreds of kilometres away; they lie among the wells. A tie cannot tell apart datums that differ by a metre or two.",
+        "magnitude": "Mw (MTI), “Moment magnitude from moment tensor inversion”, the header description says: -0.63 to 1.9. Two drawn events have none, and are drawn at the size of magnitude -1 and recorded with no magnitude (named under Events). The catalogue's other magnitudes, from P and S waves, and its moment tensors are not drawn.",
+        "size": "Sphere radius 24 m plus 8 m per unit of magnitude (Geovox's rule, the same for every catalogue): 16.0 to 39.2 m here. A display size, not a source size."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": {
+              "minM": 1.7,
+              "maxM": 127.7
+            },
+            "renderedM": {
+              "minM": 1.7,
+              "maxM": 127.7
+            }
+          }
+        ],
+        "note": "An event has no posting: the figures are the distance from each event to its nearest distinct neighbour in this layer, 1.7 to 127.7 m, the same drawn as published, because every event is drawn at its own location. The catalogue gives each easting and northing to 0.01 m and states an uncertainty ellipsoid for each, its longest axis 24.2 to 49.3 m (median 27.6 m) for the drawn events. A sphere's size is a display choice, not a resolution or a location error."
+      }
+    }
+  ]
+}

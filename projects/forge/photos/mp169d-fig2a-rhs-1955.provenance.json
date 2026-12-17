@@ -1,0 +1,59 @@
+{
+  "_comment": "THE PROVENANCE OF A STEP'S PHOTO (milestone 6 turn 164 DW6 (a), ledger 391 DV6 (a); JAMES 2026-11-13 19:16 \"yes\" to converting 2.5's two figures; 11:36 \"Approve\" of the captions and credit; 11:10 \"If photos are included with any reports for Utah FORGE consider them available for use\", \"with credit\"). The block sits at the top level, as turn 163's do. THE SOURCE IMAGE is the PDF's own embedded JPEG (DeviceCMYK, DCTDecode, an Adobe APP14 marker, no Decode array, no ICC profile and no OutputIntent in the PDF; the image's XMP names \"U.S. Web Coated (SWOP) v2\" but does not embed it), byte-identical to the one turn 163 extracted. THE CHANGE IS A COLOUR CONVERSION, as DV6 (a) allows, and for the thumbnail a resize: poppler's pdfimages -tiff (26.04.0) writes the image's ink values as the PDF draws them, uncompressed; macOS sips (sips-316) assigns ColorSync's default CMYK profile, \"Generic CMYK Profile\", and converts to sRGB IEC61966-2.1 with ColorSync's default intent, writing a PNG tagged sRGB; the served files are that PNG as JPEG quality 85, the larger at its own size (under 1600 px wide, so not enlarged), the thumbnail 320 px wide. SWOP v2 is not used because no copy of it is in the repo, and reading one from outside it is outside this turn's reach (the turn's record, DX2). No crop. The PDF, the TIFF and the PNG are kept in the gitignored bake/raw/_scratch/photos_163/ and the turn's scratchpad; none is committed or served.",
+  "id": "mp169d-fig2a-rhs-1955",
+  "figure": "Figure 2",
+  "panel": "1955 (the left image)",
+  "chapter": "Thermal characteristics of the Roosevelt Hot Springs system, with focus on the FORGE EGS site, Milford, Utah",
+  "authors": "Allis, R., Gwynn, M., Hardwick, C., Hurlbut, W., Kirby, S.M., and Moore, J.N.",
+  "year": 2019,
+  "publication": "Utah Geological Survey Miscellaneous Publication 169-D",
+  "series": "Allis, R., and Moore, J.N., editors, 2019, Geothermal characteristics of the Roosevelt Hot Springs system and adjacent FORGE EGS site, Milford, Utah: Utah Geological Survey Miscellaneous Publication 169",
+  "doi": "10.34191/MP-169-D",
+  "source_page": "https://doi.org/10.34191/MP-169-D",
+  "pdf": {
+    "file": "mp-169-d.pdf",
+    "sha256": "5c4eb85a4e81495e099aad2e62d5a16df73ee443d7f4a228e1c932c0d235ed3a",
+    "page": 5,
+    "printed_page": "D3",
+    "image_index": 0
+  },
+  "use": "JAMES 2026-11-13 11:10: available for use with credit (photos included with reports for Utah FORGE); 19:16 the conversion approved",
+  "changes": "converted from the PDF's CMYK to sRGB; the thumbnail also resized",
+  "original": {
+    "width": 930,
+    "height": 664,
+    "bytes": 378674,
+    "sha256": "c3514ed12757285ed278b93a7790b05831fa224f1fd2174d23539d172fa9c07b",
+    "colour": "CMYK, DeviceCMYK, untagged (its XMP names U.S. Web Coated (SWOP) v2, not embedded)"
+  },
+  "conversion": {
+    "ink_values": {
+      "how": "pdfimages -tiff (poppler 26.04.0), uncompressed, photometric separated, InkSet CMYK",
+      "sha256": "d641bbeef8f9fac4736cf30ed19964eed1b3218cda266856be5fdd0ae6550d75"
+    },
+    "to_srgb": {
+      "how": "sips -s format png (macOS sips-316): ColorSync assigns its default CMYK profile, Generic CMYK Profile, and converts to sRGB IEC61966-2.1 with its default rendering intent",
+      "sha256": "2f5d27e6d75d342105eb00723933678ea3e5daea41bb38430c70648f2b10d7a7"
+    }
+  },
+  "derived": [
+    {
+      "file": "mp169d-fig2a-rhs-1955-930.jpg",
+      "width": 930,
+      "height": 664,
+      "bytes": 251139,
+      "sha256": "2a5ab2ef1bdaaebd897a848ed2296b594813088cbe3acff9e9cd6e112dc93435",
+      "colour": "sRGB IEC61966-2.1, tagged",
+      "how": "sips -s format jpeg -s formatOptions 85 of the sRGB PNG (macOS sips-316): converted only, its own size"
+    },
+    {
+      "file": "mp169d-fig2a-rhs-1955-320.jpg",
+      "width": 320,
+      "height": 228,
+      "bytes": 43708,
+      "sha256": "c5f29d68e24e73d1b6094278113e570195e250268e7ae17ffa5f21feca92730c",
+      "colour": "sRGB IEC61966-2.1, tagged",
+      "how": "sips -Z 320 -s format jpeg -s formatOptions 85 of the sRGB PNG (macOS sips-316)"
+    }
+  ]
+}

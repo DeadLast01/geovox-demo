@@ -1,0 +1,4007 @@
+{
+  "_comment": "Deck page 6, Seismic velocity beneath FORGE. MILESTONE 6 TURN 258 (ledger 483 ALM1 to ALM7; JAMES 2026-11-28 19:22: \"I am planning to do the same setup as seismic reflection or similar with seismic velocity. Maybe you could have a stab at planning and drafting that?\"; 19:27: \"Go with your leans for all of the questions\"; chat's plan and drafts): a page of no group, after the wells and before Where the methods agree (ALM2), modelled on page 4 (seismic.json). Its title ALM2's, verbatim. NO DESCRIPTION: ALM3's page text STOPPED on its claim that each model was built for a different job (GDR 1585 and GDR 1744 are both models for locating earthquakes, by their own cards; the turn's record). NO PAGE SOURCE: a page source would be words ALM3 does not give. Its id is the file's name, not a group's: page-seismic-velocity and page-vpvs are archived pages' ids. SINCE MILESTONE 6 TURN 260 ALT2 (ledger 485 ALS2): its description, chat's words (its _description_comment); still no page source.",
+  "id": "page-velocity",
+  "title": "Seismic velocity beneath FORGE",
+  "_description_comment": "MILESTONE 6 TURN 260 ALT2 (ledger 485 ALS2; chat's words, on 258's ALO1 and ALO2; JAMES 2026-11-28 19:27 \"Go with your leans for all of the questions\"): verbatim from docs/m6_turn260_velocity_fixes_brief.md. Each clause checked on disk: slow in the basin fill and fast in the granite (GDR 1585's and GDR 1744's slices); loose, the Phase 2B report's \"poorly consolidated sedimentary deposits\"; two built to locate the stimulations' earthquakes (GDR 1585's card, calibrated on microseismic events for NonLinLoc; GDR 1744's, used to locate the April 2024 DAS events); one to place the echoes at their true depth (the migration model's card, prestack depth migration, a model built for imaging); one imaging the stimulated granite (GDR 1723's card). No page source (none granted). Until this turn the page had no description: 258's text STOPPED on \"each built for a different job\".",
+  "description": "Seismic velocity is how fast sound travels through rock. It is slow in the loose basin fill and fast in solid granite. FORGE has several velocity models: two built to locate the small earthquakes its stimulations cause, one made to place the reflection survey's echoes at their true depth, and one that images the stimulated granite.",
+  "_steps_comment": "MILESTONE 6 TURN 258 ALN3 (ledger 483 ALM3): nine steps, 6.1 to 6.7, modelled on page 4's: the composite model (GDR 1585) and its slices in three directions, each with a focal sub-step but the east-west slices (6.3.1 STOPPED), its S waves, then GDR 1744's calibrated model and GDR 1723's Vp/Vs. The migration velocity's step STOPPED (the record). SINCE MILESTONE 6 TURN 260 ALT3 (ledger 485 ALS3): ten steps, the migration velocity's step back as 6.7, \"The velocity used for imaging\", in chat's words without \"smooth by design\"; Vp/Vs 6.8.",
+  "steps": [
+    {
+      "_comment": "MILESTONE 6 TURN 258 ALN3 (ledger 483 ALM3, ALM4): its title and text ALM3's 6.1, verbatim; each claim checked against its layers' descriptors and records on disk (the record's table).",
+      "id": "6.1",
+      "title": "The composite model",
+      "text": "The composite model was built to locate the small earthquakes FORGE's stimulations cause. It combines 61 velocity profiles measured at the surface, the top of the granite from the reflection survey and timings from geophones down the wells. Below the top of the granite every cell holds one fixed speed, 5.8 km/s, drawn grey: the model does not resolve the granite itself.",
+      "_source_comment": "GDR 1585's descriptor's source, in page 4's form: the dataset and its documentation's authors, each linked to the submission's DOI.",
+      "source": [
+        {
+          "text": "GDR 1585, Utah FORGE: Composite 3D Seismic Velocity Model (DOI 10.15121/2305384); Finger, Niemz, Ermert and Lanza, 2024.",
+          "links": [
+            {
+              "text": "Utah FORGE: Composite 3D Seismic Velocity Model",
+              "url": "https://doi.org/10.15121/2305384"
+            },
+            {
+              "text": "Finger, Niemz, Ermert and Lanza, 2024",
+              "url": "https://doi.org/10.15121/2305384"
+            }
+          ]
+        }
+      ],
+      "_layers_comment": "Every layer named, shown or hidden, as the page names them; the terrain at 0.40 (C8). GDR 1585's Vp north-south slice nearest 58-32: position 22, 335430mE, 20.8 m west of its wellhead; 58-32 shown (ALM5).",
+      "layers": {
+        "psdm-velocity-inline": {
+          "visible": false
+        },
+        "psdm-velocity-crossline": {
+          "visible": false
+        },
+        "psdm-velocity-depth": {
+          "visible": false
+        },
+        "ground": {
+          "visible": true
+        },
+        "ground-ring": {
+          "visible": true
+        },
+        "mt": {
+          "visible": false
+        },
+        "mt-stations": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": true
+        },
+        "16A(78)-32": {
+          "visible": false
+        },
+        "16B(78)-32": {
+          "visible": false
+        },
+        "56-32": {
+          "visible": false
+        },
+        "78-32": {
+          "visible": false
+        },
+        "78B-32": {
+          "visible": false
+        },
+        "il-93-psdm": {
+          "visible": false
+        },
+        "xl-105-psdm": {
+          "visible": false
+        },
+        "volume-inline": {
+          "visible": false
+        },
+        "volume-crossline": {
+          "visible": false
+        },
+        "volume-depth": {
+          "visible": false
+        },
+        "utm-grid": {
+          "visible": false
+        },
+        "vp-north-south": {
+          "visible": true
+        },
+        "vp-east-west": {
+          "visible": false
+        },
+        "vp-depth": {
+          "visible": false
+        },
+        "vs-north-south": {
+          "visible": false
+        },
+        "vs-east-west": {
+          "visible": false
+        },
+        "vs-depth": {
+          "visible": false
+        },
+        "top-granitoid": {
+          "visible": false
+        },
+        "negro-mag-fault": {
+          "visible": false
+        },
+        "opal-mound-fault": {
+          "visible": false
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "isotherm-225c": {
+          "visible": false
+        },
+        "gravity-stations": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-matched-filter": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-string": {
+          "visible": false
+        },
+        "microseismic-2024-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16b": {
+          "visible": false
+        },
+        "fractures-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16a-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-16b-not-in-a-stage": {
+          "visible": false
+        },
+        "insar-los-20240120-20240428": {
+          "visible": false
+        },
+        "Acord 1-26": {
+          "visible": false
+        },
+        "16B(78)-32 gamma ray": {
+          "visible": false
+        },
+        "density-north-south": {
+          "visible": false
+        },
+        "density-east-west": {
+          "visible": false
+        },
+        "density-depth": {
+          "visible": false
+        },
+        "gwynn-temperature-wells": {
+          "visible": false
+        },
+        "16B(78)-32 mud temperature": {
+          "visible": false
+        },
+        "granitoid-contact-gdr1205": {
+          "visible": false
+        },
+        "ic-temperature-along-25": {
+          "visible": false
+        },
+        "ic-temperature-along-115": {
+          "visible": false
+        },
+        "ic-temperature-depth": {
+          "visible": false
+        },
+        "microseismic-2022-16a-surface-network": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-surface-network": {
+          "visible": false
+        },
+        "microseismic-2022-16a-ges": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-das": {
+          "visible": false
+        },
+        "vpvs-north-south": {
+          "visible": false
+        },
+        "vpvs-east-west": {
+          "visible": false
+        },
+        "vpvs-depth": {
+          "visible": false
+        },
+        "microseismic-2024-16a-das": {
+          "visible": false
+        },
+        "microseismic-2024-16a-imaging": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-circulation-ges": {
+          "visible": false
+        },
+        "vp-gdr1744-north-south": {
+          "visible": false
+        },
+        "vp-gdr1744-east-west": {
+          "visible": false
+        },
+        "vp-gdr1744-depth": {
+          "visible": false
+        },
+        "vs-gdr1744-north-south": {
+          "visible": false
+        },
+        "vs-gdr1744-east-west": {
+          "visible": false
+        },
+        "vs-gdr1744-depth": {
+          "visible": false
+        },
+        "fractures-58-32": {
+          "visible": false
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": false
+        },
+        "line-301-psdm": {
+          "visible": false
+        },
+        "line-302-psdm": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": false
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": false
+        },
+        "roosevelt-hot-springs": {
+          "visible": false
+        },
+        "range-front": {
+          "visible": false
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "rhyolite-flows-domes": {
+          "visible": false
+        },
+        "seismic-source-lines": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "2d-seismic-lines": {
+          "visible": false
+        },
+        "edge-effect-free-area": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "pick-il93-top-of-granite": {
+          "visible": false
+        },
+        "pick-xl105-top-of-granite": {
+          "visible": false
+        },
+        "pick-depth-top-of-granite": {
+          "visible": false
+        },
+        "pick-line301-top-of-granite": {
+          "visible": false
+        },
+        "pick-line302-top-of-granite": {
+          "visible": false
+        },
+        "amber-il93": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": false
+        },
+        "granite-contours": {
+          "visible": false
+        },
+        "amber-xl105": {
+          "visible": false
+        },
+        "granite-model": {
+          "visible": false
+        },
+        "basin-fill-model": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": false
+        },
+        "mt-depth-contours": {
+          "visible": false
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "_spotlight_comment": "Page 4's rule (seismic.json, _spotlight_comment): a round pool over the subject's box, radius its half-diagonal to the next whole 100 m, falloff a third of that to the next whole 100 m. The page's, over GDR 1585's box.",
+      "spotlight": {
+        "layer": "vp-depth",
+        "radiusM": 2400,
+        "falloffM": 800
+      },
+      "_camera_comment": "The record's one rule (the page's _camera_comment): the deck's bearing, fitted at a factor of 1 at 1,280 by 720, the steepest whole degree whose lap stays under the served ground; here the page's camera. SINCE MILESTONE 6 TURN 260 ALT6 (ledger 485 ALS7): the page's camera until this turn; the overview now looks from above, and this view keeps its own, under the ground, by the vertical slices' rule.",
+      "camera": {
+        "position": [
+          -2421,
+          -6683,
+          -275
+        ],
+        "target": [
+          504,
+          378,
+          -1485
+        ]
+      },
+      "_positionSweep_comment": "Positions are indices into the slice's own control, zero-based. A held slice states [p, p], as page 4's steps do, since a slice no view sweeps is given back. Reduced motion, ?still=1 and Browse: the end at once.",
+      "positionSweep": {
+        "seconds": 1.5,
+        "layers": {
+          "vp-north-south": [
+            22,
+            22
+          ]
+        }
+      }
+    },
+    {
+      "_comment": "MILESTONE 6 TURN 258 ALN3 (ledger 483 ALM3, ALM4): its title and text ALM3's 6.2, verbatim; each claim checked against its layers' descriptors and records on disk (the record's table).",
+      "id": "6.2",
+      "title": "North-south slices",
+      "text": "The model cut west to east, one north-south slice at a time, 50 m apart.",
+      "_source_comment": "GDR 1585's descriptor's source, in page 4's form: the dataset and its documentation's authors, each linked to the submission's DOI.",
+      "source": [
+        {
+          "text": "GDR 1585, Utah FORGE: Composite 3D Seismic Velocity Model (DOI 10.15121/2305384); Finger, Niemz, Ermert and Lanza, 2024.",
+          "links": [
+            {
+              "text": "Utah FORGE: Composite 3D Seismic Velocity Model",
+              "url": "https://doi.org/10.15121/2305384"
+            },
+            {
+              "text": "Finger, Niemz, Ermert and Lanza, 2024",
+              "url": "https://doi.org/10.15121/2305384"
+            }
+          ]
+        }
+      ],
+      "_layers_comment": "Every layer named, shown or hidden, as the page names them; the terrain at 0.40 (C8). GDR 1585's Vp north-south slice shown at its first position on arrival; the next Next plays it over every position, 0 to 65 (334330mE to 337580mE), over 2.5 s, the step staying (start onClick, as page 4's 4.2).",
+      "layers": {
+        "psdm-velocity-inline": {
+          "visible": false
+        },
+        "psdm-velocity-crossline": {
+          "visible": false
+        },
+        "psdm-velocity-depth": {
+          "visible": false
+        },
+        "ground": {
+          "visible": true
+        },
+        "ground-ring": {
+          "visible": true
+        },
+        "mt": {
+          "visible": false
+        },
+        "mt-stations": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": false
+        },
+        "16A(78)-32": {
+          "visible": false
+        },
+        "16B(78)-32": {
+          "visible": false
+        },
+        "56-32": {
+          "visible": false
+        },
+        "78-32": {
+          "visible": false
+        },
+        "78B-32": {
+          "visible": false
+        },
+        "il-93-psdm": {
+          "visible": false
+        },
+        "xl-105-psdm": {
+          "visible": false
+        },
+        "volume-inline": {
+          "visible": false
+        },
+        "volume-crossline": {
+          "visible": false
+        },
+        "volume-depth": {
+          "visible": false
+        },
+        "utm-grid": {
+          "visible": false
+        },
+        "vp-north-south": {
+          "visible": true
+        },
+        "vp-east-west": {
+          "visible": false
+        },
+        "vp-depth": {
+          "visible": false
+        },
+        "vs-north-south": {
+          "visible": false
+        },
+        "vs-east-west": {
+          "visible": false
+        },
+        "vs-depth": {
+          "visible": false
+        },
+        "top-granitoid": {
+          "visible": false
+        },
+        "negro-mag-fault": {
+          "visible": false
+        },
+        "opal-mound-fault": {
+          "visible": false
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "isotherm-225c": {
+          "visible": false
+        },
+        "gravity-stations": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-matched-filter": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-string": {
+          "visible": false
+        },
+        "microseismic-2024-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16b": {
+          "visible": false
+        },
+        "fractures-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16a-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-16b-not-in-a-stage": {
+          "visible": false
+        },
+        "insar-los-20240120-20240428": {
+          "visible": false
+        },
+        "Acord 1-26": {
+          "visible": false
+        },
+        "16B(78)-32 gamma ray": {
+          "visible": false
+        },
+        "density-north-south": {
+          "visible": false
+        },
+        "density-east-west": {
+          "visible": false
+        },
+        "density-depth": {
+          "visible": false
+        },
+        "gwynn-temperature-wells": {
+          "visible": false
+        },
+        "16B(78)-32 mud temperature": {
+          "visible": false
+        },
+        "granitoid-contact-gdr1205": {
+          "visible": false
+        },
+        "ic-temperature-along-25": {
+          "visible": false
+        },
+        "ic-temperature-along-115": {
+          "visible": false
+        },
+        "ic-temperature-depth": {
+          "visible": false
+        },
+        "microseismic-2022-16a-surface-network": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-surface-network": {
+          "visible": false
+        },
+        "microseismic-2022-16a-ges": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-das": {
+          "visible": false
+        },
+        "vpvs-north-south": {
+          "visible": false
+        },
+        "vpvs-east-west": {
+          "visible": false
+        },
+        "vpvs-depth": {
+          "visible": false
+        },
+        "microseismic-2024-16a-das": {
+          "visible": false
+        },
+        "microseismic-2024-16a-imaging": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-circulation-ges": {
+          "visible": false
+        },
+        "vp-gdr1744-north-south": {
+          "visible": false
+        },
+        "vp-gdr1744-east-west": {
+          "visible": false
+        },
+        "vp-gdr1744-depth": {
+          "visible": false
+        },
+        "vs-gdr1744-north-south": {
+          "visible": false
+        },
+        "vs-gdr1744-east-west": {
+          "visible": false
+        },
+        "vs-gdr1744-depth": {
+          "visible": false
+        },
+        "fractures-58-32": {
+          "visible": false
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": false
+        },
+        "line-301-psdm": {
+          "visible": false
+        },
+        "line-302-psdm": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": false
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": false
+        },
+        "roosevelt-hot-springs": {
+          "visible": false
+        },
+        "range-front": {
+          "visible": false
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "rhyolite-flows-domes": {
+          "visible": false
+        },
+        "seismic-source-lines": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "2d-seismic-lines": {
+          "visible": false
+        },
+        "edge-effect-free-area": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "pick-il93-top-of-granite": {
+          "visible": false
+        },
+        "pick-xl105-top-of-granite": {
+          "visible": false
+        },
+        "pick-depth-top-of-granite": {
+          "visible": false
+        },
+        "pick-line301-top-of-granite": {
+          "visible": false
+        },
+        "pick-line302-top-of-granite": {
+          "visible": false
+        },
+        "amber-il93": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": false
+        },
+        "granite-contours": {
+          "visible": false
+        },
+        "amber-xl105": {
+          "visible": false
+        },
+        "granite-model": {
+          "visible": false
+        },
+        "basin-fill-model": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": false
+        },
+        "mt-depth-contours": {
+          "visible": false
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "_spotlight_comment": "Page 4's rule (seismic.json, _spotlight_comment): a round pool over the subject's box, radius its half-diagonal to the next whole 100 m, falloff a third of that to the next whole 100 m. The page's, over GDR 1585's box.",
+      "spotlight": {
+        "layer": "vp-depth",
+        "radiusM": 2400,
+        "falloffM": 800
+      },
+      "_camera_comment": "The record's one rule (the page's _camera_comment): the deck's bearing, fitted at a factor of 1 at 1,280 by 720, the steepest whole degree whose lap stays under the served ground; here the page's camera. SINCE MILESTONE 6 TURN 260 ALT6 (ledger 485 ALS7): the page's camera until this turn; the overview now looks from above, and this view keeps its own, under the ground, by the vertical slices' rule.",
+      "camera": {
+        "position": [
+          -2421,
+          -6683,
+          -275
+        ],
+        "target": [
+          504,
+          378,
+          -1485
+        ]
+      },
+      "_positionSweep_comment": "Positions are indices into the slice's own control, zero-based. A held slice states [p, p], as page 4's steps do, since a slice no view sweeps is given back. Reduced motion, ?still=1 and Browse: the end at once.",
+      "positionSweep": {
+        "seconds": 2.5,
+        "start": "onClick",
+        "layers": {
+          "vp-north-south": [
+            0,
+            65
+          ]
+        }
+      }
+    },
+    {
+      "_comment": "MILESTONE 6 TURN 258 ALN3 (ledger 483 ALM3, ALM4): its title and text ALM3's 6.2.1, verbatim, its figures measured by ALM4 on the served float32 values (the turn's record); each claim checked against its layers' descriptors and records on disk (the record's table). SINCE MILESTONE 6 TURN 260 ALT4 (ledger 485 ALS4; 258's ALO6): [B] is read at the 750 m node, the one above 58-32's drilled granite top (723.6 m above sea level): 4.4217 km/s, \"about 4.4 km/s\"; until this turn the 700 m node below it, 4.5822, \"about 4.6 km/s\". No other word changed.",
+      "id": "6.2.1",
+      "title": "Through well 58-32",
+      "text": "Here the basin fill is slowest near the ground, about 1.4 km/s, and gets faster with depth, reaching about 4.4 km/s just above the granite.",
+      "_source_comment": "GDR 1585's descriptor's source, in page 4's form: the dataset and its documentation's authors, each linked to the submission's DOI.",
+      "source": [
+        {
+          "text": "GDR 1585, Utah FORGE: Composite 3D Seismic Velocity Model (DOI 10.15121/2305384); Finger, Niemz, Ermert and Lanza, 2024.",
+          "links": [
+            {
+              "text": "Utah FORGE: Composite 3D Seismic Velocity Model",
+              "url": "https://doi.org/10.15121/2305384"
+            },
+            {
+              "text": "Finger, Niemz, Ermert and Lanza, 2024",
+              "url": "https://doi.org/10.15121/2305384"
+            }
+          ]
+        }
+      ],
+      "_layers_comment": "Every layer named, shown or hidden, as the page names them; the terrain at 0.40 (C8). The slice held at position 22, the one nearest 58-32, the node column [A] and [B] are read from; 58-32 shown, the well the words name (ALM5).",
+      "layers": {
+        "psdm-velocity-inline": {
+          "visible": false
+        },
+        "psdm-velocity-crossline": {
+          "visible": false
+        },
+        "psdm-velocity-depth": {
+          "visible": false
+        },
+        "ground": {
+          "visible": true
+        },
+        "ground-ring": {
+          "visible": true
+        },
+        "mt": {
+          "visible": false
+        },
+        "mt-stations": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": true
+        },
+        "16A(78)-32": {
+          "visible": false
+        },
+        "16B(78)-32": {
+          "visible": false
+        },
+        "56-32": {
+          "visible": false
+        },
+        "78-32": {
+          "visible": false
+        },
+        "78B-32": {
+          "visible": false
+        },
+        "il-93-psdm": {
+          "visible": false
+        },
+        "xl-105-psdm": {
+          "visible": false
+        },
+        "volume-inline": {
+          "visible": false
+        },
+        "volume-crossline": {
+          "visible": false
+        },
+        "volume-depth": {
+          "visible": false
+        },
+        "utm-grid": {
+          "visible": false
+        },
+        "vp-north-south": {
+          "visible": true
+        },
+        "vp-east-west": {
+          "visible": false
+        },
+        "vp-depth": {
+          "visible": false
+        },
+        "vs-north-south": {
+          "visible": false
+        },
+        "vs-east-west": {
+          "visible": false
+        },
+        "vs-depth": {
+          "visible": false
+        },
+        "top-granitoid": {
+          "visible": false
+        },
+        "negro-mag-fault": {
+          "visible": false
+        },
+        "opal-mound-fault": {
+          "visible": false
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "isotherm-225c": {
+          "visible": false
+        },
+        "gravity-stations": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-matched-filter": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-string": {
+          "visible": false
+        },
+        "microseismic-2024-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16b": {
+          "visible": false
+        },
+        "fractures-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16a-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-16b-not-in-a-stage": {
+          "visible": false
+        },
+        "insar-los-20240120-20240428": {
+          "visible": false
+        },
+        "Acord 1-26": {
+          "visible": false
+        },
+        "16B(78)-32 gamma ray": {
+          "visible": false
+        },
+        "density-north-south": {
+          "visible": false
+        },
+        "density-east-west": {
+          "visible": false
+        },
+        "density-depth": {
+          "visible": false
+        },
+        "gwynn-temperature-wells": {
+          "visible": false
+        },
+        "16B(78)-32 mud temperature": {
+          "visible": false
+        },
+        "granitoid-contact-gdr1205": {
+          "visible": false
+        },
+        "ic-temperature-along-25": {
+          "visible": false
+        },
+        "ic-temperature-along-115": {
+          "visible": false
+        },
+        "ic-temperature-depth": {
+          "visible": false
+        },
+        "microseismic-2022-16a-surface-network": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-surface-network": {
+          "visible": false
+        },
+        "microseismic-2022-16a-ges": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-das": {
+          "visible": false
+        },
+        "vpvs-north-south": {
+          "visible": false
+        },
+        "vpvs-east-west": {
+          "visible": false
+        },
+        "vpvs-depth": {
+          "visible": false
+        },
+        "microseismic-2024-16a-das": {
+          "visible": false
+        },
+        "microseismic-2024-16a-imaging": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-circulation-ges": {
+          "visible": false
+        },
+        "vp-gdr1744-north-south": {
+          "visible": false
+        },
+        "vp-gdr1744-east-west": {
+          "visible": false
+        },
+        "vp-gdr1744-depth": {
+          "visible": false
+        },
+        "vs-gdr1744-north-south": {
+          "visible": false
+        },
+        "vs-gdr1744-east-west": {
+          "visible": false
+        },
+        "vs-gdr1744-depth": {
+          "visible": false
+        },
+        "fractures-58-32": {
+          "visible": false
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": false
+        },
+        "line-301-psdm": {
+          "visible": false
+        },
+        "line-302-psdm": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": false
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": false
+        },
+        "roosevelt-hot-springs": {
+          "visible": false
+        },
+        "range-front": {
+          "visible": false
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "rhyolite-flows-domes": {
+          "visible": false
+        },
+        "seismic-source-lines": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "2d-seismic-lines": {
+          "visible": false
+        },
+        "edge-effect-free-area": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "pick-il93-top-of-granite": {
+          "visible": false
+        },
+        "pick-xl105-top-of-granite": {
+          "visible": false
+        },
+        "pick-depth-top-of-granite": {
+          "visible": false
+        },
+        "pick-line301-top-of-granite": {
+          "visible": false
+        },
+        "pick-line302-top-of-granite": {
+          "visible": false
+        },
+        "amber-il93": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": false
+        },
+        "granite-contours": {
+          "visible": false
+        },
+        "amber-xl105": {
+          "visible": false
+        },
+        "granite-model": {
+          "visible": false
+        },
+        "basin-fill-model": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": false
+        },
+        "mt-depth-contours": {
+          "visible": false
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "_spotlight_comment": "Page 4's rule (seismic.json, _spotlight_comment): a round pool over the subject's box, radius its half-diagonal to the next whole 100 m, falloff a third of that to the next whole 100 m. The page's, over GDR 1585's box.",
+      "spotlight": {
+        "layer": "vp-depth",
+        "radiusM": 2400,
+        "falloffM": 800
+      },
+      "_camera_comment": "The record's one rule (the page's _camera_comment): the deck's bearing, fitted at a factor of 1 at 1,280 by 720, the steepest whole degree whose lap stays under the served ground; here the page's camera. SINCE MILESTONE 6 TURN 260 ALT6 (ledger 485 ALS7): the page's camera until this turn; the overview now looks from above, and this view keeps its own, under the ground, by the vertical slices' rule.",
+      "camera": {
+        "position": [
+          -2421,
+          -6683,
+          -275
+        ],
+        "target": [
+          504,
+          378,
+          -1485
+        ]
+      },
+      "_positionSweep_comment": "Positions are indices into the slice's own control, zero-based. A held slice states [p, p], as page 4's steps do, since a slice no view sweeps is given back. Reduced motion, ?still=1 and Browse: the end at once.",
+      "positionSweep": {
+        "seconds": 1.5,
+        "layers": {
+          "vp-north-south": [
+            22,
+            22
+          ]
+        }
+      }
+    },
+    {
+      "_comment": "MILESTONE 6 TURN 258 ALN3 (ledger 483 ALM3, ALM4): its title and text ALM3's 6.3, verbatim; each claim checked against its layers' descriptors and records on disk (the record's table). Its sub-step 6.3.1, \"Through the injection well\", STOPPED: its [C] does not read (1 km west of 16A(78)-32 lies outside the drawn model), so 6.4 follows 6.3.",
+      "id": "6.3",
+      "title": "East-west slices",
+      "text": "The same model cut south to north, one east-west slice at a time.",
+      "_source_comment": "GDR 1585's descriptor's source, in page 4's form: the dataset and its documentation's authors, each linked to the submission's DOI.",
+      "source": [
+        {
+          "text": "GDR 1585, Utah FORGE: Composite 3D Seismic Velocity Model (DOI 10.15121/2305384); Finger, Niemz, Ermert and Lanza, 2024.",
+          "links": [
+            {
+              "text": "Utah FORGE: Composite 3D Seismic Velocity Model",
+              "url": "https://doi.org/10.15121/2305384"
+            },
+            {
+              "text": "Finger, Niemz, Ermert and Lanza, 2024",
+              "url": "https://doi.org/10.15121/2305384"
+            }
+          ]
+        }
+      ],
+      "_layers_comment": "Every layer named, shown or hidden, as the page names them; the terrain at 0.40 (C8). GDR 1585's Vp east-west slice at its first position on arrival; the next Next plays positions 0 to 64 (4261816mN to 4265016mN) over 2.5 s (as 4.3).",
+      "layers": {
+        "psdm-velocity-inline": {
+          "visible": false
+        },
+        "psdm-velocity-crossline": {
+          "visible": false
+        },
+        "psdm-velocity-depth": {
+          "visible": false
+        },
+        "ground": {
+          "visible": true
+        },
+        "ground-ring": {
+          "visible": true
+        },
+        "mt": {
+          "visible": false
+        },
+        "mt-stations": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": false
+        },
+        "16A(78)-32": {
+          "visible": false
+        },
+        "16B(78)-32": {
+          "visible": false
+        },
+        "56-32": {
+          "visible": false
+        },
+        "78-32": {
+          "visible": false
+        },
+        "78B-32": {
+          "visible": false
+        },
+        "il-93-psdm": {
+          "visible": false
+        },
+        "xl-105-psdm": {
+          "visible": false
+        },
+        "volume-inline": {
+          "visible": false
+        },
+        "volume-crossline": {
+          "visible": false
+        },
+        "volume-depth": {
+          "visible": false
+        },
+        "utm-grid": {
+          "visible": false
+        },
+        "vp-north-south": {
+          "visible": false
+        },
+        "vp-east-west": {
+          "visible": true
+        },
+        "vp-depth": {
+          "visible": false
+        },
+        "vs-north-south": {
+          "visible": false
+        },
+        "vs-east-west": {
+          "visible": false
+        },
+        "vs-depth": {
+          "visible": false
+        },
+        "top-granitoid": {
+          "visible": false
+        },
+        "negro-mag-fault": {
+          "visible": false
+        },
+        "opal-mound-fault": {
+          "visible": false
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "isotherm-225c": {
+          "visible": false
+        },
+        "gravity-stations": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-matched-filter": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-string": {
+          "visible": false
+        },
+        "microseismic-2024-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16b": {
+          "visible": false
+        },
+        "fractures-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16a-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-16b-not-in-a-stage": {
+          "visible": false
+        },
+        "insar-los-20240120-20240428": {
+          "visible": false
+        },
+        "Acord 1-26": {
+          "visible": false
+        },
+        "16B(78)-32 gamma ray": {
+          "visible": false
+        },
+        "density-north-south": {
+          "visible": false
+        },
+        "density-east-west": {
+          "visible": false
+        },
+        "density-depth": {
+          "visible": false
+        },
+        "gwynn-temperature-wells": {
+          "visible": false
+        },
+        "16B(78)-32 mud temperature": {
+          "visible": false
+        },
+        "granitoid-contact-gdr1205": {
+          "visible": false
+        },
+        "ic-temperature-along-25": {
+          "visible": false
+        },
+        "ic-temperature-along-115": {
+          "visible": false
+        },
+        "ic-temperature-depth": {
+          "visible": false
+        },
+        "microseismic-2022-16a-surface-network": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-surface-network": {
+          "visible": false
+        },
+        "microseismic-2022-16a-ges": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-das": {
+          "visible": false
+        },
+        "vpvs-north-south": {
+          "visible": false
+        },
+        "vpvs-east-west": {
+          "visible": false
+        },
+        "vpvs-depth": {
+          "visible": false
+        },
+        "microseismic-2024-16a-das": {
+          "visible": false
+        },
+        "microseismic-2024-16a-imaging": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-circulation-ges": {
+          "visible": false
+        },
+        "vp-gdr1744-north-south": {
+          "visible": false
+        },
+        "vp-gdr1744-east-west": {
+          "visible": false
+        },
+        "vp-gdr1744-depth": {
+          "visible": false
+        },
+        "vs-gdr1744-north-south": {
+          "visible": false
+        },
+        "vs-gdr1744-east-west": {
+          "visible": false
+        },
+        "vs-gdr1744-depth": {
+          "visible": false
+        },
+        "fractures-58-32": {
+          "visible": false
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": false
+        },
+        "line-301-psdm": {
+          "visible": false
+        },
+        "line-302-psdm": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": false
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": false
+        },
+        "roosevelt-hot-springs": {
+          "visible": false
+        },
+        "range-front": {
+          "visible": false
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "rhyolite-flows-domes": {
+          "visible": false
+        },
+        "seismic-source-lines": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "2d-seismic-lines": {
+          "visible": false
+        },
+        "edge-effect-free-area": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "pick-il93-top-of-granite": {
+          "visible": false
+        },
+        "pick-xl105-top-of-granite": {
+          "visible": false
+        },
+        "pick-depth-top-of-granite": {
+          "visible": false
+        },
+        "pick-line301-top-of-granite": {
+          "visible": false
+        },
+        "pick-line302-top-of-granite": {
+          "visible": false
+        },
+        "amber-il93": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": false
+        },
+        "granite-contours": {
+          "visible": false
+        },
+        "amber-xl105": {
+          "visible": false
+        },
+        "granite-model": {
+          "visible": false
+        },
+        "basin-fill-model": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": false
+        },
+        "mt-depth-contours": {
+          "visible": false
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "_spotlight_comment": "Page 4's rule (seismic.json, _spotlight_comment): a round pool over the subject's box, radius its half-diagonal to the next whole 100 m, falloff a third of that to the next whole 100 m. The page's, over GDR 1585's box.",
+      "spotlight": {
+        "layer": "vp-depth",
+        "radiusM": 2400,
+        "falloffM": 800
+      },
+      "_camera_comment": "The record's one rule (the page's _camera_comment): the deck's bearing, fitted at a factor of 1 at 1,280 by 720, the steepest whole degree whose lap stays under the served ground; here the page's camera. SINCE MILESTONE 6 TURN 260 ALT6 (ledger 485 ALS7): the page's camera until this turn; the overview now looks from above, and this view keeps its own, under the ground, by the vertical slices' rule.",
+      "camera": {
+        "position": [
+          -2421,
+          -6683,
+          -275
+        ],
+        "target": [
+          504,
+          378,
+          -1485
+        ]
+      },
+      "_positionSweep_comment": "Positions are indices into the slice's own control, zero-based. A held slice states [p, p], as page 4's steps do, since a slice no view sweeps is given back. Reduced motion, ?still=1 and Browse: the end at once.",
+      "positionSweep": {
+        "seconds": 2.5,
+        "start": "onClick",
+        "layers": {
+          "vp-east-west": [
+            0,
+            64
+          ]
+        }
+      }
+    },
+    {
+      "_comment": "MILESTONE 6 TURN 258 ALN3 (ledger 483 ALM3, ALM4): its title and text ALM3's 6.4, verbatim; each claim checked against its layers' descriptors and records on disk (the record's table).",
+      "id": "6.4",
+      "title": "Depth slices",
+      "text": "And top to bottom, one level every 50 m.",
+      "_source_comment": "GDR 1585's descriptor's source, in page 4's form: the dataset and its documentation's authors, each linked to the submission's DOI.",
+      "source": [
+        {
+          "text": "GDR 1585, Utah FORGE: Composite 3D Seismic Velocity Model (DOI 10.15121/2305384); Finger, Niemz, Ermert and Lanza, 2024.",
+          "links": [
+            {
+              "text": "Utah FORGE: Composite 3D Seismic Velocity Model",
+              "url": "https://doi.org/10.15121/2305384"
+            },
+            {
+              "text": "Finger, Niemz, Ermert and Lanza, 2024",
+              "url": "https://doi.org/10.15121/2305384"
+            }
+          ]
+        }
+      ],
+      "_layers_comment": "Every layer named, shown or hidden, as the page names them; the terrain at 0.40 (C8). GDR 1585's Vp depth slice at its first position on arrival, 1,850 m above sea level, where no cell is under the ground, so nothing is drawn until the click (the record's menu); the next Next plays positions 0 to 66 (1,850 m above to 1,450 m below sea level) over 2.5 s (as 4.4). SINCE MILESTONE 6 TURN 260 ALT6 (ledger 485 ALS7): it arrives at position 5, 1,600 m above sea level, every cell drawn, and the click plays 5 to 66 (its _positionSweep_comment); what is said above of position 0 describes turns 258 and 259.",
+      "layers": {
+        "psdm-velocity-inline": {
+          "visible": false
+        },
+        "psdm-velocity-crossline": {
+          "visible": false
+        },
+        "psdm-velocity-depth": {
+          "visible": false
+        },
+        "ground": {
+          "visible": true
+        },
+        "ground-ring": {
+          "visible": true
+        },
+        "mt": {
+          "visible": false
+        },
+        "mt-stations": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": false
+        },
+        "16A(78)-32": {
+          "visible": false
+        },
+        "16B(78)-32": {
+          "visible": false
+        },
+        "56-32": {
+          "visible": false
+        },
+        "78-32": {
+          "visible": false
+        },
+        "78B-32": {
+          "visible": false
+        },
+        "il-93-psdm": {
+          "visible": false
+        },
+        "xl-105-psdm": {
+          "visible": false
+        },
+        "volume-inline": {
+          "visible": false
+        },
+        "volume-crossline": {
+          "visible": false
+        },
+        "volume-depth": {
+          "visible": false
+        },
+        "utm-grid": {
+          "visible": false
+        },
+        "vp-north-south": {
+          "visible": false
+        },
+        "vp-east-west": {
+          "visible": false
+        },
+        "vp-depth": {
+          "visible": true
+        },
+        "vs-north-south": {
+          "visible": false
+        },
+        "vs-east-west": {
+          "visible": false
+        },
+        "vs-depth": {
+          "visible": false
+        },
+        "top-granitoid": {
+          "visible": false
+        },
+        "negro-mag-fault": {
+          "visible": false
+        },
+        "opal-mound-fault": {
+          "visible": false
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "isotherm-225c": {
+          "visible": false
+        },
+        "gravity-stations": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-matched-filter": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-string": {
+          "visible": false
+        },
+        "microseismic-2024-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16b": {
+          "visible": false
+        },
+        "fractures-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16a-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-16b-not-in-a-stage": {
+          "visible": false
+        },
+        "insar-los-20240120-20240428": {
+          "visible": false
+        },
+        "Acord 1-26": {
+          "visible": false
+        },
+        "16B(78)-32 gamma ray": {
+          "visible": false
+        },
+        "density-north-south": {
+          "visible": false
+        },
+        "density-east-west": {
+          "visible": false
+        },
+        "density-depth": {
+          "visible": false
+        },
+        "gwynn-temperature-wells": {
+          "visible": false
+        },
+        "16B(78)-32 mud temperature": {
+          "visible": false
+        },
+        "granitoid-contact-gdr1205": {
+          "visible": false
+        },
+        "ic-temperature-along-25": {
+          "visible": false
+        },
+        "ic-temperature-along-115": {
+          "visible": false
+        },
+        "ic-temperature-depth": {
+          "visible": false
+        },
+        "microseismic-2022-16a-surface-network": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-surface-network": {
+          "visible": false
+        },
+        "microseismic-2022-16a-ges": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-das": {
+          "visible": false
+        },
+        "vpvs-north-south": {
+          "visible": false
+        },
+        "vpvs-east-west": {
+          "visible": false
+        },
+        "vpvs-depth": {
+          "visible": false
+        },
+        "microseismic-2024-16a-das": {
+          "visible": false
+        },
+        "microseismic-2024-16a-imaging": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-circulation-ges": {
+          "visible": false
+        },
+        "vp-gdr1744-north-south": {
+          "visible": false
+        },
+        "vp-gdr1744-east-west": {
+          "visible": false
+        },
+        "vp-gdr1744-depth": {
+          "visible": false
+        },
+        "vs-gdr1744-north-south": {
+          "visible": false
+        },
+        "vs-gdr1744-east-west": {
+          "visible": false
+        },
+        "vs-gdr1744-depth": {
+          "visible": false
+        },
+        "fractures-58-32": {
+          "visible": false
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": false
+        },
+        "line-301-psdm": {
+          "visible": false
+        },
+        "line-302-psdm": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": false
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": false
+        },
+        "roosevelt-hot-springs": {
+          "visible": false
+        },
+        "range-front": {
+          "visible": false
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "rhyolite-flows-domes": {
+          "visible": false
+        },
+        "seismic-source-lines": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "2d-seismic-lines": {
+          "visible": false
+        },
+        "edge-effect-free-area": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "pick-il93-top-of-granite": {
+          "visible": false
+        },
+        "pick-xl105-top-of-granite": {
+          "visible": false
+        },
+        "pick-depth-top-of-granite": {
+          "visible": false
+        },
+        "pick-line301-top-of-granite": {
+          "visible": false
+        },
+        "pick-line302-top-of-granite": {
+          "visible": false
+        },
+        "amber-il93": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": false
+        },
+        "granite-contours": {
+          "visible": false
+        },
+        "amber-xl105": {
+          "visible": false
+        },
+        "granite-model": {
+          "visible": false
+        },
+        "basin-fill-model": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": false
+        },
+        "mt-depth-contours": {
+          "visible": false
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "_spotlight_comment": "Page 4's rule (seismic.json, _spotlight_comment): a round pool over the subject's box, radius its half-diagonal to the next whole 100 m, falloff a third of that to the next whole 100 m. The page's, over GDR 1585's box.",
+      "spotlight": {
+        "layer": "vp-depth",
+        "radiusM": 2400,
+        "falloffM": 800
+      },
+      "_camera_comment": "The record's one rule (the page's _camera_comment): the deck's bearing, fitted at a factor of 1 at 1,280 by 720, the steepest whole degree whose lap stays under the served ground; here the page's camera. SINCE MILESTONE 6 TURN 260 ALT6 (ledger 485 ALS7; 258's ALO5 and ALO8; chat's pass on 1a15d11: the overview's 700 m slice seen almost edge-on from under the ground, mostly grey): A LEVEL SLICE SEEN FROM ABOVE, as page 4's 4.6: the deck's bearing (202.5 degrees), the fitted box's middle, 30 degrees down from above the ground, at the least whole-metre distance that fits at a factor of 1 at 1,280 by 720 (8,208 m out, the overview's camera; its lap at least 1,808 m over the served ground); one metre nearer does not fit. Under the orbit rule (ledger 464 AJH2) the bearing is the lap's in Presentation. Until this turn [-2421, -6683, -275], under the ground, by the vertical slices' rule, which those views keep.",
+      "camera": {
+        "position": [
+          -2216,
+          -6189,
+          2619
+        ],
+        "target": [
+          504,
+          378,
+          -1485
+        ]
+      },
+      "_groundCollision_comment": "SINCE MILESTONE 6 TURN 260 ALT6 (ledger 485 ALS7; 258's ALO5 and ALO8; chat's pass on 1a15d11: the overview's 700 m slice seen almost edge-on from under the ground, mostly grey): false, so in Presentation the camera is held over the ground at this step (src/ui/App.tsx, groundHold), and in Browse it is free, as page 3's steps are; the page's other views keep its \"never\". The hold acts on the viewer's own moves and never lifts a camera already lower (keptAboveGround), so a trip from a view under the ground is not lifted.",
+      "groundCollision": false,
+      "_positionSweep_comment": "Positions are indices into the slice's own control, zero-based. A held slice states [p, p], as page 4's steps do, since a slice no view sweeps is given back. Reduced motion, ?still=1 and Browse: the end at once. SINCE MILESTONE 6 TURN 260 ALT6 (ledger 485 ALS7; 258's ALO5 and ALO8; chat's pass on 1a15d11: the overview's 700 m slice seen almost edge-on from under the ground, mostly grey): [5, 66] (258's ALO5: position 0 drew nothing, so 6.4 arrived blank): position 5, 1,600 m above sea level, is the first that draws every cell, 4,290 of 4,290 (positions 0 to 4 draw 0, 111, 905, 2,190 and 3,705), and runs to the last, 66.",
+      "positionSweep": {
+        "seconds": 2.5,
+        "start": "onClick",
+        "layers": {
+          "vp-depth": [
+            5,
+            66
+          ]
+        }
+      }
+    },
+    {
+      "_comment": "MILESTONE 6 TURN 258 ALN3 (ledger 483 ALM3, ALM4): its title and text ALM3's 6.4.1, verbatim; each claim checked against its layers' descriptors and records on disk (the record's table).",
+      "id": "6.4.1",
+      "title": "At 1 km down",
+      "text": "About 1 km down the slice is part grey and part colour: granite where its top has risen above this level, basin fill where it has not. The edge follows the reflection survey's pick, because the model took it from there.",
+      "_source_comment": "GDR 1585's descriptor's source, in page 4's form: the dataset and its documentation's authors, each linked to the submission's DOI.",
+      "source": [
+        {
+          "text": "GDR 1585, Utah FORGE: Composite 3D Seismic Velocity Model (DOI 10.15121/2305384); Finger, Niemz, Ermert and Lanza, 2024.",
+          "links": [
+            {
+              "text": "Utah FORGE: Composite 3D Seismic Velocity Model",
+              "url": "https://doi.org/10.15121/2305384"
+            },
+            {
+              "text": "Finger, Niemz, Ermert and Lanza, 2024",
+              "url": "https://doi.org/10.15121/2305384"
+            }
+          ]
+        }
+      ],
+      "_layers_comment": "Every layer named, shown or hidden, as the page names them; the terrain at 0.40 (C8). The depth slice held at position 23, 700 m above sea level, the level nearest 1 km below the ground at 58-32 (684.8 m). No pick shown: pick-depth-top-of-granite lies at 725 m and says it crosses \"this slice\", which beside a 700 m slice it does not (hard rule 2). The words name no well, so none is shown.",
+      "layers": {
+        "psdm-velocity-inline": {
+          "visible": false
+        },
+        "psdm-velocity-crossline": {
+          "visible": false
+        },
+        "psdm-velocity-depth": {
+          "visible": false
+        },
+        "ground": {
+          "visible": true
+        },
+        "ground-ring": {
+          "visible": true
+        },
+        "mt": {
+          "visible": false
+        },
+        "mt-stations": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": false
+        },
+        "16A(78)-32": {
+          "visible": false
+        },
+        "16B(78)-32": {
+          "visible": false
+        },
+        "56-32": {
+          "visible": false
+        },
+        "78-32": {
+          "visible": false
+        },
+        "78B-32": {
+          "visible": false
+        },
+        "il-93-psdm": {
+          "visible": false
+        },
+        "xl-105-psdm": {
+          "visible": false
+        },
+        "volume-inline": {
+          "visible": false
+        },
+        "volume-crossline": {
+          "visible": false
+        },
+        "volume-depth": {
+          "visible": false
+        },
+        "utm-grid": {
+          "visible": false
+        },
+        "vp-north-south": {
+          "visible": false
+        },
+        "vp-east-west": {
+          "visible": false
+        },
+        "vp-depth": {
+          "visible": true
+        },
+        "vs-north-south": {
+          "visible": false
+        },
+        "vs-east-west": {
+          "visible": false
+        },
+        "vs-depth": {
+          "visible": false
+        },
+        "top-granitoid": {
+          "visible": false
+        },
+        "negro-mag-fault": {
+          "visible": false
+        },
+        "opal-mound-fault": {
+          "visible": false
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "isotherm-225c": {
+          "visible": false
+        },
+        "gravity-stations": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-matched-filter": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-string": {
+          "visible": false
+        },
+        "microseismic-2024-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16b": {
+          "visible": false
+        },
+        "fractures-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16a-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-16b-not-in-a-stage": {
+          "visible": false
+        },
+        "insar-los-20240120-20240428": {
+          "visible": false
+        },
+        "Acord 1-26": {
+          "visible": false
+        },
+        "16B(78)-32 gamma ray": {
+          "visible": false
+        },
+        "density-north-south": {
+          "visible": false
+        },
+        "density-east-west": {
+          "visible": false
+        },
+        "density-depth": {
+          "visible": false
+        },
+        "gwynn-temperature-wells": {
+          "visible": false
+        },
+        "16B(78)-32 mud temperature": {
+          "visible": false
+        },
+        "granitoid-contact-gdr1205": {
+          "visible": false
+        },
+        "ic-temperature-along-25": {
+          "visible": false
+        },
+        "ic-temperature-along-115": {
+          "visible": false
+        },
+        "ic-temperature-depth": {
+          "visible": false
+        },
+        "microseismic-2022-16a-surface-network": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-surface-network": {
+          "visible": false
+        },
+        "microseismic-2022-16a-ges": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-das": {
+          "visible": false
+        },
+        "vpvs-north-south": {
+          "visible": false
+        },
+        "vpvs-east-west": {
+          "visible": false
+        },
+        "vpvs-depth": {
+          "visible": false
+        },
+        "microseismic-2024-16a-das": {
+          "visible": false
+        },
+        "microseismic-2024-16a-imaging": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-circulation-ges": {
+          "visible": false
+        },
+        "vp-gdr1744-north-south": {
+          "visible": false
+        },
+        "vp-gdr1744-east-west": {
+          "visible": false
+        },
+        "vp-gdr1744-depth": {
+          "visible": false
+        },
+        "vs-gdr1744-north-south": {
+          "visible": false
+        },
+        "vs-gdr1744-east-west": {
+          "visible": false
+        },
+        "vs-gdr1744-depth": {
+          "visible": false
+        },
+        "fractures-58-32": {
+          "visible": false
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": false
+        },
+        "line-301-psdm": {
+          "visible": false
+        },
+        "line-302-psdm": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": false
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": false
+        },
+        "roosevelt-hot-springs": {
+          "visible": false
+        },
+        "range-front": {
+          "visible": false
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "rhyolite-flows-domes": {
+          "visible": false
+        },
+        "seismic-source-lines": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "2d-seismic-lines": {
+          "visible": false
+        },
+        "edge-effect-free-area": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "pick-il93-top-of-granite": {
+          "visible": false
+        },
+        "pick-xl105-top-of-granite": {
+          "visible": false
+        },
+        "pick-depth-top-of-granite": {
+          "visible": false
+        },
+        "pick-line301-top-of-granite": {
+          "visible": false
+        },
+        "pick-line302-top-of-granite": {
+          "visible": false
+        },
+        "amber-il93": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": false
+        },
+        "granite-contours": {
+          "visible": false
+        },
+        "amber-xl105": {
+          "visible": false
+        },
+        "granite-model": {
+          "visible": false
+        },
+        "basin-fill-model": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": false
+        },
+        "mt-depth-contours": {
+          "visible": false
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "_spotlight_comment": "Page 4's rule (seismic.json, _spotlight_comment): a round pool over the subject's box, radius its half-diagonal to the next whole 100 m, falloff a third of that to the next whole 100 m. The page's, over GDR 1585's box.",
+      "spotlight": {
+        "layer": "vp-depth",
+        "radiusM": 2400,
+        "falloffM": 800
+      },
+      "_camera_comment": "The record's one rule (the page's _camera_comment): the deck's bearing, fitted at a factor of 1 at 1,280 by 720, the steepest whole degree whose lap stays under the served ground; here the page's camera. SINCE MILESTONE 6 TURN 260 ALT6 (ledger 485 ALS7; 258's ALO5 and ALO8; chat's pass on 1a15d11: the overview's 700 m slice seen almost edge-on from under the ground, mostly grey): A LEVEL SLICE SEEN FROM ABOVE, as page 4's 4.6: the deck's bearing (202.5 degrees), the fitted box's middle, 30 degrees down from above the ground, at the least whole-metre distance that fits at a factor of 1 at 1,280 by 720 (8,208 m out, the overview's camera; its lap at least 1,808 m over the served ground); one metre nearer does not fit. Under the orbit rule (ledger 464 AJH2) the bearing is the lap's in Presentation. Until this turn [-2421, -6683, -275], under the ground, by the vertical slices' rule, which those views keep.",
+      "camera": {
+        "position": [
+          -2216,
+          -6189,
+          2619
+        ],
+        "target": [
+          504,
+          378,
+          -1485
+        ]
+      },
+      "_groundCollision_comment": "SINCE MILESTONE 6 TURN 260 ALT6 (ledger 485 ALS7; 258's ALO5 and ALO8; chat's pass on 1a15d11: the overview's 700 m slice seen almost edge-on from under the ground, mostly grey): false, so in Presentation the camera is held over the ground at this step (src/ui/App.tsx, groundHold), and in Browse it is free, as page 3's steps are; the page's other views keep its \"never\". The hold acts on the viewer's own moves and never lifts a camera already lower (keptAboveGround), so a trip from a view under the ground is not lifted.",
+      "groundCollision": false,
+      "_positionSweep_comment": "Positions are indices into the slice's own control, zero-based. A held slice states [p, p], as page 4's steps do, since a slice no view sweeps is given back. Reduced motion, ?still=1 and Browse: the end at once.",
+      "positionSweep": {
+        "seconds": 1.5,
+        "layers": {
+          "vp-depth": [
+            23,
+            23
+          ]
+        }
+      }
+    },
+    {
+      "_comment": "MILESTONE 6 TURN 258 ALN3 (ledger 483 ALM3, ALM4): its title and text ALM3's 6.5, verbatim, its figures measured by ALM4 on the served float32 values (the turn's record); each claim checked against its layers' descriptors and records on disk (the record's table).",
+      "id": "6.5",
+      "title": "P and S waves",
+      "text": "S waves travel more slowly than P waves: through the basin fill at 0.6 to 2.9 km/s, and through the granite at a fixed 3.4 km/s.",
+      "_source_comment": "GDR 1585's descriptor's source, in page 4's form: the dataset and its documentation's authors, each linked to the submission's DOI.",
+      "source": [
+        {
+          "text": "GDR 1585, Utah FORGE: Composite 3D Seismic Velocity Model (DOI 10.15121/2305384); Finger, Niemz, Ermert and Lanza, 2024.",
+          "links": [
+            {
+              "text": "Utah FORGE: Composite 3D Seismic Velocity Model",
+              "url": "https://doi.org/10.15121/2305384"
+            },
+            {
+              "text": "Finger, Niemz, Ermert and Lanza, 2024",
+              "url": "https://doi.org/10.15121/2305384"
+            }
+          ]
+        }
+      ],
+      "_layers_comment": "Every layer named, shown or hidden, as the page names them; the terrain at 0.40 (C8). GDR 1585's Vs north-south slice at position 22, nearest 58-32, as 6.1's Vp (ALM5).",
+      "layers": {
+        "psdm-velocity-inline": {
+          "visible": false
+        },
+        "psdm-velocity-crossline": {
+          "visible": false
+        },
+        "psdm-velocity-depth": {
+          "visible": false
+        },
+        "ground": {
+          "visible": true
+        },
+        "ground-ring": {
+          "visible": true
+        },
+        "mt": {
+          "visible": false
+        },
+        "mt-stations": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": false
+        },
+        "16A(78)-32": {
+          "visible": false
+        },
+        "16B(78)-32": {
+          "visible": false
+        },
+        "56-32": {
+          "visible": false
+        },
+        "78-32": {
+          "visible": false
+        },
+        "78B-32": {
+          "visible": false
+        },
+        "il-93-psdm": {
+          "visible": false
+        },
+        "xl-105-psdm": {
+          "visible": false
+        },
+        "volume-inline": {
+          "visible": false
+        },
+        "volume-crossline": {
+          "visible": false
+        },
+        "volume-depth": {
+          "visible": false
+        },
+        "utm-grid": {
+          "visible": false
+        },
+        "vp-north-south": {
+          "visible": false
+        },
+        "vp-east-west": {
+          "visible": false
+        },
+        "vp-depth": {
+          "visible": false
+        },
+        "vs-north-south": {
+          "visible": true
+        },
+        "vs-east-west": {
+          "visible": false
+        },
+        "vs-depth": {
+          "visible": false
+        },
+        "top-granitoid": {
+          "visible": false
+        },
+        "negro-mag-fault": {
+          "visible": false
+        },
+        "opal-mound-fault": {
+          "visible": false
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "isotherm-225c": {
+          "visible": false
+        },
+        "gravity-stations": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-matched-filter": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-string": {
+          "visible": false
+        },
+        "microseismic-2024-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16b": {
+          "visible": false
+        },
+        "fractures-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16a-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-16b-not-in-a-stage": {
+          "visible": false
+        },
+        "insar-los-20240120-20240428": {
+          "visible": false
+        },
+        "Acord 1-26": {
+          "visible": false
+        },
+        "16B(78)-32 gamma ray": {
+          "visible": false
+        },
+        "density-north-south": {
+          "visible": false
+        },
+        "density-east-west": {
+          "visible": false
+        },
+        "density-depth": {
+          "visible": false
+        },
+        "gwynn-temperature-wells": {
+          "visible": false
+        },
+        "16B(78)-32 mud temperature": {
+          "visible": false
+        },
+        "granitoid-contact-gdr1205": {
+          "visible": false
+        },
+        "ic-temperature-along-25": {
+          "visible": false
+        },
+        "ic-temperature-along-115": {
+          "visible": false
+        },
+        "ic-temperature-depth": {
+          "visible": false
+        },
+        "microseismic-2022-16a-surface-network": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-surface-network": {
+          "visible": false
+        },
+        "microseismic-2022-16a-ges": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-das": {
+          "visible": false
+        },
+        "vpvs-north-south": {
+          "visible": false
+        },
+        "vpvs-east-west": {
+          "visible": false
+        },
+        "vpvs-depth": {
+          "visible": false
+        },
+        "microseismic-2024-16a-das": {
+          "visible": false
+        },
+        "microseismic-2024-16a-imaging": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-circulation-ges": {
+          "visible": false
+        },
+        "vp-gdr1744-north-south": {
+          "visible": false
+        },
+        "vp-gdr1744-east-west": {
+          "visible": false
+        },
+        "vp-gdr1744-depth": {
+          "visible": false
+        },
+        "vs-gdr1744-north-south": {
+          "visible": false
+        },
+        "vs-gdr1744-east-west": {
+          "visible": false
+        },
+        "vs-gdr1744-depth": {
+          "visible": false
+        },
+        "fractures-58-32": {
+          "visible": false
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": false
+        },
+        "line-301-psdm": {
+          "visible": false
+        },
+        "line-302-psdm": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": false
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": false
+        },
+        "roosevelt-hot-springs": {
+          "visible": false
+        },
+        "range-front": {
+          "visible": false
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "rhyolite-flows-domes": {
+          "visible": false
+        },
+        "seismic-source-lines": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "2d-seismic-lines": {
+          "visible": false
+        },
+        "edge-effect-free-area": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "pick-il93-top-of-granite": {
+          "visible": false
+        },
+        "pick-xl105-top-of-granite": {
+          "visible": false
+        },
+        "pick-depth-top-of-granite": {
+          "visible": false
+        },
+        "pick-line301-top-of-granite": {
+          "visible": false
+        },
+        "pick-line302-top-of-granite": {
+          "visible": false
+        },
+        "amber-il93": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": false
+        },
+        "granite-contours": {
+          "visible": false
+        },
+        "amber-xl105": {
+          "visible": false
+        },
+        "granite-model": {
+          "visible": false
+        },
+        "basin-fill-model": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": false
+        },
+        "mt-depth-contours": {
+          "visible": false
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "_spotlight_comment": "Page 4's rule (seismic.json, _spotlight_comment): a round pool over the subject's box, radius its half-diagonal to the next whole 100 m, falloff a third of that to the next whole 100 m. The page's, over GDR 1585's box.",
+      "spotlight": {
+        "layer": "vp-depth",
+        "radiusM": 2400,
+        "falloffM": 800
+      },
+      "_camera_comment": "The record's one rule (the page's _camera_comment): the deck's bearing, fitted at a factor of 1 at 1,280 by 720, the steepest whole degree whose lap stays under the served ground; here the page's camera. SINCE MILESTONE 6 TURN 260 ALT6 (ledger 485 ALS7): the page's camera until this turn; the overview now looks from above, and this view keeps its own, under the ground, by the vertical slices' rule.",
+      "camera": {
+        "position": [
+          -2421,
+          -6683,
+          -275
+        ],
+        "target": [
+          504,
+          378,
+          -1485
+        ]
+      },
+      "_positionSweep_comment": "Positions are indices into the slice's own control, zero-based. A held slice states [p, p], as page 4's steps do, since a slice no view sweeps is given back. Reduced motion, ?still=1 and Browse: the end at once.",
+      "positionSweep": {
+        "seconds": 1.5,
+        "layers": {
+          "vs-north-south": [
+            22,
+            22
+          ]
+        }
+      }
+    },
+    {
+      "_comment": "MILESTONE 6 TURN 258 ALN3 (ledger 483 ALM3, ALM4): its title and text ALM3's 6.6, verbatim; each claim checked against its layers' descriptors and records on disk (the record's table).",
+      "id": "6.6",
+      "title": "A model calibrated on the 2024 earthquakes",
+      "text": "The fibre-optic team's model, used to locate the April 2024 earthquakes, varies inside the granite too. It reaches granite speed about 25 m below the top of the granite that 58-32 found, and about 80 m above the top 16A(78)-32 found.",
+      "_source_comment": "GDR 1744's descriptor's source, in page 4's form (no DOI on its GDR page: its title linked to the submission's address).",
+      "source": [
+        {
+          "text": "GDR 1744, Inverted 3D velocity model used for locations; Vera Rodriguez et al., 2025.",
+          "links": [
+            {
+              "text": "Inverted 3D velocity model used for locations",
+              "url": "https://gdr.openei.org/submissions/1744"
+            }
+          ]
+        }
+      ],
+      "_layers_comment": "Every layer named, shown or hidden, as the page names them; the terrain at 0.40 (C8). GDR 1744's Vp north-south slice at position 40, 335442mE, nearest 58-32 (8.9 m), the column its card's fast unit is read from; 58-32 and 16A(78)-32 shown. ITS OWN POOL: GDR 1744's box reaches 2,754 m from the page's pool's centre, beyond its 2,400 m radius, so it takes a pool by page 4's rule on its own box (half-diagonal 1,698.9 m: radius 1,700 m, falloff 600 m), as page 4's 2D-line steps take theirs.",
+      "layers": {
+        "psdm-velocity-inline": {
+          "visible": false
+        },
+        "psdm-velocity-crossline": {
+          "visible": false
+        },
+        "psdm-velocity-depth": {
+          "visible": false
+        },
+        "ground": {
+          "visible": true
+        },
+        "ground-ring": {
+          "visible": true
+        },
+        "mt": {
+          "visible": false
+        },
+        "mt-stations": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": true
+        },
+        "16A(78)-32": {
+          "visible": true
+        },
+        "16B(78)-32": {
+          "visible": false
+        },
+        "56-32": {
+          "visible": false
+        },
+        "78-32": {
+          "visible": false
+        },
+        "78B-32": {
+          "visible": false
+        },
+        "il-93-psdm": {
+          "visible": false
+        },
+        "xl-105-psdm": {
+          "visible": false
+        },
+        "volume-inline": {
+          "visible": false
+        },
+        "volume-crossline": {
+          "visible": false
+        },
+        "volume-depth": {
+          "visible": false
+        },
+        "utm-grid": {
+          "visible": false
+        },
+        "vp-north-south": {
+          "visible": false
+        },
+        "vp-east-west": {
+          "visible": false
+        },
+        "vp-depth": {
+          "visible": false
+        },
+        "vs-north-south": {
+          "visible": false
+        },
+        "vs-east-west": {
+          "visible": false
+        },
+        "vs-depth": {
+          "visible": false
+        },
+        "top-granitoid": {
+          "visible": false
+        },
+        "negro-mag-fault": {
+          "visible": false
+        },
+        "opal-mound-fault": {
+          "visible": false
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "isotherm-225c": {
+          "visible": false
+        },
+        "gravity-stations": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-matched-filter": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-string": {
+          "visible": false
+        },
+        "microseismic-2024-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16b": {
+          "visible": false
+        },
+        "fractures-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16a-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-16b-not-in-a-stage": {
+          "visible": false
+        },
+        "insar-los-20240120-20240428": {
+          "visible": false
+        },
+        "Acord 1-26": {
+          "visible": false
+        },
+        "16B(78)-32 gamma ray": {
+          "visible": false
+        },
+        "density-north-south": {
+          "visible": false
+        },
+        "density-east-west": {
+          "visible": false
+        },
+        "density-depth": {
+          "visible": false
+        },
+        "gwynn-temperature-wells": {
+          "visible": false
+        },
+        "16B(78)-32 mud temperature": {
+          "visible": false
+        },
+        "granitoid-contact-gdr1205": {
+          "visible": false
+        },
+        "ic-temperature-along-25": {
+          "visible": false
+        },
+        "ic-temperature-along-115": {
+          "visible": false
+        },
+        "ic-temperature-depth": {
+          "visible": false
+        },
+        "microseismic-2022-16a-surface-network": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-surface-network": {
+          "visible": false
+        },
+        "microseismic-2022-16a-ges": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-das": {
+          "visible": false
+        },
+        "vpvs-north-south": {
+          "visible": false
+        },
+        "vpvs-east-west": {
+          "visible": false
+        },
+        "vpvs-depth": {
+          "visible": false
+        },
+        "microseismic-2024-16a-das": {
+          "visible": false
+        },
+        "microseismic-2024-16a-imaging": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-circulation-ges": {
+          "visible": false
+        },
+        "vp-gdr1744-north-south": {
+          "visible": true
+        },
+        "vp-gdr1744-east-west": {
+          "visible": false
+        },
+        "vp-gdr1744-depth": {
+          "visible": false
+        },
+        "vs-gdr1744-north-south": {
+          "visible": false
+        },
+        "vs-gdr1744-east-west": {
+          "visible": false
+        },
+        "vs-gdr1744-depth": {
+          "visible": false
+        },
+        "fractures-58-32": {
+          "visible": false
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": false
+        },
+        "line-301-psdm": {
+          "visible": false
+        },
+        "line-302-psdm": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": false
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": false
+        },
+        "roosevelt-hot-springs": {
+          "visible": false
+        },
+        "range-front": {
+          "visible": false
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "rhyolite-flows-domes": {
+          "visible": false
+        },
+        "seismic-source-lines": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "2d-seismic-lines": {
+          "visible": false
+        },
+        "edge-effect-free-area": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "pick-il93-top-of-granite": {
+          "visible": false
+        },
+        "pick-xl105-top-of-granite": {
+          "visible": false
+        },
+        "pick-depth-top-of-granite": {
+          "visible": false
+        },
+        "pick-line301-top-of-granite": {
+          "visible": false
+        },
+        "pick-line302-top-of-granite": {
+          "visible": false
+        },
+        "amber-il93": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": false
+        },
+        "granite-contours": {
+          "visible": false
+        },
+        "amber-xl105": {
+          "visible": false
+        },
+        "granite-model": {
+          "visible": false
+        },
+        "basin-fill-model": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": false
+        },
+        "mt-depth-contours": {
+          "visible": false
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "_spotlight_comment": "Page 4's rule (seismic.json, _spotlight_comment): a round pool over the subject's box, radius its half-diagonal to the next whole 100 m, falloff a third of that to the next whole 100 m. GDR 1744's own (above).",
+      "spotlight": {
+        "layer": "vp-gdr1744-north-south",
+        "radiusM": 1700,
+        "falloffM": 600
+      },
+      "_camera_comment": "The record's one rule (the page's _camera_comment): the deck's bearing, fitted at a factor of 1 at 1,280 by 720, the steepest whole degree whose lap stays under the served ground; here GDR 1744's box middle, [-609, 233, -1735], at 14 degrees down, its lap at least 134 m under the served ground.",
+      "camera": {
+        "position": [
+          -2801,
+          -5059,
+          -307
+        ],
+        "target": [
+          -609,
+          233,
+          -1735
+        ]
+      },
+      "_positionSweep_comment": "Positions are indices into the slice's own control, zero-based. A held slice states [p, p], as page 4's steps do, since a slice no view sweeps is given back. Reduced motion, ?still=1 and Browse: the end at once.",
+      "positionSweep": {
+        "seconds": 1.5,
+        "layers": {
+          "vp-gdr1744-north-south": [
+            40,
+            40
+          ]
+        }
+      }
+    },
+    {
+      "_comment": "MILESTONE 6 TURN 260 ALT3 (ledger 485 ALS3; chat's words, on 258's ALO3; JAMES 2026-11-28 19:27 \"Go with your leans for all of the questions\"): its title and text verbatim from docs/m6_turn260_velocity_fixes_brief.md, placed before the Vp/Vs step, which becomes 6.8 (a number only). Each claim checked on the migration model's descriptor: its processors' model (\"processed 2018 to 2019 by Land Seismic Noise Specialists through anisotropic prestack depth migration\": a depth migration places each reflection at its depth), and the card's own sentence \"It is a model built for imaging, not a measurement of the rock.\" 258's \"smooth by design\", which had no source, is not in it.",
+      "id": "6.7",
+      "title": "The velocity used for imaging",
+      "text": "The reflection survey's processors built their own velocity model to place each echo at its true depth. It is a model built for imaging, not a measurement of the rock.",
+      "_source_comment": "The migration model's card's own source strings (its GDR's title, and Miller, 2019, p. 14) in page 4's form: the GDR and its title (DOI); the author, the year and the report's title. Page 4 cites the same GDR in its own words (\"reprocessed FORGE 3D seismic survey\"); ALS3 names the card, so the card's words are used (the record).",
+      "source": [
+        {
+          "text": "GDR 1141, 2018-19 Reflection Processing (Utah FORGE) (DOI 10.15121/1542059); Miller, 2019, 2018-2019 reprocessing of the 2D and 3D multichannel seismic surveys at the FORGE Utah EGS Laboratory, p. 14.",
+          "links": [
+            {
+              "text": "2018-19 Reflection Processing (Utah FORGE)",
+              "url": "https://doi.org/10.15121/1542059"
+            },
+            {
+              "text": "2018-2019 reprocessing of the 2D and 3D multichannel seismic surveys at the FORGE Utah EGS Laboratory",
+              "url": "https://doi.org/10.15121/1542059"
+            }
+          ]
+        }
+      ],
+      "_layers_comment": "Every layer named, shown or hidden, as the page names them; the terrain at 0.40 (C8). The migration model's inline slice at position 92, Inline 93, the inline page 4 shows through 58-32 (its 4.6); 58-32 shown. ITS OWN POOL: the model's box reaches 2,745 to 4,190 m from GDR 1585's box centre, outside the page's 2,400 m pool.",
+      "layers": {
+        "psdm-velocity-inline": {
+          "visible": true
+        },
+        "psdm-velocity-crossline": {
+          "visible": false
+        },
+        "psdm-velocity-depth": {
+          "visible": false
+        },
+        "ground": {
+          "visible": true
+        },
+        "ground-ring": {
+          "visible": true
+        },
+        "mt": {
+          "visible": false
+        },
+        "mt-stations": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": true
+        },
+        "16A(78)-32": {
+          "visible": false
+        },
+        "16B(78)-32": {
+          "visible": false
+        },
+        "56-32": {
+          "visible": false
+        },
+        "78-32": {
+          "visible": false
+        },
+        "78B-32": {
+          "visible": false
+        },
+        "il-93-psdm": {
+          "visible": false
+        },
+        "xl-105-psdm": {
+          "visible": false
+        },
+        "volume-inline": {
+          "visible": false
+        },
+        "volume-crossline": {
+          "visible": false
+        },
+        "volume-depth": {
+          "visible": false
+        },
+        "utm-grid": {
+          "visible": false
+        },
+        "vp-north-south": {
+          "visible": false
+        },
+        "vp-east-west": {
+          "visible": false
+        },
+        "vp-depth": {
+          "visible": false
+        },
+        "vs-north-south": {
+          "visible": false
+        },
+        "vs-east-west": {
+          "visible": false
+        },
+        "vs-depth": {
+          "visible": false
+        },
+        "top-granitoid": {
+          "visible": false
+        },
+        "negro-mag-fault": {
+          "visible": false
+        },
+        "opal-mound-fault": {
+          "visible": false
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "isotherm-225c": {
+          "visible": false
+        },
+        "gravity-stations": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-matched-filter": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-string": {
+          "visible": false
+        },
+        "microseismic-2024-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16b": {
+          "visible": false
+        },
+        "fractures-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16a-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-16b-not-in-a-stage": {
+          "visible": false
+        },
+        "insar-los-20240120-20240428": {
+          "visible": false
+        },
+        "Acord 1-26": {
+          "visible": false
+        },
+        "16B(78)-32 gamma ray": {
+          "visible": false
+        },
+        "density-north-south": {
+          "visible": false
+        },
+        "density-east-west": {
+          "visible": false
+        },
+        "density-depth": {
+          "visible": false
+        },
+        "gwynn-temperature-wells": {
+          "visible": false
+        },
+        "16B(78)-32 mud temperature": {
+          "visible": false
+        },
+        "granitoid-contact-gdr1205": {
+          "visible": false
+        },
+        "ic-temperature-along-25": {
+          "visible": false
+        },
+        "ic-temperature-along-115": {
+          "visible": false
+        },
+        "ic-temperature-depth": {
+          "visible": false
+        },
+        "microseismic-2022-16a-surface-network": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-surface-network": {
+          "visible": false
+        },
+        "microseismic-2022-16a-ges": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-das": {
+          "visible": false
+        },
+        "vpvs-north-south": {
+          "visible": false
+        },
+        "vpvs-east-west": {
+          "visible": false
+        },
+        "vpvs-depth": {
+          "visible": false
+        },
+        "microseismic-2024-16a-das": {
+          "visible": false
+        },
+        "microseismic-2024-16a-imaging": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-circulation-ges": {
+          "visible": false
+        },
+        "vp-gdr1744-north-south": {
+          "visible": false
+        },
+        "vp-gdr1744-east-west": {
+          "visible": false
+        },
+        "vp-gdr1744-depth": {
+          "visible": false
+        },
+        "vs-gdr1744-north-south": {
+          "visible": false
+        },
+        "vs-gdr1744-east-west": {
+          "visible": false
+        },
+        "vs-gdr1744-depth": {
+          "visible": false
+        },
+        "fractures-58-32": {
+          "visible": false
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": false
+        },
+        "line-301-psdm": {
+          "visible": false
+        },
+        "line-302-psdm": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": false
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": false
+        },
+        "roosevelt-hot-springs": {
+          "visible": false
+        },
+        "range-front": {
+          "visible": false
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "rhyolite-flows-domes": {
+          "visible": false
+        },
+        "seismic-source-lines": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "2d-seismic-lines": {
+          "visible": false
+        },
+        "edge-effect-free-area": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "pick-il93-top-of-granite": {
+          "visible": false
+        },
+        "pick-xl105-top-of-granite": {
+          "visible": false
+        },
+        "pick-depth-top-of-granite": {
+          "visible": false
+        },
+        "pick-line301-top-of-granite": {
+          "visible": false
+        },
+        "pick-line302-top-of-granite": {
+          "visible": false
+        },
+        "amber-il93": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": false
+        },
+        "granite-contours": {
+          "visible": false
+        },
+        "amber-xl105": {
+          "visible": false
+        },
+        "granite-model": {
+          "visible": false
+        },
+        "basin-fill-model": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": false
+        },
+        "mt-depth-contours": {
+          "visible": false
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "_spotlight_comment": "Page 4's rule (seismic.json, _spotlight_comment): a round pool over the subject's box, radius its half-diagonal to the next whole 100 m, falloff a third of that to the next whole 100 m. The migration model's own (above): 3,500 m, 1,200 m, as page 4's pool over the same survey.",
+      "spotlight": {
+        "layer": "psdm-velocity-inline",
+        "radiusM": 3500,
+        "falloffM": 1200
+      },
+      "_camera_comment": "The record's one rule for a vertical slice (turn 258; ledger 485 ALS7 keeps it): the deck's bearing, fitted at a factor of 1 at 1,280 by 720, the steepest whole degree whose lap stays under the served ground; here the migration model's box middle, [36, -194, -2385], at 10 degrees down, 11,639 m out, its lap at least 168 m under the served ground (at 11 degrees it would reach 39 m above it). No ground hold, as the page.",
+      "camera": {
+        "position": [
+          -4350,
+          -10784,
+          -364
+        ],
+        "target": [
+          36,
+          -194,
+          -2385
+        ]
+      },
+      "_keepBearing_comment": "Milestone 6 turn 264 AMF2a (ledger 489 AME2 (a), the ruling the orbit rule asks for, ledger 464 AJH2; JAMES 2026-11-29 10:41 \"ok yes\", to chat's question: should 6.7 hold a fixed bearing instead of circling): arrived at on its own camera's bearing, 202.5 degrees, 10 degrees down, about 23.6 degrees off Inline 93's normal, so every Presentation trip, by Next, Back, the pager or Contents, lands on the authored view and not on the bearing the lap had carried (round the lap only about a third of the bearings are within 30 degrees of the normal, turn 262 AMA2). The trip in takes at least the glide's time for the turn. This step alone states it (tests/ownBearing.test.ts); every other view of the deck keeps the lap's bearing.",
+      "keepBearing": false,
+      "_autoRotate_comment": "Milestone 6 turn 264 AMF2b (ledger 489 AME2 (b); JAMES 2026-11-29 10:41 \"ok yes\", to chat's question: should 6.7 hold a fixed bearing instead of circling): HELD, NO LAP. \"autoRotate\" is three.js OrbitControls' and model-viewer's term for a camera that circles on its own; false here, so the camera arrives on this view's own bearing and stays there while 6.7 is shown: the lap brakes to rest on the trip in, a re-fit and the camera's return after a viewer's drag come back to this bearing, and leaving, the next view's lap rises from rest. Under reduced motion and ?still=1 the camera holds still at every view, as before. This step alone states it (tests/ownBearing.test.ts); every other view keeps circling (the orbit rule, ledger 464 AJH2).",
+      "autoRotate": false,
+      "_positionSweep_comment": "Positions are indices into the slice's own control, zero-based: 92 is Inline 93. A held slice states [p, p], as page 4's steps do. Reduced motion, ?still=1 and Browse: the end at once.",
+      "positionSweep": {
+        "seconds": 1.5,
+        "layers": {
+          "psdm-velocity-inline": [
+            92,
+            92
+          ]
+        }
+      }
+    },
+    {
+      "_comment": "MILESTONE 6 TURN 258 ALN3 (ledger 483 ALM3, ALM4): its title and text ALM3's 6.8, verbatim; each claim checked against its layers' descriptors and records on disk (the record's table). THE BRIEF'S 6.8, numbered 6.7, a number only: ALM3's 6.7, \"The velocity used for imaging\", STOPPED (\"smooth by design\" has no source on disk), and the parser refuses a gap. 6.8 SINCE MILESTONE 6 TURN 260 ALT3 (ledger 485 ALS3): the imaging step is 6.7 before it; a number only, no word changed.",
+      "id": "6.8",
+      "title": "Inside the stimulated reservoir",
+      "text": "Earthquakes from the April 2024 stimulations were used to image the ratio of P to S speed in the granite around 16A and 16B, where enough of them crossed. Unfractured granite gives about 1.73; the fracture network averages 1.86, which the report reads as a possible sign of fluid in the fractures.",
+      "_source_comment": "GDR 1723's descriptor's source, in page 4's form: the dataset and the report, each linked to the submission's DOI.",
+      "source": [
+        {
+          "text": "GDR 1723, 3D Vp, Vs and Vp-over-Vs model of the 2024 stimulated reservoir (DOI 10.15121/2541598); Gritto, Milestone Report on Processing of Seismic Borehole Data and 3D Imaging of the Vp-over-Vs Ratio in the Stimulated Reservoir.",
+          "links": [
+            {
+              "text": "3D Vp, Vs and Vp-over-Vs model of the 2024 stimulated reservoir",
+              "url": "https://doi.org/10.15121/2541598"
+            },
+            {
+              "text": "Milestone Report on Processing of Seismic Borehole Data and 3D Imaging of the Vp-over-Vs Ratio in the Stimulated Reservoir",
+              "url": "https://doi.org/10.15121/2541598"
+            }
+          ]
+        }
+      ],
+      "_layers_comment": "Every layer named, shown or hidden, as the page names them; the terrain at 0.40 (C8). GDR 1723's Vp/Vs depth slice at position 7, 725 m below sea level (2.375 km below 16A(78)-32's wellhead), the level nearest the April 2024 16A events' median elevation, -706 m (GDR 1674's layer, 2,454 events); 16A(78)-32 and 16B(78)-32 shown. Page 5 shows no event layer, so none is shown here (ALM5).",
+      "layers": {
+        "psdm-velocity-inline": {
+          "visible": false
+        },
+        "psdm-velocity-crossline": {
+          "visible": false
+        },
+        "psdm-velocity-depth": {
+          "visible": false
+        },
+        "ground": {
+          "visible": true
+        },
+        "ground-ring": {
+          "visible": true
+        },
+        "mt": {
+          "visible": false
+        },
+        "mt-stations": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": false
+        },
+        "16A(78)-32": {
+          "visible": true
+        },
+        "16B(78)-32": {
+          "visible": true
+        },
+        "56-32": {
+          "visible": false
+        },
+        "78-32": {
+          "visible": false
+        },
+        "78B-32": {
+          "visible": false
+        },
+        "il-93-psdm": {
+          "visible": false
+        },
+        "xl-105-psdm": {
+          "visible": false
+        },
+        "volume-inline": {
+          "visible": false
+        },
+        "volume-crossline": {
+          "visible": false
+        },
+        "volume-depth": {
+          "visible": false
+        },
+        "utm-grid": {
+          "visible": false
+        },
+        "vp-north-south": {
+          "visible": false
+        },
+        "vp-east-west": {
+          "visible": false
+        },
+        "vp-depth": {
+          "visible": false
+        },
+        "vs-north-south": {
+          "visible": false
+        },
+        "vs-east-west": {
+          "visible": false
+        },
+        "vs-depth": {
+          "visible": false
+        },
+        "top-granitoid": {
+          "visible": false
+        },
+        "negro-mag-fault": {
+          "visible": false
+        },
+        "opal-mound-fault": {
+          "visible": false
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "isotherm-225c": {
+          "visible": false
+        },
+        "gravity-stations": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-matched-filter": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-string": {
+          "visible": false
+        },
+        "microseismic-2024-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16b": {
+          "visible": false
+        },
+        "fractures-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16a-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-16b-not-in-a-stage": {
+          "visible": false
+        },
+        "insar-los-20240120-20240428": {
+          "visible": false
+        },
+        "Acord 1-26": {
+          "visible": false
+        },
+        "16B(78)-32 gamma ray": {
+          "visible": false
+        },
+        "density-north-south": {
+          "visible": false
+        },
+        "density-east-west": {
+          "visible": false
+        },
+        "density-depth": {
+          "visible": false
+        },
+        "gwynn-temperature-wells": {
+          "visible": false
+        },
+        "16B(78)-32 mud temperature": {
+          "visible": false
+        },
+        "granitoid-contact-gdr1205": {
+          "visible": false
+        },
+        "ic-temperature-along-25": {
+          "visible": false
+        },
+        "ic-temperature-along-115": {
+          "visible": false
+        },
+        "ic-temperature-depth": {
+          "visible": false
+        },
+        "microseismic-2022-16a-surface-network": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-surface-network": {
+          "visible": false
+        },
+        "microseismic-2022-16a-ges": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-das": {
+          "visible": false
+        },
+        "vpvs-north-south": {
+          "visible": false
+        },
+        "vpvs-east-west": {
+          "visible": false
+        },
+        "vpvs-depth": {
+          "visible": true
+        },
+        "microseismic-2024-16a-das": {
+          "visible": false
+        },
+        "microseismic-2024-16a-imaging": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-circulation-ges": {
+          "visible": false
+        },
+        "vp-gdr1744-north-south": {
+          "visible": false
+        },
+        "vp-gdr1744-east-west": {
+          "visible": false
+        },
+        "vp-gdr1744-depth": {
+          "visible": false
+        },
+        "vs-gdr1744-north-south": {
+          "visible": false
+        },
+        "vs-gdr1744-east-west": {
+          "visible": false
+        },
+        "vs-gdr1744-depth": {
+          "visible": false
+        },
+        "fractures-58-32": {
+          "visible": false
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": false
+        },
+        "line-301-psdm": {
+          "visible": false
+        },
+        "line-302-psdm": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": false
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": false
+        },
+        "roosevelt-hot-springs": {
+          "visible": false
+        },
+        "range-front": {
+          "visible": false
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "rhyolite-flows-domes": {
+          "visible": false
+        },
+        "seismic-source-lines": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "2d-seismic-lines": {
+          "visible": false
+        },
+        "edge-effect-free-area": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "pick-il93-top-of-granite": {
+          "visible": false
+        },
+        "pick-xl105-top-of-granite": {
+          "visible": false
+        },
+        "pick-depth-top-of-granite": {
+          "visible": false
+        },
+        "pick-line301-top-of-granite": {
+          "visible": false
+        },
+        "pick-line302-top-of-granite": {
+          "visible": false
+        },
+        "amber-il93": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": false
+        },
+        "granite-contours": {
+          "visible": false
+        },
+        "amber-xl105": {
+          "visible": false
+        },
+        "granite-model": {
+          "visible": false
+        },
+        "basin-fill-model": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": false
+        },
+        "mt-depth-contours": {
+          "visible": false
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        }
+      },
+      "_spotlight_comment": "Page 4's rule (seismic.json, _spotlight_comment): a round pool over the subject's box, radius its half-diagonal to the next whole 100 m, falloff a third of that to the next whole 100 m. The page's, over GDR 1585's box.",
+      "spotlight": {
+        "layer": "vp-depth",
+        "radiusM": 2400,
+        "falloffM": 800
+      },
+      "_camera_comment": "The record's one rule (the page's _camera_comment): the deck's bearing, fitted at a factor of 1 at 1,280 by 720, the steepest whole degree whose lap stays under the served ground; here the box of GDR 1723's model and the two wells, middle [-31, 177, -1556], at 15 degrees down, its lap at least 92 m under the served ground. SINCE MILESTONE 6 TURN 260 ALT6 (ledger 485 ALS7; 258's ALO5 and ALO8; chat's pass on 1a15d11: the overview's 700 m slice seen almost edge-on from under the ground, mostly grey): A LEVEL SLICE SEEN FROM ABOVE, as page 4's 4.6: the deck's bearing (202.5 degrees), the fitted box's middle, 30 degrees down from above the ground, at the least whole-metre distance that fits at a factor of 1 at 1,280 by 720 (5,399 m out; its lap at least 764 m over the served ground); one metre nearer does not fit. Under the orbit rule (ledger 464 AJH2) the bearing is the lap's in Presentation. Until this turn [-1897, -4329, -249], under the ground, by the vertical slices' rule, which those views keep.",
+      "camera": {
+        "position": [
+          -1820,
+          -4143,
+          1143
+        ],
+        "target": [
+          -31,
+          177,
+          -1556
+        ]
+      },
+      "_groundCollision_comment": "SINCE MILESTONE 6 TURN 260 ALT6 (ledger 485 ALS7; 258's ALO5 and ALO8; chat's pass on 1a15d11: the overview's 700 m slice seen almost edge-on from under the ground, mostly grey): false, so in Presentation the camera is held over the ground at this step (src/ui/App.tsx, groundHold), and in Browse it is free, as page 3's steps are; the page's other views keep its \"never\". The hold acts on the viewer's own moves and never lifts a camera already lower (keptAboveGround), so a trip from a view under the ground is not lifted.",
+      "groundCollision": false,
+      "_positionSweep_comment": "Positions are indices into the slice's own control, zero-based. A held slice states [p, p], as page 4's steps do, since a slice no view sweeps is given back. Reduced motion, ?still=1 and Browse: the end at once.",
+      "positionSweep": {
+        "seconds": 1.5,
+        "layers": {
+          "vpvs-depth": [
+            7,
+            7
+          ]
+        }
+      }
+    }
+  ],
+  "_verticalExaggeration_comment": "One, on every page of this deck.",
+  "verticalExaggeration": 1,
+  "_groundCollision_comment": "As page 4 (seismic.json, its _groundCollision_comment): \"never\", no ground hold on this page in either mode, its overview and every step, so the viewer may move under the ground, where the models are. SINCE MILESTONE 6 TURN 260 ALT6 (ledger 485 ALS7; 258's ALO5 and ALO8; chat's pass on 1a15d11: the overview's 700 m slice seen almost edge-on from under the ground, mostly grey): 6.4, 6.4.1 and 6.8 state false (held over the ground in Presentation, free in Browse); every other view takes this \"never\", the page's own view included.",
+  "groundCollision": "never",
+  "_layers_comment": "Every one of the scene's layers named, shown or hidden, so the page states its whole composition, as every deck page does (tests/deck.test.ts). The terrain shown, every other layer hidden.",
+  "_overview_comment": "THE OVERVIEW (ALM5): GDR 1585's Vp depth slice held at position 23, 700 m above sea level, the level nearest 1 km below the ground at 58-32, by the page's own positionSweep (milestone 6 turn 258 ALN4, src/core/page.ts), and 58-32.",
+  "layers": {
+    "psdm-velocity-inline": {
+      "visible": false
+    },
+    "psdm-velocity-crossline": {
+      "visible": false
+    },
+    "psdm-velocity-depth": {
+      "visible": false
+    },
+    "ground": {
+      "visible": true
+    },
+    "ground-ring": {
+      "visible": true
+    },
+    "mt": {
+      "visible": false
+    },
+    "mt-stations": {
+      "visible": false
+    },
+    "58-32": {
+      "visible": true
+    },
+    "16A(78)-32": {
+      "visible": false
+    },
+    "16B(78)-32": {
+      "visible": false
+    },
+    "56-32": {
+      "visible": false
+    },
+    "78-32": {
+      "visible": false
+    },
+    "78B-32": {
+      "visible": false
+    },
+    "il-93-psdm": {
+      "visible": false
+    },
+    "xl-105-psdm": {
+      "visible": false
+    },
+    "volume-inline": {
+      "visible": false
+    },
+    "volume-crossline": {
+      "visible": false
+    },
+    "volume-depth": {
+      "visible": false
+    },
+    "utm-grid": {
+      "visible": false
+    },
+    "vp-north-south": {
+      "visible": false
+    },
+    "vp-east-west": {
+      "visible": false
+    },
+    "vp-depth": {
+      "visible": true
+    },
+    "vs-north-south": {
+      "visible": false
+    },
+    "vs-east-west": {
+      "visible": false
+    },
+    "vs-depth": {
+      "visible": false
+    },
+    "top-granitoid": {
+      "visible": false
+    },
+    "negro-mag-fault": {
+      "visible": false
+    },
+    "opal-mound-fault": {
+      "visible": false
+    },
+    "isotherm-175c": {
+      "visible": false
+    },
+    "isotherm-225c": {
+      "visible": false
+    },
+    "gravity-stations": {
+      "visible": false
+    },
+    "microseismic-2019-58-32-matched-filter": {
+      "visible": false
+    },
+    "microseismic-2019-58-32-string": {
+      "visible": false
+    },
+    "microseismic-2024-16a": {
+      "visible": false
+    },
+    "microseismic-2024-16b": {
+      "visible": false
+    },
+    "fractures-16a": {
+      "visible": false
+    },
+    "microseismic-2024-16a-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-16b-not-in-a-stage": {
+      "visible": false
+    },
+    "insar-los-20240120-20240428": {
+      "visible": false
+    },
+    "Acord 1-26": {
+      "visible": false
+    },
+    "16B(78)-32 gamma ray": {
+      "visible": false
+    },
+    "density-north-south": {
+      "visible": false
+    },
+    "density-east-west": {
+      "visible": false
+    },
+    "density-depth": {
+      "visible": false
+    },
+    "gwynn-temperature-wells": {
+      "visible": false
+    },
+    "16B(78)-32 mud temperature": {
+      "visible": false
+    },
+    "granitoid-contact-gdr1205": {
+      "visible": false
+    },
+    "ic-temperature-along-25": {
+      "visible": false
+    },
+    "ic-temperature-along-115": {
+      "visible": false
+    },
+    "ic-temperature-depth": {
+      "visible": false
+    },
+    "microseismic-2022-16a-surface-network": {
+      "visible": false
+    },
+    "microseismic-2023-16a-16b-surface-network": {
+      "visible": false
+    },
+    "microseismic-2022-16a-ges": {
+      "visible": false
+    },
+    "microseismic-2023-16a-16b-das": {
+      "visible": false
+    },
+    "vpvs-north-south": {
+      "visible": false
+    },
+    "vpvs-east-west": {
+      "visible": false
+    },
+    "vpvs-depth": {
+      "visible": false
+    },
+    "microseismic-2024-16a-das": {
+      "visible": false
+    },
+    "microseismic-2024-16a-imaging": {
+      "visible": false
+    },
+    "microseismic-2024-16a-picking": {
+      "visible": false
+    },
+    "microseismic-2024-16a-picking-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-surface-network": {
+      "visible": false
+    },
+    "microseismic-2024-surface-network-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-circulation-ges": {
+      "visible": false
+    },
+    "vp-gdr1744-north-south": {
+      "visible": false
+    },
+    "vp-gdr1744-east-west": {
+      "visible": false
+    },
+    "vp-gdr1744-depth": {
+      "visible": false
+    },
+    "vs-gdr1744-north-south": {
+      "visible": false
+    },
+    "vs-gdr1744-east-west": {
+      "visible": false
+    },
+    "vs-gdr1744-depth": {
+      "visible": false
+    },
+    "fractures-58-32": {
+      "visible": false
+    },
+    "site-marker": {
+      "visible": false
+    },
+    "points-of-interest": {
+      "visible": false
+    },
+    "line-301-psdm": {
+      "visible": false
+    },
+    "line-302-psdm": {
+      "visible": false
+    },
+    "renewable-energy-corridor": {
+      "visible": false
+    },
+    "alluvial-plain": {
+      "visible": false
+    },
+    "blundell-plant-illustrative": {
+      "visible": false
+    },
+    "roosevelt-hot-springs": {
+      "visible": false
+    },
+    "range-front": {
+      "visible": false
+    },
+    "granite-outcrop": {
+      "visible": false
+    },
+    "rhyolite-flows-domes": {
+      "visible": false
+    },
+    "seismic-source-lines": {
+      "visible": false
+    },
+    "seismic-3d-extent": {
+      "visible": false
+    },
+    "2d-seismic-lines": {
+      "visible": false
+    },
+    "edge-effect-free-area": {
+      "visible": false
+    },
+    "wellheads": {
+      "visible": false
+    },
+    "pick-il93-top-of-granite": {
+      "visible": false
+    },
+    "pick-xl105-top-of-granite": {
+      "visible": false
+    },
+    "pick-depth-top-of-granite": {
+      "visible": false
+    },
+    "pick-line301-top-of-granite": {
+      "visible": false
+    },
+    "pick-line302-top-of-granite": {
+      "visible": false
+    },
+    "amber-il93": {
+      "visible": false
+    },
+    "ground-contours": {
+      "visible": false
+    },
+    "granite-contours": {
+      "visible": false
+    },
+    "amber-xl105": {
+      "visible": false
+    },
+    "granite-model": {
+      "visible": false
+    },
+    "basin-fill-model": {
+      "visible": false
+    },
+    "mt-depth-slice": {
+      "visible": false
+    },
+    "mt-depth-contours": {
+      "visible": false
+    }
+  },
+  "_positionSweep_comment": "The page's own view holds the depth slice at position 23 (a page may state its sweep since ALN4).",
+  "positionSweep": {
+    "seconds": 1.5,
+    "layers": {
+      "vp-depth": [
+        23,
+        23
+      ]
+    }
+  },
+  "_spotlight_comment": "MILESTONE 6 TURN 258 ALN4 (ledger 483 ALM5, \"its pool as page 4's\"): one round pool over GDR 1585's drawn footprint, centred on the middle of vp-depth's box, read from what loaded; page 4's rule: the box's half-diagonal, 2,315.9 m, to the next whole 100 m, 2,400 m; the falloff a third of that, 800 m. On every view but 6.6 (its own). In Presentation only, as every pool is. JAMES'S TO TUNE BY EYE.",
+  "spotlight": {
+    "layer": "vp-depth",
+    "radiusM": 2400,
+    "falloffM": 800
+  },
+  "_weights_comment": "The terrain at 0.40 opacity (C8), as page 4's steps draw it: this page's data lies below the ground and shows through it.",
+  "weights": {
+    "ground": {
+      "brightness": 1,
+      "opacity": 0.4
+    },
+    "ground-ring": {
+      "brightness": 1,
+      "opacity": 0.4
+    }
+  },
+  "_camera_comment": "MILESTONE 6 TURN 258 ALN2 (ledger 483 ALM5; chat's leans, the record's one rule): from the deck's bearing (azimuth 202.5 degrees from the target, as page 4's and page 5's), aimed at the middle of GDR 1585's box, [504, 378, -1485] in whole metres, fitted at a factor of 1 at 1,280 by 720 between the panels (4.1's frame, tests/page4Steps.test.ts), and looking down at the steepest whole degree, 9, whose lap stays under the served ground on every bearing (at least 93 m under it): beneath the ground, where the models are. A Next among the views on GDR 1585 is a trip of no length (the orbit rule). SINCE MILESTONE 6 TURN 260 ALT6 (ledger 485 ALS7; 258's ALO5 and ALO8; chat's pass on 1a15d11: the overview's 700 m slice seen almost edge-on from under the ground, mostly grey): A LEVEL SLICE SEEN FROM ABOVE, as page 4's 4.6: the deck's bearing (202.5 degrees), the fitted box's middle, 30 degrees down from above the ground, at the least whole-metre distance that fits at a factor of 1 at 1,280 by 720 (8,208 m out; its lap at least 1,808 m over the served ground. The page keeps \"never\": its own view is not a step, so it is not held (ALS7's \"for those steps\")); one metre nearer does not fit. Under the orbit rule (ledger 464 AJH2) the bearing is the lap's in Presentation. Until this turn [-2421, -6683, -275], under the ground, by the vertical slices' rule, which those views keep. SINCE MILESTONE 6 TURN 260 ALT6: \"a trip of no length\" holds among the views of one rule: the vertical slices' views share the camera above, under the ground; the overview, 6.4 and 6.4.1 share the one from above; between the two a Next is a trip.",
+  "camera": {
+    "position": [
+      -2216,
+      -6189,
+      2619
+    ],
+    "target": [
+      504,
+      378,
+      -1485
+    ]
+  }
+}

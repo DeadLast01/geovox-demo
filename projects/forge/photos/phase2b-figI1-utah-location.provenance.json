@@ -1,0 +1,60 @@
+{
+  "_comment": "THE PROVENANCE OF A STEP'S FIGURE (milestone 6 turn 227 AID13, ledger 454 AIC11; turn 226's AHZ13, docs/m6_turn226_addon_utah_map.md), in the pattern of miller2019-fig1-survey-layout.provenance.json: the block at the top level, not under a \"provenance\" key. Named in projects/forge/pages/utah-forge.json, on step 1.1, so the page refuses to load the figure without it; the runtime never fetches it. THE IMAGE is the PDF's own, extracted by that turn with pdfimages -all from the page below, the same bytes as the hash the add-on gives. THE ONE CHANGE, ruled by James (2026-11-24 13:05): the PDF's own soft mask, which the report draws the figure through, is applied as the alpha channel, so the black outside the state's outline is transparent on the panel (bake/apply_soft_mask.py: red, green and blue unchanged sample for sample, the mask as alpha, a lossless PNG). Nothing is cropped, recoloured or relabelled; the labels (Salt Lake City, FORGE Site, Milford) are in the image itself. The thumbnail is that PNG at 320 px wide. THE MASK IS HELD BY ITS DECODED SAMPLES, not by its PNG file (AIC11): pdfimages encodes the mask's raw grey samples as a PNG, whose bytes depend on the encoder's version; the samples do not. The PDF is kept, gitignored, at bake/raw/seismic/references/Utah_FORGE_Phase2B_Topical_Report.pdf (chat's copy for this figure, bake/raw/_scratch/photos_226/, is the same bytes); neither it nor the extraction is committed or served. Held by bake/test_report_figure_mask.py.",
+  "id": "phase2b-figI1-utah-location",
+  "figure": "Figure I.1",
+  "caption": "Figure I.1. Location of the FORGE site.",
+  "paper": "Utah FORGE Phase 2B Final Topical Report",
+  "year": 2018,
+  "citation": "Utah FORGE Phase 2B Final Topical Report, DOE project DE-EE0007080, 15 March 2018, section I.",
+  "_citation_comment": "As step 1.1's source entry holds it, word for word; the PDF's title page reads \"Phase 2B Final Topical Report DOE Project DE-EE0007080 ... Date: March 15, 2018\". The figure is on the report's printed page 3, in section I.",
+  "submission": "GDR 1038, to which the report is attached",
+  "doi": "10.15121/1530547",
+  "source_page": "https://doi.org/10.15121/1530547",
+  "_licence_comment": "NO LICENCE IS RECORDED for the Phase 2B report in this repo (projects/forge/project.json cites it by title, project number and date alone), and none is invented here. Its use rests on the line below.",
+  "pdf": {
+    "file": "Utah_FORGE_Phase2B_Topical_Report.pdf",
+    "sha256": "703696a3a542ac0b6ffc15d47deaa2b9d43bb94ebe66a3df849742584f4251fb",
+    "bytes": 10122627,
+    "page": 5,
+    "image_index": 1,
+    "mask_index": 2,
+    "_image_index_comment": "The page's second image and its soft mask, as pdfimages -all -f 5 -l 5 writes them (p5-001.jpg and p5-002.png); pdfimages -list numbers the pair 1 and 2 on the page, object 6."
+  },
+  "use": "JAMES 2026-11-13: photos in any Utah FORGE report may be used, with credit; JAMES 2026-11-24 12:43: \"can we include utah state map in the figures with utah forge highlighted on it.\"; 13:03 \"ok yes\" (step 1.1); 13:05 \"looks good to me\" (the report's own Figure I.1, with the PDF's own transparency mask applied)",
+  "changes": "the PDF's own soft mask applied as the alpha channel; the thumbnail is resized. Nothing else",
+  "original": {
+    "width": 730,
+    "height": 917,
+    "bytes": 162523,
+    "sha256": "a8a0ea354eedca0690a9a679d537ca65173dbd4a4fe5b08cdc507ca045b898d1",
+    "encoding": "the PDF's own embedded JPEG (DCT) stream, as pdfimages -all (poppler 26.04.0) writes it, byte for byte",
+    "colour": "RGB, untagged (the PDF's DeviceRGB)"
+  },
+  "mask": {
+    "width": 730,
+    "height": 917,
+    "samples": "8-bit grey, one a pixel, in row order",
+    "samples_sha256": "29cfa69d83285e00c807f70cf51c7269f887ef8a10e35d417cdbf6a78414b181",
+    "at_0": 76972,
+    "at_255": 588748,
+    "_file_comment": "As pdfimages 26.04.0 wrote it here the PNG is 8,964 B, sha256 190e6de6...3a9fb3; another version of the encoder gives other bytes for the same samples (turn 226's AIA15)."
+  },
+  "derived": [
+    {
+      "file": "phase2b-figI1-utah-location-730.png",
+      "width": 730,
+      "height": 917,
+      "bytes": 1064599,
+      "sha256": "cc2f60aa6025d7d3e3cbdec626b6a9e119a6d9999c7e86669519c636b02788df",
+      "how": "bake/apply_soft_mask.py: the original's red, green and blue as rasterio 1.5.0's GDAL decodes them, unchanged, with the mask's samples as alpha; an 8-bit RGBA PNG"
+    },
+    {
+      "file": "phase2b-figI1-utah-location-320.png",
+      "width": 320,
+      "height": 402,
+      "bytes": 163643,
+      "sha256": "920c1b75bc7656c26f83405a5a23974b85b6cb54bc157f0277c29de894032db8",
+      "how": "sips --resampleWidth 320 (macOS sips-316) of the 730 px PNG, alpha kept"
+    }
+  ]
+}

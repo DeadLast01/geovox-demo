@@ -1,0 +1,162 @@
+{
+  "_comment": "Baked by bake/bake_fractures.py from projects/forge/fractures.json and the file it pins. Do not edit.",
+  "type": "glyphs",
+  "id": "fractures-16a",
+  "name": "Image-log fractures in 16A(78)-32 (GDR 1595)",
+  "crs_note": "Positions on the scene's own 16A path, in EPSG:26912 (NAD83 UTM Zone 12N) shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -836.3891833810376,
+      64.43906979020389,
+      -2649.2084069142775
+    ],
+    "max": [
+      382.76811905711895,
+      434.65000678618475,
+      -1681.7654009594683
+    ]
+  },
+  "shape": "disc",
+  "records": {
+    "asset": "fractures-16a.f32",
+    "count": 985,
+    "field_order": [
+      "x",
+      "y",
+      "z",
+      "radius",
+      "nx",
+      "ny",
+      "nz",
+      "class",
+      "md_ft",
+      "dip",
+      "dip_direction"
+    ],
+    "field_encoding": "float32le",
+    "bytes_per_record": 44,
+    "layout": "one record per pick in sheet order; class indexes style.classes; md_ft, dip and dip_direction recorded, drawn only as the position and the normal"
+  },
+  "style": {
+    "classes": {
+      "title": "By type, as the sheet names it",
+      "classes": [
+        {
+          "label": "Partially Conductive Fracture",
+          "colour": "#66c2a5"
+        },
+        {
+          "label": "Induced fracture",
+          "colour": "#fc8d62",
+          "shown": false
+        },
+        {
+          "label": "Resistive fracture",
+          "colour": "#8da0cb"
+        },
+        {
+          "label": "True Vertical Feature",
+          "colour": "#e78ac3"
+        },
+        {
+          "label": "Conductive fracture",
+          "colour": "#a6d854"
+        },
+        {
+          "label": "Fault",
+          "colour": "#ffd92f"
+        }
+      ],
+      "notes": [
+        "Induced fracture is the sheet's term for a fracture the drilling made, not one the rock carried before the well.",
+        "Every disc 60 m across, a display size. Colours from ColorBrewer's Set2 (Cynthia Brewer), in order.",
+        "Induced fracture, 333 discs, is hidden by default; Classes shown in Properties turns it on. The card's counts are of every pick."
+      ]
+    }
+  },
+  "display_notes": [
+    "Data: Utah FORGE: Updated FMI Fracture Log from Well 16A(78)-32, GDR 1595, DOI 10.15121/2339498, CC BY 4.0; David Handwerger, of Statistical Petrophysics LLC (Energy and Geoscience Institute at the University of Utah).",
+    "Under vertical exaggeration each disc is stretched with the scene, so it reads steeper."
+  ],
+  "card_numbers": {
+    "picks": 985,
+    "by_type": {
+      "Partially Conductive Fracture": 352,
+      "Induced fracture": 333,
+      "Resistive fracture": 160,
+      "True Vertical Feature": 89,
+      "Conductive fracture": 48,
+      "Fault": 3
+    },
+    "azimuth_only": 934,
+    "dip_direction_only": 3,
+    "both": 48,
+    "rhr_max_deg": 2.842170943040401e-14,
+    "md_ft": [
+      5516.63543353943,
+      10860.23846
+    ],
+    "tvd_diff_m": {
+      "min": -0.15,
+      "median": 0.1,
+      "max": 0.31
+    },
+    "tvd_diff_from_ground_median_m": 5.29,
+    "spacing_m": [
+      0.0001,
+      28.31
+    ],
+    "radius_m": 30.0
+  },
+  "provenance": [
+    {
+      "input": "16A FMI picks",
+      "provenance": "interpreted",
+      "source": {
+        "title": "Utah FORGE: Updated FMI Fracture Log from Well 16A(78)-32",
+        "authors": "David Handwerger, of Statistical Petrophysics LLC",
+        "organization": "Energy and Geoscience Institute at the University of Utah",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1595",
+        "access_path": "https://gdr.openei.org/submissions/1595",
+        "data date": "17 April 2024; last updated 17 June 2024",
+        "doi": "10.15121/2339498",
+        "license": "CC BY 4.0",
+        "citation read": "from the GDR page by chat, 28 October 2026",
+        "file": "16A(78)-32 FMI_Handwerger reinterpretation_GDR upload.xlsx, one sheet; the GDR page lists it as Updated Well 16A78-32 FMI Fracture Log.xlsx, 62.12 kB, and the file's own name calls it a Handwerger reinterpretation",
+        "colour classes": "ColorBrewer's Set2, 6 classes (Cynthia Brewer). This product includes color specifications and designs developed by Cynthia Brewer (http://colorbrewer.org/)."
+      },
+      "acquisition": {
+        "what it is": "Planar features picked on the FMI (formation microimager) log of well 16A(78)-32, each with its measured depth, true vertical depth, dip, its azimuth or dip direction, and its type, as the sheet gives them.",
+        "picks": "985 picks, every row of the sheet: Partially Conductive Fracture 352; Induced fracture 333; Resistive fracture 160; True Vertical Feature 89; Conductive fracture 48; Fault 3. Induced fracture is the sheet's term for a fracture the drilling made, not one the rock carried before the well.",
+        "depth": "Measured depth 5,516.6 to 10,860.2 ft. The sheet states no unit and no depth reference: read as feet from the 16A survey's kelly bushing, 30 ft above ground, and placed on the scene's 16A path at that depth along the hole. Schlumberger's note on the image the picks were made on, its processed ThruBit FMI print (GDR 1292), reads: \"Processed ThruBit FMI GR / image shows a progressive depth offset vs the reference log (GR_TMG) from image TD upward\".",
+        "tvd tie": "The sheet's own TVD, from the same kelly bushing, against the scene's path at the same measured depth: -0.15 to +0.31 m (median +0.10 m), over every pick. Read from ground instead, the median is +5.29 m; so feet and the kelly bushing.",
+        "orientation": "Each disc lies in its pick's plane: its dip, and its dip direction turned from true to grid north by adding 1.18°, the grid convergence the 16A survey states (see north). 934 rows give Azimuth only, read as strike by the right-hand rule, dip direction Azimuth + 90: on the 48 rows that give both, that holds to 3e-14°, before the turn. 3 give dip direction only.",
+        "north": "The sheet states no north, and neither does Handwerger's own log of the picks in GDR 1595 (\"Utah FORGE: Updated FMI Fracture Log from Well 16A(78)-32\", DOI 10.15121/2339498), whose dataset line reads \"Dataset(s): TB_1972FT-10892FT,Dave dips combined on MD\": picks on Schlumberger's ThruBit (TB) FMI image. Schlumberger's processed ThruBit FMI print of that image (GDR 1292, \"Utah FORGE: Well 16A(78)-32 Logs\", DOI 10.15121/1777912) records \"Magnetic Dec: 11.41513\", the correction that orients its image to true north. So the picks are read as true north: an inference from the two, not a statement in either (ledger 327 JE2). The 16A survey the scene draws, GDR 1283's COMPASS survey report, is in grid north by its own correction line, \"(Total az corr = magnetic dec - grid conv)\", with \"Grid convergence (+E/W-).: -1.18 degrees\"; so a grid direction is the true one plus 1.18°.",
+        "disc": "Every disc is 60 m across, a display size chosen to be seen, not the size of a fracture, which an image log does not measure."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": {
+              "minM": 0.0001,
+              "maxM": 28.31
+            },
+            "renderedM": {
+              "minM": 0.0001,
+              "maxM": 28.31
+            }
+          }
+        ],
+        "note": "A pick has no posting: the figures are the spacing between neighbouring picks along the hole, 0.0001 to 28.31 m, the same drawn as published, because every pick is drawn at its own depth. A disc's size is a display choice, not a resolution."
+      }
+    }
+  ]
+}

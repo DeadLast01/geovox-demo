@@ -1,0 +1,85 @@
+{
+  "type": "area-fill",
+  "id": "granite-outcrop",
+  "name": "Granite outcrop",
+  "_comment": "Baked by bake/bake_map_units.py from sources[granite_outcrop] in projects/<id>/project.json: the map's named units, clipped to the core ground, every cell of the imagery's own pixel grid any polygon touches lit in the mask, drawn on the core ground's own facets. Scene-local metres.",
+  "bbox": {
+    "min": [
+      -893.247314453125,
+      -20965.2109375,
+      -161.27305603027344
+    ],
+    "max": [
+      11881.927734375,
+      10453.9462890625,
+      1229.98828125
+    ]
+  },
+  "mesh": {
+    "asset": "granite-outcrop-mesh.f32",
+    "encoding": "float32le",
+    "x0": -20297.291018,
+    "y0": 37631.39026,
+    "dx": 25.397963,
+    "dy": -25.39948,
+    "col0": 764,
+    "row0": 1070,
+    "ncols": 504,
+    "nrows": 1238,
+    "layout": "the core ground's own heights for its nodes col0 to col0 + ncols - 1 and row0 to row0 + nrows - 1, row-major from (col0, row0), as the ground ships them"
+  },
+  "shape": {
+    "mask": {
+      "asset": "granite-outcrop.png",
+      "x0": -868.3411248345874,
+      "y0": 10438.825028878302,
+      "dx": 5.940008822232024,
+      "dy": -5.940014185834431,
+      "width": 2146,
+      "height": 5287,
+      "bytes": 92378,
+      "_comment": "A window of the imagery's own pixel grid (its north-west corner, its posting, its size in pixels): 255 where a polygon of the named units touches the pixel, 0 elsewhere; rows north first."
+    }
+  },
+  "fill": {
+    "colour": "#d6c9b0",
+    "opacity": 0.45
+  },
+  "notes": [
+    "The mapped outcrop of the Mineral Mountains' plutonic rock on the Utah FORGE geology map (Kirby and others, 2018, GDR 1034): 154.3 km² of 855 polygons, drawn as one. The units, by the map's codes and names: Mbg, Biotite Granite; Mbhd, Biotite-Hornblende Diorite; Mbhg, Biotite-Hornblende Granite; Mbhm, Biotite-Hornblende Monzonite; Mbhs, Biotite-Hornblende Syenite; Mg, Granite Dikes; Ohg, Hornblende Granodiorite.",
+    "Drawn from the map's own polygons, a vector map, on the aerial photo's 5.9 m pixel grid: each 5.9 m cell any polygon touches is drawn, 4,432,028 cells (156.4 km²), so no polygon is lost however narrow and none is simplified beyond one cell; an edge is placed to within one cell.",
+    "1.7 km² of the units, in 3 polygons that run past the edge of the core terrain, lies beyond the ground drawn at this detail and is not drawn.",
+    "Source: Kirby, S.M., Knudsen, T.R., Kleber, E., and Hiscock, A., 2018, Utah FORGE: Geology Map and GIS Data, Geothermal Data Repository submission 1034 (DOI 10.15121/1452761), licensed CC BY 4.0."
+  ],
+  "_card_figures_comment": "Computed by the bake; re-derived by bake/card_figures.py with the bake's own rules, and independently by bake/test_map_units.py; the hook runs both.",
+  "card_figures": {
+    "units": "Mbg, Biotite Granite; Mbhd, Biotite-Hornblende Diorite; Mbhg, Biotite-Hornblende Granite; Mbhm, Biotite-Hornblende Monzonite; Mbhs, Biotite-Hornblende Syenite; Mg, Granite Dikes; Ohg, Hornblende Granodiorite",
+    "polygons": "855",
+    "area_km2": "154.3",
+    "posting_m": "5.9",
+    "cells": "4,432,028",
+    "cells_km2": "156.4",
+    "crop_polygons": "3",
+    "crop_km2": "1.7"
+  },
+  "provenance": [
+    {
+      "input": "granite-outcrop",
+      "provenance": "source-derived",
+      "source": {
+        "title": "Utah FORGE: Geology Map and GIS Data",
+        "authors": "Kirby, S.M., Knudsen, T.R., Kleber, E., and Hiscock, A.",
+        "year": 2018,
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1034",
+        "doi": "10.15121/1452761",
+        "license": "CC BY 4.0",
+        "layers": "Forge_GeologicUnits",
+        "derivation": "the map's polygons of the named units, shifted into scene metres from the project's origin (the same frame, NAD83 / UTM zone 12N), clipped to the core ground, and drawn on the imagery's own pixel grid, every pixel any polygon touches"
+      },
+      "acquisition": {
+        "drawn": "154.3 km² of 855 polygons, as 4,432,028 cells of the imagery's 5.9 m posting"
+      }
+    }
+  ]
+}

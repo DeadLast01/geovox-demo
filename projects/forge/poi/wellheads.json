@@ -1,0 +1,149 @@
+{
+  "type": "point-labels",
+  "id": "wellheads",
+  "name": "Wellheads",
+  "_comment": "Baked by bake/bake_wellheads.py from projects/forge/project.json sources[wellheads] (milestone 6 turn 229 AIK7, ledger 456 AIJ6): a pin at each well's wellhead, the top of its served path, named as wells.json names the well, each with its well's own provenance. Since milestone 6 turn 232 AIT4 (ledger 459 AIS3 (a)) the wells of one pad (within the record's pad_within_m in plan) share one label: the first draws all their names (drawn_name), each other is a dot alone (dot_only).",
+  "labels": [
+    {
+      "id": "wellhead-58-32",
+      "name": "58-32",
+      "point": [
+        0.008,
+        0.01,
+        0.002
+      ]
+    },
+    {
+      "id": "wellhead-16A-78-32",
+      "name": "16A(78)-32",
+      "point": [
+        -809.816,
+        405.805,
+        -34.745
+      ],
+      "drawn_name": "16A(78)-32, 16B(78)-32"
+    },
+    {
+      "id": "wellhead-16B-78-32",
+      "name": "16B(78)-32",
+      "point": [
+        -808.218,
+        441.698,
+        -34.077
+      ],
+      "dot_only": true
+    },
+    {
+      "id": "wellhead-56-32",
+      "name": "56-32",
+      "point": [
+        53.304,
+        388.287,
+        -23.118
+      ]
+    },
+    {
+      "id": "wellhead-78-32",
+      "name": "78-32",
+      "point": [
+        329.851,
+        -45.922,
+        17.15
+      ],
+      "drawn_name": "78-32, 78B-32"
+    },
+    {
+      "id": "wellhead-78B-32",
+      "name": "78B-32",
+      "point": [
+        414.458,
+        -54.327,
+        20.846
+      ],
+      "dot_only": true
+    }
+  ],
+  "bbox": {
+    "min": [
+      -809.816,
+      -54.327,
+      -34.745
+    ],
+    "max": [
+      414.458,
+      441.698,
+      20.846
+    ]
+  },
+  "notes": [
+    "Where each of the six FORGE wells meets the surface."
+  ],
+  "provenance": [
+    {
+      "input": "wellhead-58-32",
+      "provenance": "source-derived",
+      "source": {
+        "wellhead": "GDR 1358, Utah FORGE Well and Seismic Locations (GPS survey of the FORGE wells)"
+      },
+      "acquisition": {
+        "wellhead": "Wellhead from GDR 1358, row 58-32-WELL. Discrepancies, reported and not used: GDR 1268's final positions (ledger item 30) place it 0.91 m away.",
+        "point": "[0.008, 0.01, 0.002] scene-local m, the top of the well's path"
+      }
+    },
+    {
+      "input": "wellhead-16A-78-32",
+      "provenance": "source-derived",
+      "source": {
+        "wellhead": "GDR 1358, Utah FORGE Well and Seismic Locations (GPS survey of the FORGE wells)"
+      },
+      "acquisition": {
+        "wellhead": "Wellhead from GDR 1358, row 16A-32-WELL. Discrepancies, reported and not used: the survey file's own surface position is 1.79 m away.",
+        "point": "[-809.816, 405.805, -34.745] scene-local m, the top of the well's path"
+      }
+    },
+    {
+      "input": "wellhead-16B-78-32",
+      "provenance": "source-derived",
+      "source": {
+        "wellhead": "GDR 1516, 16B(78)-32 final survey report, its own WELL EASTING and WELL NORTHING (item 27 as amended: GDR 1358 has no 16B row)"
+      },
+      "acquisition": {
+        "wellhead": "Wellhead from its own final survey report (WELL EASTING, WELL NORTHING, GL ELEV).",
+        "point": "[-808.218, 441.698, -34.077] scene-local m, the top of the well's path"
+      }
+    },
+    {
+      "input": "wellhead-56-32",
+      "provenance": "source-derived",
+      "source": {
+        "wellhead": "GDR 1358, Utah FORGE Well and Seismic Locations (GPS survey of the FORGE wells)"
+      },
+      "acquisition": {
+        "wellhead": "Wellhead from GDR 1358, row 56-32-WELL. Discrepancies, reported and not used: the survey file's own surface position is 1.48 m away.",
+        "point": "[53.304, 388.287, -23.118] scene-local m, the top of the well's path"
+      }
+    },
+    {
+      "input": "wellhead-78-32",
+      "provenance": "source-derived",
+      "source": {
+        "wellhead": "GDR 1358, Utah FORGE Well and Seismic Locations (GPS survey of the FORGE wells)"
+      },
+      "acquisition": {
+        "wellhead": "Wellhead from GDR 1358, row 78-32-WELL. Discrepancies, reported and not used: GDR 1268's final positions (ledger item 30) place it 1.21 m away.",
+        "point": "[329.851, -45.922, 17.15] scene-local m, the top of the well's path"
+      }
+    },
+    {
+      "input": "wellhead-78B-32",
+      "provenance": "source-derived",
+      "source": {
+        "wellhead": "GDR 1358, Utah FORGE Well and Seismic Locations (GPS survey of the FORGE wells)"
+      },
+      "acquisition": {
+        "wellhead": "Wellhead from GDR 1358, row 78B-32-WELL.",
+        "point": "[414.458, -54.327, 20.846] scene-local m, the top of the well's path"
+      }
+    }
+  ]
+}

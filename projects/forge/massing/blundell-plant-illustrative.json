@@ -1,0 +1,69 @@
+{
+  "_comment": "Baked by bake/bake_massing.py from projects/<id>/massing.json: an illustrative model, each item standing on the core ground at its offset from the points of interest's point. Scene-local metres. Do not edit.",
+  "type": "triangulated-surface",
+  "id": "blundell-plant-illustrative",
+  "name": "Blundell plant (illustrative)",
+  "above_ground": true,
+  "bbox": {
+    "min": [
+      2626.690185546875,
+      -1626.1146240234375,
+      148.91226196289062
+    ],
+    "max": [
+      3157.472900390625,
+      -1051.8848876953125,
+      181.27252197265625
+    ]
+  },
+  "positions": {
+    "asset": "blundell-plant-illustrative.f32",
+    "count": 1552,
+    "encoding": "float32le",
+    "layout": "x, y, z per vertex; every face has its own vertices"
+  },
+  "triangles": {
+    "asset": "blundell-plant-illustrative.u32",
+    "count": 736,
+    "encoding": "uint32le",
+    "layout": "three vertex indices per triangle drawn"
+  },
+  "style": {
+    "colour": "#c8c8c8",
+    "opacity": 1
+  },
+  "display_notes": [
+    "An illustrative model, not a survey: shapes and sizes were read by eye from the 2021 NAIP imagery under the plant, and heights are estimates.",
+    "Boxes (north to south by east to west, or along its own axis by across it where turned; then height above the ground): main building 23 by 34.5 m, 20 m (shadow); main building annex 11 by 17 m, 12 m (typical); long building north of the main building 8.5 by 21.5 m, 3.5 m (shadow); small building south of the main building 10.5 by 5 m, 3 m (typical); building south-east of the main building 26.5 by 13.5 m, 6 m (typical); small building in the west yard 7.5 by 8 m, 4 m (typical); small building south-west of the main building 8.5 by 5.5 m, 3 m (typical); second small building to the south 7.5 by 5.5 m, 3 m (typical); third small building to the south 6.5 by 8.5 m, 3 m (typical); fourth small building to the south 12 by 7.5 m, 3 m (typical); small building beside the fan array 14 by 7.5 m, 4 m (typical); fan array 143.5 by 20.5 m, 7 m (shadow); cooling tower 42 by 22 m, turned 24 degrees east of north, 13 m (shadow).",
+    "Cylinders (diameter, then height): cooling tower fan stack 1 10 m, from 13 m up, 6 m (shadow); cooling tower fan stack 2 10 m, from 13 m up, 6 m (shadow); cooling tower fan stack 3 10 m, from 13 m up, 6 m (shadow); cooling tower fan stack 4 10 m, from 13 m up, 6 m (shadow); round tank 8 m, 6 m (typical).",
+    "Pipelines, drawn 1 m wide with their tops 1.5 m above the ground: pipeline from the north-west 309 m; pipeline to the south 409 m; pipeline east of the plant 599 m.",
+    "Heights marked shadow were judged from shadow lengths in the image of 14 September 2021 and could be a third out; those marked typical are usual values for a structure of that shape. Footprints are given to 0.5 m and good to about 1 m. Names are by shape and position, not function.",
+    "Read from NAIP 2021 file ut_m_3811234_nw_12_060_20210914_rgb.tif (0.6 m), the source of the scene's drape tile imagery_r1c0.webp, which is drawn at 5.94 m.",
+    "The plant's point, which the model is placed by: 38.4889 N, 112.8533 W, as Global Energy Monitor's Blundell 1 page gives it (\"exact\"), from EIA-860; the points of interest's value."
+  ],
+  "card_numbers": {
+    "items": 21,
+    "triangles": 736,
+    "naip_file": "ut_m_3811234_nw_12_060_20210914_rgb.tif",
+    "naip_resolution_m": 0.6,
+    "image_year": 2021,
+    "image_date": "14 September 2021",
+    "drape_tile": "imagery_r1c0.webp",
+    "drape_resolution_m": 5.940009,
+    "anchor_local_m": [
+      2913.975,
+      -1348.894
+    ]
+  },
+  "provenance": [
+    {
+      "input": "blundell-plant-illustrative",
+      "provenance": "interpreted",
+      "source": {
+        "imagery": "USDA NAIP 2021, public domain: the scene's own drape source",
+        "location": "the points of interest's Blundell plant: Global Energy Monitor, Blundell 1 (location given as exact), from the U.S. EIA Form 860",
+        "derivation": "illustrative, not surveyed: footprints read by eye from the imagery by Geovox, extruded from the scene's ground to estimated heights"
+      }
+    }
+  ]
+}

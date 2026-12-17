@@ -1,0 +1,1458 @@
+{
+  "_comment": "Deck page 7, What it adds up to. MILESTONE 6 TURN 299 APRR2 TO APRR4 (ledger 524 APQQ2 to APQQ4; JAMES 2026-12-07 12:12: \"for 7 i would like to add some sort of conlclusions? ongoing, next steps? i dont know really but it just seems to en a little sudenly, any suggestions?\"; 13:30 \"ok sounds good\" to chat's page of three steps; 13:31 \"sure apporve\" to its words): the deck's last page, after where-the-methods-agree.json, in three steps, 7.1 to 7.3, their titles and texts the brief's, verbatim. No page description (the schema requires none) and no lookAt. The page's own view is 7.1's composition key for key, so the page to 7.1 changes only the words. 7.1: the ground as the light contours (ground and ring hidden, the contours at 0.20, page 6's weights copied whole), the MT model as 6.3 draws it, inline 93 and crossline 105, the six wells, the granite contours as 4.6 draws them, in Geometry (only the wells take a colour mode). 7.2 and 7.3: the same ground, 16A(78)-32 and 16B(78)-32, and GDR 1622's catalogue of the April 2024 stimulations (no deck view drew a 2024 catalogue before this page), in Geometry. THE CAMERAS: each fit off and framed for every bearing of the lap (every view here circles, one lap in 120 s, still under reduced motion): the target the middle of the union box of what is framed, 30 degrees down, the distance stepped by 100 m until every corner stays between the panels at 1,512 by 861 with 24 px to spare at all 720 bearings (viewFit.ts's fitFactor), the authored bearing from the south-east. 7.1 frames the wells, the two sections and the granite contours, 33.2 km out; the MT model, whose cells span 67 by 58 km, is left out of that box and fills the frame round them as on 6.3. 7.2 frames the two wells and the catalogue's events, 9.3 km out. Each step states every layer, as page 6's do, the UTM grid on the page's own view alone. SOURCES: 7.1, the entries page 6's steps cite for its claims (6.1's, 6.2's and 6.3's, each once), 2.2's first entry for hot and low in permeability, and 5.7's four for the 2024 pair; 7.2, chat's three entries verbatim and the catalogue's own as 5.7 cites it; 7.3, chat's one entry. The turn's record states each. SINCE MILESTONE 6 TURN 304 AQII2 (ledger 529 AQHH2; JAMES 2026-12-10 11:55 \"for 7 lets just have the job site area visible, with the MT volume on point display and the granite contours and the surface model with well 58 -32. Id rather not display the micro seismic data in 7, it would probably warrant its own section but that may or may not come later., just have a blurb that other methods are vaible to view in browse mode and maybe added to the presentation at a later date.\"; 12:0x to chat, the surface model the ground as contours, the MT points 100 to 31,600 ohm-m, the blurb \"Approve, but put it in 7.2\"): in place of the compositions and cameras above, the page's own view and 7.1 to 7.3 show one composition, the ground as the light contours at 0.20, the MT model as points from 100 ohm-m to its top (31,622.8 ohm-m) with its outline as 3.3 draws it, the granite contours as 4.6 draws them and well 58-32 alone of the wells, every other layer hidden, under the page's one camera, 7.2's framing of the FORGE site 9.3 km out from the south-east 30 degrees down, which the steps take by stating none, so a step change keeps the camera and its lap and changes only the words; 7.2 ends with the approved sentence on other methods and drops its GDR 1622 entry. SINCE MILESTONE 6 TURN 305 AQLL2 (ledger 530 AQKK2; JAMES 2026-12-10 11:59 \"sorry an no fence panels for 7, but all of the wells can be there\"): in place of 58-32 alone above, all six wells are shown on the page's view and 7.1 to 7.3, each as 7.1 drew it before turn 304 (no weight, Geometry), the fence panels il-93-psdm and xl-105-psdm still hidden, under the same camera. SINCE MILESTONE 6 TURN 306 AQOO2 (ledger 531 AQNN2; JAMES 2026-12-11 14:36 to 14:51, ruling chat's sections one by one, then \"ok yes i agree\" to the rest): this page's words, its description where it has one and every step's title and text, are the approved copy of 11 Dec 2026, docs/copy_final_2026-12-11.md, held by tests/copyTurn306.test.ts. Words quoted in this file's older comments, and any test or brief those comments name as holding the words, are superseded where they differ. Sources, views, cameras and layers are unchanged.",
+  "id": "page-what-it-adds-up-to",
+  "_layerFadeSeconds_comment": "SINCE MILESTONE 6 TURN 301 APZZ2 (ledger 526 APYY2, R5; JAMES 2026-12-09 12:19 \"just whereever we are switching from terrain to contours just make sure there is an opacity transion and it doens just switch\"): THE GROUND AND THE CONTOURS CROSS, NEVER CUT. In Presentation, where a trip arriving at any view of this page (a step, a page, a jump or Previous) shows or hides the ground, its ring or the ground contours, the one fades out from its weight to 0 and the other in from 0 to its weight over 1.0 s, from the trip's start. None under reduced motion, none on a placed arrival; Browse cuts, as before.",
+  "layerFadeSeconds": {"ground": 1, "ground-ring": 1, "ground-contours": 1},
+  "title": "What it adds up to",
+  "colourMode": "plain",
+  "camera": {
+    "position": [
+      4765,
+      -5529,
+      2635
+    ],
+    "target": [
+      -930,
+      166,
+      -2015
+    ]
+  },
+  "fit": false,
+  "layers": {
+    "psdm-velocity-inline": {
+      "visible": false
+    },
+    "psdm-velocity-crossline": {
+      "visible": false
+    },
+    "psdm-velocity-depth": {
+      "visible": false
+    },
+    "ground": {
+      "visible": false
+    },
+    "ground-ring": {
+      "visible": false
+    },
+    "mt": {
+      "visible": true
+    },
+    "mt-stations": {
+      "visible": false
+    },
+    "58-32": {
+      "visible": true
+    },
+    "16A(78)-32": {
+      "visible": true
+    },
+    "16B(78)-32": {
+      "visible": true
+    },
+    "56-32": {
+      "visible": true
+    },
+    "78-32": {
+      "visible": true
+    },
+    "78B-32": {
+      "visible": true
+    },
+    "il-93-psdm": {
+      "visible": false
+    },
+    "xl-105-psdm": {
+      "visible": false
+    },
+    "volume-inline": {
+      "visible": false
+    },
+    "volume-crossline": {
+      "visible": false
+    },
+    "volume-depth": {
+      "visible": false
+    },
+    "utm-grid": {
+      "visible": false
+    },
+    "vp-north-south": {
+      "visible": false
+    },
+    "vp-east-west": {
+      "visible": false
+    },
+    "vp-depth": {
+      "visible": false
+    },
+    "vs-north-south": {
+      "visible": false
+    },
+    "vs-east-west": {
+      "visible": false
+    },
+    "vs-depth": {
+      "visible": false
+    },
+    "top-granitoid": {
+      "visible": false
+    },
+    "negro-mag-fault": {
+      "visible": false
+    },
+    "opal-mound-fault": {
+      "visible": false
+    },
+    "isotherm-175c": {
+      "visible": false
+    },
+    "isotherm-225c": {
+      "visible": false
+    },
+    "gravity-stations": {
+      "visible": false
+    },
+    "microseismic-2019-58-32-matched-filter": {
+      "visible": false
+    },
+    "microseismic-2019-58-32-string": {
+      "visible": false
+    },
+    "microseismic-2024-16a": {
+      "visible": false
+    },
+    "microseismic-2024-16b": {
+      "visible": false
+    },
+    "fractures-16a": {
+      "visible": false
+    },
+    "microseismic-2024-16a-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-16b-not-in-a-stage": {
+      "visible": false
+    },
+    "insar-los-20240120-20240428": {
+      "visible": false
+    },
+    "Acord 1-26": {
+      "visible": false
+    },
+    "16B(78)-32 gamma ray": {
+      "visible": false
+    },
+    "density-north-south": {
+      "visible": false
+    },
+    "density-east-west": {
+      "visible": false
+    },
+    "density-depth": {
+      "visible": false
+    },
+    "gwynn-temperature-wells": {
+      "visible": false
+    },
+    "16B(78)-32 mud temperature": {
+      "visible": false
+    },
+    "granitoid-contact-gdr1205": {
+      "visible": false
+    },
+    "ic-temperature-along-25": {
+      "visible": false
+    },
+    "ic-temperature-along-115": {
+      "visible": false
+    },
+    "ic-temperature-depth": {
+      "visible": false
+    },
+    "microseismic-2022-16a-surface-network": {
+      "visible": false
+    },
+    "microseismic-2023-16a-16b-surface-network": {
+      "visible": false
+    },
+    "microseismic-2022-16a-ges": {
+      "visible": false
+    },
+    "microseismic-2023-16a-16b-das": {
+      "visible": false
+    },
+    "vpvs-north-south": {
+      "visible": false
+    },
+    "vpvs-east-west": {
+      "visible": false
+    },
+    "vpvs-depth": {
+      "visible": false
+    },
+    "microseismic-2024-16a-das": {
+      "visible": false
+    },
+    "microseismic-2024-16a-imaging": {
+      "visible": false
+    },
+    "microseismic-2024-16a-picking": {
+      "visible": false
+    },
+    "microseismic-2024-16a-picking-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-surface-network": {
+      "visible": false
+    },
+    "microseismic-2024-surface-network-not-in-a-stage": {
+      "visible": false
+    },
+    "microseismic-2024-circulation-ges": {
+      "visible": false
+    },
+    "vp-gdr1744-north-south": {
+      "visible": false
+    },
+    "vp-gdr1744-east-west": {
+      "visible": false
+    },
+    "vp-gdr1744-depth": {
+      "visible": false
+    },
+    "vs-gdr1744-north-south": {
+      "visible": false
+    },
+    "vs-gdr1744-east-west": {
+      "visible": false
+    },
+    "vs-gdr1744-depth": {
+      "visible": false
+    },
+    "fractures-58-32": {
+      "visible": false
+    },
+    "site-marker": {
+      "visible": false
+    },
+    "points-of-interest": {
+      "visible": false
+    },
+    "line-301-psdm": {
+      "visible": false
+    },
+    "line-302-psdm": {
+      "visible": false
+    },
+    "renewable-energy-corridor": {
+      "visible": false
+    },
+    "alluvial-plain": {
+      "visible": false
+    },
+    "blundell-plant-illustrative": {
+      "visible": false
+    },
+    "roosevelt-hot-springs": {
+      "visible": false
+    },
+    "range-front": {
+      "visible": false
+    },
+    "granite-outcrop": {
+      "visible": false
+    },
+    "rhyolite-flows-domes": {
+      "visible": false
+    },
+    "seismic-source-lines": {
+      "visible": false
+    },
+    "seismic-3d-extent": {
+      "visible": false
+    },
+    "2d-seismic-lines": {
+      "visible": false
+    },
+    "edge-effect-free-area": {
+      "visible": false
+    },
+    "pick-il93-top-of-granite": {
+      "visible": false
+    },
+    "pick-xl105-top-of-granite": {
+      "visible": false
+    },
+    "pick-depth-top-of-granite": {
+      "visible": false
+    },
+    "pick-line301-top-of-granite": {
+      "visible": false
+    },
+    "pick-line302-top-of-granite": {
+      "visible": false
+    },
+    "amber-il93": {
+      "visible": false
+    },
+    "ground-contours": {
+      "visible": true
+    },
+    "granite-contours": {
+      "visible": true
+    },
+    "amber-xl105": {
+      "visible": false
+    },
+    "granite-model": {
+      "visible": false
+    },
+    "basin-fill-model": {
+      "visible": false
+    },
+    "wellheads": {
+      "visible": false
+    },
+    "mt-depth-slice": {
+      "visible": false
+    },
+    "mt-depth-contours": {
+      "visible": false
+    }
+  },
+  "weights": {
+    "ground": {
+      "brightness": 1,
+      "opacity": 0.4
+    },
+    "ground-ring": {
+      "brightness": 1,
+      "opacity": 0.4
+    },
+    "ground-contours": {
+      "opacity": 0.2
+    }
+  },
+  "volumes": {
+    "mt": {
+      "display": "points",
+      "outline": true,
+      "window": [
+        100,
+        null
+      ]
+    }
+  },
+  "unconstrained": 0,
+  "steps": [
+    {
+      "_comment": "MILESTONE 6 TURN 299 APRR3 (ledger 524 APQQ3): the site in one view. Its figures are the deck's own: about 1 km against 968 m at 58-32 (6.1, 6.4) and 5.3's just under 1 km; the westward deepening, 6.2.",
+      "id": "7.1",
+      "title": "The site in one view",
+      "text": "Taken together, the datasets agree. Granite lies about 1 km down at well 58-32 and dips west beneath basin fill that seismic, MT and wells all distinguish from it. The granite is hot and low in permeability, and in 2024 the doublet drilled into it circulated water and heat through an engineered fracture reservoir.",
+      "source": [
+        {
+          "text": "Miller, 2019; Phase 2B report, section II.1.",
+          "links": [
+            {
+              "text": "Miller, 2019",
+              "url": "https://doi.org/10.15121/1542059"
+            },
+            {
+              "text": "Phase 2B report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        },
+        {
+          "text": "Moore et al., 2020 (GDR 1146)"
+        },
+        {
+          "text": "UGS MP 169-K"
+        },
+        {
+          "text": "GDR 1295, end-of-well report for 56-32"
+        },
+        {
+          "text": "GDR 1153, End of Well Report, seismic monitoring well 78-32"
+        },
+        {
+          "text": "GDR 1330, end-of-well report for 78B-32"
+        },
+        {
+          "text": "GDR 1296, end-of-well report for 16A(78)-32"
+        },
+        {
+          "text": "GDR 1358, Utah FORGE Well and Seismic Locations.",
+          "links": [
+            {
+              "text": "Utah FORGE Well and Seismic Locations",
+              "url": "https://gdr.openei.org/submissions/1358"
+            }
+          ]
+        },
+        {
+          "text": "GDR 1255, Utah FORGE 3D magnetotelluric resistivity model, model 17 (DOI 10.15121/1776598); Wannamaker et al., 2020.",
+          "links": [
+            {
+              "text": "Utah FORGE 3D magnetotelluric resistivity model",
+              "url": "https://doi.org/10.15121/1776598"
+            },
+            {
+              "text": "Wannamaker et al., 2020",
+              "url": "https://doi.org/10.15121/1776598"
+            }
+          ]
+        },
+        {
+          "text": "Phase 2B report, sections I and II.1; Moore et al., 2020.",
+          "links": [
+            {
+              "text": "Phase 2B report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        },
+        {
+          "text": "University of Utah Chemical Engineering, \"Utah FORGE successfully completes stimulation and circulation tests\""
+        },
+        {
+          "text": "AAPG Explorer, 2024"
+        },
+        {
+          "text": "GDR 1674, Utah FORGE: GES Well 16A(78)-32 and Well 16B(78)-32 Stimulation Seismic Event Catalogs (DOI 10.15121/2455012)"
+        },
+        {
+          "text": "GDR 1622, Utah FORGE: 2024 Stimulations Microseismic Event Catalog from Seismic Surface Network"
+        }
+      ],
+      "colourMode": "plain",
+      "fit": false,
+      "layers": {
+        "psdm-velocity-inline": {
+          "visible": false
+        },
+        "psdm-velocity-crossline": {
+          "visible": false
+        },
+        "psdm-velocity-depth": {
+          "visible": false
+        },
+        "ground": {
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "mt": {
+          "visible": true
+        },
+        "mt-stations": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": true
+        },
+        "16A(78)-32": {
+          "visible": true
+        },
+        "16B(78)-32": {
+          "visible": true
+        },
+        "56-32": {
+          "visible": true
+        },
+        "78-32": {
+          "visible": true
+        },
+        "78B-32": {
+          "visible": true
+        },
+        "il-93-psdm": {
+          "visible": false
+        },
+        "xl-105-psdm": {
+          "visible": false
+        },
+        "volume-inline": {
+          "visible": false
+        },
+        "volume-crossline": {
+          "visible": false
+        },
+        "volume-depth": {
+          "visible": false
+        },
+        "vp-north-south": {
+          "visible": false
+        },
+        "vp-east-west": {
+          "visible": false
+        },
+        "vp-depth": {
+          "visible": false
+        },
+        "vs-north-south": {
+          "visible": false
+        },
+        "vs-east-west": {
+          "visible": false
+        },
+        "vs-depth": {
+          "visible": false
+        },
+        "top-granitoid": {
+          "visible": false
+        },
+        "negro-mag-fault": {
+          "visible": false
+        },
+        "opal-mound-fault": {
+          "visible": false
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "isotherm-225c": {
+          "visible": false
+        },
+        "gravity-stations": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-matched-filter": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-string": {
+          "visible": false
+        },
+        "microseismic-2024-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16b": {
+          "visible": false
+        },
+        "fractures-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16a-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-16b-not-in-a-stage": {
+          "visible": false
+        },
+        "insar-los-20240120-20240428": {
+          "visible": false
+        },
+        "Acord 1-26": {
+          "visible": false
+        },
+        "16B(78)-32 gamma ray": {
+          "visible": false
+        },
+        "density-north-south": {
+          "visible": false
+        },
+        "density-east-west": {
+          "visible": false
+        },
+        "density-depth": {
+          "visible": false
+        },
+        "gwynn-temperature-wells": {
+          "visible": false
+        },
+        "16B(78)-32 mud temperature": {
+          "visible": false
+        },
+        "granitoid-contact-gdr1205": {
+          "visible": false
+        },
+        "ic-temperature-along-25": {
+          "visible": false
+        },
+        "ic-temperature-along-115": {
+          "visible": false
+        },
+        "ic-temperature-depth": {
+          "visible": false
+        },
+        "microseismic-2022-16a-surface-network": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-surface-network": {
+          "visible": false
+        },
+        "microseismic-2022-16a-ges": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-das": {
+          "visible": false
+        },
+        "vpvs-north-south": {
+          "visible": false
+        },
+        "vpvs-east-west": {
+          "visible": false
+        },
+        "vpvs-depth": {
+          "visible": false
+        },
+        "microseismic-2024-16a-das": {
+          "visible": false
+        },
+        "microseismic-2024-16a-imaging": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-circulation-ges": {
+          "visible": false
+        },
+        "vp-gdr1744-north-south": {
+          "visible": false
+        },
+        "vp-gdr1744-east-west": {
+          "visible": false
+        },
+        "vp-gdr1744-depth": {
+          "visible": false
+        },
+        "vs-gdr1744-north-south": {
+          "visible": false
+        },
+        "vs-gdr1744-east-west": {
+          "visible": false
+        },
+        "vs-gdr1744-depth": {
+          "visible": false
+        },
+        "fractures-58-32": {
+          "visible": false
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": false
+        },
+        "line-301-psdm": {
+          "visible": false
+        },
+        "line-302-psdm": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": false
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": false
+        },
+        "roosevelt-hot-springs": {
+          "visible": false
+        },
+        "range-front": {
+          "visible": false
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "rhyolite-flows-domes": {
+          "visible": false
+        },
+        "seismic-source-lines": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "2d-seismic-lines": {
+          "visible": false
+        },
+        "edge-effect-free-area": {
+          "visible": false
+        },
+        "pick-il93-top-of-granite": {
+          "visible": false
+        },
+        "pick-xl105-top-of-granite": {
+          "visible": false
+        },
+        "pick-depth-top-of-granite": {
+          "visible": false
+        },
+        "pick-line301-top-of-granite": {
+          "visible": false
+        },
+        "pick-line302-top-of-granite": {
+          "visible": false
+        },
+        "amber-il93": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        },
+        "granite-contours": {
+          "visible": true
+        },
+        "amber-xl105": {
+          "visible": false
+        },
+        "granite-model": {
+          "visible": false
+        },
+        "basin-fill-model": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": false
+        },
+        "mt-depth-contours": {
+          "visible": false
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-contours": {
+          "opacity": 0.2
+        }
+      },
+      "volumes": {
+        "mt": {
+          "display": "points",
+          "outline": true,
+          "window": [
+            100,
+            null
+          ]
+        }
+      },
+      "unconstrained": 0
+    },
+    {
+      "_comment": "MILESTONE 6 TURN 299 APRR4 (ledger 524 APQQ3): what is happening now, over the pair and the April 2024 stimulations' events as the surface network located them. SINCE MILESTONE 6 TURN 304 AQII2 (ledger 529 AQHH2): over the page's one composition and camera; the pair and the catalogue are no longer drawn, the catalogue's entry is dropped from the sources, and the text ends with the approved sentence on other methods. SINCE MILESTONE 6 TURN 305 AQLL2 (ledger 530 AQKK2): the pair is drawn again, with the other four wells; the catalogue is not.",
+      "id": "7.2",
+      "title": "What's happening now",
+      "text": "FORGE's next question is how such a reservoir holds up over time. An August 2024 test of nearly a month injected about 420 US gallons a minute, recovered over 90 per cent, and produced water near 188 °C. On 12 August 2026, an extended circulation began, planned for up to four months, to measure how the rock cools and how much water is lost under continuous flow. Other methods, among them FORGE's microseismic catalogues, can be explored in Browse and may join the presentation later.",
+      "source": [
+        {
+          "text": "Utah FORGE, Utah FORGE Concludes Successful Extended Circulation Test, 9 September 2024.",
+          "links": [
+            {
+              "text": "Utah FORGE Concludes Successful Extended Circulation Test",
+              "url": "https://utahforge.com/?p=1377079"
+            }
+          ]
+        },
+        {
+          "text": "University of Utah, College of Science, Utah FORGE Begins Extended Circulation, 13 August 2026.",
+          "links": [
+            {
+              "text": "Utah FORGE Begins Extended Circulation",
+              "url": "https://science.utah.edu/faculty/faculty-research/utforge-extended-circulation/"
+            }
+          ]
+        },
+        {
+          "text": "U.S. Department of Energy, Geothermal Technologies Office, Running Hot, Keeping Cool: FORGE Embarks on Extended Circulation Test, 17 August 2026.",
+          "links": [
+            {
+              "text": "Running Hot, Keeping Cool: FORGE Embarks on Extended Circulation Test",
+              "url": "https://www.energy.gov/hgeo/geothermal/articles/running-hot-keeping-cool-forge-embarks-extended-circulation-test"
+            }
+          ]
+        }
+      ],
+      "colourMode": "plain",
+      "fit": false,
+      "layers": {
+        "psdm-velocity-inline": {
+          "visible": false
+        },
+        "psdm-velocity-crossline": {
+          "visible": false
+        },
+        "psdm-velocity-depth": {
+          "visible": false
+        },
+        "ground": {
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "mt": {
+          "visible": true
+        },
+        "mt-stations": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": true
+        },
+        "16A(78)-32": {
+          "visible": true
+        },
+        "16B(78)-32": {
+          "visible": true
+        },
+        "56-32": {
+          "visible": true
+        },
+        "78-32": {
+          "visible": true
+        },
+        "78B-32": {
+          "visible": true
+        },
+        "il-93-psdm": {
+          "visible": false
+        },
+        "xl-105-psdm": {
+          "visible": false
+        },
+        "volume-inline": {
+          "visible": false
+        },
+        "volume-crossline": {
+          "visible": false
+        },
+        "volume-depth": {
+          "visible": false
+        },
+        "vp-north-south": {
+          "visible": false
+        },
+        "vp-east-west": {
+          "visible": false
+        },
+        "vp-depth": {
+          "visible": false
+        },
+        "vs-north-south": {
+          "visible": false
+        },
+        "vs-east-west": {
+          "visible": false
+        },
+        "vs-depth": {
+          "visible": false
+        },
+        "top-granitoid": {
+          "visible": false
+        },
+        "negro-mag-fault": {
+          "visible": false
+        },
+        "opal-mound-fault": {
+          "visible": false
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "isotherm-225c": {
+          "visible": false
+        },
+        "gravity-stations": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-matched-filter": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-string": {
+          "visible": false
+        },
+        "microseismic-2024-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16b": {
+          "visible": false
+        },
+        "fractures-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16a-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-16b-not-in-a-stage": {
+          "visible": false
+        },
+        "insar-los-20240120-20240428": {
+          "visible": false
+        },
+        "Acord 1-26": {
+          "visible": false
+        },
+        "16B(78)-32 gamma ray": {
+          "visible": false
+        },
+        "density-north-south": {
+          "visible": false
+        },
+        "density-east-west": {
+          "visible": false
+        },
+        "density-depth": {
+          "visible": false
+        },
+        "gwynn-temperature-wells": {
+          "visible": false
+        },
+        "16B(78)-32 mud temperature": {
+          "visible": false
+        },
+        "granitoid-contact-gdr1205": {
+          "visible": false
+        },
+        "ic-temperature-along-25": {
+          "visible": false
+        },
+        "ic-temperature-along-115": {
+          "visible": false
+        },
+        "ic-temperature-depth": {
+          "visible": false
+        },
+        "microseismic-2022-16a-surface-network": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-surface-network": {
+          "visible": false
+        },
+        "microseismic-2022-16a-ges": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-das": {
+          "visible": false
+        },
+        "vpvs-north-south": {
+          "visible": false
+        },
+        "vpvs-east-west": {
+          "visible": false
+        },
+        "vpvs-depth": {
+          "visible": false
+        },
+        "microseismic-2024-16a-das": {
+          "visible": false
+        },
+        "microseismic-2024-16a-imaging": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-circulation-ges": {
+          "visible": false
+        },
+        "vp-gdr1744-north-south": {
+          "visible": false
+        },
+        "vp-gdr1744-east-west": {
+          "visible": false
+        },
+        "vp-gdr1744-depth": {
+          "visible": false
+        },
+        "vs-gdr1744-north-south": {
+          "visible": false
+        },
+        "vs-gdr1744-east-west": {
+          "visible": false
+        },
+        "vs-gdr1744-depth": {
+          "visible": false
+        },
+        "fractures-58-32": {
+          "visible": false
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": false
+        },
+        "line-301-psdm": {
+          "visible": false
+        },
+        "line-302-psdm": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": false
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": false
+        },
+        "roosevelt-hot-springs": {
+          "visible": false
+        },
+        "range-front": {
+          "visible": false
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "rhyolite-flows-domes": {
+          "visible": false
+        },
+        "seismic-source-lines": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "2d-seismic-lines": {
+          "visible": false
+        },
+        "edge-effect-free-area": {
+          "visible": false
+        },
+        "pick-il93-top-of-granite": {
+          "visible": false
+        },
+        "pick-xl105-top-of-granite": {
+          "visible": false
+        },
+        "pick-depth-top-of-granite": {
+          "visible": false
+        },
+        "pick-line301-top-of-granite": {
+          "visible": false
+        },
+        "pick-line302-top-of-granite": {
+          "visible": false
+        },
+        "amber-il93": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        },
+        "granite-contours": {
+          "visible": true
+        },
+        "amber-xl105": {
+          "visible": false
+        },
+        "granite-model": {
+          "visible": false
+        },
+        "basin-fill-model": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": false
+        },
+        "mt-depth-contours": {
+          "visible": false
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-contours": {
+          "opacity": 0.2
+        }
+      },
+      "volumes": {
+        "mt": {
+          "display": "points",
+          "outline": true,
+          "window": [
+            100,
+            null
+          ]
+        }
+      },
+      "unconstrained": 0
+    },
+    {
+      "_comment": "MILESTONE 6 TURN 299 APRR4 (ledger 524 APQQ3): 7.2's composition key for key, the words only. The deck's last step.",
+      "id": "7.3",
+      "title": "Open data",
+      "text": "Every survey and well in this demo is drawn from Utah FORGE's openly published datasets and reports.",
+      "source": [
+        {
+          "text": "U.S. Department of Energy, Geothermal Data Repository, Utah FORGE submissions.",
+          "links": [
+            {
+              "text": "Geothermal Data Repository",
+              "url": "https://gdr.openei.org"
+            }
+          ]
+        }
+      ],
+      "colourMode": "plain",
+      "fit": false,
+      "layers": {
+        "psdm-velocity-inline": {
+          "visible": false
+        },
+        "psdm-velocity-crossline": {
+          "visible": false
+        },
+        "psdm-velocity-depth": {
+          "visible": false
+        },
+        "ground": {
+          "visible": false
+        },
+        "ground-ring": {
+          "visible": false
+        },
+        "mt": {
+          "visible": true
+        },
+        "mt-stations": {
+          "visible": false
+        },
+        "58-32": {
+          "visible": true
+        },
+        "16A(78)-32": {
+          "visible": true
+        },
+        "16B(78)-32": {
+          "visible": true
+        },
+        "56-32": {
+          "visible": true
+        },
+        "78-32": {
+          "visible": true
+        },
+        "78B-32": {
+          "visible": true
+        },
+        "il-93-psdm": {
+          "visible": false
+        },
+        "xl-105-psdm": {
+          "visible": false
+        },
+        "volume-inline": {
+          "visible": false
+        },
+        "volume-crossline": {
+          "visible": false
+        },
+        "volume-depth": {
+          "visible": false
+        },
+        "vp-north-south": {
+          "visible": false
+        },
+        "vp-east-west": {
+          "visible": false
+        },
+        "vp-depth": {
+          "visible": false
+        },
+        "vs-north-south": {
+          "visible": false
+        },
+        "vs-east-west": {
+          "visible": false
+        },
+        "vs-depth": {
+          "visible": false
+        },
+        "top-granitoid": {
+          "visible": false
+        },
+        "negro-mag-fault": {
+          "visible": false
+        },
+        "opal-mound-fault": {
+          "visible": false
+        },
+        "isotherm-175c": {
+          "visible": false
+        },
+        "isotherm-225c": {
+          "visible": false
+        },
+        "gravity-stations": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-matched-filter": {
+          "visible": false
+        },
+        "microseismic-2019-58-32-string": {
+          "visible": false
+        },
+        "microseismic-2024-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16b": {
+          "visible": false
+        },
+        "fractures-16a": {
+          "visible": false
+        },
+        "microseismic-2024-16a-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-16b-not-in-a-stage": {
+          "visible": false
+        },
+        "insar-los-20240120-20240428": {
+          "visible": false
+        },
+        "Acord 1-26": {
+          "visible": false
+        },
+        "16B(78)-32 gamma ray": {
+          "visible": false
+        },
+        "density-north-south": {
+          "visible": false
+        },
+        "density-east-west": {
+          "visible": false
+        },
+        "density-depth": {
+          "visible": false
+        },
+        "gwynn-temperature-wells": {
+          "visible": false
+        },
+        "16B(78)-32 mud temperature": {
+          "visible": false
+        },
+        "granitoid-contact-gdr1205": {
+          "visible": false
+        },
+        "ic-temperature-along-25": {
+          "visible": false
+        },
+        "ic-temperature-along-115": {
+          "visible": false
+        },
+        "ic-temperature-depth": {
+          "visible": false
+        },
+        "microseismic-2022-16a-surface-network": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-surface-network": {
+          "visible": false
+        },
+        "microseismic-2022-16a-ges": {
+          "visible": false
+        },
+        "microseismic-2023-16a-16b-das": {
+          "visible": false
+        },
+        "vpvs-north-south": {
+          "visible": false
+        },
+        "vpvs-east-west": {
+          "visible": false
+        },
+        "vpvs-depth": {
+          "visible": false
+        },
+        "microseismic-2024-16a-das": {
+          "visible": false
+        },
+        "microseismic-2024-16a-imaging": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking": {
+          "visible": false
+        },
+        "microseismic-2024-16a-picking-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network": {
+          "visible": false
+        },
+        "microseismic-2024-surface-network-not-in-a-stage": {
+          "visible": false
+        },
+        "microseismic-2024-circulation-ges": {
+          "visible": false
+        },
+        "vp-gdr1744-north-south": {
+          "visible": false
+        },
+        "vp-gdr1744-east-west": {
+          "visible": false
+        },
+        "vp-gdr1744-depth": {
+          "visible": false
+        },
+        "vs-gdr1744-north-south": {
+          "visible": false
+        },
+        "vs-gdr1744-east-west": {
+          "visible": false
+        },
+        "vs-gdr1744-depth": {
+          "visible": false
+        },
+        "fractures-58-32": {
+          "visible": false
+        },
+        "site-marker": {
+          "visible": false
+        },
+        "points-of-interest": {
+          "visible": false
+        },
+        "line-301-psdm": {
+          "visible": false
+        },
+        "line-302-psdm": {
+          "visible": false
+        },
+        "renewable-energy-corridor": {
+          "visible": false
+        },
+        "alluvial-plain": {
+          "visible": false
+        },
+        "blundell-plant-illustrative": {
+          "visible": false
+        },
+        "roosevelt-hot-springs": {
+          "visible": false
+        },
+        "range-front": {
+          "visible": false
+        },
+        "granite-outcrop": {
+          "visible": false
+        },
+        "rhyolite-flows-domes": {
+          "visible": false
+        },
+        "seismic-source-lines": {
+          "visible": false
+        },
+        "seismic-3d-extent": {
+          "visible": false
+        },
+        "2d-seismic-lines": {
+          "visible": false
+        },
+        "edge-effect-free-area": {
+          "visible": false
+        },
+        "pick-il93-top-of-granite": {
+          "visible": false
+        },
+        "pick-xl105-top-of-granite": {
+          "visible": false
+        },
+        "pick-depth-top-of-granite": {
+          "visible": false
+        },
+        "pick-line301-top-of-granite": {
+          "visible": false
+        },
+        "pick-line302-top-of-granite": {
+          "visible": false
+        },
+        "amber-il93": {
+          "visible": false
+        },
+        "ground-contours": {
+          "visible": true
+        },
+        "granite-contours": {
+          "visible": true
+        },
+        "amber-xl105": {
+          "visible": false
+        },
+        "granite-model": {
+          "visible": false
+        },
+        "basin-fill-model": {
+          "visible": false
+        },
+        "wellheads": {
+          "visible": false
+        },
+        "mt-depth-slice": {
+          "visible": false
+        },
+        "mt-depth-contours": {
+          "visible": false
+        }
+      },
+      "weights": {
+        "ground": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-ring": {
+          "brightness": 1,
+          "opacity": 0.4
+        },
+        "ground-contours": {
+          "opacity": 0.2
+        }
+      },
+      "volumes": {
+        "mt": {
+          "display": "points",
+          "outline": true,
+          "window": [
+            100,
+            null
+          ]
+        }
+      },
+      "unconstrained": 0
+    }
+  ]
+}

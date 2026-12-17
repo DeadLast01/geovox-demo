@@ -1,0 +1,432 @@
+{
+  "_comment": "Baked by bake/bake_microseismic.py from projects/forge/microseismic.json and the files it pins. Do not edit.",
+  "type": "glyphs",
+  "id": "microseismic-2024-16a-picking-not-in-a-stage",
+  "name": "Microseismic events: April 2024, phase picking, not in a 16A stage (GDR 1817)",
+  "crs_note": "Positions computed at bake time in EPSG:26912 (NAD83 UTM Zone 12N) and shifted to scene-local metres from the origin below. The runtime does no georeferencing.",
+  "origin": {
+    "easting": 335450.99,
+    "northing": 4263037.91,
+    "elevation": 1684.77,
+    "reference": "Well 58-32 wellhead"
+  },
+  "bbox": {
+    "min": [
+      -283.4880619049072,
+      -325.62405014038086,
+      -2796.1815128326416
+    ],
+    "max": [
+      791.993968963623,
+      751.4437580108643,
+      -1864.8572483062744
+    ]
+  },
+  "shape": "sphere",
+  "records": {
+    "asset": "microseismic-2024-16a-picking-not-in-a-stage.f32",
+    "count": 111,
+    "field_order": [
+      "x",
+      "y",
+      "z",
+      "radius",
+      "class",
+      "magnitude",
+      "row"
+    ],
+    "field_encoding": "float32le",
+    "bytes_per_record": 28,
+    "layout": "one record per event of this layer, in catalogue order; class indexes style.classes; magnitude recorded, drawn only as the radius; row the event's data row in its CSV, recorded and not drawn"
+  },
+  "style": {
+    "classes": {
+      "title": "Not in a 16A stage",
+      "classes": [
+        {
+          "label": "Not in a 16A stage",
+          "colour": "#e8e8e8"
+        }
+      ],
+      "notes": [
+        "Spheres sized by magnitude: radius 16 m at magnitude -1, 24 m at magnitude 0, 32 m at magnitude 1.",
+        "Drawn in a light grey outside ColorBrewer's tables, the only class in this layer, so it is never beside a stage's grey."
+      ]
+    }
+  },
+  "display_notes": [
+    "Data: Utah FORGE: Phase-Picking Based Microseismic Event Catalog - April 2024 Stimulation, as the GDR page titles it, GDR 1817, CC BY 4.0, no DOI recorded in the repo; Xiaoming Zhang, Eyal Shimony, Junhao Song, Uri Wygodny, Weiqiang Zhu, Ariel Lellouch and Noam Zach Dvory, as the paper filed with it names them (Energy and Geoscience Institute, University of Utah, the paper's first affiliation). Code read the file and the paper filed with it; the title and the licence are the GDR page's, read by chat, not a repo file (ledger 317).",
+    "Under vertical exaggeration each sphere is stretched with the scene."
+  ],
+  "card_numbers": {
+    "datum_shift_max_m": 0.0,
+    "clock_check": {
+      "as_written": 2023,
+      "others": {
+        "-7": 8,
+        "-6": 10,
+        "6": 14,
+        "7": 11
+      },
+      "within_s": 0.2,
+      "against": "GDR 1622 (its column time(UTC))"
+    },
+    "windows": [
+      {
+        "file": "FORGE16aApril24BackgroundStage 3R.csv",
+        "well": "16A-78-32",
+        "stage": 3,
+        "from_utc": "2024-04-03 16:37:26.520",
+        "to_utc": "2024-04-03 23:56:47.927"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundStage 4.csv",
+        "well": "16A-78-32",
+        "stage": 4,
+        "from_utc": "2024-04-04 00:08:41.663",
+        "to_utc": "2024-04-04 04:24:26.740"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundStage 5.csv",
+        "well": "16A-78-32",
+        "stage": 5,
+        "from_utc": "2024-04-04 05:04:58.255",
+        "to_utc": "2024-04-04 12:03:36.600"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundStage 6.csv",
+        "well": "16A-78-32",
+        "stage": 6,
+        "from_utc": "2024-04-04 12:39:10.892",
+        "to_utc": "2024-04-04 19:37:52.273"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundStage 7.csv",
+        "well": "16A-78-32",
+        "stage": 7,
+        "from_utc": "2024-04-04 19:38:49.859",
+        "to_utc": "2024-04-05 07:24:48.696"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundStage 7b.csv",
+        "well": "16A-78-32",
+        "stage": 7,
+        "from_utc": "2024-04-05 07:39:50.705",
+        "to_utc": "2024-04-05 15:36:55.477"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundStage 7C.csv",
+        "well": "16A-78-32",
+        "stage": 7,
+        "from_utc": "2024-04-05 15:42:54.797",
+        "to_utc": "2024-04-05 19:37:11.445"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundStage 8.csv",
+        "well": "16A-78-32",
+        "stage": 8,
+        "from_utc": "2024-04-05 19:47:43.932",
+        "to_utc": "2024-04-06 04:10:24.584"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundStage 8b.csv",
+        "well": "16A-78-32",
+        "stage": 8,
+        "from_utc": "2024-04-06 04:11:52.204",
+        "to_utc": "2024-04-06 05:59:58.452"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundStage 9.csv",
+        "well": "16A-78-32",
+        "stage": 9,
+        "from_utc": "2024-04-06 06:03:21.053",
+        "to_utc": "2024-04-06 12:35:21.263"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundStage 9B.csv",
+        "well": "16A-78-32",
+        "stage": 9,
+        "from_utc": "2024-04-06 12:37:09.894",
+        "to_utc": "2024-04-06 18:23:26.320"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundStage 9C.csv",
+        "well": "16A-78-32",
+        "stage": 9,
+        "from_utc": "2024-04-06 18:24:36.675",
+        "to_utc": "2024-04-06 23:56:30.006"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundStage 9D.csv",
+        "well": "16A-78-32",
+        "stage": 9,
+        "from_utc": "2024-04-07 00:02:11.529",
+        "to_utc": "2024-04-07 02:41:53.145"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundStage 10.csv",
+        "well": "16A-78-32",
+        "stage": 10,
+        "from_utc": "2024-04-07 02:48:41.773",
+        "to_utc": "2024-04-07 08:28:54.295"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundStage 10B.csv",
+        "well": "16A-78-32",
+        "stage": 10,
+        "from_utc": "2024-04-07 08:37:45.610",
+        "to_utc": "2024-04-07 14:10:56.813"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundStage 10C.csv",
+        "well": "16A-78-32",
+        "stage": 10,
+        "from_utc": "2024-04-07 14:22:38.446",
+        "to_utc": "2024-04-07 20:08:12.327"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundPost Stim A.csv",
+        "well": "16A-78-32",
+        "stage": null,
+        "from_utc": "2024-04-07 20:15:33.476",
+        "to_utc": "2024-04-08 02:26:52.349"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundPost Stim B.csv",
+        "well": "16A-78-32",
+        "stage": null,
+        "from_utc": "2024-04-08 02:36:34.370",
+        "to_utc": "2024-04-08 09:10:52.786"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundPost Stim C.csv",
+        "well": "16A-78-32",
+        "stage": null,
+        "from_utc": "2024-04-08 09:38:20.804",
+        "to_utc": "2024-04-08 16:52:05.721"
+      },
+      {
+        "file": "FORGE16aApril24BackgroundPost Stim D.csv",
+        "well": "16A-78-32",
+        "stage": null,
+        "from_utc": "2024-04-08 17:16:45.279",
+        "to_utc": "2024-04-08 21:25:01.066"
+      },
+      {
+        "file": "FORGE16BApril24NetworkBackground.csv",
+        "well": "16B-78-32",
+        "stage": null,
+        "from_utc": "2024-04-08 21:43:38.386",
+        "to_utc": "2024-04-11 07:33:22.328"
+      },
+      {
+        "file": "FORGE16BApril24NetworkStage 1.csv",
+        "well": "16B-78-32",
+        "stage": 1,
+        "from_utc": "2024-04-11 10:22:40.087",
+        "to_utc": "2024-04-12 17:45:13.404"
+      },
+      {
+        "file": "FORGE16BApril24NetworkStage 2.csv",
+        "well": "16B-78-32",
+        "stage": 2,
+        "from_utc": "2024-04-13 17:24:51.924",
+        "to_utc": "2024-04-14 22:56:38.570"
+      },
+      {
+        "file": "FORGE16BApril24NetworkStage 3.csv",
+        "well": "16B-78-32",
+        "stage": 3,
+        "from_utc": "2024-04-15 20:56:38.695",
+        "to_utc": "2024-04-15 23:58:28.037"
+      },
+      {
+        "file": "FORGE16BApril24NetworkStage 4.csv",
+        "well": "16B-78-32",
+        "stage": 4,
+        "from_utc": "2024-04-17 12:37:33.714",
+        "to_utc": "2024-04-17 22:26:40.864"
+      },
+      {
+        "file": "FORGE16BApril24NetworkStage 5.csv",
+        "well": "16B-78-32",
+        "stage": 5,
+        "from_utc": "2024-04-20 11:58:38.055",
+        "to_utc": "2024-04-23 02:03:02.002"
+      }
+    ],
+    "events": 2948,
+    "rows": 2948,
+    "by_class": [
+      157,
+      175,
+      279,
+      135,
+      472,
+      506,
+      935,
+      178,
+      111
+    ],
+    "tie": [
+      {
+        "class": "Stage 3",
+        "events": 157,
+        "median_m": 56.0,
+        "p10_m": 25.3,
+        "p90_m": 150.9,
+        "to": "Well 16A(78)-32"
+      },
+      {
+        "class": "Stage 4",
+        "events": 175,
+        "median_m": 76.6,
+        "p10_m": 21.6,
+        "p90_m": 152.1,
+        "to": "Well 16A(78)-32"
+      },
+      {
+        "class": "Stage 5",
+        "events": 279,
+        "median_m": 110.7,
+        "p10_m": 41.2,
+        "p90_m": 178.5,
+        "to": "Well 16A(78)-32"
+      },
+      {
+        "class": "Stage 6",
+        "events": 135,
+        "median_m": 128.7,
+        "p10_m": 60.4,
+        "p90_m": 220.0,
+        "to": "Well 16A(78)-32"
+      },
+      {
+        "class": "Stage 7",
+        "events": 472,
+        "median_m": 145.8,
+        "p10_m": 52.8,
+        "p90_m": 245.9,
+        "to": "Well 16A(78)-32"
+      },
+      {
+        "class": "Stage 8",
+        "events": 506,
+        "median_m": 128.6,
+        "p10_m": 42.0,
+        "p90_m": 254.5,
+        "to": "Well 16A(78)-32"
+      },
+      {
+        "class": "Stage 9",
+        "events": 935,
+        "median_m": 269.6,
+        "p10_m": 73.1,
+        "p90_m": 416.9,
+        "to": "Well 16A(78)-32"
+      },
+      {
+        "class": "Stage 10",
+        "events": 178,
+        "median_m": 380.5,
+        "p10_m": 134.8,
+        "p90_m": 482.6,
+        "to": "Well 16A(78)-32"
+      },
+      {
+        "class": "Not in a 16A stage",
+        "events": 111,
+        "median_m": 185.0,
+        "p10_m": 57.9,
+        "p90_m": 424.9,
+        "to": "the nearer of Well 16A(78)-32 and Well 16B(78)-32"
+      }
+    ],
+    "tie_median_m": 159.3,
+    "not_drawn_kind": {},
+    "outside": {
+      "outside every GDR 1674 file's window": 48,
+      "in Well 16A(78)-32's file FORGE16aApril24BackgroundPost Stim A.csv": 22,
+      "in Well 16A(78)-32's file FORGE16aApril24BackgroundPost Stim B.csv": 10,
+      "in Well 16A(78)-32's file FORGE16aApril24BackgroundPost Stim C.csv": 7,
+      "in Well 16B(78)-32's file FORGE16BApril24NetworkBackground.csv": 14,
+      "in Well 16A(78)-32's file FORGE16aApril24BackgroundPost Stim D.csv": 3,
+      "in Well 16B(78)-32's file FORGE16BApril24NetworkStage 1.csv": 1,
+      "in Well 16B(78)-32's file FORGE16BApril24NetworkStage 2.csv": 4,
+      "in Well 16B(78)-32's file FORGE16BApril24NetworkStage 3.csv": 2
+    },
+    "dropped": [],
+    "above_reference": [],
+    "origin_times": [
+      "2024-04-03 17:50:35.063",
+      "2024-04-17 05:08:11.769"
+    ],
+    "layer": {
+      "events": 111,
+      "catalogue_classes": [
+        8
+      ],
+      "by_class": [
+        111
+      ]
+    },
+    "nn_m": [
+      7.1,
+      349.9
+    ],
+    "radius_m": [
+      21.3,
+      42.6
+    ]
+  },
+  "provenance": [
+    {
+      "input": "phase-picking stimulation catalogue",
+      "provenance": "source-derived",
+      "source": {
+        "title": "Utah FORGE: Phase-Picking Based Microseismic Event Catalog - April 2024 Stimulation, as the GDR page titles it",
+        "authors": "Xiaoming Zhang, Eyal Shimony, Junhao Song, Uri Wygodny, Weiqiang Zhu, Ariel Lellouch and Noam Zach Dvory, as the paper filed with it names them",
+        "organization": "Energy and Geoscience Institute, University of Utah, the paper's first affiliation",
+        "repository": "DOE Geothermal Data Repository",
+        "submission": "GDR 1817",
+        "access_path": "https://gdr.openei.org/submissions/1817",
+        "license": "CC BY 4.0",
+        "doi note": "no DOI recorded in the repo",
+        "data date": "the files as served, last modified 19 February 2026 (the fetch record); the file's name carries 2026.1.23",
+        "citation read": "Code read the file and the paper filed with it; the title and the licence are the GDR page's, read by chat, not a repo file (ledger 317)",
+        "paper": "Microseismic Location in EGS: Comparing picking-based and source-imaging workflows on downhole DAS data, Stanford Geothermal Workshop, February 2026 (SGP-TR-230); read by Code",
+        "file": "Utah_FORGE_2024_Auto_Pick_catalog_2026.1.23.csv and the paper's PDF"
+      },
+      "acquisition": {
+        "what it is": "A catalogue of the April 2024 stimulation by phase picking, as the paper filed with it describes: picks from downhole geophones and DAS, associated and located.",
+        "instruments": "The paper: downhole geophones in wells 56 and 78B and downhole DAS along 16B.",
+        "methods": "The paper: PhaseNet picks, associated by GaMMA, located by ADLoc with 200 resamplings of 90% of the picks, on the uniform velocity model used for GES's real-time catalogue.",
+        "events": "2,948 events drawn of the 2,948 rows in the file. Origin times, UTC: 2024-04-03 17:50:35.063 to 2024-04-17 05:08:11.769. The file and the paper name no time zone: read as UTC. Checked: 2,023 of these 2,948 lie within 0.2 s of an event in GDR 1622 (its column time(UTC)) as written, against at most 14 at an offset of -7, -6, +6, +7 h.",
+        "stages": "Each event takes the stage of the GDR 1674 16A catalogue file whose events span its origin time, that file's local times read as UTC-6 h. GDR 1674's catalogue files follow one another in time, each from its first event to its last, so a stage is the time its files cover; its headers call the times local, read as Mountain Daylight Time, which the same check against GDR 1622 supports. By class: Stage 3 157; Stage 4 175; Stage 5 279; Stage 6 135; Stage 7 472; Stage 8 506; Stage 9 935; Stage 10 178; Not in a 16A stage 111. Not in a 16A stage: 22 in Well 16A(78)-32's file FORGE16aApril24BackgroundPost Stim A.csv; 10 in Well 16A(78)-32's file FORGE16aApril24BackgroundPost Stim B.csv; 7 in Well 16A(78)-32's file FORGE16aApril24BackgroundPost Stim C.csv; 3 in Well 16A(78)-32's file FORGE16aApril24BackgroundPost Stim D.csv; 14 in Well 16B(78)-32's file FORGE16BApril24NetworkBackground.csv; 1 in Well 16B(78)-32's file FORGE16BApril24NetworkStage 1.csv; 4 in Well 16B(78)-32's file FORGE16BApril24NetworkStage 2.csv; 2 in Well 16B(78)-32's file FORGE16BApril24NetworkStage 3.csv; 48 outside every GDR 1674 file's window. Each stage in the colour GDR 1674's 16A layer gives it; the rest in its not-in-a-stage grey.",
+        "frame": "Longitude and latitude in degrees; neither the file nor the paper names a datum: read as WGS 84 and reprojected at bake time to the scene's UTM. elevation_m in metres, -1000 times depth_km in every row (the bake checks it), read as elevation above sea level, the scene's vertical datum taken for sea level.",
+        "frame check": "The datum is the bake's reading, not the source's. PROJ, as installed for the bake, converts between WGS 84 and NAD83 here with no shift (largest 0.0 m), so the reading does not move an event.",
+        "tie check": "Each event's distance to the nearest point of a well's whole drawn path, as the scene draws it: from the nearer of Well 16A(78)-32 and Well 16B(78)-32, median 185.0 m, 10th percentile 57.9 m, 90th 424.9 m (111 events). A stage's events against 16A, the well GDR 1674 stimulated in it; the rest against the nearer of 16A and 16B. No repo file gives the stage intervals in this frame, so the tie is to the whole drawn path.",
+        "not shown": "The file's sigma_x, sigma_y and sigma_z (km), num_picks, adloc_score and adloc_residual_time are not drawn. Its event_index is not GDR 1765's, so the two are not joined.",
+        "magnitude": "magnitude, “a local magnitude formulation based on the GES catalog magnitude and the measured maximum strain rate along the DAS”, the paper says: -0.340057 to 2.31928. Sized within this layer only: not stated to be the scale of another catalogue's magnitude.",
+        "size": "Sphere radius 24 m plus 8 m per unit of magnitude (Geovox's rule, the same for every catalogue): 21.3 to 42.6 m here. A display size, not a source size.",
+        "layer": "This layer draws 111 of the catalogue's 2,948 events: Not in a 16A stage. The other 2,837 are drawn by the layer “Microseismic events: April 2024 stimulation of 16A(78)-32, phase picking (GDR 1817)”."
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "lateral",
+            "sourceM": {
+              "minM": 7.1,
+              "maxM": 349.9
+            },
+            "renderedM": {
+              "minM": 7.1,
+              "maxM": 349.9
+            }
+          }
+        ],
+        "note": "An event has no posting: the figures are the distance from each event to its nearest distinct neighbour in this layer, 7.1 to 349.9 m, the same drawn as published, because every event is drawn at its own location. The paper: each location is the most probable of 200 relocations, each from 90% of the picks, and the standard deviation along each axis its uncertainty, which the file gives as sigma_x, sigma_y and sigma_z. A sphere's size is a display choice, not a resolution or a location error."
+      }
+    }
+  ]
+}

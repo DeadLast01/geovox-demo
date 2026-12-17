@@ -1,0 +1,87 @@
+{
+  "_comment": "MILESTONE 6 TURN 238 AJL7 (ledger 465 AJK8; JAMES 2026-11-26 16:19 to 16:24): AUTHORED, NOT BAKED (the brief allows no bake but the traced pick's, which stopped: the record, AJL7 (a)). 58-32'S TOP OF GRANITE AS AN AMBER LINE ACROSS THE WELL ON INLINE 93, as Miller draws his at the well (AJK8 (d)): one segment 400 m long (the brief says short; Miller's runs from the section's edge to the well), level at the well's granite depth, 3,153.6 ft below the ground at the wellhead (Moore et al. 2020, the wells' data, AJM3), 961.217 m, z -961.217, centred on the foot on inline 93's plane, position 92 of the well's path at that depth (3.29, 10.36 in scene metres); the foot 16.4 m from the well. On the depth slice at 725 m above sea level it lies 1.4 m below the slice. Its colour the median of the figure's own amber pixels in Miller, 2019, Fig. 8 (the interpreted panel, the PDF's image), as the brief asks (\"in Miller's yellow\"; \"as Miller draws it\"). Width 3 at a pixel ratio of 2, 1.5 CSS px, whole device pixels at any ratio (the map lines' rule, turn 233); pulled 3 px toward the camera so it draws over its slice; on_ground false: its alpha is the scene's fade alone. ITS WORDS: its name is composed of AJK9's approved words alone (the brief names none; the turn's menu asks for one); no card note (AJK9 gives none); its provenance block is 58-32's contact picks' source, copied verbatim; no acquisition sentence. SINCE ITS SECOND FORM (the same turn, AJL7, after the bundle refused the first): every file it reads it names under an \"asset\" key, as every descriptor names its binaries (bake/build_bundle.py follows them by that key; only types James has ruled asset-free may name none). THE AMBER IS NOW READ FROM 58-32'S SERVED PATH: the path's point 961.217 m below its head (3,153.6 ft, the wells' data), its foot on the slice's plane (the slice's own quad, as the crossline pick's), 200 m either way along it; in place of the two typed points of its first form. Its box the plane's. Its provenance the contact picks' source and the path's tag, copied. SINCE MILESTONE 6 TURN 247 AKG2a (ledger 472 AKF8): its colour and width kept; the picks' edge (style.edge, #0a0a0a, 2 device px at a ratio of 2, 1 CSS px each side) and their in-front rule, as the picks take them (src/layers/mapLine, its header).",
+  "type": "map-line",
+  "id": "amber-il93",
+  "name": "Well 58-32 meets the granite, inline 93",
+  "bbox": {
+    "min": [
+      -2622.856,
+      -53.037,
+      -4887.27
+    ],
+    "max": [
+      2701.33,
+      39.65,
+      117.73
+    ]
+  },
+  "line": {
+    "well": {
+      "path": {
+        "asset": "../wells/58-32.f32",
+        "records": 2240,
+        "fields": 7
+      },
+      "depth_m": 961.217,
+      "half_length_m": 200,
+      "plane": {
+        "vertical": {
+          "from": [
+            -2622.856,
+            39.65
+          ],
+          "to": [
+            2701.33,
+            -53.037
+          ],
+          "bottom": -4887.27,
+          "top": 117.73
+        }
+      }
+    }
+  },
+  "style": {
+    "colour": "#d28c59",
+    "width_px": 3,
+    "pull_px": 3,
+    "on_ground": false,
+    "edge": {
+      "colour": "#0a0a0a",
+      "width_px": 2
+    }
+  },
+  "provenance": [
+    {
+      "input": "58-32 lithology",
+      "provenance": "interpreted",
+      "source": {
+        "Contact picks from": "Moore et al. 2020 (GDR 1146); UGS Miscellaneous Publication 169-K (2019)"
+      }
+    },
+    {
+      "input": "58-32 trajectory",
+      "provenance": "source-derived",
+      "source": {
+        "wellhead": "GDR 1358, Utah FORGE Well and Seismic Locations (GPS survey of the FORGE wells)",
+        "survey": "GDR 1006, Directional_Survey_well_58_32, GRG directional survey report"
+      },
+      "resolution": {
+        "axes": [
+          {
+            "axis": "isotropic",
+            "sourceM": {
+              "minM": 9.14,
+              "maxM": 112.78
+            },
+            "renderedM": {
+              "minM": 1.0,
+              "maxM": 1.0
+            }
+          }
+        ],
+        "note": "Survey stations are 9.14 to 112.78 m apart along the hole. The path is computed at each station by minimum curvature and drawn as straight segments between points every 1 m.",
+        "note_template": "Survey stations are {spacing_min_m} to {spacing_max_m} m apart along the hole. The path is computed at each station by minimum curvature and drawn as straight segments between points every {posting_m} m."
+      }
+    }
+  ]
+}
