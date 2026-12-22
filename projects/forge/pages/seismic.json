@@ -1206,6 +1206,7 @@
       "text": "Two 2D seismic lines, 301 and 302, were reprocessed alongside the 3D survey.",
       "labels": ["utah-forge", "granite", "opal-mound-fault", "negro-mag-fault", "blundell-plant", "milford-wind", "escalante-solar", "bailey-ridge", "milford", "mineral-mountains", "cape-station", "rodatherm-milford-1", "hog-farms", "renewable-energy-corridor", "alluvial-plain", "roosevelt-hot-springs", "range-front", "seismic-source-lines", "seismic-3d-extent", "edge-effect-free-area", "wellhead-58-32", "wellhead-16A-78-32", "wellhead-16B-78-32", "wellhead-56-32", "wellhead-78-32", "wellhead-78B-32"],
       "_layers_comment": "SINCE MILESTONE 6 TURN 268 AMR16 (ledger 493 AMQ18; JAMES 2026-11-30 15:30 \"for 4.5 make the terrain so its not transparent. the well doesnt nee to be visible. abd make the 2d siesmic lines more hihglighted somehow\", 15:31 \"have the other fence panels visible but iwth the opasctiy lowered\"): THE TERRAIN OPAQUE (the ground and its ring at 1); WELL 58-32 HIDDEN; THE 3D SURVEY'S SOURCE LINES HIDDEN, so the 2D tracks, brighter and named since AMR10, are the only lines on the ground; INLINE 93, CROSSLINE 105 AND THE DEPTH SLICE AT 725 m ABOVE SEA LEVEL SHOWN, held as 4.4.1 leaves them ([92, 92], [104, 104], [215, 215]), at half the opacity 4.4.1 draws them at (0.5 of 1); the picks hidden as before. What is said next describes turns 248 to 267: MILESTONE 6 TURN 248 AKJ2 (ledger 473 AKI4, chat's leans): every layer of the Seismic group and each of the six FORGE wells named, shown or hidden, as the page's steps do: Lines 301 and 302, their tracks on the terrain (2d-seismic-lines) and the 3D survey's source lines (turn 247 AKG4a), and well 58-32 shown; inline 93's and crossline 105's sections, the three slices, the five picks, the granite contours and Miller's area hidden; the terrain at 0.40 (C8). SINCE MILESTONE 6 TURN 269 AMU2 (ledger 494 AMT4; JAMES 2026-11-30 15:34 \"ok 1\"): THE PICKS ON LINES 301 AND 302 SHOWN (pick-line301-top-of-granite, pick-line302-top-of-granite: where GDR 1107's top-granitoid surface crosses each section), held hidden until the reveal has ended (its after, below); the five picks on the 3D panels hidden as before.",
+      "_panels311_comment": "SINCE MILESTONE 6 TURN 311 ARGG2 (ledger 537 ARFF1; JAMES 2026-12-16 07:49 Vancouver \"for 4.5 hide the visibility of the fence panels\", 07:49 \"and then have tem reappear for 4.5.1.\"): NO FENCE PANELS ON 4.5: the 3D volume's three slices, volume-inline, volume-crossline and volume-depth, hidden here, so no fence panel is drawn on 4.5 (inline 93's and crossline 105's sections and Lines 301 and 302 were hidden already). This supersedes _layers_comment's \"INLINE 93, CROSSLINE 105 AND THE DEPTH SLICE AT 725 m ABOVE SEA LEVEL SHOWN\" (turn 268 AMR16). They fade out over the page's 0.5 s (layerFadeSeconds) on the change from 4.4.1 and back in over it on the change to 4.5.1, which shows them as before. Their weights and the positionSweep below are left as written: a hidden layer's weight draws nothing, and the sweep holds each slice where 4.4.1 leaves it, a move of no length, so 4.5.1 shows them there.",
       "layers": {
         "il-93-psdm": {
           "visible": false
@@ -1214,13 +1215,13 @@
           "visible": false
         },
         "volume-inline": {
-          "visible": true
+          "visible": false
         },
         "volume-crossline": {
-          "visible": true
+          "visible": false
         },
         "volume-depth": {
-          "visible": true
+          "visible": false
         },
         "line-301-psdm": {
           "visible": false
@@ -1311,6 +1312,9 @@
           "opacity": 0.5
         }
       },
+      "_sourceLines313_comment": "SINCE MILESTONE 6 TURN 313 ARMM4 (ledger 539 ARLL2; JAMES 2026-12-21, on geovox_forge_f023e94: \"4.5 you can dim the seismic source lines, im still not sure what the focus of the page is, maybe use a reeveal like with the fence panels. but yeah dim the sesimic source lienes they are distracting.\"; to chat's reading, the source lines dimmed and Lines 301 and 302 drawn on as the fence panels are, \"2 yes\"): THE 3D SURVEY'S SOURCE LINES DIMMED TO 0.5, the weight above, page 4's weight for a dimmed layer (4.5.1's three slices are drawn at 0.5 since turn 268, James's \"with the opacity lowered\"). The weight is turn 297's, unchanged; until this turn it was not drawn, since the layer stated no strength and so took no weight (the scene drew it at 1). Its scene entry states strength 1 since this turn (scene.json). The two line layers drawn here are these source lines and the 2D lines' tracks (2d-seismic-lines), which keep full weight. From 4.4.1, where the source lines are drawn at 1, the weight eases to 0.5 over the change's time; to 4.5.1, which hides them, they fade out over it, as page 4's other layer changes do.",
+      "_reveal313_comment": "SINCE MILESTONE 6 TURN 313 ARMM5 (ledger 539 ARLL2; JAMES 2026-12-21, on geovox_forge_f023e94: \"im still not sure what the focus of the page is, maybe use a reeveal like with the fence panels\"; to chat's reading, 4.5 being \"The 2D lines\", Lines 301 and 302 drawn on as the fence panels are, \"2 yes\"): LINES 301 AND 302 DRAWN ON, ON NEXT. Arriving by Next from 4.4.1 in Presentation, the 2D lines' tracks (2d-seismic-lines, the step's subject: Line 301 its first stroke, Line 302 its second) are drawn from each track's end nearest the middle of the 3D survey's box out along its length to its other end, by the fence panels' reveal, 4.5.1's own: its seconds, 2.5, and its from, seismic-3d-extent's box middle, eased by smoothstep once the camera has landed (SceneManager.revealLayers; the map line draws the contract's reveal along its length since this turn, src/layers/mapLine). nextOnly (src/core/page.ts): by Previous from 4.5.1, by a jump or the address, and in Browse they are drawn whole at once, and Previous from 4.5.1 still closes 4.5.1's sections as before; Previous from 4.5 to 4.4.1 plays nothing back, as before. No after and no start. Camera, words, sources, labels and 4.5.1 unchanged.",
+      "reveal": {"seconds": 2.5, "from": {"layer": "seismic-3d-extent"}, "layers": ["2d-seismic-lines"], "nextOnly": true},
       "_colourMode_comment": "SINCE MILESTONE 6 TURN 294 AOXX2 (ledger 519 AOWW2; JAMES 2026-12-06 21:28 \"for 4.2 the well swtiches from geometry to gamma display. im not sure why? i dont think thats right unless there is a specific reason\"): THE WELLS' VIEW AT GEOMETRY (\"plain\", the View control's Geometry), as on 4.1 (its _colourMode_comment), by the same existing step key, so the wells stay at Geometry from 4.1 to 4.8 whatever the viewer chose before the step. There was no specific reason for Gamma here: 4.1 alone named the mode (turn 268 AMR6), so leaving it for a step naming none lifted Geometry to Gamma (\"value\"; src/core/page.ts, authoredColourMode). No word on this page names a View. Browse's View control and its default unchanged. This step draws no well; it names the mode so that 4.4.1 to 4.5 to 4.6 keeps Geometry throughout rather than lifting it to Gamma and back.",
       "colourMode": "plain",
       "_spotlight_comment": "MILESTONE 6 TURN 248 AKJ2 (ledger 473 AKI4, chat's lean \"the spotlight sized so both lines' full length is lit\"): 4.6's pool over both 2D lines' full length (its _spotlight_comment): 2d-seismic-lines' box middle, its half-diagonal 6,175.9 m to the next whole 100 m, 6,200 m, the falloff 2,100 m.",
@@ -2365,6 +2369,9 @@
       "visible": false
     },
     "mt-depth-contours": {
+      "visible": false
+    },
+    "resistive-surface-contours": {
       "visible": false
     }
   },

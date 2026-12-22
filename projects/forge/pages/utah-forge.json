@@ -46,7 +46,7 @@
         1920,
         1080
       ],
-      "_names_comment": "THE STATE NAMES OVER STEP 1 (milestone 6 turn 309 ARAA2, ledger 535; JAMES 2026-12-15 14:06 Vancouver: \"for 1 i meant have the borders but also name UTAH with a light weight font as well as the surrounding states\", then \"Utah and its six neighbours\"): where each of the locator file's names sits once the clip holds, in the clip's pixels: each state's visual centre in the held last frame (the point of its visible part farthest from that part's edge, its part in frame, on the near side, under the limb's haze, off the station's arm and clear of the three baked labels, and the whole of its name's box inside that part and inside the strip between the panels at 1,512 by 861, css x 337 to 1,070, which is the clip's x 434 to 1,354), by a camera fitted to that frame (turn 309's record, ARBB1: 1.25 px rms on nine hand points, the state lines a median 3 px). New Mexico is not placed: all but a sliver of it lies behind the station's arm, so it is not drawn.",
+      "_names_comment": "THE STATE NAMES OVER STEP 1 (milestone 6 turn 309 ARAA2, ledger 535; JAMES 2026-12-15 14:06 Vancouver: \"for 1 i meant have the borders but also name UTAH with a light weight font as well as the surrounding states\", then \"Utah and its six neighbours\"): where each of the locator file's names sits once the clip holds, in the clip's pixels: each state's visual centre in the held last frame (the point of its visible part farthest from that part's edge, its part in frame, on the near side, under the limb's haze, off the station's arm and clear of the three baked labels, and the whole of its name's box inside that part and inside the strip between the panels at 1,512 by 861, css x 337 to 1,070, which is the clip's x 434 to 1,354), by a camera fitted to that frame (turn 309's record, ARBB1: 1.25 px rms on nine hand points, the state lines a median 3 px). New Mexico is not placed: its part in frame lies east of Four Corners (the clip's x 1,515), outside the strip between the panels, whose edge is the clip's x 1,354, so it is not drawn (turn 311 ARGG3, from turn 309's part 3, correction 3: the arm reason given until then was not shown).",
       "names": [
         { "name": "Utah", "at": [1182, 538] },
         { "name": "Nevada", "at": [658, 850] },
@@ -937,6 +937,9 @@
       "visible": false
     },
     "mt-depth-contours": {
+      "visible": false
+    },
+    "resistive-surface-contours": {
       "visible": false
     }
   },

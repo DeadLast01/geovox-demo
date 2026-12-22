@@ -2,12 +2,12 @@
   "_comment": "Identity of this scene bundle, readable without executing the viewer. Handover means stale copies exist; this is what lets a copy in the wild be identified and a claim on a card checked against the build that produced it.",
   "bundleFormat": 1,
   "project": "forge",
-  "buildStamp": "2026-12-16T09:03:45Z",
-  "revision": "76beaa2",
+  "buildStamp": "2026-12-22T15:43:33Z",
+  "revision": "b7b421b",
   "revisionClean": true,
   "entry": "index.html",
   "scene": "scene.json",
-  "contentFileCount": 437,
-  "contentBytes": 418611906,
+  "contentFileCount": 439,
+  "contentBytes": 419128220,
   "checksums": "CHECKSUMS.txt"
 }

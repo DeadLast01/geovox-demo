@@ -1291,6 +1291,9 @@
     },
     "mt-depth-contours": {
       "visible": false
+    },
+    "resistive-surface-contours": {
+      "visible": false
     }
   },
   "_weights_comment": "SINCE MILESTONE 6 TURN 167 MS6 (d) (ledger 394 MR6 (d), JAMES: \"the terrain should not be transparent\"): THE OVERVIEW DRAWS THE TERRAIN OPAQUE, both terrain layers at opacity 1.00 (item 221), every other layer neutral, so the stations draw at full weight; no X-ray (a page with steps has none at the page itself). Each step states the terrain at opacity 0.40 (C8), as the page did for them until then: the model is below the ground and shows through it. SINCE MILESTONE 6 TURN 271 ANA6 (ledger 496 AMZ6; JAMES 2026-12-01 11:48 \"contours on for 3 but opacity at 20%\"): Ground contours shown on the overview and every step at opacity 0.20, an authored weight under the viewer's 0.25 floor (src/core/displayWeights.ts), which each step takes from here, key by key; over the Surface, which every view shows, in the dark ink.",

@@ -776,6 +776,9 @@
         },
         "mt-depth-contours": {
           "visible": false
+        },
+        "resistive-surface-contours": {
+          "visible": false
         }
       },
       "_light_comment": "SINCE MILESTONE 6 TURN 299 APRR7 (h) (ledger 524; JAMES 2026-12-08): on the light contours as 4.6, the ground and its ring hidden and the ground contours shown whole at 0.20, a step weight here (the ground at 0.4 until then; its weights below stay as authored and draw nothing while it is hidden); everything else as it was.",
@@ -797,7 +800,7 @@
       "id": "5.6.2",
       "_comment": "Milestone 6 turn 213 AGN5 (ledger 440 AGM5; JAMES 2026-11-20 14:34, \"sounds good\", to chat's proposal that deck pages image-log fractures, 16B gamma ray and 16B fluid temperature fold into page 5 as steps and leave the deck; JAMES 2026-11-22 06:36, \"use your drafts\" (turn 212's drafts, two of whose claims that turn found contradicted by their sources); JAMES 2026-11-22 07:12, \"approved\", to chat's corrected texts, verbatim here). This step is the page archived as pages/archive/mud-temperature-16b-gdr1531.json: its camera, its 81 layers and its weights copied value for value (the layers in its order), and its View \"temperature\", as that page names, because 16B's temperature layer from GDR 1531 draws in Temperature only (style.drawnIn): hard rule 2. Its title and text are that turn's NEW WORDS, verbatim; its source the archived page's own line, verbatim, as its first entry, then NEW WORDS' two citations, each an entry of its own, in the deck's list form: the Phase 2B report's title and link copied from 5.2's entry (turn 164 DW6 (c)); GDR 1330 unlinked, as every deck entry naming it is. Not carried: the archived page's title, description and lookAt (replaced by NEW WORDS), and its verticalExaggeration, 1, which page 5 states. Renumbered 5.4 to 5.5 by milestone 6 turn 218 AHC3 (ledger 445 AHB4), when step 5.3 Lithology was added before it; every other key unchanged. Step numbers earlier in this comment are as at the turn that wrote them. Moved by milestone 6 turn 250 AKP2 (ledger 475 AKO2; JAMES 2026-11-27 16:19 \"yes\" to a step per well): 5.5 to 5.5.2, a sub-step of 16B(78)-32's step, its data 16B(78)-32's mud temperature log; every other key unchanged. SINCE MILESTONE 6 TURN 272 AND9 (ledger 497 ANC9, ANC10): THE FEATURED WELL OR WELLS AT BRIGHTNESS 1.4, every other well shown here at 0.40 (turn 250 AKP3's floor, kept), through the wells' own Display key, brightness; the wells take no opacity weight (their displayWeighting), so no opacity is stated (the record's ANE6). Here NO WELL WEIGHTED: 16B(78)-32's path is hidden and its mud temperature log is featured; the five wells shown draw temperature on the log's own key, and the wells at 0.40 with the log at 1 would draw that key twice, new words on screen, so this part STOPPED (the record's AND9).",
       "title": "Temperature",
-      "text": "The granite is hot: 197 °C at the bottom of 58-32 and 213 °C at the bottom of 78B-32. The profile along 16B(78)-32 shows drilling-fluid temperature logged 12.5 hours after circulation stopped, before thermal equilibration with the rock.",
+      "text": "The granite is hot: 197 °C at the bottom of 58-32 and 213 °C at the bottom of 78B-32. The profile along 16B(78)-32 shows drilling-fluid temperature logged 12.5 hours after circulation stopped, before thermal equilibration with the rock. Before 58-32 was drilled, FORGE's thermal model predicted 175 °C, the minimum for the reservoir, at about 1,980 m; the well found it close to that depth. Shown are the 175 and 225 °C surfaces of FORGE's earth model, bounding the range FORGE set for its deviated wells, about 2.5 km down.",
       "source": [
         {
           "text": "GDR 1531, Utah FORGE: Well 16B(78)-32 Logs from Schlumberger Technologies (May and Jones, 2023; DOI 10.15121/2001059)."
@@ -813,8 +816,22 @@
         },
         {
           "text": "GDR 1330, end-of-well report for 78B-32"
+        },
+        {
+          "text": "Utah FORGE Phase 2B Final Topical Report, sections III and IV",
+          "links": [
+            {
+              "text": "Utah FORGE Phase 2B Final Topical Report",
+              "url": "https://doi.org/10.15121/1530547"
+            }
+          ]
+        },
+        {
+          "text": "GDR 1107, Utah FORGE: Earth Model Mesh Data for Selected Surfaces (DOI 10.15121/1495398)."
         }
       ],
+      "_words314_comment": "SINCE MILESTONE 6 TURN 314 ARPP6 (ledger 540 AROO2; JAMES 2026-12-21 12:06, \"appove\"): THE TEXT'S LAST TWO SENTENCES and THE LAST TWO SOURCES, the brief's words verbatim, on the isotherms this step shows. Checked against the report: section III, p. 3 (175 °C predicted at 6,500 ft, which is 1,981 m, and met within several tens of feet of it) and section IV, p. 16 (deviated wells into granitic rock at about 175 to 225 °C, about 2.5 km down). The report's title is linked as every entry that cites it links it.",
+      "_words319_comment": "SINCE MILESTONE 6 TURN 319 ASEE2 (ledger 545 ASDD1; JAMES 2026-12-22 07:15, \"yes\", to chat's reword): THE LAST SENTENCE, the brief's words verbatim. Until then it said the surfaces were \"the model's\", which read as the model that forecast 58-32 before it was drilled, while the files drawn (GDR 1107) are dated 7 December 2018, updated 12 March 2020. \"Earth model\" is GDR 1107's own term, in its title and in its description (project.json: surfaces used in the Phase 2B earth model).",
       "colourMode": "temperature",
       "spotlight": {"layer": "wellheads", "radiusM": 750, "falloffM": 260},
       "groundCollision": "never",
@@ -826,6 +843,11 @@
           -1422
         ]
       },
+      "_isotherms_comment": "SINCE MILESTONE 6 TURN 314 ARPP5 (ledger 540 AROO2; JAMES 2026-12-21 12:04 \"the models for them look cool, id like to include them but im not sure where?\", 12:05 \"ok both\", 12:06 \"appove\"): THE 175 AND 225 °C ISOTHERMS (GDR 1107) are shown here, each in its own colour, blended, see-through at the X-ray's 25 per cent as 2.5 draws the 175 (xrayLayers names them). The wells, the camera and everything else are unchanged.",
+      "xray": true,
+      "xrayLayers": ["isotherm-175c", "isotherm-225c"],
+      "_fit_comment": "SINCE MILESTONE 6 TURN 314 ARPP5 (ledger 540 AROO2): kept as authored, as 2.5 is for the same surface. The two isotherms are far wider than the wells, and fitted to them the view would be pulled back 9.4 times at 1,280 by 720; fitted to the wells it was drawn as authored there (a factor of 1), so the camera is unchanged.",
+      "fit": false,
       "layers": {
         "psdm-velocity-inline": {
           "visible": false
@@ -909,10 +931,10 @@
           "visible": false
         },
         "isotherm-175c": {
-          "visible": false
+          "visible": true
         },
         "isotherm-225c": {
-          "visible": false
+          "visible": true
         },
         "gravity-stations": {
           "visible": false
@@ -1122,6 +1144,9 @@
           "visible": false
         },
         "mt-depth-contours": {
+          "visible": false
+        },
+        "resistive-surface-contours": {
           "visible": false
         }
       },
@@ -1172,6 +1197,8 @@
       },
       "_classesShown_comment": "SINCE MILESTONE 6 TURN 298 APNN10 (ledger 523 APMM10; JAMES 2026-12-07 12:03 \"and how about fractures? is it worth going ino any detail about what was found? if not then say so\", 12:05 \"sure\" to chat's one finding): 16A(78)-32'S INDUCED FRACTURES DRAWN HERE, which the layer opens hidden (the class \"Induced fracture\", GDR 1595's term for a crack the drilling made); on every other view the layer's opening state. The text's new sentence: 333 picks, axial mean strike 16.4 degrees grid, 15.2 true (the bake's 1.18 degree convergence taken off), median 17.1, quartiles 8.9 and 22.0, circular standard deviation 14.0; FORGE states the maximum horizontal stress at about N25E from 58-32's FMI (Phase 2B Final Topical Report, PDF p10 and p21, already this step's source), 9.8 degrees from the picks' mean. The interpretation of 16A's log notes that induced fractures follow the wellbore's inclination, so in this 65 degree well their strike is read with that caveat (the turn's record). The dimming of 16A's other classes and of 58-32's fractures is not drawn: the glyph layers take no weight (the turn's record, STOPPED).",
       "classesShown": {"fractures-16a": ["Induced fracture"]},
+      "_legendExpanded_comment": "SINCE MILESTONE 6 TURN 311 ARGG4 (ledger 537 ARFF3; JAMES 2026-12-17 12:57 Vancouver, on his screenshot of this step's legend in Presentation taken 12:27: \"Collapse Wells\"; \"Expand Image- log\"): ON ARRIVAL THE WELLS GROUP COLLAPSED AND THE IMAGE-LOG FRACTURES GROUP EXPANDED (the step's legendExpanded, src/core/page.ts, by the scene group's id). Until then the fit (ADE4) closed the larger open group first, Image-log's two class lists, and left Wells' three keys open (the record, ARHH2). The fit still runs after it and closes any other group first; it never closes Image-log, so where that would pass the panel's line the legends scroll under it. The viewer's own open or close holds until the view or the window changes. Presentation alone: Browse draws no groups.",
+      "legendExpanded": {"wells": false, "image-log-fractures": true},
       "layers": {
         "psdm-velocity-inline": {
           "visible": false
@@ -1468,6 +1495,9 @@
           "visible": false
         },
         "mt-depth-contours": {
+          "visible": false
+        },
+        "resistive-surface-contours": {
           "visible": false
         }
       },
@@ -1998,12 +2028,21 @@
     },
     "mt-depth-contours": {
       "visible": false
+    },
+    "resistive-surface-contours": {
+      "visible": false
     }
   },
-  "_legend_comment": "MILESTONE 6 TURN 229 AIK7 (ledger 456 AIJ6; AHT10 (a)): the overview keys the 3D survey's outline; the pins are named on screen and have no key. The steps draw their wells' keys as before.",
+  "_legend_comment": "MILESTONE 6 TURN 229 AIK7 (ledger 456 AIJ6; AHT10 (a)): the overview keys the 3D survey's outline; the pins are named on screen and have no key. The steps draw their wells' keys as before. SINCE MILESTONE 6 TURN 317 ARYY4 (ledger 543 ARXX1; JAMES 2026-12-21 17:35, verbatim: \"Leans\", to chat's lean \"the isotherms' legend rows on 5.6.2, 6.3 and 6.4, as 2.5 has them\"): the 175 and 225 C isotherms, each a row while it is shown, which is on 5.6.2 alone.",
   "legend": [
     {
       "layer": "seismic-3d-extent"
+    },
+    {
+      "layer": "isotherm-175c"
+    },
+    {
+      "layer": "isotherm-225c"
     }
   ],
   "_weights_comment": "The terrain at opacity 0.40 (C8): this page's data is below the ground and shows through it. Both terrain layers alike (item 221). Every other layer neutral; brightness 1.00 everywhere.",

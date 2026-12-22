@@ -144,8 +144,7 @@
     },
     {
       "id": "2.1.1",
-      "_comment": "A HIDDEN CAPTURE STEP (milestone 6 turn 308 AQXX2; JAMES 2026-12-14 12:36: \"I had an i dead for the opening shot of the video ... it would require a 2.1.1 but only for purposes of me capturing the video and then we will hide it again\"; 12:4x, ruling (d): hidden from Contents and the step arrows, reached only by typing 2.1.1 in the step box, removed when James says so). Step 2.1 copied, its title, text, source, photos, camera and cameraTarget unchanged, with these differences alone: \"hidden\": true (delete that line and the step is an ordinary one); the granite outcrop hidden, and the labels Granite, Range front, Negro Mag fault, Blundell, 38 MW and Bailey Ridge hidden (James's marked screenshot, docs/img/turn308_2-1-1_start_box.png); Milford, which he did not mark, kept. fillOpacity and labelPriority, which name only what is hidden here, left off.",
-      "hidden": true,
+      "_comment": "THE OPENING SHOT, IN THE PRESENTATION SINCE MILESTONE 6 TURN 316 ARVV4 (ledger 542 ARUU1; JAMES 2026-12-21 15:23: \"can you make 2.1.1 just part of the presentation for now? dont make it hidden\"): until then a hidden capture step (turn 308 AQXX2; JAMES 2026-12-14 12:36), typed only; a line \"hidden\": true here hides it again. Step 2.1's title, text, source and photos, with these differences: the granite outcrop hidden, and the labels Granite, Range front, Negro Mag fault, Blundell, 38 MW and Bailey Ridge hidden (James's marked screenshot, docs/img/turn308_2-1-1_start_box.png); Milford, which he did not mark, kept; its own camera, orbit, light and sun (below). fillOpacity and labelPriority, which name only what is hidden here, left off.",
       "title": "The range front",
       "text": "At the western range front, granite meets valley fill at the surface along an old fault, inactive for more than six million years, dipping about 20 to 35° west beneath the site. No other faults are known here, fault scarps and faceted spurs are absent, and no earthquakes were recorded beneath the site from 1965 to 2012. DOE required that low seismic hazard and low induced-seismicity risk. Shown here as the mapped contact between granite and valley fill.",
       "source": [
@@ -195,21 +194,22 @@
           ]
         }
       ],
+      "_camera_comment": "MILESTONE 6 TURN 316 ARVV2 (ledger 542 ARUU1; JAMES 2026-12-21 12:35: \"for 2.1.1 lets have the camera be here, it can be orbiting slowly\"; 13:16, these six numbers): his camera as he copied it, so not pulled back to fit (fit false), not re-aimed (no cameraTarget) and arrived at on its own bearing (keepBearing false, by his word). autoRotate: one turn in 180 s, clockwise seen from above (negative), 2 degrees a second, about the target at this distance and height; chat's leans, JAMES'S TO TUNE.",
       "camera": {
         "position": [
-          -26344,
-          -9398,
-          18123
+          -12856,
+          32079,
+          25336
         ],
         "target": [
-          4167,
-          -4541,
-          286
+          -4370,
+          -7198,
+          1075
         ]
       },
-      "cameraTarget": {
-        "layer": "range-front"
-      },
+      "fit": false,
+      "keepBearing": false,
+      "autoRotate": -180,
       "layers": {
         "range-front": {
           "visible": true
@@ -228,18 +228,17 @@
         "milford"
       ],
       "spotlight": {
-        "_comment": "AQXX3, JAMES 2026-12-14 12:36: the box from his first screenshot, widening west to his second over 2 s, 0.5 s after the camera arrives; the record's AQYY1 reads them against the labels.",
-        "boxFrom": [10000, -21800, 20200, 11800],
-        "box": [-2100, -21800, 20200, 11800],
-        "falloffM": 1000,
+        "_comment": "MILESTONE 6 TURN 316 ARVV3 (ledger 542 ARUU1; JAMES 2026-12-21 13:15, his figure, in chat's references/ folder, james_2026-12-21_1315_spotlight_sweep.png: \"have the spotlight start out of frame and then spread across the whole screen over 2 seconds\"; 15:23: \"also have the lighting effect happen in reverse when you navigate backwards\"): a slanted band in screen space, from off the frame's left edge to the whole frame, 0.5 s after the camera arrives; Previous runs it back first, and arriving by Previous it is whole. It replaced turn 308 AQXX3's box on the ground.",
+        "band": true,
         "delaySeconds": 0.5,
-        "boxSeconds": 2
+        "bandSeconds": 2
       },
       "sun": {
-        "_comment": "AQXX4, JAMES 2026-12-14 12:36, \"cast shadows as if the sun was coming up over the mountains\", rulings (b) and (c): from the east, rising from 2 to 25 degrees over the box's 2 s; intensity 6 brings the box to about 2.1's band's brightness at 25 degrees (the record's brightness reading).",
+        "_comment": "AQXX4, JAMES 2026-12-14 12:36, \"cast shadows as if the sun was coming up over the mountains\", rulings (b) and (c): from the east, intensity 6. FIXED SINCE MILESTONE 6 TURN 316 ARVV3 (JAMES 2026-12-21 13:15: \"i like the way that its casting shadows currenty so keep the angle of the light low?\"): 25 degrees, where its rise from 2 ended until then. shadows: the layer whose extent they cover, the terrain, since the light has no shape on the ground now.",
         "azimuthDegrees": 90,
-        "elevationDegrees": [2, 25],
-        "intensity": 6
+        "elevationDegrees": 25,
+        "intensity": 6,
+        "shadows": "ground"
       }
     },
     {
@@ -688,6 +687,7 @@
           "visible": true
         }
       },
+      "_isotherm314_comment": "MILESTONE 6 TURN 314 ARPP5 (ledger 540 AROO2; JAMES 2026-12-21 12:04, of the isotherms: \"the models for them look cool, id like to include them but im not sure where?\"; 12:05 \"ok both\"; 12:06 \"appove\"): THIS STEP SHOWS THE 175 °C ISOTHERM AND NOT THE 225, which it already did; nothing here changed. 5.6.2, 6.3 and 6.4 draw both in this step's style.",
       "_isotherm_comment": "MILESTONE 6 TURN 187 ACZ10 (ledger 414 ACY11; JAMES 2026-11-17 21:00: \"remember we had that big orange object ... it was on 2.6. Does it actually belong on 2.5?\"; 21:04 \"sounds good\" to drawing it here with one sentence): THIS STEP DRAWS THE 175 \u00b0C ISOTHERM (GDR 1107's, as built: see-through by real blending, its own colour), seen beneath the ground by the X-ray (xray, below), as 2.6 drew it from turn 177 ABI7 until turn 179 ABQ2c took it off; its legend row under Geothermal (the page's legend and scene.json's legend groups). The 225 \u00b0C surface stays hidden; 2.6 is unchanged. The text's last sentence, verbatim from ACY11, is held by tests/isotherm25.test.ts from the served surface and ground: inside the area's outline its highest drawn point is 10.5 m below the ground (the bake cuts it 10 m below; the source surface rises 400.8 m above the ground there), and at 58-32's wellhead it lies 2,011 m down. Its source line is the isotherm card's own, added to the Sources.",
       "_xray_comment": "SINCE MILESTONE 6 TURN 189 (ledger 416 ADE3; JAMES 2026-11-18 05:25: \"2.5 is cool but can you turn on xray for the isotherm\"; chat's eye on 27a1673: the isotherm at full strength one salmon mass over most of the view): THE X-RAY IS ON ON THIS STEP AND REACHES THE 175 C ISOTHERM ALONE (xrayLayers, below): the isotherm is drawn see-through at the X-ray's 25 per cent by real blending, its whole extent, no clip; the Blundell stand-in, the Roosevelt Hot Springs area's dashed edge, the granite outcrop and the ground are not reached, so the stand-in is drawn at full strength, the edge at full strength above the isotherm (outlineOnly, below) and the ground at its weight (0.40, below) as on 27a1673. Every other view's X-ray reaches every layer, as before. What is said next describes turn 188: THE X-RAY WAS OFF ON THIS STEP AND THE ISOTHERM SHOWN BY THE GROUND'S WEIGHT (weights, below), so it drew at its own strength, as did the Blundell stand-in, which the X-ray drew at 25 per cent. Until turn 188 the X-ray was on (turn 187 ACZ10, the _isotherm_comment above).",
       "xray": true,
@@ -1158,6 +1158,9 @@
       "visible": false
     },
     "mt-depth-contours": {
+      "visible": false
+    },
+    "resistive-surface-contours": {
       "visible": false
     }
   },

@@ -6,6 +6,15 @@
   "_view_comment": "SINCE MILESTONE 6 TURN 298 APNN11 (ledger 523 APMM11; JAMES 2026-12-07 12:07 \"and just have what is displayed for 6.1 for 6 as well. change the surface from tranparend terrain to the light contours starting at 6\"): THE PAGE VIEW TAKES 6.1'S COMPOSITION KEY FOR KEY, its camera, fit, layers, weights and colour mode (Lithology), so arriving at the page shows 6.1's view and 6.1 changes only the words. On the page view and 6.1 to 6.4 the ground and its ring hidden and the ground contours shown at page 3's 0.20, as 4.1, 4.6 and 5.1 show them. The ground's weights stay, drawing nothing while it is hidden.",
   "title": "Where the methods agree",
   "description": "Each survey on the earlier pages measures a different physical property and was acquired independently. Where they converge on the same answer, confidence in the reservoir model increases; where they diverge, that is shown too.",
+  "_legend_comment": "MILESTONE 6 TURN 317 ARYY4 (ledger 543 ARXX1; JAMES 2026-12-21 17:35, verbatim: \"Leans\", to chat's lean \"the isotherms' legend rows on 5.6.2, 6.3 and 6.4, as 2.5 has them\"): the 175 and 225 C isotherms, each a row under Geothermal while it is shown, which is on 6.3 and 6.4. The rest of what this page shows is keyed as before.",
+  "legend": [
+    {
+      "layer": "isotherm-175c"
+    },
+    {
+      "layer": "isotherm-225c"
+    }
+  ],
   "colourMode": "classes",
   "verticalExaggeration": 1,
   "_camera_target_comment": "SINCE MILESTONE 6 TURN 301 APZZ2 (ledger 526 APYY2, R6; JAMES 2026-12-09 12:32 \"for 6 have it so that well 58 - 32 is the focus\"): THE TARGET [0, 0, -1040], well 58-32's wellhead plan position at that height (297's APII6 point), on every view of this page, each camera's offset (position minus target) kept, so its distance, bearing and angle are as they were.",
@@ -324,10 +333,17 @@
     },
     "mt-depth-contours": {
       "visible": false
+    },
+    "resistive-surface-contours": {
+      "visible": false
     }
   },
   "_weights_comment": "SINCE MILESTONE 6 TURN 301 APZZ2 (ledger 526 APYY2, R8; JAMES 2026-12-09 12:33 \"for 6.1 turn the opacity down for the fence panel\", \"same for 6.2\", \"same for 6.3\"): INLINE 93 AT HALF, its pick at its opening, full; on 6.3 crossline 105 at half too.",
+  "_resistiveContours_comment": "MILESTONE 6 TURN 314 ARPP4 (ledger 540 AROO1): THE MT MODEL AT OPACITY 0 ON THIS PAGE, so 6.3 and 6.4, which show it, draw none of its solid 100 ohm-m surface; its contours are drawn in its place (6.3's comment of the same name). The layer stays shown there because the legend panel's row \"Resistive surface, 100 ohm-m\" and the colour bar over it are drawn only while it is. Stated on the page and not on those two steps, so no step change inside the page eases it from 1 to 0 and shows the solid on its way.",
   "weights": {
+    "mt": {
+      "opacity": 0
+    },
     "il-93-psdm": {
       "brightness": 1,
       "opacity": 0.5
@@ -676,6 +692,9 @@
           "visible": false
         },
         "mt-depth-contours": {
+          "visible": false
+        },
+        "resistive-surface-contours": {
           "visible": false
         }
       },
@@ -1058,6 +1077,9 @@
         },
         "mt-depth-contours": {
           "visible": false
+        },
+        "resistive-surface-contours": {
+          "visible": false
         }
       },
       "_weights_comment": "SINCE MILESTONE 6 TURN 301 APZZ2 (ledger 526 APYY2, R8; JAMES 2026-12-09 12:33 \"for 6.1 turn the opacity down for the fence panel\", \"same for 6.2\", \"same for 6.3\"): INLINE 93 AT HALF, its pick at its opening, full; on 6.3 crossline 105 at half too.",
@@ -1086,8 +1108,10 @@
       "surfaceKey": {
         "layer": "mt",
         "low": 100,
-        "text": "Resistive surface, 100 ohm-m"
+        "text": "Resistive surface, 100 ohm-m",
+        "lines": "resistive-surface-contours"
       },
+      "_surfaceKeyLines317_comment": "SINCE MILESTONE 6 TURN 317 ARYY3 (ledger 543 ARXX1; JAMES 2026-12-21 17:35, verbatim: \"Leans\", to chat's lean \"a line swatch in the legend for a surface drawn as contours\"): the row's swatch is the legend's line, in the contours' own colour, while the layer surfaceKey names in lines is shown; the square otherwise. The words are unchanged.",
       "_panels307b_comment": "SINCE MILESTONE 6 TURN 307b AQUU5 (ledger 533 AQTT4, turn 307's R4; JAMES 2026-12-14 11:38, \"hide the fence panels for 6.3\"): the fence panels il-93-psdm and xl-105-psdm are hidden on this step; their weights below are left as written (a weight for a hidden layer draws nothing). They fade out on the advance into 6.3 and back in on the advance to 6.2, over the change's time, as page 6's other layer changes fade (the page's layerFadeSeconds names the ground alone). The camera, the words, the sources and every other layer are unchanged.",
       "title": "Basin fill above, granite below",
       "text": "All three methods divide the subsurface the same way. Wells pass from basin fill into granite, with 58-32 drilling 1,323 m of it. Seismic shows flat-lying reflections above the contact and more uniform rock below. MT images the deep granite as resistive.",
@@ -1143,6 +1167,8 @@
         ]
       },
       "fit": false,
+      "_resistiveContours_comment": "SINCE MILESTONE 6 TURN 314 ARPP4 (ledger 540 AROO1; JAMES 2026-12-21 12:00, verbatim: \"Copuld you vreate contour lines fro the resistive surface, 100 ohm-m on page 6.3?\"; 12:04 \"leans\", to chat's two: the contours in place of the solid, at the granite contours' interval, in the teal the surface already uses): THE SURFACE'S CONTOURS IN PLACE OF ITS SOLID. resistive-surface-contours is shown: that surface, where this step drew it (within the constraint distance), in its own colour, at the granite contours' widths and opacity: SINCE MILESTONE 6 TURN 317 ARYY2 (ledger 543 ARXX1; JAMES 2026-12-21 17:35, verbatim: \"Leans\", to chat's lean \"redo the teal contours as depth below ground to match the granite's\") lines of equal depth below the ground every 100 m, by the granite contours' method, and since milestone 6 turn 318 ASBB3 (ledger 544 ASAA2; CHAT'S LEAN of 2026-12-22, open to James's reversal) one at 50 m; until turn 317 the surface cut by level planes every 100 m of elevation. The MT model stays shown at opacity 0, the page's weight, so its legend row stands for the lines. Everything else on this step is unchanged. 3.4.1 keeps the solid.",
+      "_isotherms_comment": "SINCE MILESTONE 6 TURN 314 ARPP5 (ledger 540 AROO2; JAMES 2026-12-21 12:05 \"ok both\" and 12:06 \"also they can be included on 6.3 and then 6.4 -> on can be the same as 6.3\", then \"appove\"): THE 175 AND 225 °C ISOTHERMS (GDR 1107) are shown here, each in its own colour, blended, see-through at the X-ray's 25 per cent as 2.5 draws the 175 (xrayLayers names them). The camera, words and sources are unchanged.",
       "layers": {
         "psdm-velocity-inline": {
           "visible": false
@@ -1226,10 +1252,10 @@
           "visible": false
         },
         "isotherm-175c": {
-          "visible": false
+          "visible": true
         },
         "isotherm-225c": {
-          "visible": false
+          "visible": true
         },
         "gravity-stations": {
           "visible": false
@@ -1441,6 +1467,9 @@
         },
         "mt-depth-contours": {
           "visible": false
+        },
+        "resistive-surface-contours": {
+          "visible": true
         }
       },
       "_fillOpacity_comment": "MILESTONE 6 TURN 303 AQFF2 (ledger 528 AQEE2, R2; JAMES 2026-12-09 20:10 \"ok go with your leans\", on turn 301's menu 2): THE GRANITE SOLID AT HALF, its fillOpacity 0.5 times its descriptor's own 1, its colour unchanged, as 4.8 draws it, so 58-32 and the 100 ohm-m surface inside its footprint show through. By this key and not a step weight: a lattice solid takes no weights, so a weight would state 0.5 and draw it opaque (the record's AQGG1). From this step's authored camera, by the record's ray test: 1,211 m of 58-32's 2,236 m drawn (54.1 per cent) lies behind one face of the solid, none behind two; opaque that was hidden, at 0.5 it all shows, at half strength. The camera's lap moves it. Browse and every other view draw it as before.",
@@ -1481,7 +1510,7 @@
       },
       "unconstrained": 0,
       "xray": true,
-      "xrayLayers": ["mt"],
+      "xrayLayers": ["mt", "isotherm-175c", "isotherm-225c"],
       "xrayOpacity": {"mt": 0.5},
       "constraintLegend": false
     },
@@ -1492,8 +1521,10 @@
       "surfaceKey": {
         "layer": "mt",
         "low": 100,
-        "text": "Resistive surface, 100 ohm-m"
+        "text": "Resistive surface, 100 ohm-m",
+        "lines": "resistive-surface-contours"
       },
+      "_surfaceKeyLines317_comment": "SINCE MILESTONE 6 TURN 317 ARYY3 (ledger 543 ARXX1; JAMES 2026-12-21 17:35, verbatim: \"Leans\", to chat's lean \"a line swatch in the legend for a surface drawn as contours\"): the row's swatch is the legend's line, in the contours' own colour, while the layer surfaceKey names in lines is shown; the square otherwise. The words are unchanged.",
       "_graniteTop307b_comment": "SINCE MILESTONE 6 TURN 307b AQUU6 (ledger 533 AQTT4, turn 307's R5; JAMES 2026-12-14 11:39, \"show the top of granite model for 6.4\"): top-granitoid is shown on this step. The granite model 4.6 reveals is granite-model, a solid: its top face, its base and four walls, everything below the GDR 1107 top-of-granitoid surface over the 3D survey's lattice. Of it only the top is shown here, as the layer that is that surface whole: top-granitoid, \"Top of granitoid\", the same GDR 1107 surface, drawn as its descriptor draws it and as 4.6 draws the granite (#c8beff, opacity 1), with no weight, at its full extent (hard rule 8), wider than 4.6's solid, which is cut to the survey. It fades in on the advance into 6.4 over the change's time, as page 6's other layer changes do; 6.4 is the page's last step, and leaving it is a page change. The camera, the words, the sources and every other layer are unchanged.",
       "title": "Where resistivity differs",
       "text": "MT transitions gradually rather than sharply at the contact. At 58-32, it reads about 7 ohm-m at the 968 m granite top and crosses 100 ohm-m only 1.7 to 1.9 km down. Its 100 ohm-m surface dips westward with the well tops, but 500 to 750 m deeper at each. MT broadly distinguishes fill from granite without pinning down the contact.",
@@ -1558,6 +1589,10 @@
         ]
       },
       "fit": false,
+      "_layers314_comment": "SINCE MILESTONE 6 TURN 314 ARPP5 (ledger 540 AROO2; JAMES 2026-12-21 12:05 \"ok both\" and 12:06 \"also they can be included on 6.3 and then 6.4 -> on can be the same as 6.3\", then \"appove\"): THIS STEP SHOWS 6.3'S LAYERS, drawn as 6.3 draws them: the six wells, the granite solid at half (fillOpacity) and its contours, the 100 ohm-m surface as contours in place of its solid, both isotherms, the ground contours. \"The same as 6.3\" is read as its layers and not its camera: the camera, words, sources and photo stay this step's own. The top of the granite model (top-granitoid, shown here since turn 307b, the comment above) is hidden, since 6.3 does not show it and the granite solid's top is that surface over the survey.",
+      "fillOpacity": {
+        "granite-model": 0.5
+      },
       "layers": {
         "psdm-velocity-inline": {
           "visible": false
@@ -1584,19 +1619,19 @@
           "visible": true
         },
         "16A(78)-32": {
-          "visible": false
+          "visible": true
         },
         "16B(78)-32": {
-          "visible": false
+          "visible": true
         },
         "56-32": {
-          "visible": false
+          "visible": true
         },
         "78-32": {
-          "visible": false
+          "visible": true
         },
         "78B-32": {
-          "visible": false
+          "visible": true
         },
         "il-93-psdm": {
           "visible": false
@@ -1632,7 +1667,7 @@
           "visible": false
         },
         "top-granitoid": {
-          "visible": true
+          "visible": false
         },
         "negro-mag-fault": {
           "visible": false
@@ -1641,10 +1676,10 @@
           "visible": false
         },
         "isotherm-175c": {
-          "visible": false
+          "visible": true
         },
         "isotherm-225c": {
-          "visible": false
+          "visible": true
         },
         "gravity-stations": {
           "visible": false
@@ -1836,13 +1871,13 @@
           "visible": true
         },
         "granite-contours": {
-          "visible": false
+          "visible": true
         },
         "amber-xl105": {
           "visible": false
         },
         "granite-model": {
-          "visible": false
+          "visible": true
         },
         "basin-fill-model": {
           "visible": false
@@ -1855,6 +1890,9 @@
         },
         "mt-depth-contours": {
           "visible": false
+        },
+        "resistive-surface-contours": {
+          "visible": true
         }
       },
       "weights": {
@@ -1880,7 +1918,10 @@
           ]
         }
       },
-      "unconstrained": 0
+      "unconstrained": 0,
+      "xray": true,
+      "xrayLayers": ["mt", "isotherm-175c", "isotherm-225c"],
+      "xrayOpacity": {"mt": 0.5}
     }
   ]
 }

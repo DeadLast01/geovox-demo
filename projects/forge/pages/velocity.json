@@ -328,6 +328,9 @@
         },
         "mt-depth-contours": {
           "visible": false
+        },
+        "resistive-surface-contours": {
+          "visible": false
         }
       },
       "weights": {
@@ -691,6 +694,9 @@
           "visible": false
         },
         "mt-depth-contours": {
+          "visible": false
+        },
+        "resistive-surface-contours": {
           "visible": false
         }
       },
@@ -1057,6 +1063,9 @@
         },
         "mt-depth-contours": {
           "visible": false
+        },
+        "resistive-surface-contours": {
+          "visible": false
         }
       },
       "weights": {
@@ -1420,6 +1429,9 @@
           "visible": false
         },
         "mt-depth-contours": {
+          "visible": false
+        },
+        "resistive-surface-contours": {
           "visible": false
         }
       },
@@ -1785,6 +1797,9 @@
           "visible": false
         },
         "mt-depth-contours": {
+          "visible": false
+        },
+        "resistive-surface-contours": {
           "visible": false
         }
       },
@@ -2153,6 +2168,9 @@
         },
         "mt-depth-contours": {
           "visible": false
+        },
+        "resistive-surface-contours": {
+          "visible": false
         }
       },
       "weights": {
@@ -2519,6 +2537,9 @@
         },
         "mt-depth-contours": {
           "visible": false
+        },
+        "resistive-surface-contours": {
+          "visible": false
         }
       },
       "weights": {
@@ -2878,6 +2899,9 @@
           "visible": false
         },
         "mt-depth-contours": {
+          "visible": false
+        },
+        "resistive-surface-contours": {
           "visible": false
         }
       },
@@ -3242,6 +3266,9 @@
           "visible": false
         },
         "mt-depth-contours": {
+          "visible": false
+        },
+        "resistive-surface-contours": {
           "visible": false
         }
       },
@@ -3611,6 +3638,9 @@
         },
         "mt-depth-contours": {
           "visible": false
+        },
+        "resistive-surface-contours": {
+          "visible": false
         }
       },
       "weights": {
@@ -3961,6 +3991,9 @@
       "visible": false
     },
     "mt-depth-contours": {
+      "visible": false
+    },
+    "resistive-surface-contours": {
       "visible": false
     }
   },
